@@ -1,27 +1,22 @@
-# Analysis Pipeline
+# Analysis
 
-## Add these files:
+Derives the statistical patterns that guide design, from the ~12M-sequence
+camelid repertoire set.
 
-```
-epistasis_analyzer.py     ← Overnight epistasis analysis
-compensation_rules.py     ← Compensation/conditional rule extraction  
-naturalness_analyzer.py   ← ESM2 naturalness scoring
+| File | Purpose |
+|---|---|
+| `unified_analyzer.py` | Main analysis pipeline — hallmark family enumeration, vernier preference extraction, per-position statistics |
+| `compensation_rules.py` | Conditional / compensation rule extraction: which framework positions must co-vary |
+| `annotate_shards.py` | IMGT annotation of repertoire shards |
+| `analysis_rules_v7.json` | Derived conditional rule base, consumed via the designer's `--rules` flag |
+| `analysis_vernier_archetypes_v7.json` | Family-specific vernier patterns (`--archetypes`); also the consensus source for patch-repair tracks |
+| `analysis_summary_v7.json` | Summary statistics for the above |
 
-# Also include the JSON rule files if desired:
-rules_v7.json             ← 1,730 conditional rules
-archetypes_v7.json        ← Family-specific vernier patterns
-```
-
-## From your KA-Search directory:
+The two rule/archetype JSON files are inputs to every designer run:
 
 ```bash
-cp ~/KA-Search/vhh_epistasis_overnight_final.py ./epistasis_analyzer.py
-cp ~/KA-Search/vhh_compensation_rules_v7.py ./compensation_rules.py
-cp ~/KA-Search/vhh_naturalness_analyzer.py ./naturalness_analyzer.py
-
-# Optional: include the derived rule files
-cp ~/KA-Search/analysis_rules_v7.json ./rules_v7.json
-cp ~/KA-Search/analysis_vernier_archetypes_v7.json ./archetypes_v7.json
+python run_designer_heimdall_esmfold.py \
+    --rules analysis/analysis_rules_v7.json \
+    --archetypes analysis/analysis_vernier_archetypes_v7.json \
+    ...
 ```
-
-These tools derive statistical patterns from the 12M sequence database.

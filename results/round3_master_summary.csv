@@ -1,0 +1,12 @@
+design,role,motif_class,n_mutations__Designer,framework_identity_pct__Designer,esm2_loss__ESM2-t6-8M,monomer_plddt__ESMFold,patch_score__ESMFold+SASA,patch_n_exposed__ESMFold+SASA,complex_iptm__Boltz-2.2.1,complex_plddt__Boltz-2.2.1,binding_dG_kcalmol__PRODIGY,binding_Kd_nM__PRODIGY,cdr_contact_frac__PRODIGY+AntPack,fr2face_contact_frac__PRODIGY+AntPack,n_interface_contacts__PRODIGY
+PARENT,parent_HC_lead,M2,0,100.0,2.1918,89.5,0.0712,1,0.683,0.9,-11.34,4.8,0.614,0.114,70
+R3-01,YERL_candidate,M1,10,89.0,2.191,85.8,0.0387,1,0.876,0.9,-10.29,28.1,0.673,0.127,55
+R3-02,YERL_candidate,M1,11,87.9,2.1527,85.9,0.0395,0,0.886,0.9,-11.18,6.3,0.652,0.121,66
+R3-03,YERL_candidate,M1,11,87.9,2.0941,85.1,0.0389,1,0.879,0.9,-10.12,37.5,0.644,0.153,59
+R3-04,YERL_candidate,M1,10,89.0,2.135,85.2,0.0398,1,0.751,0.9,-11.27,5.4,0.603,0.172,58
+R3-05,YERL_candidate,M1,8,91.2,2.0908,84.1,0.0399,1,0.72,0.9,-10.47,20.8,0.574,0.131,61
+R3-06,YERL_candidate,M1,9,90.1,2.1393,87.6,0.0401,1,0.904,0.9,-11.22,5.9,0.568,0.135,74
+R3-07,YERL_candidate,M1,9,90.1,2.1023,87.2,0.0395,1,0.701,0.9,-10.76,12.8,0.562,0.125,64
+R3-08,YERL_candidate,M1,9,90.1,2.1655,87.5,0.0385,1,0.901,0.9,-10.93,9.7,0.558,0.091,77
+R3-09,YERL_candidate,M1,9,90.1,2.1355,87.3,0.0393,1,0.638,0.9,-12.21,1.1,0.53,0.157,83
+R3-10,YERL_candidate,M1,11,87.9,2.1377,86.1,0.0375,1,0.804,0.9,-9.93,51.8,0.518,0.125,56

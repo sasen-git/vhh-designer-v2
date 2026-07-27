@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VHH Designer — Pipeline Schematic</title>
+</head>
+<body>
+<title>VHH Designer — Pipeline Schematic</title>
+<style>
+  :root{
+    --paper:#F4F6F3; --paper-2:#FBFCFA; --raise:#FFFFFF;
+    --ink:#16201C; --ink-2:#39463E; --slate:#647468;
+    --line:#D6DCD6; --line-2:#BFC8C0;
+    --teal:#0E766E; --teal-deep:#0A544E; --teal-tint:#E6F1ED; --teal-bright:#12A594;
+    --amber:#8F6512; --amber-tint:#F4EAD3;
+    --clay:#A23F2C; --clay-tint:#F4E2DB;
+    --mono:ui-monospace,"SF Mono","JetBrains Mono","Cascadia Code",Menlo,Consolas,monospace;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --maxw:1080px;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+    font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:clamp(1.4rem,3vw,3rem) clamp(1.1rem,3vw,2.2rem) 4rem;}
+  a{color:var(--teal-deep);}
+  h1,h2,h3{text-wrap:balance;line-height:1.12;margin:0;}
+  p{margin:0;}
+  .mono{font-family:var(--mono);}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep);font-weight:600;}
+  .tnum{font-variant-numeric:tabular-nums;}
+
+  /* ---------- Header ---------- */
+  header.masthead{border-top:3px solid var(--ink);padding-top:1.3rem;margin-bottom:2.4rem;}
+  .kicker{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;justify-content:space-between;margin-bottom:1.1rem;}
+  .kicker .id{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);}
+  h1{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:680;letter-spacing:-.015em;}
+  h1 em{font-style:normal;color:var(--teal);}
+  .dek{margin-top:.9rem;max-width:64ch;font-size:1.06rem;color:var(--ink-2);}
+
+  /* hallmark ribbon */
+  .ribbon{margin-top:1.6rem;background:var(--paper-2);border:1px solid var(--line);border-radius:8px;
+    padding:1rem 1.1rem;display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;}
+  .ribbon .grp{display:flex;align-items:center;gap:.55rem;}
+  .ribbon .lab{font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);}
+  .seq{font-family:var(--mono);font-size:1rem;display:inline-flex;gap:3px;}
+  .aa{display:inline-flex;flex-direction:column;align-items:center;min-width:1.35em;}
+  .aa b{font-weight:600;padding:.12em .28em;border-radius:4px;background:#EDF1EC;color:var(--ink-2);}
+  .aa.hl b{background:var(--amber-tint);color:var(--amber);font-weight:700;box-shadow:inset 0 0 0 1px #E1CE9E;}
+  .aa small{font-family:var(--mono);font-size:.6rem;color:var(--slate);margin-top:.2em;}
+  .arrow-x{font-family:var(--mono);color:var(--teal);font-weight:700;font-size:1.1rem;}
+
+  /* ---------- Legend / conventions ---------- */
+  .legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem;margin:1.8rem 0 .9rem;}
+  .lg{display:flex;gap:.55rem;align-items:flex-start;font-size:.86rem;color:var(--ink-2);
+    background:var(--paper-2);border:1px solid var(--line);border-radius:7px;padding:.6rem .7rem;}
+  .glyph{flex:none;width:1.15rem;height:1.15rem;margin-top:.12rem;display:grid;place-items:center;font-size:.8rem;}
+  .glyph.proc{color:var(--teal);}
+  .glyph.gate{color:var(--amber);}
+  .glyph.data{color:var(--slate);}
+  .glyph.rej{color:var(--clay);}
+  .lg b{font-family:var(--mono);font-weight:600;color:var(--ink);font-size:.8rem;}
+
+  .conv{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.8rem;margin-bottom:2.6rem;}
+  .conv .card{border:1px solid var(--line-2);border-left:3px solid var(--teal);border-radius:6px;
+    background:var(--raise);padding:.85rem .95rem;}
+  .conv .card.amber{border-left-color:var(--amber);}
+  .conv .card h4{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-bottom:.35rem;font-weight:600;}
+  .conv .card p{font-size:.9rem;color:var(--ink-2);}
+  .conv code{font-family:var(--mono);font-size:.86em;background:#EDF1EC;padding:.06em .35em;border-radius:4px;color:var(--teal-deep);}
+
+  /* ---------- Pipeline spine ---------- */
+  .pipeline{position:relative;margin-top:1rem;}
+  .stage{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:clamp(.9rem,2.4vw,1.6rem);padding-bottom:2.2rem;}
+  .stage::before{content:"";position:absolute;left:24px;top:6px;bottom:-6px;width:2px;
+    background:linear-gradient(var(--teal),var(--line-2));}
+  .stage:last-child::before{display:none;}
+  .badge{grid-column:1;justify-self:center;width:40px;height:40px;border-radius:9px;background:var(--teal);
+    color:#fff;font-family:var(--mono);font-weight:700;font-size:.9rem;display:grid;place-items:center;
+    box-shadow:0 2px 0 rgba(10,84,78,.4);position:relative;z-index:2;letter-spacing:.02em;}
+  .badge.out{background:var(--teal-bright);box-shadow:0 2px 0 rgba(15,120,110,.4);}
+  .body{grid-column:2;min-width:0;padding-top:.15rem;}
+  .stage h2{font-size:1.28rem;font-weight:660;letter-spacing:-.01em;}
+  .stage .what{margin:.35rem 0 .9rem;color:var(--ink-2);max-width:66ch;font-size:.97rem;}
+
+  /* nodes */
+  .node{background:var(--raise);border:1px solid var(--line-2);border-radius:9px;padding:.9rem 1rem;}
+  .node + .node{margin-top:.8rem;}
+  .node .ntitle{font-family:var(--mono);font-size:.82rem;font-weight:600;color:var(--ink);display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+  .node .ndesc{font-size:.9rem;color:var(--ink-2);margin-top:.35rem;}
+  .node.process{border-top:2px solid var(--teal);}
+  .node.data{border-style:dashed;background:var(--paper-2);}
+
+  .branch{display:grid;gap:.8rem;}
+  @media(min-width:720px){.branch.two{grid-template-columns:1fr 1fr;}.branch.three{grid-template-columns:repeat(3,1fr);}}
+
+  /* pills / chips */
+  .pills{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem;}
+  .pill{font-family:var(--mono);font-size:.72rem;padding:.2em .55em;border-radius:5px;background:#EAF0EC;color:var(--ink-2);border:1px solid var(--line);white-space:nowrap;}
+  .pill.tk{background:var(--teal-tint);color:var(--teal-deep);border-color:#C4DED7;}
+  .pill.hall{background:var(--amber-tint);color:var(--amber);border-color:#E4D3A6;}
+  .pill.rej{background:var(--clay-tint);color:var(--clay);border-color:#E7CabF;}
+
+  .tracks{display:grid;gap:.5rem;margin-top:.7rem;}
+  .trk{display:grid;grid-template-columns:auto 1fr;gap:.7rem;align-items:baseline;font-size:.88rem;padding:.4rem 0;border-top:1px dashed var(--line);}
+  .trk:first-child{border-top:0;}
+  .trk .tg{font-family:var(--mono);font-weight:700;color:var(--teal-deep);font-size:.8rem;background:var(--teal-tint);
+    padding:.16em .5em;border-radius:5px;border:1px solid #C4DED7;white-space:nowrap;justify-self:start;}
+  .trk .tg.ctrl{color:var(--slate);background:#EDF1EC;border-color:var(--line);}
+  .trk .tg.rep{color:var(--amber);background:var(--amber-tint);border-color:#E4D3A6;}
+  .trk .td{color:var(--ink-2);}
+  .trk .td b{color:var(--ink);font-weight:600;}
+
+  /* gate block */
+  .gate{border:1.5px dashed var(--amber);background:linear-gradient(0deg,#FCFAF3,#FCFAF3);border-radius:10px;padding:.85rem 1rem;}
+  .gate.hard{border-color:var(--clay);background:#FCF6F3;}
+  .gate .ghead{display:flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);font-weight:700;}
+  .gate.hard .ghead{color:var(--clay);}
+  .gate .ghead .dia{font-size:.9rem;}
+  .checks{margin-top:.6rem;display:grid;gap:0;}
+  .check{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;padding:.55rem 0;border-top:1px solid var(--line);align-items:start;}
+  .check:first-child{border-top:0;}
+  .check .ck{min-width:0;}
+  .check .ck .k{font-family:var(--mono);font-size:.82rem;font-weight:600;color:var(--ink);}
+  .check .ck .x{font-size:.86rem;color:var(--ink-2);margin-top:.15rem;}
+  .verdict{font-family:var(--mono);font-size:.68rem;font-weight:700;letter-spacing:.04em;padding:.22em .5em;border-radius:5px;white-space:nowrap;align-self:start;}
+  .v-pass{background:var(--teal-tint);color:var(--teal-deep);border:1px solid #C4DED7;}
+  .v-fail{background:var(--clay-tint);color:var(--clay);border:1px solid #E7CABF;}
+  .v-keep{background:var(--amber-tint);color:var(--amber);border:1px solid #E4D3A6;}
+
+  .flowto{display:flex;align-items:center;gap:.5rem;margin:.5rem 0 .1rem;font-family:var(--mono);font-size:.76rem;color:var(--slate);}
+  .flowto .a{color:var(--teal);font-weight:700;}
+  .rejbin{font-family:var(--mono);font-size:.74rem;color:var(--clay);background:var(--clay-tint);border:1px solid #E7CABF;border-radius:5px;padding:.15em .5em;}
+
+  .loopback{margin-top:.7rem;font-family:var(--mono);font-size:.78rem;color:var(--teal-deep);background:var(--teal-tint);
+    border:1px solid #C4DED7;border-radius:7px;padding:.55rem .7rem;display:flex;gap:.55rem;align-items:baseline;}
+
+  /* scorer weights bar */
+  .weights{margin-top:.7rem;}
+  .wbar{display:flex;height:22px;border-radius:6px;overflow:hidden;border:1px solid var(--line-2);font-family:var(--mono);font-size:.66rem;}
+  .wbar span{display:grid;place-items:center;color:#fff;white-space:nowrap;}
+  .wkey{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin-top:.45rem;font-family:var(--mono);font-size:.72rem;color:var(--ink-2);}
+  .wkey i{display:inline-block;width:.7rem;height:.7rem;border-radius:2px;margin-right:.3rem;vertical-align:middle;font-style:normal;}
+
+  /* reference table */
+  .ref{margin-top:2.4rem;border-top:3px solid var(--ink);padding-top:1.4rem;}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line-2);border-radius:9px;margin-top:1rem;}
+  table{border-collapse:collapse;width:100%;font-size:.86rem;min-width:640px;}
+  th,td{text-align:left;padding:.6rem .8rem;border-top:1px solid var(--line);vertical-align:top;}
+  thead th{background:var(--paper-2);font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--slate);border-top:0;}
+  tbody td:first-child{font-family:var(--mono);font-weight:600;color:var(--ink);white-space:nowrap;}
+  tbody tr:hover{background:#F0F4F0;}
+  td .act{font-family:var(--mono);font-size:.76rem;color:var(--clay);}
+  td .act.keep{color:var(--teal-deep);}
+
+  .footnote{margin-top:2.4rem;padding-top:1.2rem;border-top:1px solid var(--line-2);color:var(--slate);font-size:.84rem;max-width:74ch;}
+  .footnote b{color:var(--ink-2);}
+
+  :focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:4px;}
+
+  .reveal{opacity:0;transform:translateY(8px);animation:rise .5s ease forwards;}
+  @keyframes rise{to{opacity:1;transform:none;}}
+  @media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none;}}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="kicker">
+      <span class="eyebrow">Computational Pipeline · Antibody Engineering</span>
+      <span class="id">designer.py · v9.1+ · 12M VHH statistics</span>
+    </div>
+    <h1>From antibody to <em>nanobody</em>, one framework mutation at a time</h1>
+    <p class="dek">The tool takes a conventional heavy-chain variable domain (VH), <b>keeps its binding loops untouched</b>, and rewrites the surrounding framework toward camelid single-domain (VHH) statistics — emitting a <b>designed screening panel</b> of candidates with matched controls, not a single answer.</p>
+
+    <div class="ribbon" aria-label="Hallmark tetrad conversion at IMGT positions 42, 49, 50, 52">
+      <div class="grp">
+        <span class="lab">Human VH</span>
+        <span class="seq">
+          <span class="aa hl"><b>V</b><small>42</small></span>
+          <span class="aa hl"><b>G</b><small>49</small></span>
+          <span class="aa hl"><b>L</b><small>50</small></span>
+          <span class="aa hl"><b>W</b><small>52</small></span>
+        </span>
+      </div>
+      <span class="arrow-x" aria-hidden="true">→</span>
+      <div class="grp">
+        <span class="lab">Camelid VHH</span>
+        <span class="seq">
+          <span class="aa hl"><b>F</b><small>42</small></span>
+          <span class="aa hl"><b>E</b><small>49</small></span>
+          <span class="aa hl"><b>R</b><small>50</small></span>
+          <span class="aa hl"><b>G</b><small>52</small></span>
+        </span>
+      </div>
+      <div class="grp"><span class="lab">The “hallmark tetrad” — the four residues that let a VHH stand alone without a light chain.</span></div>
+    </div>
+
+    <div class="legend" role="list">
+      <span class="lg" role="listitem"><span class="glyph proc">●</span><span><b>Process</b> — a build or score step</span></span>
+      <span class="lg" role="listitem"><span class="glyph gate">◇</span><span><b>Gate</b> — a check with a verdict</span></span>
+      <span class="lg" role="listitem"><span class="glyph data">▢</span><span><b>Artifact</b> — data in / data out</span></span>
+      <span class="lg" role="listitem"><span class="glyph rej">✗</span><span><b>Reject</b> — dropped from the pool</span></span>
+    </div>
+
+    <div class="conv">
+      <div class="card">
+        <h4>Scoring convention</h4>
+        <p>Everything ranks on one number, <code>combined_score</code>, where <b>lower = better</b>. Rank 1 is the best candidate. (Every sort, dedup, and selection in the code was aligned to this direction.)</p>
+      </div>
+      <div class="card amber">
+        <h4>Never-mutate set</h4>
+        <p>Three protections hold across the whole pipeline: hallmarks + <code>IMGT2</code> = <code>{2,42,49,50,52}</code>, conserved cysteines <code>{22,23,103,104}</code>, and the binding-loop CDRs.</p>
+      </div>
+      <div class="card">
+        <h4>Ground truth</h4>
+        <p>Positions are addressed by <b>IMGT number</b> (via AntPack), never by string index — so insertions like <code>82A</code> and framework gaps never shift a residue onto the wrong position.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="pipeline">
+
+    <!-- 00 INPUT -->
+    <section class="stage reveal" style="animation-delay:.02s">
+      <div class="badge">00</div>
+      <div class="body">
+        <h2>Input — a VH domain</h2>
+        <p class="what">A conventional antibody heavy-chain variable domain, as FASTA or a raw sequence. This is the paratope you want to carry into a nanobody format.</p>
+        <div class="node data">
+          <div class="ntitle">▢ input.fasta <span class="pill">≈120 aa</span></div>
+          <div class="ndesc">Raw VH sequence. Its CDR1/CDR2/CDR3 (the antigen-binding loops) will be <b>preserved verbatim</b>; only framework residues are engineered.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 NUMBER & PARSE -->
+    <section class="stage reveal" style="animation-delay:.06s">
+      <div class="badge">01</div>
+      <div class="body">
+        <h2>Number &amp; parse the domain</h2>
+        <p class="what">AntPack assigns IMGT numbers, then the sequence is split into frameworks (FR1–FR4) and loops (CDR1–CDR3) and stored as a position → residue map that every later stage reads from.</p>
+        <div class="node process">
+          <div class="ntitle">● AntPack IMGT numbering <span class="pill tk">insertion-safe</span></div>
+          <div class="ndesc">Builds <span class="mono">{IMGT position → amino acid}</span>, insertion codes included. Regions come from IMGT ranges (FR1 1–26, CDR1 27–38, FR2 39–55, … CDR3 105–117, FR4 118–128), not character offsets.</div>
+        </div>
+        <div class="gate">
+          <div class="ghead"><span class="dia">◇</span> Parse gates</div>
+          <div class="checks">
+            <div class="check">
+              <div class="ck"><div class="k">chain_type == heavy V-domain</div><div class="x">The numberer must recognize a heavy variable domain; a light chain or junk aborts the run.</div></div>
+              <span class="verdict v-pass">PASS →</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">canonical disulfide present</div><div class="x">Conserved cysteines at <span class="mono">C22/23</span> and <span class="mono">C103/104</span> — the bond every V-domain folds around.</div></div>
+              <span class="verdict v-pass">PASS →</span>
+            </div>
+          </div>
+        </div>
+        <div class="node data"><div class="ntitle">▢ CDRSet + imgt_positions</div><div class="ndesc">The canonical object passed downstream. Getting this right is what keeps hallmarks landing on 42/49/50/52.</div></div>
+      </div>
+    </section>
+
+    <!-- 02 GENERATE -->
+    <section class="stage reveal" style="animation-delay:.10s">
+      <div class="badge">02</div>
+      <div class="body">
+        <h2>Generate the design space</h2>
+        <p class="what">The pipeline forks into two scaffolds and, within each, into <b>tracks</b> — each track is a distinct hypothesis class, from zero-mutation controls to fully optimized production candidates. Mutations are drawn from patterns learned across ~12M camelid sequences.</p>
+
+        <div class="branch two">
+          <div class="node process">
+            <div class="ntitle">● Original scaffold</div>
+            <div class="ndesc">Keep the input’s own framework and convert it in place toward camelid — highest sequence identity to the parent.</div>
+          </div>
+          <div class="node process">
+            <div class="ntitle">● Universal scaffold</div>
+            <div class="ndesc">Graft the CDRs into a fixed humanized-VHH framework. (Now numbered through AntPack, so the grafted hallmark truly lands on IMGT 42/49/50/52.)</div>
+          </div>
+        </div>
+
+        <div class="node" style="margin-top:.8rem;">
+          <div class="ntitle">Mutation sources</div>
+          <div class="pills">
+            <span class="pill hall">hallmark tetrad · 42·49·50·52</span>
+            <span class="pill">7-hallmark pool · FERG FERF YQRL FERA YERL FKRG FQRA</span>
+            <span class="pill">vernier positions</span>
+            <span class="pill">consensus tier S ≥95%</span>
+            <span class="pill">tier A 90–95%</span>
+            <span class="pill">tier B 85–90%</span>
+            <span class="pill">tier C 75–85%</span>
+            <span class="pill">CDR3-conditional rules</span>
+          </div>
+        </div>
+
+        <div class="node" style="margin-top:.8rem;">
+          <div class="ntitle">Tracks — the hypothesis classes</div>
+          <div class="tracks">
+            <div class="trk"><span class="tg ctrl">T0 · control</span><span class="td"><b>Exempt from ranking.</b> 0a pure graft (0 mutations) · 0b hallmarks + IMGT2 (~5) · 0c + all verniers (~20). The baselines every result is measured against.</span></div>
+            <div class="trk"><span class="tg">T1</span><span class="td"><b>Single-vernier probes</b> — mutate one CDR-shaping position at a time to see which matter.</span></div>
+            <div class="trk"><span class="tg">T2</span><span class="td"><b>Motif pairs</b> (2–3 co-occurring positions) — minimal structured perturbations.</span></div>
+            <div class="trk"><span class="tg">T3</span><span class="td"><b>Motif triplets</b> (3–5) — attribution: “did motif X help?”</span></div>
+            <div class="trk"><span class="tg">T4</span><span class="td"><b>Production optimizer</b> — layered consensus with hard caps: verniers ≤8, tier S ≤10, A ≤6, B ≤3, C ≤2, CDR-rules ≤2.</span></div>
+            <div class="trk"><span class="tg rep">R</span><span class="td"><b>Patch repair (sequence).</b> Neutralize apolar residues on the former-VL / FR2 face using camelid consensus. Matched to a T0 control.</span></div>
+          </div>
+        </div>
+
+        <div class="gate">
+          <div class="ghead"><span class="dia">◇</span> Protection gates — applied to every proposed mutation</div>
+          <div class="checks">
+            <div class="check">
+              <div class="ck"><div class="k">position ∈ {2,42,49,50,52}?</div><div class="x">IMGT2 and the hallmark tetrad define VHH identity — motifs and tiers may not override them.</div></div>
+              <span class="verdict v-keep">HOLD</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">residue is / was a cysteine?</div><div class="x">Never mutate <em>from</em> a cysteine — the <span class="mono">C22/23–C103/104</span> bond is load-bearing.</div></div>
+              <span class="verdict v-keep">HOLD</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">position is a vernier?</div><div class="x">Verniers couple to CDR conformation → excluded from repair to limit paratope drift.</div></div>
+              <span class="verdict v-keep">HOLD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 SCORE -->
+    <section class="stage reveal" style="animation-delay:.14s">
+      <div class="badge">03</div>
+      <div class="body">
+        <h2>Score — three lenses, one number</h2>
+        <p class="what">Every candidate is judged by three independent scorers that measure different things — statistical naturalness, language-model plausibility, and physical structure — then fused into <code>combined_score</code>.</p>
+
+        <div class="branch three">
+          <div class="node process">
+            <div class="ntitle">● Rule compliance</div>
+            <div class="ndesc">Weighted agreement with camelid position statistics for the candidate’s family → <span class="mono">weighted_naturalness</span>. Higher agreement is better.</div>
+          </div>
+          <div class="node process">
+            <div class="ntitle">● ESM2 masked PLL</div>
+            <div class="ndesc">True masked pseudo-log-likelihood — each position masked and predicted, no leakage. Scored <b>framework-only</b> so a grafted CDR3 doesn’t swamp the signal. Lower = more natural.</div>
+          </div>
+          <div class="node process">
+            <div class="ntitle">● ESMFold structure</div>
+            <div class="ndesc">Folds the candidate → per-region <span class="mono">pLDDT</span> (fold confidence) <b>and</b> the exposed-hydrophobic-patch score on the former-VL face (Shrake–Rupley SASA × hydropathy).</div>
+          </div>
+        </div>
+
+        <div class="node" style="margin-top:.8rem;">
+          <div class="ntitle">Fuse → combined_score <span class="pill">lower = better</span></div>
+          <div class="ndesc">Each component is oriented so “better” pushes the number down, then weighted and summed. Example production weighting:</div>
+          <div class="weights">
+            <div class="wbar" aria-hidden="true">
+              <span style="width:35%;background:var(--teal-deep);">rules 0.35</span>
+              <span style="width:25%;background:var(--teal);">ESM2 0.25</span>
+              <span style="width:15%;background:var(--teal-bright);">pLDDT 0.15</span>
+              <span style="width:25%;background:var(--amber);">patch 0.25</span>
+            </div>
+            <div class="wkey">
+              <span><i style="background:var(--teal-deep)"></i>rule compliance</span>
+              <span><i style="background:var(--teal)"></i>ESM2 naturalness</span>
+              <span><i style="background:var(--teal-bright)"></i>fold confidence</span>
+              <span><i style="background:var(--amber)"></i>exposed patch penalty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03.5 STRUCTURE REPAIR -->
+    <section class="stage reveal" style="animation-delay:.18s">
+      <div class="badge">R*</div>
+      <div class="body">
+        <h2>Structure-informed repair <span class="pill tk">optional</span></h2>
+        <p class="what">The aggregation-driving hydrophobic patch is the core weakness of camelization. Track R* reads the <em>folded structure</em> to find which face residues are genuinely exposed, repairs exactly those, and re-scores — so the fix is targeted, not blanket.</p>
+        <div class="node process">
+          <div class="ntitle">● Read exposure → repair → re-fold</div>
+          <div class="ndesc">For the worst-patch candidates, keep only positions the fold reports as exposed <em>and</em> apolar (<span class="mono">rSASA &gt; 0.25</span>, <span class="mono">hydropathy &gt; 0</span>), neutralize them with consensus, and emit a new ranked sibling.</div>
+          <div class="pills">
+            <span class="pill">worst patch first · cap 24</span>
+            <span class="pill rej">buried residues left untouched</span>
+            <span class="pill hall">hallmarks / verniers / Cys still protected</span>
+          </div>
+        </div>
+        <div class="loopback"><span aria-hidden="true">↩</span><span>The repaired sibling is <b>re-scored (re-folded)</b> and the parent is kept as a matched control — so the panel records whether repair actually reduced the patch.</span></div>
+      </div>
+    </section>
+
+    <!-- 04 VALIDATE -->
+    <section class="stage reveal" style="animation-delay:.22s">
+      <div class="badge">04</div>
+      <div class="body">
+        <h2>Validate &amp; filter — the hard gates</h2>
+        <p class="what">Before anything competes for a slot, candidates pass developability and identity gates. Failures are dropped to the reject bin, not down-ranked — an unfoldable or aggregating sequence is worthless regardless of its scores.</p>
+        <div class="gate hard">
+          <div class="ghead"><span class="dia">◇</span> Hard gates</div>
+          <div class="checks">
+            <div class="check">
+              <div class="ck"><div class="k">cysteine count is even</div><div class="x">An odd number of cysteines leaves an unpaired thiol → aggregation.</div></div>
+              <span class="verdict v-fail">FAIL ✗</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">canonical disulfide intact</div><div class="x"><span class="mono">C22/23–C103/104</span> must survive every mutation — without it the domain can’t fold.</div></div>
+              <span class="verdict v-fail">FAIL ✗</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">C4 family ⇒ both extra Cys @55 &amp; @100</div><div class="x">The second-disulfide family is defined by IMGT <em>positions</em>, not a raw cysteine count.</div></div>
+              <span class="verdict v-fail">FAIL ✗</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">true-VHH family filter</div><div class="x">VH-like / off-target families are removed unless explicitly requested.</div></div>
+              <span class="verdict v-fail">DROP ✗</span>
+            </div>
+          </div>
+          <div class="flowto"><span class="a">✗ failed →</span><span class="rejbin">reject bin (counted, not ranked)</span></div>
+        </div>
+        <div class="node" style="margin-top:.8rem;">
+          <div class="ntitle">Passing candidates — finishing touches</div>
+          <div class="ndesc">Terminal <span class="mono">A→S</span> gives the natural <span class="mono">…TVSS</span> ending on ranked candidates; controls stay untouched for interpretability. Duplicates collapse (within-track, or cross-track keeping the higher track).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 SELECT -->
+    <section class="stage reveal" style="animation-delay:.26s">
+      <div class="badge">05</div>
+      <div class="body">
+        <h2>Select — assemble the panel</h2>
+        <p class="what">Selection is a budget with diversity constraints: keep every control, then fill ranked slots so no single hallmark, scaffold, or track dominates — because the panel is an experiment, not a top-N list.</p>
+        <div class="gate">
+          <div class="ghead"><span class="dia">◇</span> Selection rules, in order</div>
+          <div class="checks">
+            <div class="check">
+              <div class="ck"><div class="k">controls (T0) included first</div><div class="x">Ranking-exempt baselines always make the panel — they’re the measuring stick.</div></div>
+              <span class="verdict v-keep">ALWAYS</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">per-track global minimums</div><div class="x">Each of T1–T4 (and repair) is guaranteed representation so no hypothesis class is starved.</div></div>
+              <span class="verdict v-pass">ENFORCE</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">minimum original-scaffold share</div><div class="x">≥20% of ranked slots stay on the parent framework, balancing the universal graft.</div></div>
+              <span class="verdict v-pass">ENFORCE</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">hallmark diversity cap ≤35%</div><div class="x">No single hallmark (e.g. FERG) may exceed 35% of ranked slots.</div></div>
+              <span class="verdict v-pass">ENFORCE</span>
+            </div>
+            <div class="check">
+              <div class="ck"><div class="k">rank = sort by combined_score ↑</div><div class="x">Ascending score → <b>rank 1 is the best</b> surviving candidate. Controls carry bracketed ranks.</div></div>
+              <span class="verdict v-pass">ORDER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 OUTPUT -->
+    <section class="stage reveal" style="animation-delay:.30s">
+      <div class="badge out">06</div>
+      <div class="body">
+        <h2>Output — a screening panel</h2>
+        <p class="what">A ready-to-order set of variants with full provenance, designed to be tested in the lab and fed back into the next round.</p>
+        <div class="branch two">
+          <div class="node data"><div class="ntitle">▢ ranked CSV + _all.csv</div><div class="ndesc">Per candidate: track, scaffold, hallmark, mutation list, all scores, patch metrics, exposed-face positions, and <span class="mono">repaired_from</span> pairing.</div></div>
+          <div class="node data"><div class="ntitle">▢ FASTA · summary JSON · MSA IDs</div><div class="ndesc">Sequences plus a run summary and MSA-compatible identifiers for alignment and review.</div></div>
+        </div>
+        <div class="loopback"><span aria-hidden="true">↩</span><span><b>Design → Build → Test → Learn.</b> Wet-lab results on the matched controls and probes calibrate the weights and repair thresholds for the next panel.</span></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- REFERENCE TABLE -->
+  <section class="ref reveal" style="animation-delay:.34s">
+    <span class="eyebrow">Appendix</span>
+    <h2 style="font-size:1.35rem;font-weight:660;margin-top:.4rem;">Every check, and what failing it does</h2>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>Check</th><th>Stage</th><th>What it verifies</th><th>On failure</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>heavy V-domain</td><td>01 parse</td><td>AntPack recognizes a heavy variable domain</td><td><span class="act">abort run</span></td></tr>
+          <tr><td>canonical Cys present</td><td>01 parse</td><td>C22/23 &amp; C103/104 exist in the input</td><td><span class="act">flag / abort</span></td></tr>
+          <tr><td>protected positions</td><td>02 generate</td><td>Mutation not on {2,42,49,50,52}</td><td><span class="act keep">mutation skipped</span></td></tr>
+          <tr><td>from-cysteine guard</td><td>02 generate</td><td>No mutation originates at a Cys position</td><td><span class="act keep">mutation skipped</span></td></tr>
+          <tr><td>vernier exclusion</td><td>02 / R</td><td>Repair avoids CDR-coupling verniers</td><td><span class="act keep">position spared</span></td></tr>
+          <tr><td>exposed &amp; apolar</td><td>R* repair</td><td>rSASA &gt; 0.25 and hydropathy &gt; 0 (from fold)</td><td><span class="act keep">buried residue not repaired</span></td></tr>
+          <tr><td>even cysteine count</td><td>04 validate</td><td>No unpaired thiol</td><td><span class="act">reject</span></td></tr>
+          <tr><td>canonical disulfide intact</td><td>04 validate</td><td>C22/23–C103/104 bond survives mutations</td><td><span class="act">reject</span></td></tr>
+          <tr><td>C4 pair @55 &amp; @100</td><td>04 validate</td><td>Second-disulfide family has both cysteines</td><td><span class="act">reject / reclass</span></td></tr>
+          <tr><td>true-VHH family</td><td>04 filter</td><td>Family is a requested VHH type</td><td><span class="act">drop</span></td></tr>
+          <tr><td>dedup</td><td>04 filter</td><td>Sequence unique (or higher track wins)</td><td><span class="act">collapse</span></td></tr>
+          <tr><td>hallmark cap ≤35%</td><td>05 select</td><td>No hallmark dominates the ranked panel</td><td><span class="act">swap for under-represented</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="footnote"><b>Reading the panel.</b> Treat it as a designed experiment: the T0 graft and single-vernier probes are the candidates most likely to retain binding; the heavily optimized T4 and repaired variants are the riskiest for the paratope but the best for developability. Nothing here predicts affinity — the scores measure “looks like a stable camelid framework,” not “still binds your antigen.” The payoff comes from screening the panel and feeding the matched-pair results back into the weights.</p>
+  </section>
+
+</div>
+
+</body>
+</html>

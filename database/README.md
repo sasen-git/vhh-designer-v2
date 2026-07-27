@@ -1,20 +1,12 @@
-# Database Tools
+# Database tools
 
-## Add these files:
+| File | Purpose |
+|---|---|
+| `npz_fullscan.py` | Scans the NPZ repertoire shards for sequence similarity across the ~12M-sequence camelid set |
 
-```
-npz_fullscan.py      ← NPZ database scanner (latest version)
-annotate_shards.py   ← IMGT annotation pipeline
-```
+Used to build and query the statistical foundation the designer relies on.
+IMGT annotation of shards lives in `../analysis/annotate_shards.py`; CDR and
+framework extraction lives in `../utilities/pull_cdrs.py`.
 
-## From your KA-Search directory:
-
-```bash
-cp ~/KA-Search/npz_fullscan_v6_interactive.py ./npz_fullscan.py
-cp ~/KA-Search/annotate_shards_imgt.py ./annotate_shards.py
-```
-
-These tools:
-- Scan KA-Search NPZ files for sequence similarity
-- Annotate sequences with IMGT numbering
-- Extract CDRs and frameworks
+The NPZ shards themselves are large binary data and are not tracked in this
+repository (see `.gitignore`).

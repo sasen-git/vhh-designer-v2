@@ -1,17 +1,9 @@
-# Visualization Tools
+# Visualization
 
-## Add these files:
+| File | Purpose |
+|---|---|
+| `msa_visualizer.py` | Multiple-sequence-alignment rendering of designer output, highlighting hallmark and vernier positions |
+| `csv2msa.py` | Convert a designer result CSV into alignment format for the above |
 
-```
-msa_visualizer.py    ← MSA alignment visualization with MAFFT
-csv2msa.py           ← Convert CSV output to MSA format
-```
-
-## From your KA-Search directory:
-
-```bash
-cp ~/KA-Search/align_vs_lead_*.py ./msa_visualizer.py
-cp ~/KA-Search/csv2msa.py ./csv2msa.py
-```
-
-These tools create publication-quality MSA visualizations of designer output.
+These operate on designer output containing sequences, so their inputs and
+outputs stay local — see the IP note in the top-level README.

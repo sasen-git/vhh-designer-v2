@@ -7,13 +7,13 @@
 ## Visual Overview
 
 ### Version Evolution
-![Version Evolution](version_evolution_detailed.png)
+![Version Evolution](archive/version_evolution_detailed.png)
 
 ### Feature Timeline
-![Feature Timeline](feature_timeline.png)
+![Feature Timeline](archive/feature_timeline.png)
 
 ### Bugs Fixed
-![Bugs Fixed](bugs_fixed.png)
+![Bugs Fixed](archive/bugs_fixed.png)
 
 ---
 
@@ -611,4 +611,68 @@ The fix was verified by:
 
 ---
 
-*Last updated: February 3, 2026*
+*Core version history above last updated: February 3, 2026*
+
+
+---
+
+## Post-v9.1 working changes (uncommitted at time of writing → now landed)
+
+Substantial scoring and correctness work applied on top of v9.1. **The `VERSION`
+constant was not bumped**, so run outputs from this period are still stamped
+`v9_1` — bear that in mind when comparing runs across the boundary.
+
+### Scoring correctness
+
+| Change | Detail |
+|---|---|
+| **ESM2 information-leakage fix** | The previous naturalness score passed the *unmasked* sequence with `labels=input_ids`, so the model saw residue *i* while being scored on predicting residue *i*. Replaced with a true masked pseudo-log-likelihood (mask position *i* only, read `log P(x_i \| x_\i)`), after Salazar et al. 2020. Costs `n_scored` forward passes per sequence, batched 64 masked variants per pass. |
+| **Framework-only scoring by default** | A grafted foreign CDR3 that ESM2 always finds unnatural would otherwise swamp the framework signal the design actually optimises. `--esm-full-seq` restores whole-sequence scoring. |
+| **Six sort-direction inversions** | The codebase convention is *lower `combined_score` = better*, but six sites in the dedup / overflow-fill / ranking path still sorted descending, and `select_with_track_quotas`' docstring claimed the opposite of what its body did. All corrected. |
+
+### New scoring term
+
+**Exposed hydrophobic patch** (`--use-patch-score`, `--patch-weight`, default 0.25):
+Kyte–Doolittle hydropathy × relative SASA (Shrake–Rupley, Biopython), normalised
+against Tien et al. (2013) reference maxima, over the former-VL interface
+(IMGT 42/44/45/47/49/50/52); residues above 0.25 rSASA count as exposed. This puts
+the aggregation risk that camelization *creates* into the objective function, and
+reuses the same fold as the pLDDT pass rather than folding twice.
+
+### New design tracks
+
+- **Track R** (`patch_repair`, on by default; `--no-patch-repair` disables) — mutates eligible FR2-face positions from hydrophobic (KD ≥ 1.5) toward a polar archetype consensus (KD ≤ 0). Eligible set is the FR2 face minus hallmarks, verniers, and conserved cysteines: IMGT {43, 44, 45, 46, 48, 51, 53, 54, 55}.
+- **Track R\*** (`patch_repair_struct`, `--repair-from-structure`, `--repair-max`) — structure-informed: repairs only positions the ESMFold structure reported both exposed and apolar.
+
+Both leave the unrepaired parent in the panel as a matched control, so each repair
+is a paired experiment rather than an unverifiable improvement claim.
+
+### IMGT numbering correctness
+
+| Fix | Impact |
+|---|---|
+| `number_universal_framework()` | Numbers a complete V-domain with AntPack using placeholder CDRs instead of sequential offsetting. The prior approach placed the hallmark at "FR2 index 4" rather than true IMGT 42, so **hallmark, vernier, and consensus mutations had been landing on the wrong physical residues** on the universal scaffold. |
+| `region_seq_from_positions()` | Insertion-safe region extraction (handles e.g. `82A`); the previous `range()`-based join silently dropped framework insertions. Must not be used for CDR3, which uses IMGT's asymmetric 111/112 convention. |
+
+### Known limitation
+
+`patch_score` / `patch_raw` are measured over IMGT {42, 44, 45, 47, 49, 50, 52}, but
+repairs are only permitted at {43, 44, 45, 46, 48, 51, 53, 54, 55}. **The
+intersection is only {44, 45}**, so the reported "patch reduction" can only move
+when 44 or 45 were the exposed residues; repairs elsewhere reduce nothing the
+metric observes. Either the measurement window or the repair window should be
+widened so the two align.
+
+---
+
+## Pipeline additions (this repository)
+
+| File | Purpose |
+|---|---|
+| `esmfold_heimdall.py` | Standalone structure-service client; `requests` is the only dependency |
+| `fold_complex_heimdall.py` | Complex co-folding — Boltz / Protenix / AlphaFold |
+| `run_designer_heimdall_esmfold.py` | Routes the designer's ESMFold backend to the GPU service, with on-disk content-addressed fold caching |
+| `evaluate_binding_prodigy.py` | Local PRODIGY ΔG/Kd plus the CDR-vs-FR2 paratope decomposition |
+| `screen_binding.py` | End-to-end binding screen; consolidates three earlier one-off scripts |
+
+*Last updated: July 27, 2026*

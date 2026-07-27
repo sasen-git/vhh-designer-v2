@@ -272,6 +272,8 @@ def track_number(cand) -> int:
         "triplet_vernier": 3,
         "motif_combo": 3,
         "optimized": 4,
+        "patch_repair": 4,        # Track R  (sequence-based) competes in ranked lane
+        "patch_repair_struct": 4, # Track R* (structure-informed) competes in ranked lane
         "lead": -1,
     }
     return mapping.get(dt, 4)
@@ -552,7 +554,7 @@ def select_with_track_quotas(
         n_select_total: Exact final count (including controls)
         per_bucket_track_quota: {track_num: max_per_bucket} for ranked tracks
         bucket_target: Max candidates per bucket
-        score_attr: Attribute to sort by (higher = better)
+        score_attr: Attribute to sort by (LOWER = better; combined_score convention)
         
     Returns:
         Selected candidates: [all controls] + [ranked candidates], exactly n_select_total
@@ -2386,6 +2388,18 @@ class ScoringResult:
     plddt_cdr2: float = 0.0
     plddt_cdr3: float = 0.0
     plddt_framework: float = 0.0
+
+    # ESM2 detail: whether the loss above is framework-only (grafted CDRs excluded)
+    esm2_framework_only: bool = False
+
+    # Exposed hydrophobic patch on the former-VL / FR2 face (higher = worse).
+    # patch_score is normalized 0..1; patch_raw is the summed rSASA*hydropathy.
+    patch_score: float = 0.0
+    patch_raw: float = 0.0
+    patch_n_exposed: int = 0
+    # IMGT positions on the repairable face that the fold found exposed + apolar
+    # (drives structure-informed repair).
+    patch_exposed_imgt: List[int] = field(default_factory=list)
     
     # Multi-family probabilistic
     family_probabilities: Dict[str, float] = field(default_factory=dict)
@@ -2710,8 +2724,208 @@ def number_scaffold_sequence(fr1: str, cdr1: str, fr2: str, cdr2: str,
         pos = 118 + i
         if pos <= 128:
             positions[pos] = aa
-    
+
     return positions
+
+
+def region_seq_from_positions(positions: Dict[Any, str], start: int, end: int) -> str:
+    """
+    Insertion-safe extraction of a contiguous IMGT region as a string.
+
+    Collects every key whose base IMGT number falls in [start, end] (inclusive),
+    including insertion codes (e.g. '82A'), and orders them by (base_number,
+    insertion_code). This correctly preserves framework insertions that a naive
+    ``range(start, end+1)`` integer scan would silently drop.
+
+    NOTE: This ascending order is correct for framework regions. CDR3 (105-117)
+    uses IMGT's asymmetric insertion convention around 111/112, so callers should
+    keep taking CDR strings verbatim from the CDRSet rather than reassembling
+    CDR3 from positions.
+    """
+    items = []
+    for k, aa in positions.items():
+        base, ins = parse_imgt_position(str(k))
+        if base < 0:
+            continue
+        if start <= base <= end:
+            items.append(((base, ins), aa))
+    items.sort(key=lambda x: x[0])
+    return ''.join(aa for _, aa in items)
+
+
+# Cache for the (CDR-independent) universal framework IMGT numbering
+_UNIVERSAL_FRAMEWORK_POSITIONS_CACHE: Optional[Dict[Any, str]] = None
+
+
+def number_universal_framework(framework: Dict[str, str] = None) -> Dict[Any, str]:
+    """
+    Return the CORRECT IMGT position -> residue map for the universal framework,
+    obtained by numbering a complete V-domain with AntPack (the same tool used to
+    number the input VH) and keeping only framework positions.
+
+    Why this exists: framework FR2/FR3 are NOT numbered by a naive sequential
+    offset. IMGT reserves position-specific gaps (e.g. the hallmark residue sits
+    at IMGT 42, not at "FR2 index 4"). Numbering the scaffold sequentially placed
+    hallmark/vernier/consensus mutations on the wrong physical residues. Framework
+    numbering is independent of CDR content, so we number once with placeholder
+    CDRs and cache the result.
+
+    Falls back to the legacy sequential numbering (with a warning) only if AntPack
+    is unavailable, in which case CDR extraction of the input would have failed
+    anyway.
+    """
+    global _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE
+    fw = framework or UNIVERSAL_FRAMEWORK
+    if framework is None and _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE is not None:
+        return dict(_UNIVERSAL_FRAMEWORK_POSITIONS_CACHE)
+
+    fr_ranges = [(1, 26), (39, 55), (66, 104), (118, 128)]
+
+    if ANTPACK_AVAILABLE:
+        # Placeholder CDRs of typical length just to form a complete domain.
+        # They only affect CDR numbering, which we discard.
+        placeholder = (
+            fw['FR1'] + 'GFTFSSYA'
+            + fw['FR2'] + 'ISGSGGST'
+            + fw['FR3'] + 'AKDLGYYYGMDV'
+            + fw['FR4']
+        )
+        cset = extract_cdrs_fixed(placeholder)
+        if cset is not None and cset.imgt_numbered is not None:
+            out = {}
+            for k, aa in cset.imgt_numbered.positions.items():
+                base, ins = parse_imgt_position(str(k))
+                if base < 0:
+                    continue
+                if any(s <= base <= e for s, e in fr_ranges):
+                    out[k] = aa
+            if out:
+                if framework is None:
+                    _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE = dict(out)
+                return out
+
+    # Fallback: legacy sequential numbering (last resort)
+    print("Warning: AntPack unavailable; universal framework numbered sequentially "
+          "(hallmark/vernier positions may be misassigned).")
+    legacy = number_scaffold_sequence(fw['FR1'], '', fw['FR2'], '', fw['FR3'], '', fw['FR4'])
+    if framework is None:
+        _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE = dict(legacy)
+    return legacy
+
+
+# Former-VL / FR2-face IMGT positions. In a conventional VH these pack against VL;
+# in a VHH they become solvent-exposed. Exposed hydrophobics here drive the
+# aggregation/solubility problems of naive camelization. (Hallmark tetrad 42/49/50/52
+# plus the surrounding FR2 face 44/45/47.)
+FORMER_VL_INTERFACE_IMGT = {42, 44, 45, 47, 49, 50, 52}
+
+
+def framework_layout(candidate) -> Tuple[List[int], Dict[int, int]]:
+    """
+    Map a candidate's framework onto its linear sequence.
+
+    Returns (framework_seq_indices, imgt_base_to_seqindex):
+      - framework_seq_indices: 0-based indices in candidate.sequence that are
+        framework residues (CDRs excluded). Used for framework-only ESM2 PLL.
+      - imgt_base_to_seqindex: {IMGT base number -> 0-based sequence index} for
+        framework positions. Used to locate the former-VL face for patch scoring.
+
+    The walk mirrors how sequences are assembled: FR1 + CDR1 + FR2 + CDR2 + FR3 +
+    CDR3 + FR4, with framework regions ordered by (base, insertion) exactly like
+    region_seq_from_positions.
+    """
+    pos = getattr(candidate, 'imgt_positions', {}) or {}
+
+    def region_keys(s, e):
+        ks = []
+        for k in pos:
+            b, ins = parse_imgt_position(str(k))
+            if b >= 0 and s <= b <= e:
+                ks.append(((b, ins), k))
+        ks.sort(key=lambda x: x[0])
+        return ks
+
+    fw_indices: List[int] = []
+    base_to_idx: Dict[int, int] = {}
+    idx = 0
+
+    def consume_region(s, e):
+        nonlocal idx
+        for (b, ins), _k in region_keys(s, e):
+            fw_indices.append(idx)
+            base_to_idx.setdefault(b, idx)  # face positions have no insertions
+            idx += 1
+
+    consume_region(1, 26)                 # FR1
+    idx += len(getattr(candidate, 'cdr1', '') or '')
+    consume_region(39, 55)                # FR2
+    idx += len(getattr(candidate, 'cdr2', '') or '')
+    consume_region(66, 104)              # FR3
+    idx += len(getattr(candidate, 'cdr3', '') or '')
+    consume_region(118, 128)            # FR4
+
+    return fw_indices, base_to_idx
+
+
+# ------------------------------------------------------------
+# PATCH REPAIR: consensus-guided hydrophobic->hydrophilic substitutions
+# on the solvent-exposed former-VL / FR2 face.
+# ------------------------------------------------------------
+# Eligible positions = the FR2 face, EXCLUDING:
+#   - hallmarks (42/49/50/52)   : mutating them breaks VHH identity
+#   - verniers                  : coupled to CDR conformation (paratope risk)
+#   - conserved cysteines       : disulfides
+# Repair only fires when the current residue is clearly hydrophobic AND the
+# camelid consensus at that position is (more) hydrophilic — so it neutralizes a
+# genuine exposed apolar residue with a natural VHH residue, not an arbitrary one.
+_FR2_FACE_POSITIONS = set(range(42, 56))  # 42..55
+PATCH_REPAIR_POSITIONS = (_FR2_FACE_POSITIONS
+                          - HALLMARK_POSITIONS
+                          - ALL_VERNIER_POSITIONS_FULL
+                          - CONSERVED_CYSTEINE_POSITIONS)
+PATCH_REPAIR_CUR_MIN_KD = 1.5    # current residue must be at least this hydrophobic
+PATCH_REPAIR_CONS_MAX_KD = 0.0   # consensus replacement must be this hydrophilic or lower
+
+
+def compute_patch_repairs(positions: Dict[Any, str], consensus_fn,
+                          allowed_positions: Optional[Set[int]] = None) -> List['Mutation']:
+    """
+    Propose hydrophobic->hydrophilic repairs on the former-VL face.
+
+    positions: candidate IMGT position dict (after hallmark conversion).
+    consensus_fn: callable(pos:int) -> Optional[str], the camelid consensus residue
+                  at that IMGT position (from archetypes / framework consensus).
+    allowed_positions: if given, restrict repairs to (PATCH_REPAIR_POSITIONS ∩ allowed).
+                  Used for STRUCTURE-INFORMED repair, where `allowed` is the set of
+                  positions the fold reported as actually solvent-exposed + apolar.
+
+    Returns a list of Mutation objects. Empty if nothing eligible on the face is an
+    apolar residue with a more-hydrophilic camelid consensus available.
+    """
+    candidate_positions = PATCH_REPAIR_POSITIONS
+    if allowed_positions is not None:
+        candidate_positions = PATCH_REPAIR_POSITIONS & set(allowed_positions)
+    repairs = []
+    for pos in sorted(candidate_positions):
+        cur = positions.get(pos, positions.get(str(pos), ''))
+        if not cur or cur == 'C':
+            continue
+        if KD_HYDROPATHY.get(cur, 0.0) < PATCH_REPAIR_CUR_MIN_KD:
+            continue  # not hydrophobic enough to be a liability
+        cons = consensus_fn(pos)
+        if not cons or cons == cur or cons == 'C':
+            continue
+        cons_kd = KD_HYDROPATHY.get(cons, 99.0)
+        if cons_kd > PATCH_REPAIR_CONS_MAX_KD:
+            continue  # consensus itself isn't hydrophilic -> don't "repair"
+        if cons_kd >= KD_HYDROPATHY.get(cur, 0.0):
+            continue  # not actually an improvement in hydrophilicity
+        repairs.append(Mutation(
+            position=f"IMGT{pos}", imgt_num=pos,
+            original=cur, mutant=cons,
+            source="patch_repair", confidence=1.0,
+        ))
+    return repairs
 
 # ============================================================
 # FAMILY CLASSIFICATION (FIXED - uses IMGT positions)
@@ -3041,47 +3255,255 @@ class ESM2Scorer:
         
         print(f"    Device: {self.device}")
     
-    def score_batch(self, sequences: List[str], batch_size: int = 32) -> List[Tuple[float, float]]:
+    def _pseudo_perplexity(self, seq: str, mask_batch: int = 64,
+                           score_seq_indices: Optional[List[int]] = None) -> Tuple[float, float]:
+        """
+        Correct masked pseudo-log-likelihood (PLL) for a masked LM.
+
+        For each scored residue position i we mask ONLY that position and read the
+        model's log-probability of the true residue given all others:
+            PLL = sum_i log P(x_i | x_\\i)
+        loss = -PLL / n_scored (per-residue pseudo-NLL), perplexity = exp(loss).
+
+        This is the standard ESM PLL (Salazar et al. 2020). The previous
+        implementation passed the *unmasked* sequence with labels=input_ids, so the
+        model could see each residue while "predicting" it (information leakage) and
+        the resulting loss was not a meaningful naturalness signal.
+
+        score_seq_indices: optional 0-based residue indices (in `seq`) to score. When
+        given, only those positions are masked/scored — used to score the FRAMEWORK
+        only, so a grafted (foreign) CDR3 that ESM2 always finds "unnatural" does not
+        swamp the framework signal we actually care about.
+
+        Cost: n_scored forward passes per sequence (batched `mask_batch` at a time).
+        """
+        enc = self.tokenizer(seq, return_tensors="pt")
+        input_ids = enc["input_ids"][0]                # [L+special]
+        attn = enc["attention_mask"][0]
+        mask_id = self.tokenizer.mask_token_id
+
+        # Positions that are real residues (exclude cls/eos/pad special tokens)
+        special_ids = set(self.tokenizer.all_special_ids)
+        residue_idx = [j for j in range(input_ids.size(0))
+                       if int(input_ids[j]) not in special_ids and int(attn[j]) == 1]
+
+        # Restrict to requested sequence positions (framework-only scoring)
+        if score_seq_indices is not None:
+            sel = sorted(set(k for k in score_seq_indices if 0 <= k < len(residue_idx)))
+            scored_tokens = [residue_idx[k] for k in sel]
+        else:
+            scored_tokens = list(residue_idx)
+
+        L = len(scored_tokens)
+        if L == 0:
+            return 0.0, 1.0
+
+        total_nll = 0.0
+        for start in range(0, L, mask_batch):
+            chunk = scored_tokens[start:start + mask_batch]
+            n = len(chunk)
+            batch_ids = input_ids.unsqueeze(0).repeat(n, 1).clone()
+            for r, j in enumerate(chunk):
+                batch_ids[r, j] = mask_id
+            batch_attn = attn.unsqueeze(0).repeat(n, 1)
+            with torch.no_grad():
+                logits = self.model(
+                    input_ids=batch_ids.to(self.device),
+                    attention_mask=batch_attn.to(self.device),
+                ).logits
+            log_probs = torch.log_softmax(logits.float(), dim=-1)
+            for r, j in enumerate(chunk):
+                true_id = int(input_ids[j])
+                total_nll += -float(log_probs[r, j, true_id])
+
+        loss = total_nll / L
+        perplexity = float(np.exp(loss))
+        return loss, perplexity
+
+    def score_batch(self, sequences: List[str], batch_size: int = 64,
+                    score_indices_list: Optional[List[Optional[List[int]]]] = None
+                    ) -> List[Tuple[float, float]]:
+        """Return (pseudo_nll, pseudo_perplexity) per sequence. Lower = more natural.
+
+        `batch_size` here is the number of masked variants evaluated per forward
+        pass (memory knob), not the number of sequences.
+
+        score_indices_list: optional list (parallel to `sequences`) of per-sequence
+        residue indices to score. Use to score framework-only (see _pseudo_perplexity).
+        """
         if not ESM2_AVAILABLE or not TORCH_AVAILABLE:
             return [(0.0, 1.0) for _ in sequences]
-        
+
         self.load()
         if self.model is None:
             return [(0.0, 1.0) for _ in sequences]
-        
+
         results = []
-        
-        iterator = range(0, len(sequences), batch_size)
+        indexer = range(len(sequences))
         if TQDM_AVAILABLE:
-            iterator = tqdm(list(iterator), desc="ESM2 scoring", leave=False)
-        
-        for i in iterator:
-            batch = sequences[i:i+batch_size]
-            
-            for seq in batch:
-                try:
-                    seq_inputs = self.tokenizer(seq, return_tensors="pt").to(self.device)
-                    with torch.no_grad():
-                        outputs = self.model(**seq_inputs, labels=seq_inputs["input_ids"])
-                    loss = outputs.loss.item()
-                    perplexity = np.exp(loss)
-                    results.append((loss, perplexity))
-                except Exception as e:
-                    print(f"    ESM2 error: {e}")
-                    results.append((0.0, 1.0))
-        
+            indexer = tqdm(indexer, desc="ESM2 PLL", leave=False)
+
+        for i in indexer:
+            seq = sequences[i]
+            idxs = score_indices_list[i] if score_indices_list is not None else None
+            try:
+                results.append(self._pseudo_perplexity(seq, mask_batch=batch_size,
+                                                       score_seq_indices=idxs))
+            except Exception as e:
+                print(f"    ESM2 error: {e}")
+                results.append((0.0, 1.0))
+
         return results
 
 # ============================================================
 # ESMFOLD STRUCTURE PREDICTOR
 # ============================================================
 
+# ============================================================
+# STRUCTURE-BASED SCORING HELPERS (pLDDT parse + exposed hydrophobic patch)
+# ============================================================
+
+# Kyte-Doolittle hydropathy (positive = hydrophobic)
+KD_HYDROPATHY = {
+    'A': 1.8, 'R': -4.5, 'N': -3.5, 'D': -3.5, 'C': 2.5, 'Q': -3.5, 'E': -3.5,
+    'G': -0.4, 'H': -3.2, 'I': 4.5, 'L': 3.8, 'K': -3.9, 'M': 1.9, 'F': 2.8,
+    'P': -1.6, 'S': -0.8, 'T': -0.7, 'W': -0.9, 'Y': -1.3, 'V': 4.2,
+}
+_KD_MAX = 4.5  # normalizer for positive hydropathy
+
+# Tien et al. (2013) theoretical maximum solvent-accessible surface area (Å^2),
+# used to convert absolute SASA into relative SASA (rSASA in [0,1]).
+MAX_ASA_TIEN = {
+    'A': 129.0, 'R': 274.0, 'N': 195.0, 'D': 193.0, 'C': 167.0, 'E': 223.0,
+    'Q': 225.0, 'G': 104.0, 'H': 224.0, 'I': 197.0, 'L': 201.0, 'K': 236.0,
+    'M': 224.0, 'F': 240.0, 'P': 159.0, 'S': 155.0, 'T': 172.0, 'W': 285.0,
+    'Y': 263.0, 'V': 174.0,
+}
+
+
+def parse_residue_plddt_from_pdb(pdb_text: str) -> List[float]:
+    """Per-residue mean pLDDT from the B-factor column of an ESMFold PDB."""
+    residue_plddts = []
+    current_residue = []
+    current_resnum = None
+    for line in pdb_text.split('\n'):
+        if line.startswith('ATOM'):
+            try:
+                resnum = int(line[22:26].strip())
+                bfactor = float(line[60:66].strip())
+            except Exception:
+                continue
+            if current_resnum is None:
+                current_resnum = resnum
+            if resnum != current_resnum:
+                if current_residue:
+                    residue_plddts.append(float(np.mean(current_residue)))
+                current_residue = [bfactor]
+                current_resnum = resnum
+            else:
+                current_residue.append(bfactor)
+    if current_residue:
+        residue_plddts.append(float(np.mean(current_residue)))
+    return residue_plddts
+
+
+PATCH_EXPOSED_RSASA = 0.25  # rSASA above which a face residue counts as "exposed"
+
+
+def exposed_hydrophobic_patch_from_pdb(pdb_text: str, sequence: str,
+                                       interface_seq_indices: List[int],
+                                       repair_seq_indices: Optional[List[int]] = None,
+                                       rsasa_cut: float = PATCH_EXPOSED_RSASA) -> Dict[str, Any]:
+    """
+    Quantify the exposed hydrophobic patch on the former-VL / FR2 face, and (optionally)
+    report which repairable positions are actually solvent-exposed and apolar.
+
+    For each interface residue: contribution = rSASA * (positive hydropathy / KD_max),
+    where rSASA = SASA / max-ASA(residue-type) (Shrake-Rupley SASA via Biopython).
+    patch_score is the MEAN contribution over the interface (0..1, higher = worse);
+    patch_raw is the sum; patch_n_exposed counts hydrophobic residues with rSASA>cut.
+
+    repair_seq_indices: if given, the function additionally returns
+    'repair_exposed_indices' — the subset of those sequence indices whose residue is
+    hydrophobic (KD>0) AND exposed (rSASA>cut). This drives STRUCTURE-INFORMED repair:
+    only residues the fold says are actually exposed get neutralized.
+
+    Requires Biopython. Returns zeros/empties if unavailable or on parse failure.
+    """
+    empty = {'patch_score': 0.0, 'patch_raw': 0.0, 'patch_n_exposed': 0,
+             'repair_exposed_indices': []}
+    if not interface_seq_indices:
+        return empty
+    try:
+        from io import StringIO
+        from Bio.PDB import PDBParser
+        from Bio.PDB.SASA import ShrakeRupley
+    except Exception:
+        return empty
+    try:
+        structure = PDBParser(QUIET=True).get_structure('x', StringIO(pdb_text))
+        ShrakeRupley().compute(structure, level='R')
+        # Residues of the first chain, in order (ESMFold emits residues 1..L in order)
+        residues = [r for r in structure[0].get_residues()]
+
+        def rsasa_at(i):
+            if i < 0 or i >= len(residues) or i >= len(sequence):
+                return None, None
+            aa = sequence[i]
+            max_asa = MAX_ASA_TIEN.get(aa)
+            if not max_asa:
+                return aa, None
+            sasa = float(getattr(residues[i], 'sasa', 0.0) or 0.0)
+            return aa, max(0.0, min(1.0, sasa / max_asa))
+
+        n_scored = 0
+        raw = 0.0
+        n_exposed = 0
+        for i in interface_seq_indices:
+            aa, rsasa = rsasa_at(i)
+            if rsasa is None:
+                continue
+            hyd = max(0.0, KD_HYDROPATHY.get(aa, 0.0)) / _KD_MAX
+            raw += rsasa * hyd
+            if hyd > 0 and rsasa > rsasa_cut:
+                n_exposed += 1
+            n_scored += 1
+        score = (raw / n_scored) if n_scored else 0.0
+
+        repair_exposed = []
+        if repair_seq_indices:
+            for i in repair_seq_indices:
+                aa, rsasa = rsasa_at(i)
+                if rsasa is None:
+                    continue
+                if KD_HYDROPATHY.get(aa, 0.0) > 0 and rsasa > rsasa_cut:
+                    repair_exposed.append(i)
+
+        return {'patch_score': float(score), 'patch_raw': float(raw),
+                'patch_n_exposed': int(n_exposed),
+                'repair_exposed_indices': repair_exposed}
+    except Exception as e:
+        print(f"    patch-score error: {e}")
+        return empty
+
+
 class ESMFoldPredictor:
     """Predict structure and pLDDT scores using ESMFold."""
-    
+
     def __init__(self):
         self.model = None
         self.device = None
+
+    def fold(self, sequence: str) -> Optional[str]:
+        """Run ESMFold once and return the PDB text (or None on failure)."""
+        if not self.load():
+            return None
+        try:
+            with torch.no_grad():
+                return self.model.infer_pdb(sequence)
+        except Exception as e:
+            print(f"    ESMFold error: {e}")
+            return None
     
     def load(self):
         if self.model is not None:
@@ -3105,50 +3527,17 @@ class ESMFoldPredictor:
             return False
     
     def predict_plddt(self, sequence: str) -> Dict[str, float]:
-        if not self.load():
+        pdb = self.fold(sequence)
+        if not pdb:
             return {'plddt_mean': 0.0, 'plddt_median': 0.0, 'plddt_min': 0.0, 'plddt_scores': []}
-        
-        try:
-            with torch.no_grad():
-                output = self.model.infer_pdb(sequence)
-            
-            # Parse pLDDT from B-factor column
-            residue_plddts = []
-            current_residue = []
-            current_resnum = None
-            
-            for line in output.split('\n'):
-                if line.startswith('ATOM'):
-                    try:
-                        resnum = int(line[22:26].strip())
-                        bfactor = float(line[60:66].strip())
-                        
-                        if current_resnum is None:
-                            current_resnum = resnum
-                        
-                        if resnum != current_resnum:
-                            if current_residue:
-                                residue_plddts.append(np.mean(current_residue))
-                            current_residue = [bfactor]
-                            current_resnum = resnum
-                        else:
-                            current_residue.append(bfactor)
-                    except:
-                        continue
-            
-            if current_residue:
-                residue_plddts.append(np.mean(current_residue))
-            
-            return {
-                'plddt_mean': np.mean(residue_plddts) if residue_plddts else 0.0,
-                'plddt_median': np.median(residue_plddts) if residue_plddts else 0.0,
-                'plddt_min': np.min(residue_plddts) if residue_plddts else 0.0,
-                'plddt_scores': residue_plddts
-            }
-            
-        except Exception as e:
-            print(f"    ESMFold error: {e}")
-            return {'plddt_mean': 0.0, 'plddt_median': 0.0, 'plddt_min': 0.0, 'plddt_scores': []}
+        residue_plddts = parse_residue_plddt_from_pdb(pdb)
+        return {
+            'plddt_mean': float(np.mean(residue_plddts)) if residue_plddts else 0.0,
+            'plddt_median': float(np.median(residue_plddts)) if residue_plddts else 0.0,
+            'plddt_min': float(np.min(residue_plddts)) if residue_plddts else 0.0,
+            'plddt_scores': residue_plddts,
+            '_pdb': pdb,
+        }
     
     def predict_batch(self, sequences: List[str], 
                       region_ranges: List[Dict[str, Tuple[int, int]]] = None) -> List[Dict[str, float]]:
@@ -3478,19 +3867,27 @@ class MultiFamilyProbabilisticScorer:
 class CombinedScorer:
     """Combined scoring using ESM2 + ESMFold + Multi-family rule compliance."""
     
-    def __init__(self, rules_file: str, archetypes_file: str, 
+    def __init__(self, rules_file: str, archetypes_file: str,
                  esm_model: str = "facebook/esm2_t6_8M_UR50D",
                  use_esm2: bool = True,
                  use_esmfold: bool = True,
                  esm2_weight: float = 0.2,
                  esmfold_weight: float = 0.0,
-                 rule_weight: float = 0.7):
-        
+                 rule_weight: float = 0.7,
+                 esm_framework_only: bool = True,
+                 use_patch: bool = False,
+                 patch_weight: float = 0.0):
+
         self.multi_family_scorer = MultiFamilyProbabilisticScorer(rules_file, archetypes_file)
-        
+
         self.use_esm2 = use_esm2 and ESM2_AVAILABLE and TORCH_AVAILABLE
         self.use_esmfold = use_esmfold and ESMFOLD_AVAILABLE and TORCH_AVAILABLE
-        
+        # Exposed-hydrophobic-patch scoring needs a folded structure (ESMFold)
+        self.use_patch = use_patch and self.use_esmfold
+        if use_patch and not self.use_esmfold:
+            print("  Note: --use-patch-score requires ESMFold; patch scoring disabled.")
+        self.esm_framework_only = esm_framework_only
+
         # Normalize weights based on ACTUAL availability (not just user request)
         # Fix: Use self.use_esm2/self.use_esmfold to reflect runtime availability
         total_weight = rule_weight
@@ -3498,22 +3895,28 @@ class CombinedScorer:
             total_weight += esm2_weight
         if self.use_esmfold:
             total_weight += esmfold_weight
+        if self.use_patch:
+            total_weight += patch_weight
 
         self.esm2_weight = (esm2_weight / total_weight) if self.use_esm2 and total_weight > 0 else 0.0
         self.esmfold_weight = (esmfold_weight / total_weight) if self.use_esmfold and total_weight > 0 else 0.0
-        self.rule_weight = rule_weight / total_weight if total_weight > 0 else 1.0      
+        self.patch_weight = (patch_weight / total_weight) if self.use_patch and total_weight > 0 else 0.0
+        self.rule_weight = rule_weight / total_weight if total_weight > 0 else 1.0
 
         if self.use_esm2:
             self.esm2_scorer = ESM2Scorer(esm_model)
         else:
             self.esm2_scorer = None
-        
+
         if self.use_esmfold:
             self.esmfold_predictor = ESMFoldPredictor()
         else:
             self.esmfold_predictor = None
-        
-        print(f"  Weights: ESM2={self.esm2_weight:.2f}, ESMFold={self.esmfold_weight:.2f}, Rules={self.rule_weight:.2f}")
+
+        print(f"  Weights: ESM2={self.esm2_weight:.2f}, ESMFold={self.esmfold_weight:.2f}, "
+              f"Patch={self.patch_weight:.2f}, Rules={self.rule_weight:.2f}")
+        if self.use_esm2:
+            print(f"  ESM2 scoring: {'framework-only' if self.esm_framework_only else 'full-sequence'} masked PLL")
     
     def score_candidates(self, candidates: List[VHHCandidate], cdr3_features: Dict[str, str],
                          original_positions: Dict[Any, str] = None) -> List[VHHCandidate]:
@@ -3532,49 +3935,82 @@ class CombinedScorer:
         for candidate in tqdm(candidates, desc="Rule compliance", disable=not TQDM_AVAILABLE):
             result = self.multi_family_scorer.score(candidate, cdr3_features)
             candidate.scoring = result
-        
-        # ESM2
+
+        # Precompute framework layouts once (framework residue indices + former-VL
+        # face indices) - reused by ESM2 framework-only scoring and patch scoring.
+        layouts = [framework_layout(c) for c in candidates]
+        interface_indices = []
+        for _, base_to_idx in layouts:
+            interface_indices.append(
+                sorted(base_to_idx[p] for p in FORMER_VL_INTERFACE_IMGT if p in base_to_idx)
+            )
+
+        # ESM2 (masked pseudo-perplexity; framework-only by default)
         if self.use_esm2:
             print("  Computing ESM2 scores...")
             sequences = [c.sequence for c in candidates]
-            esm2_scores = self.esm2_scorer.score_batch(sequences)
-            
+            score_idx_list = None
+            if self.esm_framework_only:
+                score_idx_list = [fw_idx for (fw_idx, _b) in layouts]
+            esm2_scores = self.esm2_scorer.score_batch(sequences, score_indices_list=score_idx_list)
+
             for candidate, (loss, perplexity) in zip(candidates, esm2_scores):
                 candidate.scoring.esm2_loss = loss
                 candidate.scoring.esm2_perplexity = perplexity
-        
-        # ESMFold
+                candidate.scoring.esm2_framework_only = bool(self.esm_framework_only)
+
+        # ESMFold (+ exposed hydrophobic patch, from the SAME fold)
         if self.use_esmfold:
-            print("  Computing ESMFold pLDDT...")
-            sequences = [c.sequence for c in candidates]
-            
-            region_ranges = []
-            for c in candidates:
+            label = "ESMFold pLDDT" + (" + patch" if self.use_patch else "")
+            print(f"  Computing {label}...")
+            iterator = list(range(len(candidates)))
+            if TQDM_AVAILABLE:
+                iterator = tqdm(iterator, desc=label, leave=False)
+
+            for i in iterator:
+                c = candidates[i]
+                plddt = self.esmfold_predictor.predict_plddt(c.sequence)
+                c.scoring.plddt_mean = plddt.get('plddt_mean', 0.0)
+                c.scoring.plddt_median = plddt.get('plddt_median', 0.0)
+                c.scoring.plddt_min = plddt.get('plddt_min', 0.0)
+
+                # Region-resolved pLDDT
+                scores = plddt.get('plddt_scores', [])
                 fr1_len = len(c.fr1)
                 cdr1_end = fr1_len + len(c.cdr1)
                 fr2_end = cdr1_end + len(c.fr2)
                 cdr2_end = fr2_end + len(c.cdr2)
                 fr3_end = cdr2_end + len(c.fr3)
                 cdr3_end = fr3_end + len(c.cdr3)
-                
-                region_ranges.append({
-                    'cdr1': (fr1_len, cdr1_end),
-                    'cdr2': (fr2_end, cdr2_end),
-                    'cdr3': (fr3_end, cdr3_end),
-                    'framework_ranges': [(0, fr1_len), (cdr1_end, fr2_end), (cdr2_end, fr3_end), (cdr3_end, cdr3_end + len(c.fr4))]
-                })
-            
-            plddt_results = self.esmfold_predictor.predict_batch(sequences, region_ranges)
-            
-            for candidate, plddt in zip(candidates, plddt_results):
-                candidate.scoring.plddt_mean = plddt.get('plddt_mean', 0.0)
-                candidate.scoring.plddt_median = plddt.get('plddt_median', 0.0)
-                candidate.scoring.plddt_min = plddt.get('plddt_min', 0.0)
-                candidate.scoring.plddt_cdr1 = plddt.get('plddt_cdr1', 0.0)
-                candidate.scoring.plddt_cdr2 = plddt.get('plddt_cdr2', 0.0)
-                candidate.scoring.plddt_cdr3 = plddt.get('plddt_cdr3', 0.0)
-                candidate.scoring.plddt_framework = plddt.get('plddt_framework', 0.0)
-        
+
+                def _mean(a, b):
+                    b = min(b, len(scores))
+                    return float(np.mean(scores[a:b])) if scores and a < b else 0.0
+
+                c.scoring.plddt_cdr1 = _mean(fr1_len, cdr1_end)
+                c.scoring.plddt_cdr2 = _mean(fr2_end, cdr2_end)
+                c.scoring.plddt_cdr3 = _mean(fr3_end, cdr3_end)
+                fw_scores = (scores[0:fr1_len] + scores[cdr1_end:fr2_end]
+                             + scores[cdr2_end:fr3_end] + scores[cdr3_end:cdr3_end + len(c.fr4)])
+                c.scoring.plddt_framework = float(np.mean(fw_scores)) if fw_scores else 0.0
+
+                # Exposed hydrophobic patch on the former-VL face (+ which
+                # repairable positions are actually exposed, for structure-informed repair)
+                if self.use_patch:
+                    pdb = plddt.get('_pdb')
+                    if pdb:
+                        _, base_to_idx = layouts[i]
+                        repair_idx_to_imgt = {base_to_idx[p]: p
+                                              for p in PATCH_REPAIR_POSITIONS if p in base_to_idx}
+                        patch = exposed_hydrophobic_patch_from_pdb(
+                            pdb, c.sequence, interface_indices[i],
+                            repair_seq_indices=list(repair_idx_to_imgt.keys()))
+                        c.scoring.patch_score = patch['patch_score']
+                        c.scoring.patch_raw = patch['patch_raw']
+                        c.scoring.patch_n_exposed = patch['patch_n_exposed']
+                        c.scoring.patch_exposed_imgt = sorted(
+                            repair_idx_to_imgt[si] for si in patch.get('repair_exposed_indices', []))
+
         # Combined scores
         print("  Computing combined scores...")
         
@@ -3615,16 +4051,23 @@ class CombinedScorer:
                 plddt_normalized = 1.0 - (candidate.scoring.plddt_mean / 100.0)
             else:
                 plddt_normalized = 0.5
-            
+
+            # Exposed hydrophobic patch: already 0..1 with higher = worse → use directly
+            if self.use_patch:
+                patch_normalized = min(1.0, max(0.0, candidate.scoring.patch_score))
+            else:
+                patch_normalized = 0.5
+
             # Higher rule compliance = better → invert so lower = better
             rule_score_inverted = 1.0 - candidate.scoring.weighted_naturalness
-            
+
             combined = (
                 self.esm2_weight * esm2_normalized +
                 self.esmfold_weight * plddt_normalized +
+                self.patch_weight * patch_normalized +
                 self.rule_weight * rule_score_inverted
             )
-            
+
             candidate.scoring.combined_score = combined
         
         return candidates
@@ -3671,13 +4114,11 @@ class CandidateGenerator:
         # These rules are in the same file but have different condition patterns
         self.cdr_conditional_rules = CDRConditionalRules(rules_file)
         
-        # Build scaffold position dict
-        self.scaffold_positions = number_scaffold_sequence(
-            UNIVERSAL_SCAFFOLD['FR1'], '',  # No CDR in scaffold
-            UNIVERSAL_SCAFFOLD['FR2'], '',
-            UNIVERSAL_SCAFFOLD['FR3'], '',
-            UNIVERSAL_SCAFFOLD['FR4']
-        )
+        # Build scaffold position dict.
+        # FIX: number the universal framework via AntPack (correct IMGT numbering)
+        # instead of a naive sequential offset, which misplaced hallmark/vernier
+        # residues (e.g. put the hallmark at "FR2 index 4" instead of true IMGT 42).
+        self.scaffold_positions = number_universal_framework(UNIVERSAL_SCAFFOLD)
         
         # v8.6: Temperature for Bernoulli sprinkling
         self.sprinkle_temperature = sprinkle_temperature
@@ -3697,13 +4138,15 @@ class CandidateGenerator:
         print(f"  v8.8: {len(self.motif_pool_2_3)} motifs for Track 2, {len(self.motif_pool_3_5)} motifs for Track 3")
         print(f"  v8.6: Sprinkling temperature: {sprinkle_temperature}")
     
-    def generate(self, cdrs: CDRSet, n_candidates: int, 
+    def generate(self, cdrs: CDRSet, n_candidates: int,
                  target_hallmarks: str = 'DEFAULT',
-                 target_families: List[str] = None) -> List[VHHCandidate]:
+                 target_families: List[str] = None,
+                 enable_patch_repair: bool = True) -> List[VHHCandidate]:
         """Generate N candidates with proper IMGT position tracking.
-        
+
         v8.0: Always generates BOTH original framework and Universal scaffold variants.
         v9.0: Uses DEFAULT_HALLMARK_POOL when target_hallmarks='DEFAULT'
+        Track R: consensus-guided patch repair (enable_patch_repair).
         """
         hallmark_profile, epi_pairs = self._get_hallmark_profile(target_hallmarks)
         rng = random.Random()
@@ -3879,7 +4322,13 @@ class CandidateGenerator:
             if hallmark_pool:
                 fam_type = family[0] if family else 'F'
                 fam_cys = family.split('_')[1] if '_' in family else 'C2'
-                compatible = [hm for hm in hallmark_pool if hm.startswith(fam_type) and self.hallmark_db.hallmark_to_family(hm).endswith(fam_cys)]
+                # C2/C4 depends on IMGT 55/100, which only the hallmark DB knows.
+                # Without the DB, fall back to hallmark-type (F/Y) matching so the
+                # tool still runs on the shipped rule/archetype JSONs alone.
+                if self.hallmark_db is not None:
+                    compatible = [hm for hm in hallmark_pool if hm.startswith(fam_type) and self.hallmark_db.hallmark_to_family(hm).endswith(fam_cys)]
+                else:
+                    compatible = [hm for hm in hallmark_pool if hm.startswith(fam_type)]
                 if not compatible:
                     compatible = [hm for hm in hallmark_pool if hm.startswith(fam_type)]
                 if not compatible:
@@ -3937,7 +4386,16 @@ class CandidateGenerator:
                 print(f"    Warning: Skipping original scaffold - FR1 not available")
             
             print(f"    Generated: {orig_generated} original")
-        
+
+        # =================================================================
+        # TRACK R: CONSENSUS-GUIDED PATCH REPAIR (matched to Track 0 controls)
+        # =================================================================
+        if enable_patch_repair:
+            repair_cands, generation_order = self._generate_patch_repair(
+                cdrs, target_families, hallmark_pool, generation_order, original_positions)
+            candidates.extend(repair_cands)
+            print(f"\n  Track R (patch repair): {len(repair_cands)} repaired candidates")
+
         # v8.8.2: Show scaffold breakdown before returning
         orig_total = sum(1 for c in candidates if getattr(c, 'scaffold_type', 'original') == 'original')
         univ_total = sum(1 for c in candidates if getattr(c, 'scaffold_type', 'original') == 'universal')
@@ -4172,44 +4630,26 @@ class CandidateGenerator:
         return candidates, generation_order
 
     def _build_universal_positions_with_cdrs(self, cdrs: CDRSet) -> Dict[int, str]:
-        """Build IMGT position dict from Universal scaffold with CDRs grafted in."""
-        positions = {}
-        
-        # FR1 (positions 1-26)
-        fr1 = UNIVERSAL_FRAMEWORK['FR1']
-        for i, aa in enumerate(fr1):
-            positions[i + 1] = aa
-        
-        # CDR1 (positions 27-38)
+        """Build IMGT position dict from Universal scaffold with CDRs grafted in.
+
+        FIX: framework positions come from the AntPack-numbered scaffold map
+        (self.scaffold_positions) so hallmark/vernier reads land on the correct
+        IMGT positions. CDR residues are grafted in only for family classification
+        / bookkeeping; the emitted sequence always uses the CDR strings verbatim.
+        """
+        positions = dict(self.scaffold_positions)
+
+        # Graft CDRs (informational: used by classification, not for hallmark reads)
         for i, aa in enumerate(cdrs.cdr1):
             if i + 27 <= 38:
                 positions[i + 27] = aa
-        
-        # FR2 (positions 39-55)
-        fr2 = UNIVERSAL_FRAMEWORK['FR2']
-        for i, aa in enumerate(fr2):
-            positions[i + 39] = aa
-        
-        # CDR2 (positions 56-65)
         for i, aa in enumerate(cdrs.cdr2):
             if i + 56 <= 65:
                 positions[i + 56] = aa
-        
-        # FR3 (positions 66-104)
-        fr3 = UNIVERSAL_FRAMEWORK['FR3']
-        for i, aa in enumerate(fr3):
-            positions[i + 66] = aa
-        
-        # CDR3 (positions 105-117)
         for i, aa in enumerate(cdrs.cdr3):
             if i + 105 <= 117:
                 positions[i + 105] = aa
-        
-        # FR4 (positions 118-128)
-        fr4 = UNIVERSAL_FRAMEWORK['FR4']
-        for i, aa in enumerate(fr4):
-            positions[i + 118] = aa
-        
+
         return positions
 
     def _get_hallmark_mutations_for_universal(self, hallmark: str, positions: Dict) -> List[Mutation]:
@@ -5985,6 +6425,155 @@ class CandidateGenerator:
         
         return candidates, generation_order
     
+    def _face_consensus(self, pos: int, family: str = None) -> Optional[str]:
+        """Camelid consensus residue at an IMGT position (archetype first, then tiers)."""
+        if family and family in self.archetypes:
+            pdata = self.archetypes[family].get('positions', {}).get(f'IMGT{pos}', {})
+            aa = pdata.get('consensus')
+            if aa:
+                return aa
+        for tier in FRAMEWORK_CONSENSUS_TIERS.values():
+            if pos in tier:
+                return tier[pos][0]
+        return None
+
+    def _tag_repair(self, rc: VHHCandidate, scaffold: str, repairs: List[Mutation]):
+        rc.design_track = "patch_repair"
+        rc.track = "Track R (patch repair)"
+        rc.track_subtype = "patch_repair"
+        rc.track_info = f"patch_repair_{len(repairs)}face"
+        rc.ranking_exempt = False
+        rc.is_immutable = False
+        rc.scaffold_type = scaffold
+
+    def _generate_patch_repair(self, cdrs: CDRSet, target_families: List[str],
+                               hallmark_pool: List[str], generation_order: int,
+                               original_positions: Dict[Any, str]):
+        """Track R: consensus-guided repair of the exposed former-VL hydrophobic patch.
+
+        For each hallmark, builds a minimal hallmark-converted base (hallmarks + IMGT2)
+        on both scaffolds, then emits a *repaired* sibling that neutralizes exposed
+        apolar FR2-face residues using camelid consensus. The unrepaired base already
+        exists as a Track 0 control, giving a matched pair to test "did repair help?".
+        Repairs never touch hallmarks, verniers, or cysteines (see PATCH_REPAIR_POSITIONS).
+        """
+        out: List[VHHCandidate] = []
+        if not hallmark_pool:
+            return out, generation_order
+
+        def fam_for(hm: str) -> str:
+            if hm[:1] == 'F':
+                return 'F_C2'
+            if hm[:1] == 'Y':
+                return 'Y_C2'
+            return target_families[0] if target_families else 'F_C2'
+
+        for hallmark in hallmark_pool:
+            if len(hallmark) != 4:
+                continue
+            family = fam_for(hallmark)
+            cons_fn = lambda pos, _f=family: self._face_consensus(pos, _f)
+
+            # ---- Universal scaffold ----
+            base = dict(self.scaffold_positions)
+            muts: List[Mutation] = []
+            if base.get(2, '') != 'V':
+                muts.append(Mutation(position="IMGT2", imgt_num=2, original=base.get(2, 'E'),
+                                     mutant='V', source="vhh_consensus_100pct", confidence=1.0))
+            muts += self._get_hallmark_mutations_for_universal(hallmark, base)
+            cur = dict(base)
+            for m in muts:
+                cur[m.imgt_num] = m.mutant
+            repairs = compute_patch_repairs(cur, cons_fn)
+            if repairs:
+                generation_order += 1
+                rc = self._build_universal_candidate(
+                    f"Universal_{hallmark}_repair_{generation_order}",
+                    cdrs, family, muts + repairs, f"universal_{hallmark}_patch_repair",
+                    generation_order,
+                    f"TrackR: Universal {hallmark} + patch repair ({len(repairs)} face muts)",
+                    family)
+                self._tag_repair(rc, 'universal', repairs)
+                out.append(rc)
+
+            # ---- Original scaffold ----
+            if original_positions and cdrs.fr1:
+                muts_o: List[Mutation] = []
+                if original_positions.get(2, '') != 'V':
+                    muts_o.append(Mutation(position="IMGT2", imgt_num=2,
+                                           original=original_positions.get(2, 'E'), mutant='V',
+                                           source="vhh_consensus_100pct", confidence=1.0))
+                for p, aa in VHH_HALLMARKS_IMGT.get(hallmark, {}).items():
+                    o = original_positions.get(p, '')
+                    if o and o != aa and o != 'C':
+                        muts_o.append(Mutation(position=f"IMGT{p}", imgt_num=p, original=o,
+                                               mutant=aa, source=f"hallmark_{hallmark}",
+                                               confidence=1.0))
+                cur_o = dict(original_positions)
+                for m in muts_o:
+                    cur_o[m.imgt_num] = m.mutant
+                repairs_o = compute_patch_repairs(cur_o, cons_fn)
+                if repairs_o:
+                    generation_order += 1
+                    rc = self._build_original_candidate(
+                        f"Orig_{hallmark}_repair_{generation_order}",
+                        cdrs, family, muts_o + repairs_o, f"original_{hallmark}_patch_repair",
+                        generation_order,
+                        f"TrackR: Original {hallmark} + patch repair ({len(repairs_o)} face muts)",
+                        family, original_positions)
+                    self._tag_repair(rc, 'original', repairs_o)
+                    out.append(rc)
+
+        return out, generation_order
+
+    def repair_from_structure(self, candidate: VHHCandidate, cdrs: CDRSet,
+                              original_positions: Dict[Any, str], generation_order: int):
+        """Track R*: STRUCTURE-INFORMED patch repair of a scored candidate.
+
+        Uses candidate.scoring.patch_exposed_imgt (positions the ESMFold structure
+        reported as solvent-exposed AND apolar on the repairable face) to neutralize
+        exactly those residues with camelid consensus. Returns a NEW ranked sibling
+        (the original is left untouched as the matched control), or (None, ...) if
+        there is nothing exposed to repair.
+        """
+        exposed = list(getattr(candidate.scoring, 'patch_exposed_imgt', []) or [])
+        if not exposed:
+            return None, generation_order
+
+        family = candidate.target_family or candidate.family
+        cons_fn = lambda pos, _f=family: self._face_consensus(pos, _f)
+        repairs = compute_patch_repairs(candidate.imgt_positions, cons_fn,
+                                        allowed_positions=set(exposed))
+        if not repairs:
+            return None, generation_order
+
+        all_muts = list(candidate.mutations) + repairs
+        generation_order += 1
+        nm = len(repairs)
+        scaffold = getattr(candidate, 'scaffold_type', 'original')
+        base_name = getattr(candidate, 'id', 'cand')
+        if scaffold == 'universal':
+            rc = self._build_universal_candidate(
+                f"{base_name}_srepair_{generation_order}", cdrs, family, all_muts,
+                "struct_patch_repair", generation_order,
+                f"TrackR*: structure-informed patch repair ({nm} exposed-face muts)",
+                candidate.target_family or family)
+        else:
+            rc = self._build_original_candidate(
+                f"{base_name}_srepair_{generation_order}", cdrs, family, all_muts,
+                "struct_patch_repair", generation_order,
+                f"TrackR*: structure-informed patch repair ({nm} exposed-face muts)",
+                candidate.target_family or family, original_positions)
+        rc.design_track = "patch_repair_struct"
+        rc.track = "Track R* (struct patch repair)"
+        rc.track_subtype = "patch_repair_struct"
+        rc.track_info = f"struct_patch_repair_{nm}face"
+        rc.ranking_exempt = False
+        rc.is_immutable = False
+        rc.scaffold_type = scaffold
+        rc.repaired_from = base_name
+        return rc, generation_order
+
     def _build_universal_candidate(self, name: str, cdrs: CDRSet, family: str,
                                      mutations: List[Mutation], strategy: str,
                                      gen_order: int, description: str,
@@ -6014,12 +6603,13 @@ class CandidateGenerator:
             else:
                 positions[mut.imgt_num] = mut.mutant
         
-        # Rebuild FRs from positions
-        fr1 = ''.join(positions.get(i, '') for i in range(1, 27))
-        fr2 = ''.join(positions.get(i, '') for i in range(39, 56))
-        fr3 = ''.join(positions.get(i, '') for i in range(66, 105))
-        fr4 = ''.join(positions.get(i, '') for i in range(118, 129))
-        
+        # Rebuild FRs from positions (insertion-safe: preserves any framework
+        # insertion codes like '82A' that an integer range() scan would drop)
+        fr1 = region_seq_from_positions(positions, 1, 26)
+        fr2 = region_seq_from_positions(positions, 39, 55)
+        fr3 = region_seq_from_positions(positions, 66, 104)
+        fr4 = region_seq_from_positions(positions, 118, 128)
+
         # Add CDRs to positions
         for i, aa in enumerate(cdrs.cdr1):
             positions[27 + i] = aa
@@ -6027,7 +6617,7 @@ class CandidateGenerator:
             positions[56 + i] = aa
         for i, aa in enumerate(cdrs.cdr3):
             positions[105 + i] = aa
-        
+
         sequence = fr1 + cdrs.cdr1 + fr2 + cdrs.cdr2 + fr3 + cdrs.cdr3 + fr4
         detected_family = classify_family_from_positions(positions, sequence)
         
@@ -6086,12 +6676,13 @@ class CandidateGenerator:
             else:
                 positions[mut.imgt_num] = mut.mutant
         
-        # Rebuild FRs from positions
-        fr1 = ''.join(positions.get(i, '') for i in range(1, 27))
-        fr2 = ''.join(positions.get(i, '') for i in range(39, 56))
-        fr3 = ''.join(positions.get(i, '') for i in range(66, 105))
-        fr4 = ''.join(positions.get(i, '') for i in range(118, 129))
-        
+        # Rebuild FRs from positions (insertion-safe: preserves any framework
+        # insertion codes like '82A' that an integer range() scan would drop)
+        fr1 = region_seq_from_positions(positions, 1, 26)
+        fr2 = region_seq_from_positions(positions, 39, 55)
+        fr3 = region_seq_from_positions(positions, 66, 104)
+        fr4 = region_seq_from_positions(positions, 118, 128)
+
         sequence = fr1 + cdrs.cdr1 + fr2 + cdrs.cdr2 + fr3 + cdrs.cdr3 + fr4
         detected_family = classify_family_from_positions(positions, sequence)
         
@@ -6342,6 +6933,13 @@ def to_dataframe(candidates: List[VHHCandidate], seq_prefix: str = "M69") -> 'pd
             
             'esm2_loss': round(c.scoring.esm2_loss, 4),
             'esm2_perplexity': round(c.scoring.esm2_perplexity, 2),
+            'esm2_framework_only': getattr(c.scoring, 'esm2_framework_only', False),
+
+            'patch_score': round(getattr(c.scoring, 'patch_score', 0.0), 4),
+            'patch_raw': round(getattr(c.scoring, 'patch_raw', 0.0), 4),
+            'patch_n_exposed': getattr(c.scoring, 'patch_n_exposed', 0),
+            'patch_exposed_imgt': ';'.join(str(p) for p in getattr(c.scoring, 'patch_exposed_imgt', [])),
+            'repaired_from': getattr(c, 'repaired_from', ''),
             
             'plddt_mean': round(c.scoring.plddt_mean, 1),
             'plddt_median': round(c.scoring.plddt_median, 1),
@@ -6454,9 +7052,10 @@ def select_with_quotas(
             deduplicated.append(cands[0])
         else:
             # Sort by: is_lead first (always keep lead), then best score
+            # (lower combined_score = better, so sort ascending on the raw score)
             cands_sorted = sorted(cands, key=lambda c: (
                 -1 if c.is_lead else 0,  # Lead always wins
-                -c.scoring.combined_score if hasattr(c.scoring, 'combined_score') else 0
+                c.scoring.combined_score if hasattr(c.scoring, 'combined_score') else 0
             ))
             kept = cands_sorted[0]
             removed = cands_sorted[1:]
@@ -6622,7 +7221,8 @@ def select_with_quotas(
         
         used_ids = {c.id for c in selected_ranked}
         remaining = [c for c in ranked_candidates if c.id not in used_ids]
-        remaining.sort(key=lambda c: (-vernier_similarity(c), -c.scoring.combined_score))
+        # higher vernier similarity first, then lower combined_score (better) first
+        remaining.sort(key=lambda c: (-vernier_similarity(c), c.scoring.combined_score))
         
         filled = 0
         for c in remaining:
@@ -6640,7 +7240,7 @@ def select_with_quotas(
         selection_stats['filled_from_overflow'] = filled
     
     # Sort ranked candidates by score for ranking
-    selected_ranked.sort(key=lambda c: -c.scoring.combined_score)
+    selected_ranked.sort(key=lambda c: c.scoring.combined_score)  # lower = better -> rank 1 = best
     
     # =================================================================
     # v7.14: WITHIN-TRACK RANKING for exempt candidates
@@ -6726,7 +7326,7 @@ def select_with_quotas(
         current_rank += 1
     
     # Ranked candidates continue: rank N+1, N+2, ...
-    selected_ranked.sort(key=lambda c: -c.scoring.combined_score)
+    selected_ranked.sort(key=lambda c: c.scoring.combined_score)  # lower = better -> rank 1 = best
     optimized_counters = defaultdict(int)  # hallmark -> count
     for c in selected_ranked:
         c.rank = current_rank
@@ -7042,12 +7642,34 @@ Examples:
     p.add_argument('--use-esm2', action='store_true', default=True)
     p.add_argument('--no-esm2', action='store_true')
     p.add_argument('--use-esmfold', action='store_true', default=True)
-    p.add_argument('--esm-model', default='facebook/esm2_t6_8M_UR50D')
-    
+    p.add_argument('--esm-model', default='facebook/esm2_t6_8M_UR50D',
+                   help='ESM2 model for naturalness (default 8M; recommend '
+                        'facebook/esm2_t33_650M_UR50D for real runs)')
+    p.add_argument('--esm-full-seq', action='store_true',
+                   help='Score ESM2 pseudo-perplexity over the WHOLE sequence '
+                        '(default: framework-only, so a grafted CDR3 does not swamp '
+                        'the framework naturalness signal)')
+
     p.add_argument('--esm2-weight', type=float, default=0.2, help='Weight for ESM2 in scoring')
     p.add_argument('--rule-weight', type=float, default=0.5, help='Weight for rules in scoring')
     p.add_argument('--no-esmfold', action='store_true', help='Disable ESMFold predictions')
     p.add_argument('--esmfold-weight', type=float, default=0.30, help='Weight for ESMFold in scoring')
+    p.add_argument('--use-patch-score', action='store_true',
+                   help='Score the exposed hydrophobic patch on the former-VL/FR2 face '
+                        '(needs ESMFold + Biopython). Directly targets the camelization '
+                        'aggregation problem.')
+    p.add_argument('--patch-weight', type=float, default=0.25,
+                   help='Weight for the exposed-hydrophobic-patch penalty (only used '
+                        'with --use-patch-score)')
+    p.add_argument('--no-patch-repair', action='store_true',
+                   help='Disable Track R: consensus-guided repair of exposed apolar '
+                        'FR2-face residues (matched to Track 0 controls). On by default.')
+    p.add_argument('--repair-from-structure', action='store_true',
+                   help='Track R*: after folding, repair the residues the STRUCTURE '
+                        'reports as solvent-exposed + apolar, then re-score. '
+                        'Requires --use-patch-score.')
+    p.add_argument('--repair-max', type=int, default=24,
+                   help='Max candidates to structure-repair (worst patch first).')
     
     p.add_argument('--output-dir', '-o')
     p.add_argument('--name')
@@ -7128,7 +7750,8 @@ Examples:
     candidates = generator.generate(
         cdrs, args.n_generate,
         target_hallmarks=args.target_hallmarks,
-        target_families=args.target_families
+        target_families=args.target_families,
+        enable_patch_repair=not args.no_patch_repair,
     )
     
     def is_canonical_vhh(pos):
@@ -7262,11 +7885,50 @@ Examples:
         use_esmfold=use_esmfold,
         esm2_weight=args.esm2_weight,
         esmfold_weight=args.esmfold_weight,
-        rule_weight=args.rule_weight
+        rule_weight=args.rule_weight,
+        esm_framework_only=not args.esm_full_seq,
+        use_patch=args.use_patch_score,
+        patch_weight=args.patch_weight,
     )
     
     candidates = scorer.score_candidates(candidates, cdr3_features, original_positions)
-    
+
+    # =========================================================================
+    # TRACK R*: STRUCTURE-INFORMED PATCH REPAIR (second round)
+    # =========================================================================
+    # Uses the folded structure (patch scoring) to repair exactly the residues the
+    # fold found solvent-exposed + apolar, then re-scores the repaired siblings so
+    # their patch reduction is measured. Requires --use-patch-score.
+    if getattr(args, 'repair_from_structure', False):
+        if not scorer.use_patch:
+            print("\n  Note: --repair-from-structure needs --use-patch-score (ESMFold); skipping.")
+        else:
+            targets = [c for c in candidates
+                       if not getattr(c, 'is_lead', False)
+                       and getattr(c.scoring, 'patch_exposed_imgt', [])]
+            targets.sort(key=lambda c: -getattr(c.scoring, 'patch_raw', 0.0))  # worst patch first
+            targets = targets[:args.repair_max]
+            print(f"\n  Track R* (structure-informed repair): {len(targets)} candidates with "
+                  f"exposed apolar face residues (cap {args.repair_max})")
+            go = max([getattr(c, 'generation_order', 0) for c in candidates] or [0]) + 1
+            new_repairs = []
+            for c in targets:
+                rc, go = generator.repair_from_structure(c, cdrs, original_positions, go)
+                if rc is not None:
+                    new_repairs.append(rc)
+            if new_repairs:
+                print(f"    Built {len(new_repairs)} structure-informed repaired siblings; re-scoring...")
+                scorer.score_candidates(new_repairs, cdr3_features, original_positions)
+                # Report average patch reduction vs. the parent (matched pairs)
+                by_id = {c.id: c for c in candidates}
+                deltas = [by_id[rc.repaired_from].scoring.patch_raw - rc.scoring.patch_raw
+                          for rc in new_repairs
+                          if getattr(rc, 'repaired_from', None) in by_id]
+                if deltas:
+                    print(f"    Mean patch_raw reduction (parent - repaired): "
+                          f"{float(np.mean(deltas)):+.4f} over {len(deltas)} pairs")
+                candidates.extend(new_repairs)
+
     # Save ALL scored candidates before dedup/selection (for _all.csv)
     # Include lead_candidate which was extracted earlier
     all_candidates_copy = list(candidates)
@@ -7292,8 +7954,8 @@ Examples:
     print("RANKING & SELECTION")
     print(f"{'='*70}")
     
-    # Sort by score first
-    candidates.sort(key=lambda c: (-c.scoring.combined_score,))
+    # Sort by score first (lower combined_score = better)
+    candidates.sort(key=lambda c: (c.scoring.combined_score,))
     
     # =========================================================================
     # v8.6: DEDUPLICATION (configurable)
@@ -7310,7 +7972,8 @@ Examples:
         for c in candidates:
             if c.sequence not in seq_to_best:
                 seq_to_best[c.sequence] = c
-            elif c.scoring.combined_score > seq_to_best[c.sequence].scoring.combined_score:
+            elif c.scoring.combined_score < seq_to_best[c.sequence].scoring.combined_score:
+                # lower combined_score = better -> keep the better representative
                 seq_to_best[c.sequence] = c
         before_dedup = len(candidates)
         candidates = list(seq_to_best.values())

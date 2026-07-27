@@ -1,0 +1,13 @@
+column,model/tool,meaning,direction
+esm2_loss__ESM2-t6-8M,ESM2 (facebook/esm2_t6_8M_UR50D),framework-only masked pseudo-NLL; naturalness,lower = more natural
+monomer_plddt__ESMFold,ESMFold v2.0.1 (Heimdall),mean per-residue pLDDT of the monomer,higher = better fold confidence
+patch_score__ESMFold+SASA,ESMFold fold + Shrake-Rupley SASA (Biopython),exposed hydrophobic patch on former-VL FR2 face (IMGT 42/44/45/47/49/50/52),lower = cleaner FR2 face
+complex_iptm__Boltz-2.2.1,Boltz-2.2.1 (Heimdall),interface pTM of the VHH:V-domain complex,higher = more confident interface
+complex_plddt__Boltz-2.2.1,Boltz-2.2.1 (Heimdall),complex pLDDT (0-1),higher = better
+binding_dG_kcalmol__PRODIGY,PRODIGY (on Boltz complex PDB),predicted binding free energy,"more negative = stronger (ranking signal, not calibrated)"
+binding_Kd_nM__PRODIGY,PRODIGY,predicted dissociation constant,lower = stronger
+cdr_contact_frac__PRODIGY+AntPack,PRODIGY contacts + AntPack IMGT,fraction of VHH interface contacts from CDRs,higher = more CDR-driven
+fr2face_contact_frac__PRODIGY+AntPack,PRODIGY contacts + AntPack IMGT,fraction from former-VL FR2 face,lower = less framework artifact
+n_interface_contacts__PRODIGY,PRODIGY,total intermolecular contacts,context
+n_mutations__Designer / framework_identity_pct__Designer,VHH Designer v9.1,mutations from parent / % framework identity,context
+cdr1/2/3__ANARCI,ANARCI/AntPack IMGT,CDR sequences,context

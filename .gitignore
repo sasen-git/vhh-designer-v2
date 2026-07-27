@@ -1,4 +1,61 @@
-# Python
+# ---------------------------------------------------------------------------
+# IP boundary — never publish designed sequences or predicted structures.
+#
+# Predicted PDB files encode the full amino-acid sequence in their ATOM
+# records, so a structure file discloses a design just as completely as a FASTA
+# does. Everything sequence-bearing stays local; only aliased, numeric result
+# tables and rendered figures are tracked.
+# ---------------------------------------------------------------------------
+
+# Structures and sequence files
+*.pdb
+*.cif
+*.mmcif
+*.fasta
+*.fa
+*.a3m
+PDB_VHHs_CD33/
+
+# Internal context / platform docs (sequences, internal hostnames)
+CD33_VHH_WORK_CONTEXT.md
+README_Apollo.md
+docs/vhh_designer_overview.pdf
+
+# Vendored internal-platform source (not ours to publish)
+msa_client.py
+run_msa.py
+fold_sequences.py
+
+# Superseded one-off scripts with sequences hardcoded (kept locally;
+# replaced by screen_binding.py)
+refold_hc_baseline.py
+screen_top_candidates_binding.py
+screen_yerl_binding.py
+append_parent_binding.py
+
+# Backups
+*.prepatch-backup
+*.orig
+*.bak
+
+# Windows download markers
+*:Zone.Identifier
+
+# ---------------------------------------------------------------------------
+# Results: ignore the tree, then re-include only the aliased public tables.
+# ---------------------------------------------------------------------------
+results/*
+!results/README.md
+!results/round1_engine_consensus.csv
+!results/round1_complex_metrics.csv
+!results/round1_paratope_prodigy.csv
+!results/round2_binding_screen.csv
+!results/round3_master_summary.csv
+!results/metric_legend.csv
+
+# ---------------------------------------------------------------------------
+# Standard Python / tooling
+# ---------------------------------------------------------------------------
 __pycache__/
 *.py[cod]
 *$py.class
@@ -9,50 +66,40 @@ dist/
 *.egg-info/
 *.egg
 
-# Virtual environments
 venv/
 ENV/
 .venv/
 
-# IDE
 .idea/
 .vscode/
 *.swp
 *.swo
 
-# Jupyter
 .ipynb_checkpoints/
 
-# Data files (large)
+# Large data / model artifacts
 *.npz
 *.pkl
 *.pickle
 *.h5
+*.pt
+*.pth
+models/
 
-# Output directories
+# Other run outputs
 runs/
-results/
 outputs/
-
-# Logs
 *.log
+
+# Secrets
+*.env
+secrets.json
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Sensitive
-*.env
-secrets.json
-
-# Large model files
-*.pt
-*.pth
-models/
-
 # Temporary
 tmp/
 *.tmp
-
-# Excel temp files
 ~$*.xlsx

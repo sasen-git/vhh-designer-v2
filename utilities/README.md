@@ -1,18 +1,9 @@
-# Utility Scripts
+# Utilities
 
-## Add these files:
+Sequence-processing helpers used around the main pipeline.
 
-```
-dna_translator.py    ← Translate DNA to protein sequences
-pull_cdrs.py         ← Extract CDRs from sequences
-paths.py             ← Common path configurations
-```
-
-## From your KA-Search directory:
-
-```bash
-cp ~/KA-Search/dna_to_protein_translator.py ./dna_translator.py
-cp ~/KA-Search/pull_cdrs.py ./pull_cdrs.py
-```
-
-Helper utilities for sequence processing.
+| File | Purpose |
+|---|---|
+| `dna_translator.py` | Translate DNA to protein sequences |
+| `pull_cdrs.py` | Extract CDRs and framework regions from a numbered domain |
+| `scfv_anarci.py` | ANARCI-based numbering / chain splitting for scFv-format inputs |
