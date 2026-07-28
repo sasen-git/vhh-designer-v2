@@ -383,6 +383,73 @@ def figure_paratope(rows):
     save(fig, "fig3_paratope.png")
 
 
+# --------------------------------------------------------------------------- #
+# FIGURE 4 — the iteration: winning framework class feeds the next round
+# --------------------------------------------------------------------------- #
+
+def figure_iteration(r2, r3, parent, win="M1"):
+    """Round 2 screened several framework classes; Round 3 re-generated on the
+    one that won. Emphasis colour marks that class; everything else recedes."""
+    fig = plt.figure(figsize=(FIG_W, 5.9))
+    ax = fig.add_axes([0.105, 0.175, 0.875, 0.585])
+
+    lanes = [("Round 2", r2, 1.0), ("Round 3", r3, 0.0)]
+    px = parent["cdr"] * 100
+    allx = [d["cdr"]*100 for d in r2 + r3] + [px]
+    ax.set_xlim(min(allx) - 5, max(allx) + 5)
+    ax.set_ylim(-0.62, 1.62)
+
+    ax.axvline(px, color=INK, lw=1.4, ls=(0, (5, 4)), zorder=2)
+    ax.text(px, 1.70, "PARENT baseline", fontsize=10.2, fontweight="700",
+            color=INK, ha="center", va="bottom")
+
+    for name, rows, y in lanes:
+        ax.axhline(y, color=GRID, lw=1.2, zorder=1)
+        won = [d for d in rows if d.get("motif") == win]
+        other = [d for d in rows if d.get("motif") != win]
+        if other:
+            ax.scatter([d["cdr"]*100 for d in other], [y]*len(other), s=118,
+                       c="#cfcdc4", edgecolors="white", linewidths=1.5, zorder=4,
+                       label="other framework classes" if y == 1.0 else None)
+        ax.scatter([d["cdr"]*100 for d in won], [y]*len(won), s=132, c=C_DATA,
+                   edgecolors="white", linewidths=1.6, zorder=5,
+                   label=f"framework class {win}" if y == 1.0 else None)
+        best = max(rows, key=lambda d: d["cdr"])
+        ax.annotate(f"best {best['cdr']*100:.0f}%", (best["cdr"]*100, y),
+                    textcoords="offset points", xytext=(0, 22), ha="center",
+                    fontsize=10.4, fontweight="700", color=C_DATA)
+
+    ax.set_yticks([1.0, 0.0], ["Round 2\n8 designs", "Round 3\n10 designs"],
+                  fontsize=11.2)
+    for t in ax.get_yticklabels():
+        t.set_color(INK)
+        t.set_fontweight("700")
+
+    b2 = max(d["cdr"] for d in r2) * 100
+    b3 = max(d["cdr"] for d in r3) * 100
+    ax.annotate("", xy=(b3, 0.30), xytext=(b2, 0.72),
+                arrowprops=dict(arrowstyle="-|>", lw=2.4, color=GOOD,
+                                shrinkA=6, shrinkB=6))
+    x0, _x1 = ax.get_xlim()
+    ax.text(x0 + 1.8, 0.51,
+            f"{win} won Round 2, so Round 3 generated\n500 fresh candidates on that framework",
+            fontsize=10.8, fontweight="700", color=GOOD, ha="left", va="center",
+            linespacing=1.55)
+
+    ax.set_xlabel("Paratope quality  —  % of interface contacts from CDRs  →",
+                  fontsize=LAB_SZ, color=INK2, labelpad=9)
+    style_axes(ax, grid_axis="x")
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0)
+    ax.legend(frameon=False, fontsize=LEG_SZ, labelcolor=INK2,
+              loc="lower right", handletextpad=0.5)
+
+    add_title(fig, "Feeding the winner back in raised the whole panel",
+              "Round 2 screened several framework classes. The class that won was re-generated from, and Round 3 lifted the best design by 10 points.",
+              x=0.105, y=0.965)
+    save(fig, "fig4_iteration.png")
+
+
 if __name__ == "__main__":
     import argparse
     import csv
@@ -395,6 +462,8 @@ if __name__ == "__main__":
                     help="master summary CSV (parent baseline + designs)")
     ap.add_argument("--screen", required=True,
                     help="a binding-screen CSV (additional designs for the scatter)")
+    ap.add_argument("--round2", help="published round-2 table (adds fig4)")
+    ap.add_argument("--round3", help="published round-3 table (adds fig4)")
     ap.add_argument("--out", default=OUT, help="output directory for the PNGs")
     args = ap.parse_args()
 
@@ -424,3 +493,12 @@ if __name__ == "__main__":
 
     figure_tradeoff(r3 + r2, P)
     figure_paratope([{**P, "alias": "PARENT"}] + r3[:6] + r2[:4])
+
+    if args.round2 and args.round3:
+        i2 = [{"cdr": float(r["cdr_frac"]), "motif": r["motif_class"]}
+              for r in csv.DictReader(open(args.round2))]
+        i3 = [{"cdr": float(r["cdr_contact_frac__PRODIGY+AntPack"]),
+               "motif": r["motif_class"]}
+              for r in csv.DictReader(open(args.round3))
+              if r["design"] != "PARENT"]
+        figure_iteration(i2, i3, P)

@@ -74,29 +74,9 @@ So a pipeline that ranks candidates on predicted affinity alone does not merely 
 
 ## Pipeline
 
-```mermaid
-flowchart TD
-    A["Input: antibody VH domain"] --> B["Number the domain<br/>ANARCI · AntPack — IMGT scheme"]
-    B --> C["Generate design space<br/>VHH Designer — hallmark grafting,<br/>vernier + consensus variants"]
-    C --> D["Score: three independent lenses"]
+![The pipeline as a loop: a design lane feeding an evaluation lane, with the winning framework class feeding back into generation](docs/figures/schematic_pipeline.png)
 
-    D --> D1["Sequence naturalness<br/>ESM2 masked pseudo-likelihood"]
-    D --> D2["Fold confidence<br/>ESMFold — pLDDT by region"]
-    D --> D3["Aggregation risk<br/>Shrake-Rupley SASA x hydropathy"]
-
-    D1 --> E["Select panel<br/>track + hallmark quotas"]
-    D2 --> E
-    D3 --> E
-
-    E --> F["Co-fold with target<br/>Boltz + Protenix"]
-    F --> G["Cross-engine consensus<br/>ipTM · ipSAE · pDockQ · LIS"]
-    G --> H["Local binding evaluation<br/>PRODIGY delta-G / Kd"]
-    H --> I["Paratope decomposition<br/>PRODIGY contacts x AntPack IMGT"]
-    I --> J["Rank against parent baseline"]
-    J --> K["In vitro validation<br/>PENDING"]
-
-    style K stroke-dasharray: 5 5
-```
+Two lanes — design, then evaluation — and a feedback arc. The arc is the part that matters: evaluation does not merely rank a panel, it decides which framework class the **next** round is generated from.
 
 Structure prediction runs on an internal GPU job service. Binding evaluation runs entirely locally, so no proprietary sequence or structure leaves the machine.
 
@@ -158,6 +138,31 @@ Two things made this round decisive.
 **A baseline.** The parent VH was co-folded and scored through the *identical* pipeline. Predicted ΔG is a ranking signal, not a calibrated measurement, so a candidate's number means nothing until you know what the molecule you are trying to beat scores. Parent: **ΔG −11.34, K_d 4.8 nM, 61% CDR, 11% FR2-face**.
 
 **Ranking on paratope quality first, affinity second** — a direct consequence of the Round 2 finding.
+
+### Closing the loop
+
+Round 3 was not a fresh guess. Round 2 had screened eight designs spanning three
+framework motif classes, and the result was lopsided:
+
+| framework class | designs | mean CDR contact | best |
+|---|---|---|---|
+| **M1** | 3 | **54.5%** | **57%** |
+| M3 | 1 | 45.6% | 46% |
+| M4 | 4 | 34.0% | 38% |
+
+`M1` took the top three places outright. `M4` was half the panel and never passed
+38% — those designs were binding substantially through the engineered framework
+face, which is the artifact the whole pipeline exists to detect.
+
+So the winning class was fed back to the top of the pipeline and **500 fresh
+candidates were generated on that framework alone**. Every Round 3 design is
+`M1`. The panel moved as a whole, and the best design improved by ten points:
+
+![Round 2 versus Round 3 paratope quality, showing the winning framework class selected and re-generated](docs/figures/fig4_iteration.png)
+
+That is the loop in one picture: **57% → 67%** best CDR engagement, and three
+Round 3 designs now sit past the parent baseline on paratope quality — where
+Round 2 had none.
 
 ## Results
 

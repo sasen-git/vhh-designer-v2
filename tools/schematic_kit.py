@@ -208,3 +208,46 @@ def igg(ax, cx, cy, s=1.0, light=True, body=BLUE, const=BLUE_D,
         for j in range(2):
             domain(ax, sx, cy + 36*s + j*(dh + 5*s), dw, dh,
                    f"CH{j+2}", const, fsz=17*s, r=r, lw=3.0*s, z=4)
+
+
+def flowbox(ax, x, y, w, h, head, lines=(), accent=BLUE, tint="#ffffff",
+            dashed=False, head_units=23, line_units=18):
+    """A pipeline stage: tinted card, coloured accent stripe, head + detail."""
+    rrect(ax, x, y, w, h, tint, r=16, ec=accent if dashed else NAVY,
+          lw=2.6, z=3, alpha=1.0)
+    if dashed:
+        ax.add_patch(FancyBboxPatch(
+            (x, y), w, h, boxstyle="round,pad=0,rounding_size=16",
+            facecolor="none", edgecolor=accent, linewidth=2.6,
+            linestyle=(0, (6, 4)), zorder=4))
+    else:
+        rrect(ax, x, y, 9, h, accent, r=4, ec="none", lw=0, z=4)
+    ax.text(x + 26, y + 34, head, fontsize=fs(head_units), fontweight="700",
+            color=NAVY, ha="left", va="center", family=FONT)
+    for i, ln in enumerate(lines):
+        ax.text(x + 26, y + 64 + i*26, ln, fontsize=fs(line_units), color=GREY,
+                ha="left", va="center", family=FONT)
+
+
+def chev(ax, x0, x1, y, color=None, lw=4.0):
+    """A short connector arrow between two stages."""
+    ax.add_patch(FancyArrowPatch(
+        (x0, y), (x1, y), arrowstyle="-|>,head_width=0.34,head_length=0.52",
+        mutation_scale=17, linewidth=lw, color=color or "#b9c2cf",
+        shrinkA=0, shrinkB=0, zorder=2))
+
+
+def lane_tag(ax, x, y, text, fill, tc="white"):
+    pill(ax, x, y, text, fill, tc=tc, fsz=17)
+
+
+def feedback_path(ax, pts, color, lw=5.0, head=16):
+    """Polyline with an arrowhead on the final segment."""
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    ax.plot(xs[:-1], ys[:-1], color=color, lw=lw, solid_capstyle="round",
+            solid_joinstyle="round", zorder=3)
+    ax.add_patch(FancyArrowPatch(
+        pts[-2], pts[-1], arrowstyle="-|>,head_width=0.40,head_length=0.55",
+        mutation_scale=head, linewidth=lw, color=color, shrinkA=0, shrinkB=0,
+        zorder=3))
