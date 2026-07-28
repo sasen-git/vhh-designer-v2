@@ -43,6 +43,10 @@ screen_top_candidates_binding.py
 screen_yerl_binding.py
 append_parent_binding.py
 
+# Reference/input material, not repo artifacts
+vhh_figure_suite/
+vhh_figure_suite.zip
+
 # Backups
 *.prepatch-backup
 *.orig
