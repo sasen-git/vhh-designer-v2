@@ -13,8 +13,6 @@ Strategy & system design by Sasen Efrem; implementation developed with Claude
 
 VHH-Designer is a research framework for converting conventional antibodies (VH) into camelid-like single-domain antibodies (VHH/nanobodies) using **statistical patterns** derived from large-scale natural repertoires (approximately 12 million sequences that were manually compiled).
 
-![VHH-Designer](docs/VHH-designer.png)
-
 Rather than unconstrained sequence generation, the system emphasizes **disciplined exploration**: selectively mutating framework residues while preserving CDR binding loops, enforcing biological invariants, and evaluating outcomes through staged control tracks.
 
 Design decisions throughout the system prioritize interpretability, traceability, and bounded optimization, ensuring that generated candidates remain evolutionarily plausible and biologically coherent.
@@ -23,7 +21,7 @@ Design decisions throughout the system prioritize interpretability, traceability
 
 Conventional antibodies are large (~150 kDa), multi-chain molecules that require mammalian expression systems, cold-chain storage, and cannot reach many drug targets buried in protein cavities. Nanobodies solve these problems across the board:
 
-![VHH-vs-ab](docs/ab-vs-nanobody.png)
+![Three antibody formats compared: conventional IgG, camelid heavy-chain antibody, and a single VHH domain, with masses](docs/figures/schematic_formats.png)
 
 - **Small size (~15 kDa)** — penetrate dense tissues like solid tumors far more effectively, can cross blood-brain barrier, and clear rapidly from circulation, making them ideal for imaging and diagnostics
 - **Cryptic epitope access** — reach enzyme active sites, GPCR clefts, and viral canyon regions that conventional antibodies simply cannot
@@ -42,11 +40,13 @@ But what if your best binder came from a conventional IgG campaign — a mouse h
 - **High failure rate** — most attempts produce insoluble or non-functional variants, with no systematic way to predict which mutations will rescue stability
 - **Inaccessible** — effectively restricted to a small number of labs with deep structural biology expertise and camelid immunization infrastructure
 
+![Why VH to VHH conversion is hard: the light chain buries the VH framework face, removing it exposes a hydrophobic surface, and camelization rebuilds that face](docs/figures/schematic_conversion.png)
+
 ## What VHH Designer Does
 
 VHH Designer takes a data-driven approach: it learns which framework mutations naturally accompany specific CDR features across **12 million real camelid sequences**, then applies **hallmark-specific vernier consensus patterns** to convert a conventional VH into a stable nanobody scaffold—while leaving the CDRs, and thus binding specificity, untouched. This makes VH→VHH conversion **systematic, reproducible, and accessible** to any lab.
 
-![VHH](docs/VHH.jpg)
+![Anatomy of a VHH domain in IMGT coordinates, with FR2 expanded to show the four hallmark substitutions](docs/figures/schematic_anatomy.png)
 
 ---
 
@@ -60,7 +60,7 @@ The sections below walk a real three-round campaign against one target domain, e
 
 ![Predicted structures for a lead design: monomer fold, co-folded complex with the target domain, and the CDR-driven contact map](docs/figures/fig1_structures.png)
 
-**A** — the design folds as a stable single domain. The three CDR loops (orange) sit at one end; the former light-chain interface (green) is on the opposite face, which is where camelization needs it to be.
+**A** — the design folds as a stable single domain. The three CDR loops (aqua) sit at one end; the former light-chain interface (orange) is on the opposite face, which is where camelization needs it to be.
 **B** — the same design co-folded with its target domain (blue).
 **C** — every contact the design makes with the target, coloured by where on the binder it originates. Contacts cluster in the CDR loops, not on the engineered framework face. **That is the result that matters**, and the next section explains why.
 
