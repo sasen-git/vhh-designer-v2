@@ -1,19 +1,60 @@
-# VHH Designer
+# VHH-Designer
 
-**Converting a conventional antibody heavy chain into a single-domain nanobody — and proving the result computationally before spending wet-lab budget.**
+**A constrained, evaluation-driven framework for antibody-to-nanobody conversion**
+
+Strategy & system design by Sasen Efrem; implementation developed with Claude
 
 ![Version](https://img.shields.io/badge/designer-v9.1-blue)
 ![Python](https://img.shields.io/badge/python-3.8+-green)
-![Training data](https://img.shields.io/badge/statistical%20basis-12M%20camelid%20sequences-orange)
+![Sequences](https://img.shields.io/badge/training%20data-12M%20sequences-orange)
 ![Status](https://img.shields.io/badge/in%20vitro-validation%20pending-lightgrey)
 
-This repository holds a design engine and an evaluation pipeline for **camelization**: taking an antibody VH domain that normally requires a light-chain partner, and re-engineering its framework so it folds, stays soluble, and binds as a stand-alone ~13 kDa domain.
+## Overview
 
-Generation is guided by statistical patterns from ~12 million natural camelid VHH sequences. But the part worth reading about is the **falsification layer** — checks built specifically to catch the failure mode where a design looks excellent to a structure predictor while being biophysically worthless.
+VHH-Designer is a research framework for converting conventional antibodies (VH) into camelid-like single-domain antibodies (VHH/nanobodies) using **statistical patterns** derived from large-scale natural repertoires (approximately 12 million sequences that were manually compiled).
 
-> **Sequences and identifiers are withheld.** Designs appear as cohort aliases (`R1-A`, `R3-07`, `PARENT`) and framework motif classes (`M1`–`M4`). Amino-acid sequences and predicted structure files are proprietary and excluded. Every number below is real and reproducible from the pipeline.
+![VHH-Designer](docs/VHH-designer.png)
+
+Rather than unconstrained sequence generation, the system emphasizes **disciplined exploration**: selectively mutating framework residues while preserving CDR binding loops, enforcing biological invariants, and evaluating outcomes through staged control tracks.
+
+Design decisions throughout the system prioritize interpretability, traceability, and bounded optimization, ensuring that generated candidates remain evolutionarily plausible and biologically coherent.
+
+## Why VHH's (Nanobodies)?
+
+Conventional antibodies are large (~150 kDa), multi-chain molecules that require mammalian expression systems, cold-chain storage, and cannot reach many drug targets buried in protein cavities. Nanobodies solve these problems across the board:
+
+![VHH-vs-ab](docs/ab-vs-nanobody.png)
+
+- **Small size (~15 kDa)** — penetrate dense tissues like solid tumors far more effectively, can cross blood-brain barrier, and clear rapidly from circulation, making them ideal for imaging and diagnostics
+- **Cryptic epitope access** — reach enzyme active sites, GPCR clefts, and viral canyon regions that conventional antibodies simply cannot
+- **Exceptional stability** — often retain function after heating to 60–80°C or exposure to harsh pH conditions
+- **Simple, cheap production** — single-domain architecture enables expression at scale in bacterial or yeast systems at a fraction of conventional antibody manufacturing costs
+- **Modular engineering** — simple genetic format makes them trivial to build into multivalent constructs, bispecifics, or fusions with enzymes, toxins, or half-life extension domains
+
+## The Problem
+
+Nanobodies occur naturally in camelid species (llamas, alpacas, camels) as part of heavy-chain-only antibodies (HCAbs) — antibodies that lack a light chain entirely. **This is what makes them special: evolution has already solved the problem of creating stable, functional single-domain binders**. The standard route to nanobody discovery involves immunizing a camelid, building a phage display library from its HCAb repertoire, and panning for binders — a process that yields nanobodies already optimized for solo stability.
+
+But what if your best binder came from a conventional IgG campaign — a mouse hybridoma, a human phage library, or a clinical-stage antibody? **Converting a conventional VH into a nanobody format is a fundamentally harder problem, because that VH was never meant to work alone.** It evolved to pair with a light chain: the VL buries ~800 Å² of hydrophobic surface on the VH framework, and removing it exposes residues that cause aggregation, misfolding, and loss of function. Historically, VH→VHH conversion has been:
+
+- **Manual and expert-driven** — requiring case-by-case structural analysis to identify which framework residues to mutate, often guided by a single researcher's intuition
+- **Limited to generic rules** — a handful of "universal" hallmark substitutions (e.g. V42F, G49E) applied identically regardless of CDR context, ignoring the diversity of natural VHH scaffolds
+- **High failure rate** — most attempts produce insoluble or non-functional variants, with no systematic way to predict which mutations will rescue stability
+- **Inaccessible** — effectively restricted to a small number of labs with deep structural biology expertise and camelid immunization infrastructure
+
+## What VHH Designer Does
+
+VHH Designer takes a data-driven approach: it learns which framework mutations naturally accompany specific CDR features across **12 million real camelid sequences**, then applies **hallmark-specific vernier consensus patterns** to convert a conventional VH into a stable nanobody scaffold—while leaving the CDRs, and thus binding specificity, untouched. This makes VH→VHH conversion **systematic, reproducible, and accessible** to any lab.
+
+![VHH](docs/VHH.jpg)
 
 ---
+
+# Worked campaign: design through structural evaluation
+
+The sections below walk a real three-round campaign against one target domain, end to end.
+
+> **Sequences and identifiers are withheld.** Designs appear as cohort aliases (`R1-A`, `R3-07`, `PARENT`) and hallmark motif classes (`M1`–`M4`). Amino-acid sequences and predicted structure files are proprietary and excluded from this repository. Every number below is real and reproducible from the pipeline.
 
 ## The final design package
 
@@ -23,24 +64,13 @@ Generation is guided by statistical patterns from ~12 million natural camelid VH
 **B** — the same design co-folded with its target domain (blue).
 **C** — every contact the design makes with the target, coloured by where on the binder it originates. Contacts cluster in the CDR loops, not on the engineered framework face. **That is the result that matters**, and the next section explains why.
 
----
+## The failure mode this pipeline exists to catch
 
-## The problem this pipeline exists to solve
-
-Camelization works by mutating the framework face where the light chain used to pack — principally the four hallmark positions below. Doing that necessarily creates a **novel, exposed, partly hydrophobic surface** on the side of the domain.
-
-| Position (IMGT) | Human VH | Camelid VHH | Function |
-|---|---|---|---|
-| 42 | Conserved | F or Y | Hydrophobic core |
-| 49 | G | E, Q, or K | Solubility |
-| 50 | L | R | **Critical** — removes VL dependency |
-| 52 | W | G or L | CDR3 packing |
+Camelization works by mutating the framework face where the light chain used to pack — principally the four hallmark positions. Doing that necessarily creates a **novel, exposed, partly hydrophobic surface** on the side of the domain.
 
 A structure predictor asked to dock the antigen will happily place it **on that new surface**, because it resembles the light-chain interface it replaced. The output is a predicted complex with an excellent interface score and a strong predicted binding energy — for a molecule that does not bind through its CDRs at all, and in the lab would more likely aggregate than work.
 
-So a pipeline that ranks candidates on predicted affinity alone does not merely fail to help. **It actively selects the worst molecules**, because the strongest artifact interfaces produce the best scores. Guarding against that drives every decision below.
-
----
+So a pipeline that ranks candidates on predicted affinity alone does not merely fail to help. **It actively selects the worst molecules**, because the strongest artifact interfaces produce the best scores. Guarding against that drives every evaluation decision below.
 
 ## Pipeline
 
@@ -70,13 +100,7 @@ flowchart TD
 
 Structure prediction runs on an internal GPU job service. Binding evaluation runs entirely locally, so no proprietary sequence or structure leaves the machine.
 
----
-
-## Worked example, stage by stage
-
-A real three-round campaign against one target domain. Each stage lists the tool, the input, what it produced, and what it actually told us.
-
-### Round 1 — five strategies, two engines, two target constructs
+## Round 1 — five strategies, two engines, two target constructs
 
 | | |
 |---|---|
@@ -101,7 +125,7 @@ Interface confidence (ipSAE) across all four conditions:
 
 **Decisions taken:** (1) standardise on the 104 aa V-domain, since the full ectodomain adds ~300 residues that dilute the interface signal; (2) stop trusting any single interface score and build an orthogonal, mechanistically interpretable check.
 
-### Round 2 — the orthogonal check
+## Round 2 — the orthogonal check
 
 | | |
 |---|---|
@@ -121,7 +145,7 @@ Rather than accept ΔG, every intermolecular contact is traced to its binder-sid
 
 On affinity alone `R2-04` wins by 50-fold and you advance it. Its interface is substantially the engineered framework face — exactly the artifact this check was built to detect.
 
-### Round 3 — focused redesign against a measured baseline
+## Round 3 — focused redesign against a measured baseline
 
 | | |
 |---|---|
@@ -134,8 +158,6 @@ Two things made this round decisive.
 **A baseline.** The parent VH was co-folded and scored through the *identical* pipeline. Predicted ΔG is a ranking signal, not a calibrated measurement, so a candidate's number means nothing until you know what the molecule you are trying to beat scores. Parent: **ΔG −11.34, K_d 4.8 nM, 61% CDR, 11% FR2-face**.
 
 **Ranking on paratope quality first, affinity second** — a direct consequence of the Round 2 finding.
-
----
 
 ## Results
 
@@ -160,56 +182,115 @@ The ten Round 3 designs are the strongest package so far: better than the parent
 
 ---
 
-## Design methodology
+## Design Philosophy: Safety, Constraints, and Discernment
 
-### Track system
+VHH-Designer was intentionally built with explicit constraints, staged exploration, and built-in evaluation checkpoints to prevent uncontrolled or aberrant optimization.
 
-Candidates are generated across tracks so that a panel contains its own controls rather than only optimised guesses.
+Instead of maximizing generative breadth, the framework prioritizes:
+
+- Bounded exploration over brute-force generation
+- Progressive capability evaluation rather than end-to-end optimization
+- Early surfacing of failure modes through explicit controls and preservation of biological invariants
+  - Controls define the minimum viable perturbation. Track 0 asks: *if I change almost nothing, does the system still behave coherently?* That question matters because:
+    - If small changes already cause instability, the system is fragile
+    - If small changes produce large, unexplained effects, assumptions are wrong
+    - If controls fail, optimization is meaningless
+  - Controls and slowly-evolving tracks surface what might break the system, early
+- Key architectural choices — such as immutable control tracks, scaffold-specific exclusion rules, and hallmark-aware mutation logic — were chosen to avoid overgeneralization and to distinguish genuine biological signal from statistical coincidence.
+
+The goal is not autonomous design, but legible, stress-tested scientific exploration that supports downstream human judgment and validation.
+
+The paratope decomposition described above is this philosophy applied to structural evaluation: rather than trusting the headline metric, build the check that can prove it wrong, and report the answer even when it is negative.
+
+## Scope and Non-Goals
+
+This framework intentionally avoids:
+
+- Fully autonomous or end-to-end optimization without intermediate evaluation
+- Direct synthesis or deployment recommendations
+- Inference of biological activity beyond structural and statistical plausibility
+
+Generated sequences are not intended for experimental use without *independent review and validation*. Design constraints are chosen conservatively to limit extrapolation beyond observed biological distributions.
+
+## Key Features
+
+- **Hallmark-based classification**: 128 distinct VHH subfamilies identified by tetrad positions (42, 49, 50, 52)
+- **Track system**: Systematic experimental design with controls (T0) and optimization tiers (T1–T4), plus paired patch-repair tracks
+- **ESM2 scoring**: Protein language model integration for naturalness assessment, framework-only by default
+- **Structural scoring**: ESMFold pLDDT by region, plus an exposed-hydrophobic-patch term from the same fold
+- **Binding evaluation**: PRODIGY ΔG/K_d with a CDR-vs-framework paratope breakdown, run entirely locally
+- **CDR preservation**: Maintains binding loops while converting framework
+- **Multi-scaffold support**: Original framework retention + Universal scaffold grafting
+
+## The Science
+
+### What Makes VHH Different from VH?
+
+| Position (IMGT) | Human VH | Camelid VHH | Function |
+|-----------------|----------|-------------|----------|
+| 42 | Conserved | F or Y | Hydrophobic core |
+| 49 | G | E, Q, or K | Solubility |
+| 50 | L | R | **Critical** — removes VL dependency |
+| 52 | W | G or L | CDR3 packing |
+
+### Track System
 
 | Track | Purpose | Mutations | Use case |
-|---|---|---|---|
+|-------|---------|-----------|----------|
 | **T0** | Controls | 0–5 | Test fundamental compatibility |
 | **T1** | Vernier probes | Single | Identify critical positions |
 | **T2** | Motif pairs | 2–3 | Test co-occurring patterns |
 | **T3** | Motif triplets | 3–5 | Larger structural motifs |
-| **T4** | Optimised | 8–20 | Production candidates |
+| **T4** | Optimized | 8–20 | Production candidates |
 | **R / R\*** | Patch repair | +1–9 | Reduce exposed hydrophobic face; **paired with its own unrepaired control** |
 
 Tracks R and R\* exist because camelization creates the aggregation-prone face described above. R works from sequence consensus; R\* reads back the positions the *predicted structure* actually reported exposed and apolar, and repairs only those. In both, the unrepaired parent stays in the panel so every repair is a matched experiment.
 
-### Statistical basis
+## Data Foundation
 
 | Source | Sequences | Description |
-|---|---|---|
+|--------|-----------|-------------|
 | INDI_NGS | 10.7M | High-throughput camelid repertoires |
 | OAS_Camel | 1.36M | Observed Antibody Space camelid subset |
-| **Total** | **~12M** | Deduplicated, IMGT-numbered |
+| **Total** | ~12M | Deduplicated, IMGT-numbered |
 
-128 distinct hallmark families were enumerated from this set, with hallmark-specific vernier preferences resolved at family level.
+## Key Discoveries
 
----
+1. **128 hallmark families** enumerated with sequence counts
+2. **Hallmark-specific vernier preferences** (not just family-level)
+3. **Position 50 L→R predicts CDR3 charge characteristics**
+4. **YQRL paradox** solved with track-based experimental design
+5. **Cysteine classification** requires position-based (not count-based) logic
+6. **Predicted affinity alone is an unsafe ranking signal** for camelized designs — the paratope must be decomposed to separate real CDR binding from the framework docking artifact
 
-## What's in the repository
+## Project Structure
 
 ```
-vhh_designer/designer.py            Design engine — generation, scoring, panel selection
-analysis/                           Rule base + vernier archetype consensus, shard annotation
-database/npz_fullscan.py            Bulk repertoire scanning
-utilities/                          IMGT numbering, CDR extraction, DNA translation
-visualization/                      Alignment rendering
-
-esmfold_heimdall.py                 Structure-service client (monomer folding); one dependency: requests
-fold_complex_heimdall.py            Complex co-folding (Boltz / Protenix / AlphaFold)
-run_designer_heimdall_esmfold.py    Routes the designer's folding backend to the GPU service
-evaluate_binding_prodigy.py         PRODIGY ΔG/Kd + CDR-vs-FR2 paratope decomposition (local)
-screen_binding.py                   End-to-end screen: co-fold, score, rank against a baseline
-
-results/                            Aliased, sequence-free result tables + metric legend
-docs/figures/                       Figures used in this README
-docs/vhh-pipeline.html              Interactive pipeline schematic, every gate documented
-docs/VERSION_HISTORY.md             Version history
-archive/                            Superseded designer versions (v2 → v9.0) and historical logs
+vhh-designer/
+│
+├── vhh_designer/designer.py        Design engine (v9.1) — generation, scoring, panel selection
+├── analysis/                       Rule base + vernier archetypes, shard annotation
+├── database/                       NPZ repertoire scanning
+├── utilities/                      IMGT numbering, CDR extraction, DNA translation
+├── visualization/                  MSA and alignment rendering
+│
+│  ── structural evaluation layer ──
+├── esmfold_heimdall.py             Structure-service client; requests is the only dependency
+├── fold_complex_heimdall.py        Complex co-folding (Boltz / Protenix / AlphaFold)
+├── run_designer_heimdall_esmfold.py  Routes the designer's folding backend to a GPU service
+├── evaluate_binding_prodigy.py     PRODIGY ΔG/Kd + CDR-vs-FR2 paratope decomposition (local)
+├── screen_binding.py               End-to-end screen: co-fold, score, rank vs. a baseline
+│
+├── models/                         Trained epistasis / correlation models
+├── data/                           Input sequences, NPZ databases, external datasets
+├── results/                        Aliased, sequence-free result tables + metric legend
+├── tools/                          Repo maintenance and QC scripts
+├── docs/                           Guides, changelogs, pipeline schematic, figures
+├── archive/                        Superseded designer versions and historical logs
+└── legacy/                         Safety backup
 ```
+
+Large binaries, model weights, raw sequence data, and predicted structures are excluded from version control — see `.gitignore`.
 
 ### Notable engineering
 
@@ -218,14 +299,12 @@ archive/                            Superseded designer versions (v2 → v9.0) a
 - **`screen_binding.py`** submits the whole batch up front, polls under a single wall-clock deadline, and **explicitly cancels** anything still pending, so a hung job cannot keep holding a GPU on shared infrastructure.
 - **`evaluate_binding_prodigy.py`** identifies which chain is the binder by antibody numbering rather than chain order, so identical code works on output from different prediction engines.
 
----
-
-## Reproducing
+## Quick Start
 
 ```bash
 pip install -r requirements.txt
 
-# point the client at your structure-prediction service
+# point the structure client at your prediction service
 export HEIMDALL_BASE_URL='https://<your-service-host>'
 
 # 1. generate + score a panel (folding served by the GPU service)
@@ -247,6 +326,16 @@ python screen_binding.py \
 python evaluate_binding_prodigy.py --dir results/my_run/complexes --out paratope.csv
 ```
 
+To run the design engine standalone (folds locally; needs a GPU to be practical at panel scale):
+
+```bash
+python vhh_designer/designer.py \
+    -i input.fasta \
+    --rules analysis/analysis_rules_v7.json \
+    --archetypes analysis/analysis_vernier_archetypes_v7.json \
+    --n-generate 100000 --n-select 192
+```
+
 ## Method notes and limitations
 
 - **Predicted ΔG is uncalibrated.** Treat it as an ordering, never as an affinity.
@@ -259,10 +348,39 @@ python evaluate_binding_prodigy.py --dir results/my_run/complexes --out paratope
 
 **Structure prediction** ESMFold / ESMFold2, Boltz 2.2.1, Protenix · **Sequence models** ESM2 (PyTorch, Transformers) · **Antibody numbering** AntPack, ANARCI (IMGT) · **Biophysics** PRODIGY, Biopython (`Bio.PDB`, Shrake-Rupley SASA), FreeSASA, Kyte-Doolittle hydropathy, Tien et al. (2013) reference SASA · **Interface metrics** pLDDT, pTM, ipTM, PAE, pDockQ, pDockQ2, ipSAE, LIS · **Infrastructure** internal GPU job API, MMseqs2 MSA service with content-addressed caching, blob artifact storage.
 
+## Code Evolution
+
+| Phase | Dates | Versions | Focus |
+|-------|-------|----------|-------|
+| Database Building | Oct–Nov 2025 | scanner v1-6 | 12M sequence curation |
+| Statistical Discovery | Nov–Dec 2025 | epistasis v1-2 | Hallmarks, compensation rules |
+| Designer Development | Jan 2026 | v2–v8 | Track system, scoring |
+| Production Release | Feb 2026 | v9.0–9.1 | Scoring fix, documentation |
+| Structural Evaluation | Jul 2026 | post-v9.1 | Co-folding, paratope decomposition, patch repair |
+
+**Total: 45 versions, 540 → 7,664 lines of code**
+
+See [archive/DEVELOPMENT_LOG.md](archive/DEVELOPMENT_LOG.md) for the full journey.
+
+## Documentation
+
+- [docs/VHH_DESIGNER_ULTIMATE_GUIDE.md](docs/VHH_DESIGNER_ULTIMATE_GUIDE.md) — complete technical reference
+- [docs/VERSION_HISTORY.md](docs/VERSION_HISTORY.md) — changelog, including the post-v9.1 scoring and correctness work
+- [docs/vhh-pipeline.html](docs/vhh-pipeline.html) — interactive pipeline schematic; every stage and hard gate
+- [results/README.md](results/README.md) — what each result table contains and how to read it
+- [archive/DEVELOPMENT_LOG.md](archive/DEVELOPMENT_LOG.md) — project evolution and key discoveries
+
+## Authorship & Attribution
+
+**Scientific strategy, system design, and evaluation framework:** Sasen Efrem
+**Implementation and iterative development:** Claude (LLM-assisted coding)
+
+This project reflects a collaborative workflow in which human scientific judgment defined constraints, safeguards, and evaluation logic, with AI used as an implementation accelerator rather than an autonomous designer.
+
 ## License
 
 MIT
 
 ---
 
-<sub>Designed sequences, predicted structure files, and target identity are proprietary and excluded from this repository by design — predicted PDB files encode the full sequence in their ATOM records, so structures are withheld alongside sequences. Published tables carry aliased identifiers and numeric results only.</sub>
+<sub>Designed sequences, predicted structure files, and target identity are proprietary and excluded from this repository by design — predicted PDB files encode the full sequence in their ATOM records, so structures are withheld alongside sequences. Published result tables carry aliased identifiers and numeric results only.</sub>

@@ -1,3 +1,7 @@
+# ============================================
+# VHH Designer - .gitignore
+# ============================================
+
 # ---------------------------------------------------------------------------
 # IP boundary — never publish designed sequences or predicted structures.
 #
@@ -41,9 +45,8 @@ append_parent_binding.py
 # Windows download markers
 *:Zone.Identifier
 
-# ---------------------------------------------------------------------------
-# Results: ignore the tree, then re-include only the aliased public tables.
-# ---------------------------------------------------------------------------
+# ── Results & run outputs ─────────────────
+# Ignore the tree, then re-include only the aliased, sequence-free tables.
 results/*
 !results/README.md
 !results/round1_engine_consensus.csv
@@ -52,54 +55,90 @@ results/*
 !results/round2_binding_screen.csv
 !results/round3_master_summary.csv
 !results/metric_legend.csv
+logs/
 
-# ---------------------------------------------------------------------------
-# Standard Python / tooling
-# ---------------------------------------------------------------------------
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-dist/
-*.egg-info/
-*.egg
-
-venv/
-ENV/
-.venv/
-
-.idea/
-.vscode/
-*.swp
-*.swo
-
-.ipynb_checkpoints/
-
-# Large data / model artifacts
+# ── Large binary files ────────────────────
 *.npz
 *.pkl
 *.pickle
 *.h5
 *.pt
 *.pth
-models/
+*.tar
+*.tar.gz
+*.gz
+*.zip
+*.dxf
 
-# Other run outputs
-runs/
-outputs/
-*.log
+# ── Data directories (51GB) ───────────────
+data/databases/
+data/archive/
+data/raw/
 
-# Secrets
-*.env
-secrets.json
+# ── Model weights (9.7GB PKLs) ────────────
+# Exclude binary models but keep JSON configs
+models/analysis/
+models/epistasis/legacy*/
+models/epistasis/checkpoints/
+models/epistasis/imgt_v1/
+models/epistasis/imgt_light_v1/
 
-# OS
+# ── Legacy backup ─────────────────────────
+legacy/
+
+# ── Archive data backups (large CSVs) ─────
+archive/Backup/
+
+# ── Python ────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.so
+.Python
+build/
+dist/
+.eggs/
+*.egg-info/
+*.egg
+
+# ── Virtual environments ──────────────────
+venv/
+ENV/
+.venv/
+
+# ── Jupyter ───────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── IDE & OS ──────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
 
-# Temporary
+# ── Secrets ───────────────────────────────
+*.env
+secrets.json
+
+# ── Temp & audit files ────────────────────
 tmp/
+temp/
 *.tmp
 ~$*.xlsx
+AUDIT_*.txt
+reorganize_v2.sh
+audit_kasearch.sh
+reorganize_and_commit.sh
+
+# ── Explicitly TRACK these ────────────────
+!models/epistasis/current/*.json
+!models/correlations/**/*.json
+!models/*.json
+!data/VHH_DATABASE_CONSOLIDATION_README.md
+!models/analysis/**/*.json
+models/analysis/**/analysis_vernier_clusters_v7.json
