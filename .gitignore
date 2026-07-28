@@ -3,12 +3,18 @@
 # ============================================
 
 # ---------------------------------------------------------------------------
-# IP boundary — never publish designed sequences or predicted structures.
+# Client/proprietary work stays local.
 #
-# Predicted PDB files encode the full amino-acid sequence in their ATOM
-# records, so a structure file discloses a design just as completely as a FASTA
-# does. Everything sequence-bearing stays local; only aliased, numeric result
-# tables and rendered figures are tracked.
+# Design work done under an engagement (target sequences, designed candidates,
+# predicted complexes) must not be published. Note that predicted PDB files
+# encode the full amino-acid sequence in their ATOM records, so a structure
+# file discloses a design as completely as a FASTA does — structures are
+# excluded alongside sequences. Published result tables are aliased and
+# numeric only.
+#
+# This does not apply to your own generated sequences; those are excluded
+# here simply because bulk sequence dumps and multi-MB alignment images are
+# run output, not source.
 # ---------------------------------------------------------------------------
 
 # Structures and sequence files
@@ -125,15 +131,21 @@ Thumbs.db
 *.env
 secrets.json
 
+# ── Tool caches ───────────────────────────
+tools/.cache.json
+
 # ── Temp & audit files ────────────────────
 tmp/
 temp/
 *.tmp
 ~$*.xlsx
 AUDIT_*.txt
-reorganize_v2.sh
+
+# One-off repo-maintenance scripts: run once, then clutter.
+reorganize*.sh
+cleanup_*.sh
+write_*readme*.sh
 audit_kasearch.sh
-reorganize_and_commit.sh
 
 # ── Explicitly TRACK these ────────────────
 !models/epistasis/current/*.json

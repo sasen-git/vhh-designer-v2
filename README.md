@@ -281,13 +281,13 @@ vhh-designer/
 ├── evaluate_binding_prodigy.py     PRODIGY ΔG/Kd + CDR-vs-FR2 paratope decomposition (local)
 ├── screen_binding.py               End-to-end screen: co-fold, score, rank vs. a baseline
 │
-├── models/                         Trained epistasis / correlation models
+├── models/                         Trained epistasis / correlation models, analysis snapshots
 ├── data/                           Input sequences, NPZ databases, external datasets
 ├── results/                        Aliased, sequence-free result tables + metric legend
 ├── tools/                          Repo maintenance and QC scripts
 ├── docs/                           Guides, changelogs, pipeline schematic, figures
-├── archive/                        Superseded designer versions and historical logs
-└── legacy/                         Safety backup
+└── archive/                        Superseded designer versions (v2 → v9.1), historical
+                                    analysis scripts, and prior working directories
 ```
 
 Large binaries, model weights, raw sequence data, and predicted structures are excluded from version control — see `.gitignore`.
