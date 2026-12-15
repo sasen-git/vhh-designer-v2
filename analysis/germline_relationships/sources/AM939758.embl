@@ -1,0 +1,60 @@
+ID   AM939758; SV 1; linear; genomic DNA; STD; MAM; 288 BP.
+XX
+AC   AM939758;
+XX
+DT   01-MAR-2008 (Rel. 95, Created)
+DT   22-JUL-2008 (Rel. 96, Last updated, Version 3)
+XX
+DE   Lama pacos germline IgHV region, partial VHH3-S4 gene for immunoglobulin
+DE   heavy chain variable region
+XX
+KW   .
+XX
+OS   Vicugna pacos (alpaca)
+OC   Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi; Mammalia;
+OC   Eutheria; Laurasiatheria; Artiodactyla; Tylopoda; Camelidae; Vicugna.
+XX
+RN   [1]
+RP   1-288
+RA   Achour I.;
+RT   ;
+RL   Submitted (09-NOV-2007) to the INSDC.
+RL   Achour I., Immunology, Institut pasteur, 25 rue Dr Roux, Paris Cedex 15,
+RL   75724, FRANCE.
+XX
+RN   [2]
+RX   PUBMED; 18641337.
+RA   Achour I., Cavelier P., Tichit M., Bouchier C., Lafaye P., Rougeon F.;
+RT   "Tetrameric and homodimeric camelid IgGs originate from the same IgH
+RT   locus";
+RL   J. Immunol. 181(3):2001-2009(2008).
+XX
+DR   MD5; 6a4f21cb55045fdc61a108f434a5a2ec.
+DR   IMGT/LIGM; AM939758.
+XX
+FH   Key             Location/Qualifiers
+FH
+FT   source          1..288
+FT                   /organism="Vicugna pacos"
+FT                   /mol_type="genomic DNA"
+FT                   /tissue_type="testis"
+FT                   /germline
+FT                   /db_xref="taxon:30538"
+FT   CDS             <1..>288
+FT                   /codon_start=1
+FT                   /gene="VHH3-S4"
+FT                   /product="immunoglobulin heavy chain variable region"
+FT                   /protein_id="CAP74451.1"
+FT                   /translation="QVQLVESGGGLVQPGGSLRLSCAASGFTLDYYAIGWFRQAPGKER
+FT                   EGVSCISSSDGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEGPAVYYC"
+FT   V_segment       <1..>288
+FT                   /gene="VHH3-S4"
+FT                   /product="immunoglobulin heavy chain variable region"
+XX
+SQ   Sequence 288 BP; 62 A; 69 C; 91 G; 66 T; 0 other;
+     caggtgcagc tcgtggagtc tgggggaggc ttggtgcagc ctggggggtc tctgagactc        60
+     tcctgtgcag cctctggatt cactttggat tattatgcca taggctggtt ccgccaggcc       120
+     ccagggaagg agcgcgaggg ggtctcatgt attagtagta gtgatggtag cacatactat       180
+     gcagactccg tgaagggccg attcaccatc tccagagaca atgccaagaa cacggtgtat       240
+     ctgcaaatga acagcctgaa acctgagggc ccggccgtgt attactgt                    288
+//

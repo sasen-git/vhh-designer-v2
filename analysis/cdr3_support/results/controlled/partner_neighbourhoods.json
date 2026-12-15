@@ -1,0 +1,78 @@
+[
+  {
+    "position": "57",
+    "outside_aa": "S",
+    "cdr3_aa": "C",
+    "domains": 32,
+    "residue_pairs": 32,
+    "publications": 30,
+    "same_partner_contacts_C55": 32,
+    "same_partner_disulfide_C55": 29,
+    "atom_types": {
+      "backbone\u2013sidechain": 30,
+      "backbone\u2013backbone": 1,
+      "sidechain\u2013sidechain": 1
+    },
+    "putative_ionic_domains": 0
+  },
+  {
+    "position": "66",
+    "outside_aa": "Y",
+    "cdr3_aa": "C",
+    "domains": 38,
+    "residue_pairs": 38,
+    "publications": 35,
+    "same_partner_contacts_C55": 31,
+    "same_partner_disulfide_C55": 30,
+    "atom_types": {
+      "sidechain\u2013sidechain": 26,
+      "backbone\u2013sidechain": 12
+    },
+    "putative_ionic_domains": 0
+  },
+  {
+    "position": "52",
+    "outside_aa": "G",
+    "cdr3_aa": "L",
+    "domains": 38,
+    "residue_pairs": 38,
+    "publications": 32,
+    "same_partner_contacts_C55": 0,
+    "same_partner_disulfide_C55": 0,
+    "atom_types": {
+      "backbone\u2013backbone": 22,
+      "backbone\u2013sidechain": 16
+    },
+    "putative_ionic_domains": 0
+  },
+  {
+    "position": "55",
+    "outside_aa": "C",
+    "cdr3_aa": "C",
+    "domains": 77,
+    "residue_pairs": 78,
+    "publications": 67,
+    "same_partner_contacts_C55": 78,
+    "same_partner_disulfide_C55": 72,
+    "atom_types": {
+      "sidechain\u2013sidechain": 77,
+      "backbone\u2013sidechain": 1
+    },
+    "putative_ionic_domains": 0
+  },
+  {
+    "position": "66",
+    "outside_aa": "D",
+    "cdr3_aa": "R",
+    "domains": 15,
+    "residue_pairs": 15,
+    "publications": 13,
+    "same_partner_contacts_C55": 0,
+    "same_partner_disulfide_C55": 0,
+    "atom_types": {
+      "sidechain\u2013sidechain": 13,
+      "backbone\u2013sidechain": 2
+    },
+    "putative_ionic_domains": 13
+  }
+]

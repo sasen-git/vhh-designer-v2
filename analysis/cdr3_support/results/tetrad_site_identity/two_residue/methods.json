@@ -1,0 +1,27 @@
+{
+  "sites": [
+    55,
+    57,
+    66
+  ],
+  "length_bins": [
+    "9\u201311",
+    "12\u201314",
+    "15\u201317",
+    "18\u201320",
+    "21\u201323",
+    "24\u201326"
+  ],
+  "supported_cells": 726,
+  "cells_with_top_two_at_least_90pct": 1,
+  "supported_tetrad_position_combinations": 18,
+  "supported_fixed_pairs_at_least_90pct_in_every_bin": 0,
+  "verification_checks_passed": 6,
+  "cautions": [
+    "Equal-study weighting within each cell; equal bin weights for fixed-pair summaries.",
+    "Pairs selected from these data; no independent validation or adjustment for germline.",
+    "Zero means unobserved in this sample, not biologically excluded.",
+    "Individual-bin search covers 726 supported cells: the top result is exploratory and subject to selection bias.",
+    "Different pairs in each bin are not equivalent to one fixed two-AA rule across lengths."
+  ]
+}

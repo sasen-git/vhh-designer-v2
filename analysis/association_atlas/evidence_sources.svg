@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="959.04pt" height="537.28332pt" viewBox="0 0 959.04 537.28332" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-22T14:10:56.697149</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 537.28332 
+L 959.04 537.28332 
+L 959.04 0 
+L 0 0 
+z
+" style="fill: #f6f4ee"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 59.04 125.136 
+L 334.595556 125.136 
+" clip-path="url(#pdb01ae4e65)" style="fill: none; stroke: #075bd8; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #075bd8" x="59.04" y="105.25536" transform="rotate(-0 59.04 105.25536)">Found in BOTH</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="59.04" y="145.01664" transform="rotate(-0 59.04 145.01664)">3 relationships</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(64.551111 205.037537)">F42 is more common with long CDR3</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(64.551111 219.440818)">loops</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="64.551111" y="229.50936" transform="rotate(-0 64.551111 229.50936)">Matching direction in 7 sources</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="64.551111" y="260.164845" transform="rotate(-0 64.551111 260.164845)">Longer CDR3 ↔ lower FR3 charge</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="64.551111" y="285.83784" transform="rotate(-0 64.551111 285.83784)">Matching direction in 7 sources</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="64.551111" y="316.493325" transform="rotate(-0 64.551111 316.493325)">Longer CDR3 ↔ lower CDR3 charge</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="64.551111" y="342.16632" transform="rotate(-0 64.551111 342.16632)">Matching direction in 7 sources</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_2">
+    <path d="M 367.662222 125.136 
+L 643.217778 125.136 
+" clip-path="url(#p5b8553c8b9)" style="fill: none; stroke: #9925a8; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #9925a8" x="367.662222" y="105.25536" transform="rotate(-0 367.662222 105.25536)">Discovered through our data</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="367.662222" y="145.01664" transform="rotate(-0 367.662222 145.01664)">8 hypotheses · 3 highlighted below</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(373.173333 205.037537)">A24 is more common when position</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(373.173333 219.440818)">25 is A</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="373.173333" y="229.50936" transform="rotate(-0 373.173333 229.50936)">Exploratory; ancestry/context unresolved</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(373.173333 261.366017)">P15 / A54 association changes with</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(373.173333 275.769298)">CDR1 charge</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="373.173333" y="285.83784" transform="rotate(-0 373.173333 285.83784)">Exploratory; ancestry/context unresolved</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(373.173333 317.694497)">P15 / I39 association changes with</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(373.173333 332.097778)">CDR1 charge</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="373.173333" y="342.16632" transform="rotate(-0 373.173333 342.16632)">Exploratory; ancestry/context unresolved</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="line2d_3">
+    <path d="M 676.284444 125.136 
+L 951.84 125.136 
+" clip-path="url(#pa2280ed306)" style="fill: none; stroke: #bd3e14; stroke-width: 5; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #bd3e14" x="676.284444" y="105.25536" transform="rotate(-0 676.284444 105.25536)">Published, mixed locally</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="676.284444" y="145.01664" transform="rotate(-0 676.284444 145.01664)">5 relationships</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(681.795556 205.037537)">C55 ↔ cysteine-free CDR3 (inverse</text>
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(681.795556 219.440818)">association)</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="681.795556" y="229.50936" transform="rotate(-0 681.795556 229.50936)">Direction varies between sources</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="681.795556" y="260.164845" transform="rotate(-0 681.795556 260.164845)">Longer CDR3 ↔ lower FR1 charge</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="681.795556" y="285.83784" transform="rotate(-0 681.795556 285.83784)">Direction varies between sources</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="681.795556" y="316.493325" transform="rotate(-0 681.795556 316.493325)">Longer CDR3 ↔ lower CDR1 charge</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="681.795556" y="342.16632" transform="rotate(-0 681.795556 342.16632)">Direction varies between sources</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="681.795556" y="372.821805" transform="rotate(-0 681.795556 372.821805)">Longer CDR3 ↔ lower FR2 charge</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="681.795556" y="398.4948" transform="rotate(-0 681.795556 398.4948)">Direction varies between sources</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="681.795556" y="429.150285" transform="rotate(-0 681.795556 429.150285)">Longer CDR3 ↔ lower CDR2 charge</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536b73" x="681.795556" y="454.82328" transform="rotate(-0 681.795556 454.82328)">Direction varies between sources</text>
+   </g>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #122c36" x="7.2" y="25.43625" transform="rotate(-0 7.2 25.43625)">Original screen · where the evidence comes from</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(7.2 50.156992)">Blue highlights a published relationship also present consistently in our data. Purple means discovered in our analysis;</text>
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(7.2 63.36)">it does not establish scientific novelty. Orange shows literature relationships that vary across our sources.</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(7.2 514.677266)">These labels describe the original comparison. The new After controls view reports the distinct adjusted results.</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #122c36" transform="translate(7.2 526.68)">Known germline motifs and related literature remain separate; neither recurrence nor publication establishes improved folding.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdb01ae4e65">
+   <rect x="59.04" y="125.136" width="275.555556" height="331.344"/>
+  </clipPath>
+  <clipPath id="p5b8553c8b9">
+   <rect x="367.662222" y="125.136" width="275.555556" height="331.344"/>
+  </clipPath>
+  <clipPath id="pa2280ed306">
+   <rect x="676.284444" y="125.136" width="275.555556" height="331.344"/>
+  </clipPath>
+ </defs>
+</svg>

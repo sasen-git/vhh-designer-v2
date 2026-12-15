@@ -11,14 +11,10 @@ sequence-only binder predictor, so this needs a docked structure as input.
 
 Why the breakdown matters
 -------------------------
-Camelization mutates the former-VL FR2 face (IMGT 42/44/45/49/50/52). A
-co-folding model can dock the antigen onto that face instead of onto the CDRs —
-pseudo VH:VL packing — which yields an excellent-looking ΔG for a molecule that
-is not a real binder. A good ΔG alone is therefore not evidence of binding.
-
-So for every complex this also reports what fraction of the binder's interface
-contacts come from the CDRs versus that FR2 face. A genuine, CDR-driven binder
-has a high CDR fraction and a low FR2-face fraction.
+Framework contacts may occur in authentic VHH interfaces and in incorrect predicted
+poses. CDR and FR2 contact fractions describe contact location; neither alone
+establishes binding quality or identifies a docking artifact. Compare the pose
+with independent epitope evidence and geometry, and validate binding experimentally.
 
 Usage
 -----

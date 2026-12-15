@@ -1,0 +1,58 @@
+[
+  {
+    "cdr3_groups": 13240812,
+    "domains": 38502148,
+    "repeated_cdr3_groups": 2875637,
+    "multiple_frameworks": 2790099,
+    "multiple_cdr1": 1556516,
+    "multiple_cdr2": 1432756,
+    "multiple_tetrads": 1122456,
+    "multiple_cdr1_lengths": 230411,
+    "multiple_cdr2_lengths": 464896,
+    "multiple_programmes": 18310,
+    "max_programmes": 11,
+    "minimum_length": 1
+  },
+  {
+    "cdr3_groups": 12982145,
+    "domains": 36857496,
+    "repeated_cdr3_groups": 2785310,
+    "multiple_frameworks": 2701976,
+    "multiple_cdr1": 1490414,
+    "multiple_cdr2": 1368358,
+    "multiple_tetrads": 1069526,
+    "multiple_cdr1_lengths": 217745,
+    "multiple_cdr2_lengths": 441551,
+    "multiple_programmes": 7693,
+    "max_programmes": 4,
+    "minimum_length": 8
+  },
+  {
+    "cdr3_groups": 11089953,
+    "domains": 32115911,
+    "repeated_cdr3_groups": 2355489,
+    "multiple_frameworks": 2288164,
+    "multiple_cdr1": 1252208,
+    "multiple_cdr2": 1159268,
+    "multiple_tetrads": 914662,
+    "multiple_cdr1_lengths": 189984,
+    "multiple_cdr2_lengths": 373297,
+    "multiple_programmes": 3586,
+    "max_programmes": 4,
+    "minimum_length": 12
+  },
+  {
+    "cdr3_groups": 8165548,
+    "domains": 23948862,
+    "repeated_cdr3_groups": 1725603,
+    "multiple_frameworks": 1679271,
+    "multiple_cdr1": 915173,
+    "multiple_cdr2": 857683,
+    "multiple_tetrads": 678321,
+    "multiple_cdr1_lengths": 148259,
+    "multiple_cdr2_lengths": 267107,
+    "multiple_programmes": 2505,
+    "max_programmes": 3,
+    "minimum_length": 16
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "matched_observations": 343216,
+  "sequences_with_metadata": 270732,
+  "consistent_primary_VJ": 270519,
+  "strict_species_matching_VJ": 128425,
+  "alternate_present": 251050,
+  "alternate_equal_support": 17716,
+  "single_nonplaceholder_donor_label": 162393,
+  "species": {
+    "alpaca": 129822,
+    "llama": 97706,
+    "domestic_bactrian_camel": 43186,
+    "alpaca|llama": 18
+  },
+  "no_true_clone_identifier": true
+}

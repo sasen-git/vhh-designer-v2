@@ -1,0 +1,18 @@
+{
+  "dummy_regression_effect_and_cluster_se_match": true,
+  "fully_confounded_exposure_not_estimable": true,
+  "orthogonal_null_effect_zero": true,
+  "BH_matches_scipy": true,
+  "five_study_signflip_floor_correct": true,
+  "six_candidate_residues_cannot_change_masked_ancestry": true,
+  "CDR3_not_used_for_ancestry": true,
+  "sequences_one_per_near_component_and_length_verified": true,
+  "structures_one_per_near_component_and_length_verified": true,
+  "24_test_family_and_overlap_denominators_verified": true,
+  "same_row_sensitivities_have_identical_complete_overlap_counts": true,
+  "structure_overlap_identifiers_match_primary_denominators": true,
+  "figures_visually_checked": true,
+  "confidence_intervals_not_clipped": true,
+  "html_local_links_and_unique_anchors_verified": true,
+  "interactive_explorer_57_combinations_smoke_checked": true
+}

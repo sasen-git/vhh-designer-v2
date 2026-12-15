@@ -1,0 +1,8 @@
+{
+  "auc": 0.8261041240726872,
+  "brier": 0.15649916475096173,
+  "brier_gain_over_outside_and_stems": -0.015003606212247967,
+  "gain_low": -0.03150324049781204,
+  "gain_high": 0.0006366147355226114,
+  "interaction_feature_columns": 690
+}

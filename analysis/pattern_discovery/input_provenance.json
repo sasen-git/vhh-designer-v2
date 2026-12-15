@@ -1,0 +1,58 @@
+[
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_indi_ngs_001.csv.imgtfull.dedup.csv",
+    "size": 1187714323,
+    "sha256": "09853b6e433eb17941eccdfb0116390e96db8e856ff9c6ca99f955b328778e94",
+    "path": ".cache/pattern_mining/input/vhh_indi_ngs_001.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_oas_camel.csv.imgtfull.dedup.csv",
+    "size": 762317367,
+    "sha256": "31e2cb013b15fd519b4a3b0b006ec63049dac1062161806a8d7442827e9e021d",
+    "path": ".cache/pattern_mining/input/vhh_oas_camel.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_indi_ngs_003.csv.imgtfull.dedup.csv",
+    "size": 1193506216,
+    "sha256": "9ce9543c6beb2e379aa90a93dd3603feafd7aa6dfe831e7e156ffdeda1362787",
+    "path": ".cache/pattern_mining/input/vhh_indi_ngs_003.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_indi_ngs_000.csv.imgtfull.dedup.csv",
+    "size": 1192111841,
+    "sha256": "cdbaaaef81a36ba59b6894a252af8df1d26e90ea561cfda84ba90a3ebb7a8e92",
+    "path": ".cache/pattern_mining/input/vhh_indi_ngs_000.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_annotated.csv.imgtfull.dedup.csv",
+    "size": 14447917,
+    "sha256": "fdae1d0c3e6ac904d68a111fafc3a2e4897f4d7d7dab531d56fd4bbe02e0a4ca",
+    "path": ".cache/pattern_mining/input/vhh_annotated.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_indi_ngs_005.csv.imgtfull.dedup.csv",
+    "size": 403356569,
+    "sha256": "ec5719f9df635a60d3e39f8d838f546d63db6a1f2cbc8e19d1659bcc649a0c99",
+    "path": ".cache/pattern_mining/input/vhh_indi_ngs_005.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_indi_ngs_002.csv.imgtfull.dedup.csv",
+    "size": 1189647533,
+    "sha256": "45bfc22178c9da1c608e6c96fa20c9b62ce0ecff5d784ba9afff9cdac36259d7",
+    "path": ".cache/pattern_mining/input/vhh_indi_ngs_002.csv.imgtfull.dedup.csv"
+  },
+  {
+    "archive": "/Users/sasenefrem/Documents/Archive/WSL_Migration_20260809/KA-Search/04_KA-Search_databases.tar.zst",
+    "member": "databases/annotated/vhh_full_annotated_v4_dedup_indiv_imgtfull/vhh_indi_ngs_004.csv.imgtfull.dedup.csv",
+    "size": 1193458500,
+    "sha256": "02b6ee9fc64ad2a1faccf25435aeec6df42ba4a5aabc78e3ae1c23fa48cef9cf",
+    "path": ".cache/pattern_mining/input/vhh_indi_ngs_004.csv.imgtfull.dedup.csv"
+  }
+]

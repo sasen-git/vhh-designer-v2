@@ -1,0 +1,8 @@
+{
+  "apo_bound_full_sequence_identical": true,
+  "original_contact_distances_reproduced": true,
+  "examples": 4,
+  "inspected_crystal_chains": 17,
+  "symmetry_mates_audited": false,
+  "experimental_mutants_measured": false
+}

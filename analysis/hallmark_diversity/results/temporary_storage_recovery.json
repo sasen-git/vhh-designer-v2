@@ -1,0 +1,6 @@
+{
+  "removed_stopped_process_spill_files": 34,
+  "removed_bytes": 167150682112,
+  "retained": "All source data, annotations, complete count/project results and existing hallmark outputs",
+  "free_GiB_after": 305.6
+}

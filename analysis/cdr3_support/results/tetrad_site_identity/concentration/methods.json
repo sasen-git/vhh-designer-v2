@@ -1,0 +1,27 @@
+{
+  "definition": "Shannon entropy of the study-balanced AA distribution per bin/site; average equally over 18 cells. Lower is more concentrated.",
+  "eligibility": ">=100 observations and >=5 studies in every one of 6 length bins x 3 target sites.",
+  "primary_tetrads": [
+    "FERA",
+    "FERG",
+    "YQRL",
+    "FERW",
+    "FERF",
+    "VGLW"
+  ],
+  "bootstrap_draws": 6000,
+  "complete_bootstrap_draws": 6000,
+  "resampling": "Shared programme resampling across all tetrads/sites/bins; frequency estimates recomputed per draw. Conditional on these sampled programmes.",
+  "FERA_minus_FERG_entropy": -0.0021790407652511057,
+  "FERA_minus_FERG_entropy_95_interval": [
+    -0.23195689269528444,
+    0.13666186729714927
+  ],
+  "cautions": [
+    "Descriptive concentration, not predictive accuracy or folding probability.",
+    "A concentrated identity can remain the same at every length; this does not establish distinct length categories.",
+    "Finite-sample entropy can favor sparse cells; strict and looser support results are separated.",
+    "No structural tetrad meets all-cell support thresholds, so a fair structural ranking is unavailable.",
+    "No germline adjustment; compare with the separate controlled prediction analysis."
+  ]
+}

@@ -1,0 +1,4147 @@
+tetrad,C3,anchor_state,n,studies
+-AFT,1,neither,1,1
+-ARG,1,55 only,1,1
+-ARG,1,neither,2,1
+-ERL,0,neither,1,1
+-ERR,1,55 only,1,1
+-ERV,1,55 only,1,1
+-ERW,1,55 only,1,1
+-GRA,1,neither,1,1
+-KRL,0,neither,1,1
+-QRL,0,neither,2,1
+AAIW,0,neither,2,1
+AALW,0,neither,3,3
+AALW,1,neither,1,1
+AAPK,1,neither,1,1
+AAPQ,1,neither,1,1
+AARA,1,55 only,1,1
+AARW,0,neither,2,2
+AATW,1,neither,1,1
+ADFW,0,neither,1,1
+ADLW,0,neither,4,2
+ADLW,1,neither,2,2
+ADRE,0,neither,1,1
+ADRF,0,neither,1,1
+ADRG,1,55 only,2,2
+ADRL,0,neither,1,1
+ADRW,0,neither,1,1
+ADVF,1,neither,1,1
+ADVW,0,neither,2,1
+AEFW,0,neither,2,2
+AEIW,0,neither,4,3
+AELF,0,neither,1,1
+AELR,0,neither,1,1
+AELW,0,neither,18,3
+AELW,1,neither,3,2
+AELY,0,neither,1,1
+AEPW,0,neither,1,1
+AERA,1,55 only,2,2
+AERD,1,55 only,1,1
+AERE,1,55 only,1,1
+AERF,0,neither,7,3
+AERF,1,CDR1 only,1,1
+AERF,1,neither,2,1
+AERG,0,55 only,4,2
+AERG,0,neither,1,1
+AERG,1,55 only,16,4
+AERI,0,neither,1,1
+AERK,1,55 only,1,1
+AERL,0,neither,3,2
+AERP,0,neither,1,1
+AERQ,1,55 only,1,1
+AERR,1,neither,1,1
+AERS,0,neither,1,1
+AERV,1,55 only,1,1
+AERV,1,CDR1 only,1,1
+AERW,0,neither,4,4
+AERW,1,55 only,2,2
+AERW,1,neither,1,1
+AESQ,0,neither,1,1
+AEVG,0,neither,1,1
+AEVW,0,neither,2,2
+AGAW,0,neither,1,1
+AGER,1,neither,1,1
+AGFG,0,neither,1,1
+AGFW,0,neither,7,5
+AGFW,1,neither,1,1
+AGHW,1,neither,1,1
+AGIW,0,CDR1 only,1,1
+AGIW,0,neither,14,4
+AGIW,1,neither,1,1
+AGIY,0,neither,2,2
+AGKL,0,neither,1,1
+AGKR,0,neither,1,1
+AGLC,0,neither,2,1
+AGLF,0,neither,3,2
+AGLG,0,neither,4,2
+AGLG,1,neither,1,1
+AGLL,0,CDR1 only,1,1
+AGLL,0,neither,2,1
+AGLL,1,neither,1,1
+AGLM,0,neither,1,1
+AGLN,0,neither,1,1
+AGLP,0,neither,1,1
+AGLR,0,neither,6,2
+AGLW,0,55 only,3,2
+AGLW,0,CDR1 only,6,2
+AGLW,0,neither,324,7
+AGLW,1,neither,52,4
+AGLY,0,neither,2,1
+AGMD,0,neither,1,1
+AGMS,0,neither,1,1
+AGPL,0,neither,1,1
+AGPR,0,neither,1,1
+AGPV,0,neither,1,1
+AGPW,0,CDR1 only,1,1
+AGPW,0,neither,18,4
+AGPW,1,neither,2,2
+AGRA,1,55 only,1,1
+AGRF,0,neither,1,1
+AGRN,0,neither,1,1
+AGRW,0,neither,5,3
+AGRW,1,neither,3,2
+AGSW,0,neither,1,1
+AGVF,1,neither,1,1
+AGVG,0,neither,1,1
+AGVL,0,neither,1,1
+AGVW,0,55 only,1,1
+AGVW,0,neither,11,4
+AGVW,1,CDR1 only,1,1
+AGVW,1,neither,3,2
+AGWW,0,neither,1,1
+AHVI,0,neither,1,1
+AHVP,0,neither,1,1
+AKPG,0,55 only,1,1
+AKRG,1,neither,1,1
+ALLW,1,neither,1,1
+AMRL,0,neither,1,1
+ANIW,0,neither,1,1
+APLW,0,neither,1,1
+APVW,0,neither,1,1
+AQIW,0,neither,1,1
+AQRE,0,neither,1,1
+AQRF,0,neither,1,1
+AQRI,0,neither,1,1
+AQRL,0,neither,9,2
+AQRM,0,neither,2,1
+AQRV,0,neither,1,1
+AQRW,0,neither,1,1
+AQRY,0,neither,1,1
+ARLW,0,neither,3,2
+ARPW,0,neither,1,1
+ARQW,0,neither,1,1
+ARRL,0,neither,1,1
+ASIS,0,neither,1,1
+ASLW,0,55 only,1,1
+ASLW,0,neither,1,1
+ASRA,1,55 only,1,1
+ASRF,0,neither,1,1
+ASRL,0,neither,1,1
+ASVW,0,neither,1,1
+ATPK,1,neither,1,1
+AVLW,0,neither,1,1
+AVLW,1,neither,2,1
+AVPK,1,neither,2,1
+AVRA,1,55 only,2,1
+AVRG,1,55 only,4,1
+CALW,0,neither,1,1
+CARA,1,neither,1,1
+CARF,0,neither,2,2
+CARG,0,55 only,1,1
+CARG,1,55 only,8,2
+CARG,1,both CDR1 and 55,1,1
+CARG,1,neither,1,1
+CARW,1,both CDR1 and 55,1,1
+CAVW,0,neither,1,1
+CDFG,0,neither,1,1
+CDLG,1,neither,1,1
+CDRF,0,neither,2,2
+CECL,0,neither,2,2
+CEGA,1,55 only,1,1
+CEGG,0,neither,1,1
+CEGG,1,neither,1,1
+CEGV,1,neither,1,1
+CEHA,1,55 only,2,1
+CEHE,0,neither,1,1
+CEPG,0,55 only,1,1
+CEPG,1,55 only,1,1
+CEQA,1,55 only,1,1
+CEQE,1,both CDR1 and 55,1,1
+CERA,1,55 only,3,1
+CERC,0,neither,1,1
+CERE,0,55 only,1,1
+CERE,0,CDR1 only,1,1
+CERE,0,neither,3,1
+CERE,1,55 only,1,1
+CERF,0,neither,19,3
+CERG,0,55 only,8,3
+CERG,0,CDR1 only,2,2
+CERG,0,both CDR1 and 55,1,1
+CERG,0,neither,10,1
+CERG,1,55 only,38,5
+CERG,1,both CDR1 and 55,2,2
+CERG,1,neither,7,2
+CERI,1,55 only,1,1
+CERL,0,CDR1 only,1,1
+CERL,0,neither,9,3
+CERL,1,neither,2,2
+CERM,0,neither,1,1
+CERP,1,55 only,1,1
+CERR,0,neither,1,1
+CERR,1,55 only,5,2
+CERT,1,55 only,1,1
+CERV,1,55 only,3,2
+CERV,1,neither,1,1
+CGFW,0,neither,2,2
+CGGG,1,both CDR1 and 55,1,1
+CGGV,0,neither,1,1
+CGRF,0,neither,2,1
+CGRG,0,55 only,2,1
+CGRG,0,neither,3,2
+CGRG,1,55 only,12,3
+CGRG,1,neither,1,1
+CGRW,1,55 only,1,1
+CHRL,0,neither,1,1
+CKRG,0,55 only,1,1
+CKRG,1,55 only,1,1
+CPRM,0,neither,1,1
+CQRC,0,neither,1,1
+CQRF,0,neither,2,2
+CQRG,1,55 only,1,1
+CQRL,0,neither,5,3
+CQRL,1,neither,1,1
+CQRP,1,55 only,1,1
+CQRS,0,neither,1,1
+CQRV,0,neither,1,1
+CQSL,0,neither,1,1
+CTPE,1,neither,1,1
+CVRG,1,neither,1,1
+DALI,0,neither,1,1
+DALW,0,neither,2,2
+DAPW,0,neither,1,1
+DDIW,0,neither,1,1
+DDRF,0,neither,1,1
+DDRL,0,neither,1,1
+DELG,1,55 only,1,1
+DELW,0,neither,1,1
+DERF,0,neither,4,2
+DERG,1,55 only,4,2
+DERG,1,neither,2,1
+DERK,1,55 only,1,1
+DERL,0,neither,31,4
+DERL,1,neither,1,1
+DERM,0,neither,3,2
+DERM,1,neither,1,1
+DERR,1,55 only,1,1
+DERT,0,neither,1,1
+DERV,0,neither,2,1
+DERV,1,CDR1 only,1,1
+DERW,0,55 only,1,1
+DERW,0,neither,5,2
+DERW,1,neither,1,1
+DERY,0,neither,1,1
+DESC,0,CDR1 only,1,1
+DESF,0,neither,1,1
+DFRA,1,neither,2,2
+DGGW,1,55 only,1,1
+DGHM,0,neither,1,1
+DGLG,0,neither,1,1
+DGLL,0,neither,1,1
+DGLM,0,neither,2,1
+DGLW,0,neither,7,4
+DGPW,0,neither,2,2
+DGRF,0,neither,1,1
+DGRF,1,55 only,1,1
+DGRG,1,neither,1,1
+DGRL,0,neither,2,1
+DGRV,1,neither,1,1
+DGRW,0,neither,2,2
+DGTW,0,neither,1,1
+DGVW,0,neither,1,1
+DKRL,0,neither,2,2
+DKRP,1,55 only,2,1
+DKRP,1,neither,1,1
+DKRW,0,neither,1,1
+DLRL,0,neither,1,1
+DLRM,0,neither,1,1
+DMRL,0,neither,1,1
+DMSE,0,neither,1,1
+DPRA,0,neither,1,1
+DPRL,0,neither,4,2
+DPRM,0,neither,1,1
+DQGL,0,neither,1,1
+DQLL,0,neither,2,1
+DQRE,0,neither,1,1
+DQRF,0,neither,7,5
+DQRG,0,neither,1,1
+DQRL,0,CDR1 only,2,2
+DQRL,0,neither,52,5
+DQRL,1,neither,1,1
+DQRM,0,neither,4,3
+DQRR,0,neither,1,1
+DQRS,0,neither,5,2
+DQRS,1,neither,1,1
+DQRV,0,neither,3,2
+DQRW,0,neither,7,3
+DQRY,0,neither,1,1
+DRRL,0,neither,4,3
+DRRR,0,neither,1,1
+DSRF,0,neither,1,1
+DSRT,0,neither,1,1
+DTRM,0,neither,1,1
+DVLV,0,neither,1,1
+DVPG,1,55 only,1,1
+EDRL,0,neither,1,1
+EEHM,0,neither,1,1
+EERL,0,neither,1,1
+EERL,1,neither,1,1
+EERP,1,55 only,1,1
+EFRA,1,neither,1,1
+EGLW,0,neither,1,1
+EQRD,0,neither,1,1
+EQRL,0,neither,4,2
+ERPF,0,neither,1,1
+ERRL,0,neither,1,1
+F-IG,1,neither,1,1
+FAAA,0,both CDR1 and 55,1,1
+FAAG,0,neither,2,1
+FAAG,1,55 only,1,1
+FAAL,0,neither,1,1
+FAAN,0,CDR1 only,1,1
+FAAN,0,neither,1,1
+FACG,0,55 only,1,1
+FACG,0,neither,1,1
+FACG,1,55 only,1,1
+FACT,1,CDR1 only,1,1
+FADF,1,neither,1,1
+FADW,1,55 only,4,1
+FADW,1,both CDR1 and 55,1,1
+FADW,1,neither,1,1
+FAEW,1,55 only,1,1
+FAFA,1,55 only,2,1
+FAGE,1,neither,1,1
+FAGG,0,55 only,2,1
+FAGG,1,55 only,2,2
+FAGG,1,neither,2,1
+FAGL,0,neither,1,1
+FAGT,1,neither,1,1
+FAHE,1,55 only,1,1
+FAHE,1,neither,1,1
+FAHG,0,55 only,1,1
+FAHG,1,55 only,8,3
+FAHS,0,neither,1,1
+FAHV,1,55 only,1,1
+FAIG,1,55 only,1,1
+FAIG,1,neither,1,1
+FAIW,0,neither,1,1
+FAKA,0,55 only,1,1
+FAKE,1,neither,1,1
+FAKG,1,55 only,1,1
+FALE,1,55 only,1,1
+FALE,1,neither,1,1
+FALF,0,neither,1,1
+FALG,0,55 only,2,1
+FALG,0,neither,1,1
+FALG,1,55 only,10,3
+FALK,1,55 only,1,1
+FALW,0,neither,1,1
+FALW,1,55 only,2,1
+FALY,1,55 only,1,1
+FAPA,1,55 only,2,1
+FAPG,1,55 only,16,3
+FAPG,1,both CDR1 and 55,1,1
+FAPK,0,neither,2,2
+FAPN,0,neither,1,1
+FAPR,0,neither,1,1
+FAPR,1,55 only,1,1
+FAPT,1,55 only,1,1
+FAQA,1,55 only,1,1
+FAQF,0,neither,1,1
+FAQG,1,55 only,3,1
+FAQV,0,neither,1,1
+FARA,0,55 only,7,4
+FARA,0,CDR1 only,1,1
+FARA,0,neither,10,3
+FARA,1,55 only,82,5
+FARA,1,neither,3,1
+FARC,0,neither,1,1
+FARD,0,55 only,1,1
+FARD,0,neither,1,1
+FARD,1,55 only,2,2
+FARE,0,55 only,2,1
+FARE,0,neither,1,1
+FARE,1,55 only,20,3
+FARF,0,55 only,5,1
+FARF,0,CDR1 only,2,1
+FARF,0,neither,169,6
+FARF,1,55 only,2,1
+FARF,1,neither,10,4
+FARG,0,55 only,114,5
+FARG,0,both CDR1 and 55,2,2
+FARG,0,neither,59,5
+FARG,1,55 only,679,6
+FARG,1,CDR1 only,2,1
+FARG,1,both CDR1 and 55,7,4
+FARG,1,neither,26,4
+FARH,0,55 only,1,1
+FARI,0,neither,4,2
+FARI,1,55 only,2,2
+FARI,1,neither,2,2
+FARK,0,55 only,1,1
+FARK,0,neither,1,1
+FARK,1,55 only,9,4
+FARL,0,55 only,1,1
+FARL,0,neither,24,6
+FARL,1,55 only,2,2
+FARL,1,neither,2,2
+FARM,0,neither,2,2
+FARM,1,55 only,1,1
+FARN,1,55 only,1,1
+FARP,0,55 only,1,1
+FARP,0,neither,1,1
+FARP,1,55 only,12,3
+FARP,1,neither,1,1
+FARQ,1,55 only,1,1
+FARR,0,55 only,2,1
+FARR,0,neither,8,2
+FARR,1,55 only,13,5
+FARS,0,55 only,1,1
+FARS,0,neither,3,2
+FARS,1,55 only,3,2
+FART,1,55 only,4,1
+FARV,0,55 only,2,2
+FARV,0,neither,4,2
+FARV,1,55 only,18,3
+FARV,1,CDR1 only,1,1
+FARV,1,neither,1,1
+FARW,0,55 only,1,1
+FARW,0,neither,8,2
+FARW,1,55 only,12,4
+FARW,1,CDR1 only,1,1
+FARW,1,neither,2,1
+FARY,0,neither,3,3
+FASE,0,neither,1,1
+FASF,0,neither,2,2
+FASF,1,neither,1,1
+FASG,1,55 only,5,3
+FASG,1,neither,1,1
+FASK,0,neither,1,1
+FASL,0,neither,4,1
+FASS,0,neither,1,1
+FATG,1,55 only,1,1
+FATG,1,neither,1,1
+FATQ,0,neither,1,1
+FAYF,0,neither,1,1
+FAYG,1,55 only,2,2
+FAYW,1,55 only,1,1
+FCRA,1,55 only,1,1
+FDAA,1,neither,1,1
+FDAG,1,55 only,1,1
+FDAW,1,55 only,1,1
+FDCF,0,neither,1,1
+FDCG,1,55 only,2,2
+FDDC,0,neither,1,1
+FDDE,1,neither,3,1
+FDDG,1,55 only,1,1
+FDDQ,1,neither,1,1
+FDDV,1,55 only,1,1
+FDEE,1,neither,1,1
+FDEF,0,neither,1,1
+FDEG,1,55 only,1,1
+FDEH,1,neither,1,1
+FDEK,1,neither,1,1
+FDES,0,neither,1,1
+FDFA,0,neither,1,1
+FDFF,0,neither,1,1
+FDFG,0,neither,2,1
+FDFG,1,55 only,2,2
+FDGA,1,55 only,1,1
+FDGA,1,neither,1,1
+FDGF,0,neither,1,1
+FDGG,0,55 only,1,1
+FDGG,0,neither,2,2
+FDGG,1,55 only,1,1
+FDGG,1,neither,1,1
+FDGH,1,55 only,1,1
+FDGL,0,neither,1,1
+FDGR,1,55 only,2,2
+FDGW,0,neither,1,1
+FDHA,0,neither,1,1
+FDHE,1,55 only,1,1
+FDHF,0,neither,3,2
+FDHG,0,55 only,1,1
+FDHG,1,55 only,19,4
+FDHG,1,CDR1 only,1,1
+FDHG,1,both CDR1 and 55,1,1
+FDHG,1,neither,2,2
+FDHH,0,neither,2,1
+FDHI,0,neither,1,1
+FDHV,1,55 only,4,2
+FDHW,1,55 only,1,1
+FDIW,0,neither,2,2
+FDKG,1,55 only,1,1
+FDLA,0,55 only,1,1
+FDLA,1,55 only,3,3
+FDLD,0,neither,1,1
+FDLE,1,55 only,2,2
+FDLE,1,neither,1,1
+FDLF,0,neither,2,1
+FDLG,0,55 only,4,3
+FDLG,0,neither,6,3
+FDLG,1,55 only,15,4
+FDLG,1,neither,6,1
+FDLK,1,55 only,1,1
+FDLL,1,55 only,1,1
+FDLR,1,55 only,2,2
+FDLV,1,55 only,2,1
+FDLW,0,55 only,1,1
+FDLW,0,neither,2,2
+FDLW,1,55 only,5,1
+FDMG,1,55 only,1,1
+FDNG,1,55 only,6,2
+FDNW,1,55 only,1,1
+FDPA,1,55 only,1,1
+FDPF,0,neither,4,2
+FDPG,1,55 only,19,3
+FDPG,1,both CDR1 and 55,1,1
+FDPL,1,55 only,1,1
+FDPP,0,neither,1,1
+FDPP,1,neither,1,1
+FDPR,1,55 only,1,1
+FDPV,0,neither,2,1
+FDQA,1,55 only,1,1
+FDQF,0,neither,5,1
+FDQG,0,55 only,3,2
+FDQG,1,55 only,11,3
+FDQV,1,neither,1,1
+FDQW,1,neither,1,1
+FDRA,0,55 only,19,4
+FDRA,0,both CDR1 and 55,2,1
+FDRA,0,neither,5,2
+FDRA,1,55 only,77,5
+FDRA,1,both CDR1 and 55,1,1
+FDRA,1,neither,8,3
+FDRC,0,neither,1,1
+FDRC,1,neither,1,1
+FDRD,1,55 only,2,1
+FDRD,1,neither,1,1
+FDRE,0,55 only,7,4
+FDRE,0,neither,5,3
+FDRE,1,55 only,38,5
+FDRE,1,neither,2,2
+FDRF,0,55 only,4,3
+FDRF,0,CDR1 only,6,2
+FDRF,0,neither,411,7
+FDRF,1,55 only,2,2
+FDRF,1,neither,31,4
+FDRG,0,55 only,62,5
+FDRG,0,neither,53,4
+FDRG,1,55 only,379,4
+FDRG,1,both CDR1 and 55,10,4
+FDRG,1,neither,21,3
+FDRH,1,55 only,5,1
+FDRI,0,CDR1 only,1,1
+FDRI,0,neither,7,2
+FDRI,1,55 only,2,1
+FDRK,0,neither,1,1
+FDRK,1,55 only,6,2
+FDRL,0,neither,37,5
+FDRL,1,55 only,7,3
+FDRL,1,CDR1 only,1,1
+FDRL,1,neither,2,2
+FDRM,1,55 only,4,1
+FDRN,1,55 only,1,1
+FDRP,0,55 only,4,1
+FDRP,0,neither,2,1
+FDRP,1,55 only,8,3
+FDRP,1,neither,5,1
+FDRQ,0,55 only,2,2
+FDRQ,1,55 only,6,3
+FDRQ,1,neither,1,1
+FDRR,0,55 only,1,1
+FDRR,0,both CDR1 and 55,1,1
+FDRR,1,55 only,47,5
+FDRR,1,neither,4,2
+FDRS,0,neither,2,1
+FDRS,1,55 only,2,2
+FDRT,0,neither,2,1
+FDRT,1,55 only,2,2
+FDRV,0,55 only,6,4
+FDRV,0,neither,9,3
+FDRV,1,55 only,14,5
+FDRV,1,CDR1 only,1,1
+FDRV,1,neither,2,2
+FDRW,0,55 only,2,2
+FDRW,0,neither,4,3
+FDRW,1,55 only,13,2
+FDRW,1,neither,2,2
+FDRY,0,neither,7,3
+FDSF,0,neither,7,2
+FDSG,0,55 only,1,1
+FDSG,1,55 only,4,2
+FDSL,0,neither,1,1
+FDSQ,1,55 only,2,1
+FDTA,1,55 only,1,1
+FDVG,1,55 only,1,1
+FDVK,1,55 only,2,1
+FDWW,1,55 only,1,1
+FDYA,1,55 only,1,1
+FDYF,0,neither,5,2
+FDYF,1,neither,1,1
+FDYG,0,neither,2,2
+FDYG,1,55 only,6,1
+FDYL,0,neither,3,2
+FDYL,1,neither,1,1
+FDYQ,0,neither,1,1
+FDYV,0,55 only,1,1
+FDYV,0,neither,1,1
+FE-Y,0,neither,1,1
+FEAF,0,neither,3,2
+FEAG,0,neither,1,1
+FEAG,1,55 only,6,3
+FEAG,1,neither,2,2
+FEAL,0,neither,1,1
+FEAQ,1,both CDR1 and 55,1,1
+FECA,0,neither,1,1
+FECA,1,55 only,7,3
+FECE,1,55 only,1,1
+FECF,0,neither,5,2
+FECF,1,CDR1 only,1,1
+FECG,0,55 only,2,2
+FECG,0,neither,4,2
+FECG,1,55 only,38,4
+FECG,1,neither,1,1
+FECI,0,neither,1,1
+FECK,1,55 only,1,1
+FECL,0,neither,1,1
+FECL,1,55 only,1,1
+FECL,1,neither,11,2
+FECP,0,neither,1,1
+FECQ,0,neither,1,1
+FECQ,1,55 only,1,1
+FECR,0,neither,1,1
+FECR,1,55 only,2,2
+FECR,1,neither,4,1
+FECV,0,neither,1,1
+FECV,1,55 only,2,2
+FECW,0,55 only,1,1
+FEDA,1,55 only,1,1
+FEDD,1,neither,1,1
+FEDE,1,neither,1,1
+FEDG,1,55 only,9,3
+FEDG,1,neither,2,1
+FEDP,1,neither,1,1
+FEDW,0,neither,1,1
+FEDW,1,neither,1,1
+FEEA,1,neither,2,1
+FEED,0,neither,1,1
+FEEE,0,55 only,1,1
+FEEE,0,neither,11,4
+FEEE,1,neither,8,3
+FEEF,0,neither,2,1
+FEEG,0,55 only,1,1
+FEEG,1,55 only,5,3
+FEER,1,neither,1,1
+FEES,1,neither,1,1
+FEFA,0,neither,1,1
+FEFA,1,55 only,1,1
+FEFF,0,neither,1,1
+FEFG,0,neither,2,2
+FEFG,1,55 only,2,2
+FEFW,0,neither,1,1
+FEGA,1,55 only,8,3
+FEGA,1,neither,1,1
+FEGE,0,neither,3,2
+FEGE,1,55 only,3,3
+FEGE,1,neither,4,3
+FEGF,0,neither,18,3
+FEGF,1,CDR1 only,1,1
+FEGF,1,neither,1,1
+FEGG,0,55 only,10,3
+FEGG,0,CDR1 only,1,1
+FEGG,0,neither,10,3
+FEGG,1,55 only,56,5
+FEGG,1,both CDR1 and 55,3,1
+FEGG,1,neither,13,4
+FEGL,0,neither,1,1
+FEGL,1,55 only,1,1
+FEGL,1,neither,1,1
+FEGP,1,55 only,1,1
+FEGP,1,neither,1,1
+FEGQ,0,55 only,1,1
+FEGR,1,55 only,1,1
+FEGT,0,neither,1,1
+FEGV,0,neither,1,1
+FEGV,1,55 only,2,1
+FEGV,1,neither,2,2
+FEGW,0,55 only,2,1
+FEGW,1,55 only,1,1
+FEHA,0,55 only,4,3
+FEHA,0,neither,1,1
+FEHA,1,55 only,36,5
+FEHA,1,neither,1,1
+FEHC,0,neither,1,1
+FEHC,1,55 only,1,1
+FEHE,0,55 only,1,1
+FEHE,0,neither,3,2
+FEHE,1,55 only,11,3
+FEHE,1,neither,3,1
+FEHF,0,CDR1 only,1,1
+FEHF,0,neither,50,3
+FEHF,1,55 only,1,1
+FEHF,1,neither,4,1
+FEHG,0,55 only,28,6
+FEHG,0,neither,9,3
+FEHG,1,55 only,175,4
+FEHG,1,both CDR1 and 55,2,2
+FEHG,1,neither,4,4
+FEHI,1,neither,1,1
+FEHK,1,55 only,3,2
+FEHL,0,neither,3,2
+FEHL,1,neither,1,1
+FEHP,0,55 only,1,1
+FEHQ,0,55 only,1,1
+FEHQ,1,55 only,1,1
+FEHR,0,neither,1,1
+FEHR,1,55 only,6,3
+FEHR,1,neither,1,1
+FEHS,1,55 only,1,1
+FEHV,0,55 only,1,1
+FEHV,0,neither,1,1
+FEHV,1,55 only,3,1
+FEHV,1,neither,1,1
+FEHW,1,55 only,2,2
+FEHW,1,neither,1,1
+FEHY,0,neither,1,1
+FEIF,0,neither,1,1
+FEIG,0,neither,1,1
+FEIG,1,55 only,3,2
+FEIW,0,neither,2,1
+FEKE,0,neither,1,1
+FEKE,1,55 only,1,1
+FEKF,0,neither,4,1
+FEKG,1,55 only,5,1
+FEKR,1,neither,2,2
+FELA,0,55 only,5,3
+FELA,0,neither,5,3
+FELA,1,55 only,26,3
+FELA,1,neither,4,1
+FELC,0,neither,1,1
+FELC,1,55 only,2,2
+FELD,1,55 only,1,1
+FELE,0,55 only,1,1
+FELE,0,neither,2,1
+FELE,1,55 only,5,2
+FELF,0,CDR1 only,1,1
+FELF,0,neither,22,4
+FELF,1,55 only,1,1
+FELF,1,neither,1,1
+FELG,0,55 only,21,4
+FELG,0,CDR1 only,1,1
+FELG,0,both CDR1 and 55,1,1
+FELG,0,neither,18,1
+FELG,1,55 only,123,5
+FELG,1,both CDR1 and 55,5,3
+FELG,1,neither,28,3
+FELH,1,neither,1,1
+FELI,0,neither,1,1
+FELK,0,55 only,1,1
+FELK,1,55 only,1,1
+FELK,1,neither,1,1
+FELL,0,neither,2,2
+FELL,1,neither,1,1
+FELM,0,neither,1,1
+FELP,1,55 only,2,1
+FELR,0,neither,2,2
+FELR,1,55 only,5,3
+FELR,1,neither,2,2
+FELS,1,55 only,1,1
+FELS,1,neither,1,1
+FELT,1,55 only,1,1
+FELV,1,55 only,4,2
+FELV,1,both CDR1 and 55,1,1
+FELV,1,neither,1,1
+FELW,0,55 only,1,1
+FELW,0,CDR1 only,1,1
+FELW,0,neither,11,4
+FELW,1,55 only,18,2
+FELW,1,neither,4,2
+FELY,0,neither,1,1
+FEMW,0,neither,1,1
+FEND,1,neither,1,1
+FENF,0,neither,3,2
+FENF,1,neither,1,1
+FENG,0,55 only,2,1
+FENG,1,55 only,7,3
+FEPA,0,55 only,3,2
+FEPA,0,neither,4,2
+FEPA,1,55 only,16,3
+FEPA,1,neither,1,1
+FEPC,0,neither,1,1
+FEPE,0,55 only,1,1
+FEPE,1,55 only,5,1
+FEPE,1,neither,1,1
+FEPF,0,neither,16,3
+FEPF,1,neither,1,1
+FEPG,0,55 only,36,4
+FEPG,0,CDR1 only,1,1
+FEPG,0,neither,7,2
+FEPG,1,55 only,194,6
+FEPG,1,CDR1 only,4,3
+FEPG,1,both CDR1 and 55,4,2
+FEPG,1,neither,16,4
+FEPK,1,55 only,1,1
+FEPL,0,neither,6,2
+FEPP,1,neither,2,2
+FEPQ,1,55 only,1,1
+FEPR,1,55 only,2,2
+FEPS,0,neither,1,1
+FEPV,1,55 only,2,1
+FEPW,0,55 only,1,1
+FEPW,0,neither,4,3
+FEPW,1,55 only,8,2
+FEPW,1,neither,2,2
+FEQA,0,neither,1,1
+FEQA,1,55 only,2,1
+FEQA,1,CDR1 only,1,1
+FEQE,0,neither,3,1
+FEQE,1,55 only,2,1
+FEQE,1,neither,2,2
+FEQF,0,neither,29,3
+FEQF,1,neither,2,2
+FEQG,0,55 only,7,3
+FEQG,0,CDR1 only,1,1
+FEQG,0,neither,1,1
+FEQG,1,55 only,37,4
+FEQG,1,neither,1,1
+FEQI,0,neither,1,1
+FEQK,1,55 only,2,2
+FEQL,0,55 only,1,1
+FEQR,1,55 only,1,1
+FEQS,0,neither,2,1
+FEQV,0,55 only,1,1
+FEQV,1,55 only,1,1
+FERA,0,55 only,380,6
+FERA,0,CDR1 only,4,2
+FERA,0,both CDR1 and 55,10,2
+FERA,0,neither,189,8
+FERA,1,55 only,1915,9
+FERA,1,CDR1 only,6,2
+FERA,1,both CDR1 and 55,33,5
+FERA,1,neither,76,6
+FERC,0,55 only,4,1
+FERC,0,CDR1 only,9,3
+FERC,0,neither,111,4
+FERC,1,55 only,21,3
+FERC,1,CDR1 only,3,1
+FERC,1,neither,22,3
+FERD,0,55 only,7,4
+FERD,0,neither,11,6
+FERD,1,55 only,64,4
+FERD,1,CDR1 only,3,1
+FERD,1,both CDR1 and 55,1,1
+FERD,1,neither,6,3
+FERE,0,55 only,111,6
+FERE,0,CDR1 only,1,1
+FERE,0,both CDR1 and 55,1,1
+FERE,0,neither,65,5
+FERE,1,55 only,669,7
+FERE,1,CDR1 only,4,2
+FERE,1,both CDR1 and 55,12,2
+FERE,1,neither,44,5
+FERF,0,55 only,50,4
+FERF,0,CDR1 only,157,5
+FERF,0,both CDR1 and 55,1,1
+FERF,0,neither,9127,8
+FERF,1,55 only,30,5
+FERF,1,CDR1 only,20,2
+FERF,1,both CDR1 and 55,1,1
+FERF,1,neither,735,5
+FERG,0,55 only,3124,8
+FERG,0,CDR1 only,37,5
+FERG,0,both CDR1 and 55,66,5
+FERG,0,neither,1758,7
+FERG,1,55 only,15432,8
+FERG,1,CDR1 only,63,4
+FERG,1,both CDR1 and 55,234,5
+FERG,1,neither,819,6
+FERH,0,55 only,1,1
+FERH,0,CDR1 only,1,1
+FERH,0,neither,8,1
+FERH,1,55 only,9,3
+FERH,1,neither,1,1
+FERI,0,55 only,8,3
+FERI,0,CDR1 only,3,2
+FERI,0,neither,166,5
+FERI,1,55 only,49,5
+FERI,1,both CDR1 and 55,2,2
+FERI,1,neither,15,3
+FERK,0,55 only,18,5
+FERK,0,neither,9,5
+FERK,1,55 only,91,6
+FERK,1,both CDR1 and 55,1,1
+FERK,1,neither,6,4
+FERL,0,55 only,15,5
+FERL,0,CDR1 only,27,4
+FERL,0,both CDR1 and 55,4,1
+FERL,0,neither,852,8
+FERL,1,55 only,88,6
+FERL,1,CDR1 only,11,2
+FERL,1,both CDR1 and 55,3,2
+FERL,1,neither,110,7
+FERM,0,55 only,4,2
+FERM,0,CDR1 only,2,1
+FERM,0,neither,30,5
+FERM,1,55 only,38,5
+FERM,1,neither,1,1
+FERN,1,55 only,9,3
+FERN,1,neither,2,2
+FERP,0,55 only,28,4
+FERP,0,CDR1 only,1,1
+FERP,0,neither,24,4
+FERP,1,55 only,212,6
+FERP,1,CDR1 only,2,2
+FERP,1,both CDR1 and 55,3,2
+FERP,1,neither,10,1
+FERQ,0,55 only,4,2
+FERQ,0,neither,13,3
+FERQ,1,55 only,85,4
+FERQ,1,neither,6,3
+FERR,0,55 only,66,4
+FERR,0,CDR1 only,1,1
+FERR,0,neither,64,6
+FERR,1,55 only,540,6
+FERR,1,CDR1 only,1,1
+FERR,1,both CDR1 and 55,17,2
+FERR,1,neither,31,4
+FERS,0,55 only,15,4
+FERS,0,CDR1 only,2,2
+FERS,0,neither,97,5
+FERS,1,55 only,90,6
+FERS,1,CDR1 only,1,1
+FERS,1,both CDR1 and 55,1,1
+FERS,1,neither,12,3
+FERT,0,55 only,1,1
+FERT,0,neither,17,3
+FERT,1,55 only,26,5
+FERT,1,neither,4,2
+FERV,0,55 only,76,5
+FERV,0,CDR1 only,12,3
+FERV,0,both CDR1 and 55,3,1
+FERV,0,neither,297,6
+FERV,1,55 only,367,6
+FERV,1,CDR1 only,9,2
+FERV,1,both CDR1 and 55,13,4
+FERV,1,neither,73,6
+FERW,0,55 only,69,4
+FERW,0,CDR1 only,1,1
+FERW,0,both CDR1 and 55,3,1
+FERW,0,neither,134,5
+FERW,1,55 only,483,5
+FERW,1,CDR1 only,6,2
+FERW,1,both CDR1 and 55,6,2
+FERW,1,neither,78,5
+FERY,0,55 only,1,1
+FERY,0,CDR1 only,1,1
+FERY,0,neither,111,5
+FERY,1,55 only,3,3
+FERY,1,neither,9,4
+FESA,1,55 only,6,4
+FESD,1,55 only,3,1
+FESD,1,neither,5,1
+FESE,0,55 only,2,1
+FESE,0,neither,3,1
+FESE,1,55 only,3,2
+FESF,0,CDR1 only,1,1
+FESF,0,neither,10,4
+FESF,1,neither,1,1
+FESG,0,55 only,4,1
+FESG,0,CDR1 only,1,1
+FESG,0,both CDR1 and 55,1,1
+FESG,0,neither,3,3
+FESG,1,55 only,44,4
+FESG,1,both CDR1 and 55,1,1
+FESG,1,neither,2,1
+FESL,0,neither,5,4
+FESP,1,neither,1,1
+FESQ,1,55 only,1,1
+FESR,1,55 only,1,1
+FESR,1,both CDR1 and 55,1,1
+FESV,0,CDR1 only,1,1
+FESV,1,neither,1,1
+FESW,1,55 only,1,1
+FESW,1,neither,1,1
+FETE,0,neither,1,1
+FETE,1,neither,1,1
+FETG,0,55 only,1,1
+FETG,1,55 only,5,2
+FETK,1,neither,1,1
+FETR,0,55 only,1,1
+FEVA,1,55 only,1,1
+FEVC,0,neither,1,1
+FEVE,1,55 only,1,1
+FEVF,0,neither,1,1
+FEVG,0,neither,1,1
+FEVG,1,55 only,6,2
+FEVG,1,both CDR1 and 55,2,2
+FEVW,0,neither,1,1
+FEWD,1,55 only,1,1
+FEYA,1,55 only,3,2
+FEYE,0,neither,1,1
+FEYE,1,55 only,1,1
+FEYF,0,neither,5,2
+FEYG,0,55 only,3,1
+FEYG,0,neither,4,3
+FEYG,1,55 only,40,4
+FEYH,0,neither,1,1
+FEYH,1,neither,2,2
+FEYI,0,neither,1,1
+FEYR,0,55 only,1,1
+FEYR,1,55 only,3,3
+FEYT,0,neither,1,1
+FEYV,1,55 only,1,1
+FEYW,1,55 only,1,1
+FFNG,1,55 only,1,1
+FFRA,1,55 only,1,1
+FFRE,1,55 only,2,1
+FFRG,0,55 only,1,1
+FFRL,1,neither,1,1
+FFVQ,0,neither,1,1
+FGAA,1,neither,1,1
+FGAD,1,neither,2,1
+FGAE,0,neither,1,1
+FGAE,1,55 only,1,1
+FGAE,1,neither,2,1
+FGAG,0,neither,1,1
+FGAG,1,55 only,1,1
+FGAG,1,neither,1,1
+FGCG,0,55 only,1,1
+FGCG,1,neither,1,1
+FGCL,1,neither,1,1
+FGCW,1,neither,1,1
+FGDA,0,55 only,1,1
+FGDG,1,55 only,2,1
+FGDG,1,neither,1,1
+FGDW,1,55 only,1,1
+FGDW,1,neither,1,1
+FGEA,1,55 only,2,1
+FGEE,0,neither,1,1
+FGEE,1,neither,1,1
+FGEG,1,55 only,1,1
+FGEG,1,neither,1,1
+FGEH,0,neither,1,1
+FGEK,1,neither,1,1
+FGEQ,0,neither,1,1
+FGER,0,neither,1,1
+FGFE,1,55 only,2,1
+FGFF,0,neither,2,2
+FGFG,1,55 only,2,1
+FGFG,1,neither,1,1
+FGFL,1,55 only,1,1
+FGFW,0,neither,4,1
+FGGC,1,neither,1,1
+FGGD,0,neither,1,1
+FGGE,1,55 only,1,1
+FGGF,0,CDR1 only,1,1
+FGGF,0,neither,1,1
+FGGG,0,55 only,2,2
+FGGG,0,CDR1 only,1,1
+FGGG,0,neither,3,2
+FGGG,1,55 only,5,3
+FGGG,1,both CDR1 and 55,1,1
+FGGG,1,neither,5,2
+FGGQ,0,neither,1,1
+FGGR,1,55 only,1,1
+FGGV,0,CDR1 only,1,1
+FGGV,0,neither,1,1
+FGGV,1,55 only,1,1
+FGHA,0,55 only,2,2
+FGHA,1,55 only,3,2
+FGHE,1,55 only,1,1
+FGHE,1,neither,1,1
+FGHF,0,neither,1,1
+FGHG,1,55 only,17,4
+FGHG,1,both CDR1 and 55,1,1
+FGHV,0,neither,1,1
+FGHV,1,55 only,2,1
+FGHW,0,55 only,1,1
+FGHW,0,neither,1,1
+FGIG,1,55 only,1,1
+FGIW,0,neither,1,1
+FGKE,0,neither,7,1
+FGKE,1,neither,17,1
+FGKG,0,55 only,1,1
+FGKG,1,neither,1,1
+FGKQ,1,neither,1,1
+FGKR,0,neither,4,2
+FGKR,1,neither,6,2
+FGKV,1,neither,1,1
+FGLA,0,neither,1,1
+FGLA,1,55 only,1,1
+FGLA,1,neither,4,2
+FGLC,0,55 only,1,1
+FGLC,1,neither,1,1
+FGLE,1,55 only,1,1
+FGLE,1,CDR1 only,1,1
+FGLF,0,neither,5,2
+FGLF,1,55 only,1,1
+FGLG,0,55 only,7,3
+FGLG,0,neither,4,2
+FGLG,1,55 only,15,3
+FGLG,1,neither,4,1
+FGLL,0,neither,5,2
+FGLL,1,55 only,1,1
+FGLR,0,neither,5,3
+FGLS,1,55 only,1,1
+FGLV,1,CDR1 only,1,1
+FGLW,0,55 only,1,1
+FGLW,0,CDR1 only,2,2
+FGLW,0,neither,123,6
+FGLW,1,55 only,3,2
+FGLW,1,CDR1 only,1,1
+FGLW,1,neither,20,5
+FGMR,1,neither,1,1
+FGNA,1,55 only,2,2
+FGNE,0,neither,1,1
+FGNE,1,neither,2,1
+FGNG,0,55 only,1,1
+FGNG,1,55 only,10,2
+FGNG,1,neither,1,1
+FGPA,0,neither,1,1
+FGPA,1,55 only,3,1
+FGPD,1,neither,1,1
+FGPE,0,55 only,1,1
+FGPE,0,neither,1,1
+FGPG,0,55 only,1,1
+FGPG,0,neither,6,2
+FGPG,1,55 only,17,3
+FGPG,1,neither,2,1
+FGPM,1,neither,1,1
+FGPR,0,55 only,1,1
+FGPR,1,55 only,3,2
+FGPV,0,55 only,1,1
+FGPW,0,neither,10,3
+FGPW,1,55 only,2,1
+FGPW,1,neither,1,1
+FGQA,1,55 only,1,1
+FGQE,0,neither,1,1
+FGQE,1,55 only,1,1
+FGQE,1,both CDR1 and 55,1,1
+FGQE,1,neither,1,1
+FGQF,0,neither,2,1
+FGQG,0,55 only,3,2
+FGQG,1,55 only,7,3
+FGQL,0,neither,1,1
+FGQR,1,55 only,3,1
+FGQR,1,neither,2,2
+FGQV,1,55 only,1,1
+FGRA,0,55 only,17,4
+FGRA,0,neither,15,4
+FGRA,1,55 only,107,5
+FGRA,1,CDR1 only,1,1
+FGRA,1,both CDR1 and 55,3,3
+FGRA,1,neither,10,3
+FGRC,0,neither,6,3
+FGRC,1,55 only,3,2
+FGRC,1,neither,3,2
+FGRD,0,55 only,1,1
+FGRD,1,55 only,6,3
+FGRD,1,neither,1,1
+FGRE,0,55 only,6,4
+FGRE,0,both CDR1 and 55,1,1
+FGRE,0,neither,8,3
+FGRE,1,55 only,46,4
+FGRE,1,both CDR1 and 55,1,1
+FGRE,1,neither,5,3
+FGRF,0,CDR1 only,5,2
+FGRF,0,neither,269,6
+FGRF,1,55 only,1,1
+FGRF,1,CDR1 only,1,1
+FGRF,1,neither,16,4
+FGRG,0,55 only,143,5
+FGRG,0,both CDR1 and 55,2,2
+FGRG,0,neither,90,4
+FGRG,1,55 only,751,7
+FGRG,1,CDR1 only,9,4
+FGRG,1,both CDR1 and 55,11,4
+FGRG,1,neither,68,5
+FGRI,0,55 only,1,1
+FGRI,0,neither,4,1
+FGRI,1,55 only,2,1
+FGRK,0,55 only,1,1
+FGRK,0,neither,2,1
+FGRK,1,55 only,3,2
+FGRL,0,neither,33,5
+FGRL,1,55 only,4,3
+FGRL,1,CDR1 only,1,1
+FGRL,1,neither,3,2
+FGRM,1,55 only,8,1
+FGRN,1,55 only,2,1
+FGRP,0,55 only,5,2
+FGRP,0,neither,3,2
+FGRP,1,55 only,15,4
+FGRP,1,neither,2,2
+FGRQ,0,neither,1,1
+FGRQ,1,55 only,2,1
+FGRR,0,55 only,4,3
+FGRR,0,neither,4,3
+FGRR,1,55 only,24,4
+FGRR,1,both CDR1 and 55,2,2
+FGRR,1,neither,3,2
+FGRS,0,neither,1,1
+FGRS,1,55 only,8,3
+FGRT,1,55 only,4,3
+FGRV,0,55 only,3,2
+FGRV,0,neither,16,5
+FGRV,1,55 only,25,4
+FGRV,1,both CDR1 and 55,1,1
+FGRV,1,neither,5,3
+FGRW,0,55 only,2,2
+FGRW,0,CDR1 only,2,1
+FGRW,0,both CDR1 and 55,1,1
+FGRW,0,neither,15,4
+FGRW,1,55 only,20,3
+FGRW,1,both CDR1 and 55,1,1
+FGRW,1,neither,9,2
+FGRY,0,neither,3,1
+FGRY,1,55 only,1,1
+FGSA,1,55 only,1,1
+FGSF,0,neither,1,1
+FGSG,1,55 only,6,3
+FGSR,0,neither,2,2
+FGSR,1,neither,1,1
+FGSV,1,55 only,1,1
+FGTG,0,55 only,2,1
+FGTR,1,neither,1,1
+FGTW,0,neither,2,2
+FGTY,1,neither,1,1
+FGVC,1,neither,9,2
+FGVE,1,neither,1,1
+FGVF,1,neither,1,1
+FGVG,1,55 only,5,1
+FGVK,1,neither,1,1
+FGVV,1,55 only,1,1
+FGVW,0,neither,3,2
+FGVW,1,neither,2,1
+FGWG,0,55 only,1,1
+FGWW,1,neither,1,1
+FGYA,1,55 only,1,1
+FGYF,0,neither,1,1
+FGYG,1,55 only,4,2
+FGYL,0,neither,1,1
+FGYS,1,55 only,1,1
+FHEV,1,neither,1,1
+FHHG,0,55 only,1,1
+FHHG,0,neither,1,1
+FHHG,1,55 only,1,1
+FHLG,0,55 only,1,1
+FHPL,0,neither,1,1
+FHQA,1,neither,1,1
+FHRA,0,neither,1,1
+FHRA,1,55 only,1,1
+FHRC,0,neither,1,1
+FHRE,0,neither,1,1
+FHRF,0,neither,4,1
+FHRG,0,55 only,1,1
+FHRG,1,55 only,9,3
+FHRI,1,55 only,1,1
+FHRL,0,neither,3,2
+FHYL,0,neither,2,1
+FIEV,1,neither,2,1
+FIIG,1,55 only,1,1
+FIRE,1,55 only,2,1
+FIRG,0,55 only,1,1
+FIRG,1,55 only,3,1
+FIRI,0,neither,1,1
+FIRM,1,55 only,1,1
+FIRY,0,neither,1,1
+FKAG,0,55 only,1,1
+FKAG,1,55 only,2,2
+FKCG,1,55 only,2,2
+FKDE,0,neither,1,1
+FKDE,1,neither,4,3
+FKDG,1,neither,1,1
+FKEE,0,neither,9,3
+FKEE,1,neither,17,4
+FKEG,0,neither,2,2
+FKEG,1,neither,1,1
+FKEL,0,neither,1,1
+FKET,0,neither,1,1
+FKEV,0,neither,1,1
+FKEW,1,neither,1,1
+FKGE,0,neither,1,1
+FKGG,0,neither,1,1
+FKGG,1,55 only,2,2
+FKHA,1,55 only,2,1
+FKHE,1,55 only,1,1
+FKHG,0,neither,2,2
+FKHG,1,55 only,6,3
+FKHM,0,neither,1,1
+FKKM,1,neither,1,1
+FKLE,1,55 only,2,1
+FKLG,0,55 only,2,1
+FKLG,1,55 only,2,2
+FKLK,0,55 only,1,1
+FKLV,0,55 only,1,1
+FKPG,1,55 only,4,3
+FKPG,1,neither,1,1
+FKPL,1,55 only,1,1
+FKQE,0,neither,2,2
+FKQV,1,55 only,1,1
+FKRA,0,55 only,2,2
+FKRA,0,neither,7,4
+FKRA,1,55 only,30,5
+FKRA,1,neither,2,2
+FKRC,0,neither,8,2
+FKRD,1,55 only,2,2
+FKRE,0,55 only,3,2
+FKRE,0,neither,1,1
+FKRE,1,55 only,7,2
+FKRE,1,CDR1 only,1,1
+FKRE,1,neither,2,2
+FKRF,0,neither,62,5
+FKRF,1,CDR1 only,1,1
+FKRF,1,neither,7,2
+FKRG,0,55 only,65,5
+FKRG,0,both CDR1 and 55,1,1
+FKRG,0,neither,24,5
+FKRG,1,55 only,259,6
+FKRG,1,CDR1 only,1,1
+FKRG,1,both CDR1 and 55,3,2
+FKRG,1,neither,9,4
+FKRI,0,neither,1,1
+FKRK,1,55 only,3,1
+FKRL,0,55 only,3,1
+FKRL,0,both CDR1 and 55,1,1
+FKRL,0,neither,19,4
+FKRL,1,55 only,5,1
+FKRL,1,both CDR1 and 55,1,1
+FKRL,1,neither,2,1
+FKRM,0,neither,3,2
+FKRP,0,55 only,2,1
+FKRP,0,neither,3,1
+FKRP,1,55 only,5,3
+FKRP,1,neither,1,1
+FKRQ,1,55 only,1,1
+FKRR,0,neither,1,1
+FKRR,1,55 only,4,2
+FKRR,1,neither,1,1
+FKRS,1,55 only,1,1
+FKRT,1,55 only,1,1
+FKRV,0,55 only,1,1
+FKRV,0,neither,1,1
+FKRV,1,55 only,6,3
+FKRV,1,neither,1,1
+FKRW,0,55 only,1,1
+FKRW,0,neither,2,2
+FKRW,1,55 only,3,2
+FKRY,0,neither,2,1
+FKSE,1,neither,1,1
+FKSF,1,neither,1,1
+FKSG,0,neither,1,1
+FKSG,1,55 only,2,2
+FKTE,0,neither,1,1
+FKVE,1,neither,1,1
+FKWE,1,neither,1,1
+FKYG,1,55 only,3,1
+FKYK,0,neither,1,1
+FLDE,0,neither,1,1
+FLEE,0,neither,1,1
+FLEL,1,neither,1,1
+FLLA,0,CDR1 only,1,1
+FLLL,0,neither,1,1
+FLNE,0,neither,1,1
+FLPA,1,55 only,1,1
+FLPG,1,55 only,1,1
+FLQG,1,55 only,1,1
+FLRA,0,55 only,7,1
+FLRA,1,55 only,10,1
+FLRE,1,55 only,1,1
+FLRE,1,neither,1,1
+FLRF,0,neither,6,1
+FLRG,0,neither,3,2
+FLRG,1,55 only,16,6
+FLRK,1,55 only,1,1
+FLRL,0,neither,10,4
+FLRM,0,neither,2,1
+FLRQ,1,55 only,1,1
+FLRR,0,neither,1,1
+FLRR,1,55 only,1,1
+FLRT,1,55 only,1,1
+FLRV,1,55 only,2,1
+FLRW,0,neither,2,2
+FMEE,1,neither,1,1
+FMHF,0,neither,3,1
+FMHF,1,neither,1,1
+FMHG,1,55 only,1,1
+FMLE,1,neither,1,1
+FMLV,1,55 only,1,1
+FMRA,1,55 only,2,2
+FMRF,0,neither,5,1
+FMRG,0,55 only,3,3
+FMRG,0,neither,1,1
+FMRG,1,55 only,16,4
+FMRG,1,both CDR1 and 55,2,1
+FMRI,1,55 only,1,1
+FMRR,0,neither,1,1
+FMRR,1,55 only,1,1
+FMRV,0,neither,1,1
+FMRW,0,neither,1,1
+FNEE,0,neither,1,1
+FNEE,1,neither,1,1
+FNEK,1,neither,1,1
+FNHG,1,55 only,1,1
+FNKG,1,55 only,1,1
+FNLK,1,55 only,1,1
+FNQF,0,neither,1,1
+FNRA,0,55 only,1,1
+FNRA,0,neither,1,1
+FNRA,1,55 only,14,3
+FNRC,0,neither,2,1
+FNRE,0,55 only,1,1
+FNRE,1,55 only,2,1
+FNRF,0,55 only,1,1
+FNRF,0,neither,17,4
+FNRF,1,neither,2,2
+FNRG,0,55 only,3,1
+FNRG,0,neither,3,1
+FNRG,1,55 only,29,4
+FNRG,1,CDR1 only,1,1
+FNRG,1,both CDR1 and 55,1,1
+FNRG,1,neither,1,1
+FNRI,0,neither,1,1
+FNRK,1,55 only,2,1
+FNRL,0,neither,3,2
+FNRL,1,55 only,1,1
+FNRP,0,neither,1,1
+FNRP,1,55 only,1,1
+FNRT,1,55 only,1,1
+FNRV,0,neither,1,1
+FNRV,1,55 only,2,2
+FNRV,1,neither,1,1
+FNRW,0,neither,2,1
+FNRW,1,55 only,1,1
+FNRY,1,55 only,1,1
+FNSF,0,neither,1,1
+FNVE,1,55 only,1,1
+FNVG,1,55 only,1,1
+FPDH,0,neither,1,1
+FPDR,0,neither,9,1
+FPDR,1,neither,1,1
+FPEE,1,neither,1,1
+FPGD,1,neither,1,1
+FPGE,0,CDR1 only,1,1
+FPGE,0,neither,1,1
+FPGE,1,neither,5,1
+FPHG,1,55 only,1,1
+FPLA,1,55 only,1,1
+FPNN,1,neither,1,1
+FPNR,0,neither,5,1
+FPQA,1,55 only,1,1
+FPQC,0,neither,1,1
+FPQE,0,neither,1,1
+FPQF,0,neither,4,2
+FPRA,1,55 only,5,3
+FPRC,1,55 only,1,1
+FPRD,1,55 only,1,1
+FPRE,0,neither,1,1
+FPRE,1,55 only,4,2
+FPRF,0,neither,11,3
+FPRG,0,55 only,9,3
+FPRG,0,neither,8,2
+FPRG,1,55 only,36,5
+FPRG,1,neither,1,1
+FPRK,1,55 only,1,1
+FPRL,0,neither,12,3
+FPRM,0,neither,3,2
+FPRP,1,55 only,2,2
+FPRR,0,55 only,2,1
+FPRR,0,neither,2,1
+FPRR,1,55 only,2,2
+FPRS,0,neither,1,1
+FPRV,0,neither,1,1
+FPRV,1,55 only,1,1
+FPRW,0,neither,3,1
+FPSG,1,55 only,1,1
+FPSL,0,neither,1,1
+FPTE,0,neither,1,1
+FPTG,1,55 only,1,1
+FPYG,1,55 only,1,1
+FQAE,0,neither,1,1
+FQAE,1,neither,1,1
+FQAG,1,neither,1,1
+FQCL,0,neither,3,2
+FQEE,0,neither,1,1
+FQEE,1,neither,1,1
+FQEG,1,neither,1,1
+FQEL,0,neither,2,1
+FQEW,0,CDR1 only,1,1
+FQGE,0,neither,1,1
+FQGG,0,55 only,1,1
+FQHD,0,neither,1,1
+FQHF,0,neither,1,1
+FQHG,1,55 only,1,1
+FQHL,0,neither,7,3
+FQHM,0,neither,2,1
+FQHV,0,neither,1,1
+FQHV,1,neither,1,1
+FQIC,1,neither,1,1
+FQKR,0,neither,1,1
+FQLG,1,55 only,4,3
+FQLL,0,neither,5,3
+FQLV,0,55 only,1,1
+FQLV,0,neither,1,1
+FQLW,0,CDR1 only,1,1
+FQNL,0,neither,1,1
+FQPF,0,neither,1,1
+FQPG,1,55 only,2,2
+FQPL,1,neither,1,1
+FQPR,0,neither,1,1
+FQPV,1,55 only,1,1
+FQPW,0,neither,1,1
+FQQD,0,neither,1,1
+FQQE,0,neither,2,1
+FQQE,1,neither,1,1
+FQQG,1,55 only,1,1
+FQQL,0,neither,2,1
+FQQV,1,55 only,1,1
+FQRA,0,55 only,1,1
+FQRA,0,neither,1,1
+FQRA,1,55 only,24,4
+FQRC,0,neither,2,1
+FQRD,1,neither,1,1
+FQRE,0,neither,6,2
+FQRE,1,55 only,10,4
+FQRF,0,55 only,1,1
+FQRF,0,neither,126,6
+FQRF,1,55 only,1,1
+FQRF,1,neither,6,3
+FQRG,0,55 only,29,4
+FQRG,0,both CDR1 and 55,1,1
+FQRG,0,neither,25,5
+FQRG,1,55 only,197,5
+FQRG,1,both CDR1 and 55,5,3
+FQRG,1,neither,12,3
+FQRH,0,55 only,1,1
+FQRH,0,neither,1,1
+FQRH,1,55 only,1,1
+FQRI,0,neither,4,1
+FQRI,1,55 only,2,1
+FQRK,0,55 only,1,1
+FQRK,0,neither,2,2
+FQRK,1,55 only,2,1
+FQRL,0,CDR1 only,5,4
+FQRL,0,neither,636,6
+FQRL,1,55 only,3,1
+FQRL,1,CDR1 only,1,1
+FQRL,1,neither,49,5
+FQRM,0,neither,34,4
+FQRM,1,neither,1,1
+FQRP,0,neither,6,3
+FQRP,1,55 only,5,4
+FQRP,1,neither,1,1
+FQRQ,0,neither,4,3
+FQRQ,1,55 only,5,1
+FQRR,0,CDR1 only,1,1
+FQRR,0,neither,8,1
+FQRR,1,55 only,11,2
+FQRR,1,neither,3,2
+FQRS,0,CDR1 only,1,1
+FQRS,0,neither,18,5
+FQRS,1,55 only,3,2
+FQRS,1,neither,1,1
+FQRT,1,55 only,2,2
+FQRV,0,neither,25,5
+FQRV,1,55 only,2,1
+FQRV,1,neither,2,2
+FQRW,0,neither,34,5
+FQRW,1,55 only,5,2
+FQRW,1,neither,2,2
+FQRY,0,neither,4,3
+FQRY,1,neither,2,2
+FQSG,1,55 only,1,1
+FQSL,0,neither,3,2
+FQTG,1,55 only,2,2
+FQYG,1,55 only,1,1
+FRAA,1,neither,1,1
+FRAG,1,neither,1,1
+FRCE,1,55 only,1,1
+FREA,1,neither,2,1
+FREE,1,neither,1,1
+FREI,0,neither,1,1
+FREI,1,neither,2,1
+FREV,0,neither,3,1
+FREV,1,neither,5,3
+FRFQ,0,neither,1,1
+FRGR,1,both CDR1 and 55,1,1
+FRGR,1,neither,1,1
+FRHM,0,neither,1,1
+FRHP,1,55 only,1,1
+FRHQ,1,55 only,1,1
+FRKH,0,neither,1,1
+FRKM,1,neither,1,1
+FRKV,0,neither,1,1
+FRLG,0,neither,1,1
+FRLG,1,neither,1,1
+FRLW,0,neither,5,2
+FRMF,0,neither,2,1
+FRPF,0,neither,1,1
+FRPG,0,55 only,1,1
+FRPG,1,55 only,2,2
+FRPG,1,neither,1,1
+FRQE,1,55 only,1,1
+FRQI,1,neither,2,1
+FRQV,1,55 only,1,1
+FRQV,1,neither,1,1
+FRRA,0,55 only,4,1
+FRRA,0,neither,1,1
+FRRA,1,55 only,11,5
+FRRA,1,neither,1,1
+FRRE,0,55 only,1,1
+FRRE,1,55 only,3,2
+FRRE,1,both CDR1 and 55,1,1
+FRRF,0,neither,11,3
+FRRG,0,55 only,9,3
+FRRG,0,both CDR1 and 55,1,1
+FRRG,0,neither,11,4
+FRRG,1,55 only,81,4
+FRRG,1,neither,7,4
+FRRL,0,neither,18,4
+FRRL,1,neither,2,2
+FRRM,0,neither,2,1
+FRRP,0,neither,2,2
+FRRP,1,55 only,2,2
+FRRQ,0,neither,1,1
+FRRR,0,neither,1,1
+FRRR,1,both CDR1 and 55,1,1
+FRRS,0,neither,1,1
+FRRV,0,55 only,1,1
+FRRV,0,CDR1 only,1,1
+FRRV,1,55 only,1,1
+FRRV,1,neither,1,1
+FRRW,0,neither,3,2
+FRRW,1,55 only,3,3
+FRRY,0,55 only,1,1
+FRSD,1,neither,1,1
+FRSW,1,55 only,1,1
+FRVQ,0,neither,1,1
+FRVV,1,neither,1,1
+FSCF,0,neither,1,1
+FSCN,1,neither,1,1
+FSCS,1,neither,1,1
+FSCT,1,neither,2,1
+FSDR,0,neither,1,1
+FSEE,0,neither,1,1
+FSEW,0,neither,1,1
+FSGE,1,neither,2,1
+FSGL,0,neither,1,1
+FSHL,1,55 only,1,1
+FSLL,0,neither,1,1
+FSLR,0,neither,1,1
+FSLW,0,neither,1,1
+FSLW,1,neither,1,1
+FSNG,1,55 only,2,1
+FSPL,0,neither,1,1
+FSPP,0,55 only,1,1
+FSQF,0,neither,1,1
+FSRA,0,neither,5,2
+FSRA,1,55 only,5,2
+FSRA,1,neither,1,1
+FSRE,0,55 only,1,1
+FSRE,0,neither,1,1
+FSRE,1,55 only,5,2
+FSRF,0,neither,13,2
+FSRF,1,neither,1,1
+FSRG,0,neither,2,2
+FSRG,1,55 only,30,4
+FSRL,0,neither,13,3
+FSRL,1,55 only,2,1
+FSRL,1,neither,1,1
+FSRP,0,neither,1,1
+FSRP,1,55 only,2,1
+FSRR,0,neither,2,1
+FSRR,1,55 only,1,1
+FSRS,1,55 only,1,1
+FSRV,1,55 only,3,2
+FSRW,1,55 only,1,1
+FSRY,0,neither,2,1
+FSSE,0,neither,1,1
+FSSV,0,neither,1,1
+FSVE,0,neither,1,1
+FSYG,0,55 only,1,1
+FTDE,0,neither,1,1
+FTFE,0,CDR1 only,1,1
+FTIE,0,neither,1,1
+FTLL,0,neither,2,1
+FTNW,1,55 only,1,1
+FTPF,0,neither,1,1
+FTPG,1,55 only,1,1
+FTQD,0,neither,1,1
+FTRA,1,55 only,3,1
+FTRD,1,55 only,1,1
+FTRE,0,neither,2,1
+FTRE,1,55 only,3,1
+FTRF,0,neither,18,2
+FTRF,1,neither,2,1
+FTRG,0,55 only,1,1
+FTRG,0,neither,6,2
+FTRG,1,55 only,22,4
+FTRG,1,both CDR1 and 55,1,1
+FTRG,1,neither,2,1
+FTRK,0,neither,1,1
+FTRL,0,neither,5,2
+FTRM,0,neither,5,2
+FTRP,1,55 only,2,2
+FTRP,1,neither,1,1
+FTRV,0,55 only,1,1
+FTRW,0,neither,2,2
+FTRW,1,neither,1,1
+FTYA,1,55 only,1,1
+FVAI,0,neither,2,2
+FVAI,1,neither,2,1
+FVEV,1,neither,1,1
+FVFG,1,55 only,1,1
+FVGA,1,neither,1,1
+FVGG,1,55 only,1,1
+FVHA,1,55 only,1,1
+FVHF,0,neither,1,1
+FVHG,1,55 only,1,1
+FVIG,1,55 only,1,1
+FVKF,1,55 only,1,1
+FVLL,0,neither,1,1
+FVPA,0,neither,3,1
+FVPG,1,55 only,3,2
+FVPP,1,neither,1,1
+FVQF,0,neither,2,1
+FVQG,1,55 only,1,1
+FVRA,0,55 only,2,1
+FVRA,0,neither,1,1
+FVRA,1,55 only,10,3
+FVRC,0,neither,1,1
+FVRE,0,neither,1,1
+FVRE,1,55 only,3,3
+FVRE,1,neither,1,1
+FVRF,0,55 only,1,1
+FVRF,0,CDR1 only,3,2
+FVRF,0,neither,51,5
+FVRF,1,neither,9,3
+FVRG,0,55 only,15,5
+FVRG,0,CDR1 only,1,1
+FVRG,0,neither,13,2
+FVRG,1,55 only,86,5
+FVRG,1,both CDR1 and 55,4,3
+FVRG,1,neither,2,2
+FVRK,1,55 only,1,1
+FVRL,0,neither,3,3
+FVRP,0,55 only,1,1
+FVRP,1,55 only,1,1
+FVRQ,1,55 only,1,1
+FVRR,0,neither,1,1
+FVRR,1,55 only,5,3
+FVRS,1,55 only,2,2
+FVRS,1,neither,1,1
+FVRV,0,neither,1,1
+FVRV,1,55 only,2,2
+FVRV,1,neither,1,1
+FVRW,0,neither,1,1
+FVRW,1,55 only,1,1
+FVRY,0,neither,3,2
+FVRY,1,neither,1,1
+FVWG,1,55 only,1,1
+FVYR,1,neither,1,1
+FWKA,1,55 only,1,1
+FWLG,1,55 only,1,1
+FWQW,0,neither,1,1
+FWRA,1,55 only,3,3
+FWRE,1,neither,1,1
+FWRF,0,neither,1,1
+FWRG,0,55 only,3,3
+FWRG,0,neither,1,1
+FWRG,1,55 only,8,4
+FWRG,1,neither,2,2
+FWRL,0,neither,1,1
+FWRW,1,55 only,1,1
+FWVS,0,neither,1,1
+FWVT,0,neither,1,1
+FYHA,1,55 only,1,1
+FYKK,1,neither,1,1
+FYRF,0,neither,7,3
+FYRG,1,55 only,3,1
+FYRL,0,neither,1,1
+FYRM,0,neither,1,1
+FYRV,0,neither,1,1
+FYRY,0,neither,1,1
+FYYF,0,neither,1,1
+GAIL,0,neither,1,1
+GAPW,0,neither,1,1
+GARG,0,55 only,1,1
+GARG,1,55 only,1,1
+GAVW,0,neither,1,1
+GDGL,0,neither,1,1
+GDPW,0,neither,1,1
+GDRW,0,neither,1,1
+GEIW,0,CDR1 only,1,1
+GELA,0,neither,1,1
+GELW,0,neither,3,2
+GEPW,0,neither,1,1
+GERA,1,55 only,1,1
+GERC,0,neither,1,1
+GERG,0,neither,1,1
+GERG,1,55 only,3,2
+GERI,0,neither,1,1
+GERL,0,neither,7,3
+GERL,1,CDR1 only,1,1
+GERT,0,CDR1 only,1,1
+GERV,1,55 only,1,1
+GGAW,0,neither,1,1
+GGEG,1,CDR1 only,1,1
+GGFW,0,neither,2,2
+GGKG,0,neither,1,1
+GGKR,0,neither,2,2
+GGKR,1,neither,2,1
+GGLG,0,CDR1 only,1,1
+GGLL,0,neither,1,1
+GGLR,0,neither,1,1
+GGLR,1,neither,1,1
+GGLW,0,CDR1 only,1,1
+GGLW,0,neither,13,4
+GGLW,1,neither,1,1
+GGNR,1,neither,1,1
+GGNW,0,CDR1 only,1,1
+GGPG,0,neither,1,1
+GGPW,0,neither,7,2
+GGPW,1,neither,1,1
+GGRA,1,55 only,1,1
+GGRG,0,55 only,2,1
+GGRG,0,neither,2,2
+GGRG,1,55 only,1,1
+GGRM,0,neither,1,1
+GGRR,0,neither,1,1
+GGRV,0,CDR1 only,2,1
+GGRV,1,55 only,1,1
+GGRW,0,neither,1,1
+GGSG,0,neither,1,1
+GGVW,0,neither,3,1
+GNRA,1,neither,1,1
+GQRF,0,neither,3,1
+GQRL,0,neither,8,2
+GQRP,0,neither,1,1
+GQRV,0,neither,1,1
+GQRW,0,neither,1,1
+GRPW,0,neither,1,1
+GSQV,1,55 only,1,1
+GVPK,1,neither,1,1
+HARF,0,neither,1,1
+HARL,0,neither,15,4
+HARL,1,neither,1,1
+HARP,0,neither,1,1
+HARR,0,neither,1,1
+HARW,0,neither,8,2
+HARY,0,neither,1,1
+HDGF,0,neither,1,1
+HDHF,0,neither,1,1
+HDRF,0,neither,1,1
+HDRL,0,neither,3,2
+HDRQ,0,neither,1,1
+HDRW,0,neither,1,1
+HDRY,0,neither,1,1
+HDTP,1,55 only,1,1
+HECT,1,neither,1,1
+HEGL,0,neither,1,1
+HELP,1,55 only,1,1
+HELW,0,neither,2,2
+HEPP,0,neither,1,1
+HERA,1,55 only,3,2
+HERE,0,neither,2,1
+HERE,1,55 only,1,1
+HERE,1,neither,2,1
+HERF,0,CDR1 only,2,1
+HERF,0,neither,32,5
+HERF,1,neither,1,1
+HERG,0,55 only,1,1
+HERG,0,neither,3,2
+HERG,1,55 only,14,3
+HERG,1,neither,3,2
+HERI,0,neither,1,1
+HERL,0,CDR1 only,2,1
+HERL,0,neither,161,6
+HERL,1,55 only,1,1
+HERL,1,CDR1 only,10,4
+HERL,1,neither,13,4
+HERM,0,neither,13,4
+HERP,0,neither,6,2
+HERP,1,55 only,1,1
+HERQ,0,neither,1,1
+HERR,0,neither,2,1
+HERR,1,neither,1,1
+HERS,0,neither,4,1
+HERT,0,neither,1,1
+HERV,0,neither,10,3
+HERV,1,55 only,1,1
+HERV,1,CDR1 only,1,1
+HERV,1,neither,1,1
+HERW,0,neither,11,5
+HERW,1,55 only,1,1
+HERY,0,neither,2,1
+HETL,0,neither,1,1
+HGFW,0,neither,1,1
+HGGL,0,neither,1,1
+HGLL,1,neither,1,1
+HGLR,0,neither,1,1
+HGLW,0,neither,6,4
+HGPW,0,neither,1,1
+HGRE,0,neither,1,1
+HGRF,0,neither,2,2
+HGRL,0,neither,8,5
+HGRS,0,neither,1,1
+HGRW,0,neither,2,2
+HGRW,1,neither,1,1
+HGRY,0,neither,1,1
+HHRL,0,neither,4,3
+HHRL,1,neither,1,1
+HKAE,0,CDR1 only,1,1
+HKEE,0,neither,1,1
+HKLY,0,neither,1,1
+HKPL,0,neither,1,1
+HKRA,1,55 only,1,1
+HKRF,0,neither,2,2
+HKRL,0,neither,10,2
+HKRL,1,neither,1,1
+HKRM,0,neither,2,1
+HKRV,0,neither,1,1
+HKRW,0,neither,1,1
+HLRL,0,neither,9,2
+HLRL,1,neither,1,1
+HLRV,0,neither,1,1
+HMRI,0,neither,1,1
+HNQW,0,neither,1,1
+HNRL,0,neither,1,1
+HPGQ,0,neither,1,1
+HPPL,0,neither,1,1
+HPRF,0,neither,2,1
+HPRL,0,neither,12,2
+HPRM,0,neither,1,1
+HPRS,0,neither,1,1
+HPRW,0,neither,2,2
+HPTL,0,neither,2,1
+HQCM,0,neither,1,1
+HQHL,0,neither,2,2
+HQHL,1,neither,1,1
+HQLL,0,neither,1,1
+HQLM,0,neither,1,1
+HQQD,0,neither,1,1
+HQQL,0,neither,2,1
+HQRA,0,neither,1,1
+HQRC,1,neither,1,1
+HQRE,0,neither,2,1
+HQRE,1,neither,1,1
+HQRF,0,neither,39,4
+HQRG,0,55 only,4,1
+HQRG,0,both CDR1 and 55,1,1
+HQRG,0,neither,1,1
+HQRG,1,55 only,11,1
+HQRG,1,both CDR1 and 55,1,1
+HQRG,1,neither,1,1
+HQRH,0,neither,2,1
+HQRK,0,neither,3,2
+HQRL,0,CDR1 only,2,1
+HQRL,0,neither,404,6
+HQRL,1,neither,36,4
+HQRM,0,neither,13,3
+HQRM,1,CDR1 only,1,1
+HQRM,1,neither,1,1
+HQRN,0,neither,1,1
+HQRP,0,neither,1,1
+HQRQ,0,neither,1,1
+HQRR,0,neither,2,1
+HQRS,0,neither,13,4
+HQRT,0,neither,1,1
+HQRV,0,neither,16,4
+HQRV,1,55 only,1,1
+HQRV,1,CDR1 only,1,1
+HQRV,1,neither,2,1
+HQRW,0,neither,23,4
+HQRW,1,neither,1,1
+HQRY,0,neither,3,2
+HQSA,0,neither,1,1
+HQSL,0,neither,1,1
+HQSV,0,neither,1,1
+HQYS,0,neither,1,1
+HRLW,0,neither,4,1
+HRRF,0,neither,1,1
+HRRL,0,neither,9,2
+HRRM,0,neither,2,1
+HRRQ,0,neither,1,1
+HSRL,0,neither,5,3
+HSRR,0,neither,1,1
+HSRS,0,neither,1,1
+HTAE,0,neither,1,1
+HTRF,0,neither,1,1
+HTRL,0,neither,8,3
+HTRS,0,neither,1,1
+IAEW,0,neither,1,1
+IAKW,0,neither,1,1
+IALW,0,neither,11,2
+IAPF,0,neither,1,1
+IAPW,0,neither,3,1
+IAPW,1,neither,1,1
+IARA,1,55 only,2,2
+IARE,1,55 only,1,1
+IARF,0,neither,3,1
+IARF,1,neither,1,1
+IARG,0,55 only,1,1
+IARG,1,55 only,5,3
+IARL,1,neither,1,1
+IARS,0,neither,1,1
+IARV,1,55 only,1,1
+IARV,1,neither,1,1
+IARW,0,neither,3,2
+ICLW,0,neither,1,1
+IDDF,0,neither,1,1
+IDEF,0,neither,1,1
+IDFW,0,neither,1,1
+IDKW,0,neither,1,1
+IDLF,0,neither,1,1
+IDLW,0,neither,11,3
+IDMW,0,neither,2,1
+IDPG,1,55 only,1,1
+IDPV,1,55 only,1,1
+IDPW,0,neither,2,1
+IDRF,0,neither,1,1
+IDRG,1,55 only,6,2
+IDRL,0,neither,3,3
+IDRR,1,55 only,1,1
+IDRT,0,neither,1,1
+IDRV,0,neither,1,1
+IECG,1,55 only,1,1
+IEDW,0,neither,1,1
+IEFW,0,neither,2,2
+IEGG,1,55 only,1,1
+IEGW,1,55 only,1,1
+IEHF,0,neither,1,1
+IEHG,0,neither,1,1
+IEHG,1,55 only,1,1
+IEIW,0,neither,3,3
+IELG,1,55 only,2,2
+IELW,0,neither,22,3
+IELW,1,neither,2,2
+IEMW,0,neither,2,2
+IENG,1,55 only,1,1
+IEPA,0,55 only,1,1
+IEPG,1,55 only,2,2
+IEPL,1,55 only,1,1
+IEPV,1,55 only,1,1
+IEPW,0,neither,4,3
+IEQG,1,55 only,1,1
+IERA,1,55 only,7,2
+IERC,0,neither,1,1
+IERD,1,55 only,1,1
+IERE,0,55 only,2,2
+IERE,1,55 only,4,3
+IERF,0,neither,32,3
+IERF,1,neither,5,2
+IERG,0,55 only,11,4
+IERG,0,both CDR1 and 55,2,1
+IERG,0,neither,9,2
+IERG,1,55 only,99,5
+IERG,1,both CDR1 and 55,2,2
+IERG,1,neither,3,3
+IERI,0,neither,2,1
+IERI,1,55 only,1,1
+IERL,0,55 only,1,1
+IERL,0,neither,8,3
+IERL,1,neither,2,1
+IERP,0,neither,1,1
+IERQ,1,55 only,3,2
+IERR,1,55 only,6,4
+IERS,1,55 only,1,1
+IERT,1,55 only,4,1
+IERV,0,neither,1,1
+IERV,1,55 only,19,4
+IERW,0,neither,2,1
+IERW,1,55 only,1,1
+IERW,1,CDR1 only,1,1
+IERY,0,neither,1,1
+IESG,1,55 only,1,1
+IEVW,0,neither,3,2
+IEVW,1,neither,5,1
+IGFF,1,neither,1,1
+IGFL,0,neither,1,1
+IGFW,0,neither,13,4
+IGFW,1,neither,3,2
+IGGF,0,neither,1,1
+IGHV,1,55 only,1,1
+IGHW,0,neither,2,2
+IGIW,0,neither,4,3
+IGKW,0,neither,1,1
+IGLC,0,CDR1 only,1,1
+IGLC,0,neither,6,2
+IGLE,1,55 only,2,1
+IGLF,0,neither,3,2
+IGLG,0,neither,5,2
+IGLL,0,neither,4,2
+IGLR,0,neither,8,1
+IGLS,0,neither,6,1
+IGLV,0,neither,1,1
+IGLW,0,55 only,8,2
+IGLW,0,CDR1 only,14,2
+IGLW,0,neither,875,6
+IGLW,1,55 only,1,1
+IGLW,1,CDR1 only,2,1
+IGLW,1,neither,70,5
+IGLY,0,neither,6,1
+IGMW,0,neither,5,1
+IGNV,0,neither,1,1
+IGPL,0,neither,1,1
+IGPW,0,55 only,1,1
+IGPW,0,CDR1 only,1,1
+IGPW,0,neither,40,5
+IGPW,1,neither,2,2
+IGQW,0,neither,1,1
+IGRD,0,55 only,1,1
+IGRE,1,55 only,2,1
+IGRF,0,neither,3,1
+IGRG,0,55 only,5,3
+IGRG,0,both CDR1 and 55,1,1
+IGRG,1,55 only,7,3
+IGRG,1,neither,1,1
+IGRI,0,neither,1,1
+IGRK,0,neither,1,1
+IGRS,1,55 only,1,1
+IGRV,1,55 only,3,2
+IGRW,0,neither,13,2
+IGRW,1,neither,3,2
+IGSA,1,55 only,1,1
+IGTW,0,neither,1,1
+IGVL,1,neither,1,1
+IGVW,0,neither,13,4
+IGVW,1,CDR1 only,1,1
+IGVW,1,neither,19,3
+IIPV,1,55 only,1,1
+IKRE,1,55 only,2,1
+IKRG,1,55 only,1,1
+IKRV,1,55 only,1,1
+ILDE,0,neither,1,1
+ILRW,1,55 only,1,1
+INLW,0,neither,2,2
+INMW,0,neither,1,1
+INRG,1,55 only,1,1
+IPLW,0,neither,2,1
+IQLW,0,neither,3,2
+IQRG,1,55 only,1,1
+IQRL,0,neither,2,2
+IQRP,0,neither,1,1
+IQYL,0,neither,1,1
+IRLC,0,neither,1,1
+IRLW,0,neither,9,3
+IRPW,0,neither,2,2
+IRPY,0,neither,1,1
+IRRG,0,neither,1,1
+IRRG,1,55 only,1,1
+ISLW,0,neither,1,1
+ISRA,1,55 only,1,1
+ISRG,1,55 only,3,2
+ISRG,1,neither,1,1
+ITLW,0,neither,1,1
+ITRA,1,55 only,1,1
+IVIW,0,neither,1,1
+IVLW,0,neither,2,1
+IWLW,0,neither,1,1
+KCIS,1,neither,1,1
+KDGE,0,neither,1,1
+KEYL,0,neither,1,1
+KFIS,1,neither,1,1
+KGIS,0,CDR1 only,1,1
+KGIS,1,neither,1,1
+KQRW,0,CDR1 only,1,1
+KSVW,0,neither,1,1
+LAGF,0,neither,1,1
+LAHA,1,55 only,1,1
+LAHG,1,55 only,2,1
+LALM,0,neither,1,1
+LALW,0,neither,2,2
+LALW,1,neither,1,1
+LAPF,0,neither,1,1
+LAPG,1,55 only,1,1
+LAPW,0,neither,1,1
+LAQA,1,55 only,1,1
+LARA,1,55 only,1,1
+LARE,1,55 only,2,2
+LARF,0,neither,5,1
+LARG,0,55 only,2,1
+LARG,0,neither,1,1
+LARG,1,55 only,23,5
+LARG,1,neither,2,1
+LARL,0,neither,2,1
+LARP,1,55 only,1,1
+LARS,0,neither,1,1
+LARV,0,neither,1,1
+LARV,1,55 only,1,1
+LDAF,1,neither,1,1
+LDDG,1,neither,1,1
+LDHG,1,55 only,1,1
+LDIW,0,neither,1,1
+LDLW,0,neither,4,3
+LDLW,1,neither,1,1
+LDMW,0,neither,1,1
+LDPR,1,55 only,1,1
+LDQF,1,CDR1 only,1,1
+LDRA,1,55 only,1,1
+LDRE,1,neither,2,1
+LDRF,0,neither,10,3
+LDRG,0,55 only,1,1
+LDRG,1,55 only,10,3
+LDRI,0,neither,1,1
+LDRL,0,CDR1 only,1,1
+LDRL,0,neither,2,1
+LDRN,1,55 only,1,1
+LDRR,0,both CDR1 and 55,1,1
+LDRR,1,55 only,1,1
+LDRS,1,55 only,1,1
+LDRT,1,55 only,1,1
+LDRV,1,55 only,1,1
+LDRW,0,neither,1,1
+LDSG,0,55 only,1,1
+LDSS,1,55 only,1,1
+LDTP,1,55 only,1,1
+LDVI,0,neither,1,1
+LDVW,0,neither,1,1
+LE-Y,1,neither,1,1
+LEAV,1,55 only,1,1
+LECA,1,55 only,1,1
+LECE,1,55 only,1,1
+LECG,1,neither,1,1
+LECP,1,neither,1,1
+LEDE,0,neither,1,1
+LEEV,0,neither,1,1
+LEFI,1,neither,1,1
+LEGG,0,neither,1,1
+LEGG,1,neither,1,1
+LEGL,0,neither,1,1
+LEHA,1,55 only,3,2
+LEHG,1,55 only,4,2
+LEHR,1,neither,1,1
+LEHY,0,neither,1,1
+LELG,0,neither,1,1
+LELG,1,55 only,4,2
+LELW,0,neither,24,4
+LELW,1,neither,2,1
+LEMW,1,neither,1,1
+LEPA,1,55 only,2,1
+LEPF,0,neither,1,1
+LEPG,1,55 only,11,4
+LEPS,0,neither,1,1
+LEPW,0,neither,3,2
+LEPW,1,neither,1,1
+LEQF,0,neither,1,1
+LEQG,1,neither,1,1
+LERA,0,55 only,3,3
+LERA,0,neither,2,1
+LERA,1,55 only,17,5
+LERA,1,both CDR1 and 55,1,1
+LERA,1,neither,1,1
+LERD,0,neither,1,1
+LERD,1,55 only,1,1
+LERE,0,55 only,2,2
+LERE,0,neither,1,1
+LERE,1,55 only,9,4
+LERE,1,both CDR1 and 55,1,1
+LERE,1,neither,2,2
+LERF,0,55 only,1,1
+LERF,0,neither,111,5
+LERF,1,neither,6,2
+LERG,0,55 only,36,4
+LERG,0,CDR1 only,2,2
+LERG,0,both CDR1 and 55,1,1
+LERG,0,neither,20,4
+LERG,1,55 only,235,5
+LERG,1,CDR1 only,1,1
+LERG,1,both CDR1 and 55,7,2
+LERG,1,neither,16,3
+LERH,1,55 only,2,2
+LERI,0,CDR1 only,1,1
+LERI,0,neither,4,2
+LERK,1,55 only,2,2
+LERL,0,CDR1 only,2,2
+LERL,0,neither,22,4
+LERL,1,55 only,1,1
+LERL,1,CDR1 only,1,1
+LERL,1,neither,1,1
+LERP,0,55 only,1,1
+LERP,0,neither,1,1
+LERQ,1,55 only,1,1
+LERQ,1,neither,1,1
+LERR,0,55 only,1,1
+LERR,0,neither,1,1
+LERR,1,55 only,13,4
+LERS,0,neither,3,1
+LERS,1,55 only,2,2
+LERT,1,55 only,3,2
+LERT,1,neither,1,1
+LERV,0,55 only,2,1
+LERV,0,neither,7,1
+LERV,1,55 only,11,3
+LERV,1,both CDR1 and 55,1,1
+LERW,0,neither,4,3
+LERW,1,55 only,7,3
+LERY,0,neither,1,1
+LESG,1,55 only,2,2
+LESG,1,both CDR1 and 55,1,1
+LESI,0,neither,1,1
+LETG,1,55 only,1,1
+LEVF,0,neither,1,1
+LEVW,0,neither,5,3
+LEYG,1,55 only,2,1
+LGCV,1,neither,2,1
+LGFW,0,neither,4,2
+LGFW,1,neither,1,1
+LGHW,0,neither,1,1
+LGHW,1,neither,1,1
+LGIF,0,neither,1,1
+LGIL,0,neither,1,1
+LGIW,0,neither,13,2
+LGIW,1,neither,5,1
+LGKL,0,neither,1,1
+LGKL,1,neither,1,1
+LGLF,0,neither,2,1
+LGLF,1,neither,2,1
+LGLG,0,neither,4,3
+LGLG,1,55 only,1,1
+LGLG,1,neither,2,1
+LGLK,0,neither,1,1
+LGLL,0,neither,5,3
+LGLQ,0,neither,1,1
+LGLR,1,neither,1,1
+LGLS,0,neither,1,1
+LGLW,0,CDR1 only,1,1
+LGLW,0,neither,123,6
+LGLW,1,neither,19,6
+LGLY,0,neither,3,3
+LGMW,0,neither,1,1
+LGPG,0,neither,1,1
+LGPG,1,55 only,1,1
+LGPT,0,neither,2,1
+LGPW,0,neither,17,4
+LGQG,1,both CDR1 and 55,1,1
+LGRD,1,55 only,3,2
+LGRE,1,55 only,3,2
+LGRF,0,neither,4,2
+LGRG,0,55 only,17,2
+LGRG,0,both CDR1 and 55,1,1
+LGRG,0,neither,3,2
+LGRG,1,55 only,21,3
+LGRG,1,both CDR1 and 55,2,2
+LGRG,1,neither,3,3
+LGRI,0,neither,1,1
+LGRV,0,neither,2,2
+LGRW,0,CDR1 only,1,1
+LGRW,0,neither,4,3
+LGSR,1,55 only,1,1
+LGSW,0,neither,2,1
+LGSW,1,neither,1,1
+LGVG,1,55 only,1,1
+LGVW,0,neither,2,1
+LGVW,1,neither,3,2
+LHLW,0,neither,1,1
+LHRF,0,neither,1,1
+LKAV,1,neither,1,1
+LKEV,1,neither,2,1
+LKHG,0,neither,1,1
+LKLW,0,neither,2,1
+LKQF,0,neither,1,1
+LKRA,1,55 only,1,1
+LKRE,1,55 only,2,1
+LKRG,1,55 only,5,3
+LKRG,1,neither,1,1
+LKRV,0,neither,1,1
+LLRL,0,neither,1,1
+LMRG,0,neither,1,1
+LNLW,0,neither,1,1
+LNMW,0,neither,1,1
+LPAA,1,neither,1,1
+LPIW,1,neither,1,1
+LPRF,0,neither,1,1
+LPRL,0,neither,2,2
+LQDF,1,neither,1,1
+LQGG,1,CDR1 only,1,1
+LQHL,0,neither,1,1
+LQLG,1,55 only,2,1
+LQLV,1,55 only,1,1
+LQPG,0,55 only,1,1
+LQPG,1,55 only,4,1
+LQRD,0,neither,1,1
+LQRF,0,neither,1,1
+LQRG,0,neither,1,1
+LQRG,1,55 only,9,4
+LQRG,1,CDR1 only,1,1
+LQRL,0,neither,7,2
+LQRL,1,neither,3,2
+LQRM,0,neither,1,1
+LQRP,0,neither,1,1
+LQRR,1,55 only,1,1
+LQRR,1,both CDR1 and 55,1,1
+LQRT,0,neither,3,1
+LQRV,0,neither,1,1
+LQRW,0,neither,1,1
+LRED,0,neither,1,1
+LRHI,0,neither,1,1
+LRKG,1,55 only,1,1
+LRLG,0,neither,1,1
+LRLW,0,neither,2,2
+LRMW,0,neither,1,1
+LRPW,0,neither,1,1
+LRRG,1,55 only,2,2
+LRRV,0,55 only,1,1
+LSFW,1,neither,1,1
+LSGG,1,55 only,1,1
+LSLR,0,neither,1,1
+LSRG,0,neither,1,1
+LTLW,0,neither,1,1
+LTRE,1,55 only,1,1
+LTRF,0,neither,1,1
+LTRG,0,neither,1,1
+LTRL,0,neither,1,1
+LVLW,0,neither,1,1
+LVLW,1,neither,1,1
+LVRF,0,neither,1,1
+LVRG,0,55 only,1,1
+LVRG,0,neither,3,2
+LVRG,1,55 only,2,1
+LVRG,1,neither,1,1
+LVRL,0,55 only,1,1
+LVVW,0,neither,1,1
+LWCG,0,neither,1,1
+LWLW,0,neither,1,1
+LYRF,0,neither,1,1
+MERF,0,neither,1,1
+MERG,1,55 only,2,1
+MERL,0,neither,1,1
+MERP,1,55 only,1,1
+MERQ,1,55 only,1,1
+MGKF,0,neither,1,1
+MGLW,0,neither,2,1
+MGLW,1,neither,1,1
+MGRA,0,55 only,1,1
+MPEG,1,neither,1,1
+MRGD,1,55 only,1,1
+MRRG,1,55 only,3,1
+NAIW,1,CDR1 only,1,1
+NARG,1,neither,1,1
+NARL,0,neither,1,1
+NDRF,0,neither,1,1
+NDRL,0,neither,1,1
+NDSL,0,neither,1,1
+NELW,0,neither,1,1
+NERA,1,55 only,1,1
+NERF,0,neither,1,1
+NERG,0,55 only,3,1
+NERG,1,55 only,24,2
+NERG,1,neither,1,1
+NERL,0,neither,3,2
+NERL,1,neither,1,1
+NERR,0,neither,1,1
+NERV,1,both CDR1 and 55,1,1
+NERW,0,neither,1,1
+NERW,1,neither,1,1
+NGCV,0,neither,1,1
+NGET,0,neither,1,1
+NGLR,0,neither,1,1
+NGLW,0,neither,5,3
+NGLW,1,neither,1,1
+NGPW,0,neither,2,2
+NGRL,0,neither,1,1
+NGRW,0,neither,1,1
+NNLL,1,neither,1,1
+NNRG,1,55 only,1,1
+NQGL,0,neither,1,1
+NQNW,0,CDR1 only,1,1
+NQRF,0,neither,1,1
+NQRL,0,neither,21,3
+NQSL,0,neither,1,1
+NRRL,0,neither,1,1
+NRRL,1,neither,1,1
+PAPK,0,neither,1,1
+PAPK,1,neither,1,1
+PARA,1,55 only,1,1
+PARS,1,55 only,1,1
+PDRG,1,55 only,2,2
+PDRL,0,neither,1,1
+PELW,0,neither,1,1
+PERF,0,neither,1,1
+PERF,1,neither,1,1
+PERG,0,55 only,1,1
+PERG,0,neither,1,1
+PERG,1,55 only,2,2
+PERG,1,neither,1,1
+PERL,1,CDR1 only,1,1
+PERW,0,neither,1,1
+PGAF,1,neither,1,1
+PGLW,0,neither,3,2
+PGRG,0,neither,1,1
+PQGL,0,neither,1,1
+PQRL,0,neither,1,1
+PQRP,0,neither,1,1
+PQVL,0,neither,1,1
+PRLW,0,neither,1,1
+PVRD,1,55 only,1,1
+QARL,0,neither,1,1
+QERF,0,neither,1,1
+QERL,0,neither,1,1
+QQRI,0,neither,1,1
+QQRL,0,neither,2,2
+QQRL,1,neither,1,1
+QQRQ,0,neither,1,1
+QQRT,0,neither,1,1
+QRQP,0,neither,1,1
+QRRL,0,neither,1,1
+RAQK,1,neither,1,1
+RARG,0,neither,1,1
+RCIR,1,CDR1 only,1,1
+RDRF,0,neither,1,1
+RDRR,0,neither,1,1
+RDRR,1,55 only,1,1
+RERA,1,55 only,2,2
+RERG,0,55 only,2,2
+RERG,1,55 only,2,2
+RERP,0,neither,1,1
+RERS,0,neither,1,1
+RGDL,0,neither,1,1
+RGFW,0,neither,1,1
+RGLC,0,neither,1,1
+RGLL,0,neither,1,1
+RGLW,0,neither,4,4
+RGNW,0,neither,1,1
+RGRA,1,55 only,1,1
+RGRR,0,neither,1,1
+RKRT,0,neither,1,1
+RQGL,0,neither,2,2
+RQRF,0,neither,2,2
+RQRL,0,neither,4,2
+RQRP,0,neither,1,1
+RRQC,1,55 only,1,1
+RVAI,0,neither,1,1
+SAHF,0,neither,1,1
+SAPC,1,neither,2,1
+SARE,1,55 only,1,1
+SARF,0,neither,2,2
+SARG,0,neither,1,1
+SARG,1,55 only,8,2
+SARG,1,neither,1,1
+SARL,0,neither,1,1
+SARL,1,CDR1 only,1,1
+SARW,0,neither,1,1
+SDDG,1,55 only,1,1
+SDLG,1,55 only,1,1
+SDLW,0,neither,1,1
+SDQL,0,neither,1,1
+SDRA,1,55 only,2,1
+SDRF,0,CDR1 only,1,1
+SDRF,0,neither,2,1
+SDRF,1,neither,1,1
+SDRG,1,55 only,5,2
+SDRG,1,neither,1,1
+SDRL,0,neither,3,2
+SDRT,0,neither,1,1
+SDVW,1,neither,1,1
+SECL,1,neither,4,2
+SECM,1,neither,1,1
+SECW,1,neither,1,1
+SEEE,0,neither,1,1
+SEHG,0,55 only,1,1
+SELG,1,55 only,1,1
+SELW,0,neither,2,2
+SELW,1,neither,2,1
+SERA,1,55 only,6,2
+SERC,0,neither,1,1
+SERD,1,55 only,1,1
+SERE,1,55 only,5,3
+SERF,0,CDR1 only,1,1
+SERF,0,neither,43,3
+SERF,1,CDR1 only,1,1
+SERF,1,neither,3,2
+SERG,0,55 only,6,2
+SERG,0,neither,6,3
+SERG,1,55 only,85,6
+SERG,1,neither,1,1
+SERK,1,55 only,1,1
+SERL,0,CDR1 only,1,1
+SERL,0,neither,27,4
+SERL,1,55 only,1,1
+SERL,1,neither,1,1
+SERP,0,neither,1,1
+SERP,1,55 only,1,1
+SERQ,0,neither,1,1
+SERQ,1,55 only,1,1
+SERR,0,neither,2,1
+SERR,1,55 only,3,2
+SERS,0,neither,1,1
+SERT,1,55 only,1,1
+SERV,0,neither,7,2
+SERV,1,55 only,1,1
+SERV,1,neither,1,1
+SERW,0,neither,4,2
+SERW,1,55 only,3,1
+SERY,1,55 only,1,1
+SESF,0,neither,1,1
+SESW,0,neither,1,1
+SFRA,0,neither,1,1
+SGCW,1,neither,1,1
+SGKL,0,neither,2,2
+SGLW,0,CDR1 only,1,1
+SGLW,0,neither,26,5
+SGLW,1,CDR1 only,1,1
+SGLW,1,neither,1,1
+SGMW,0,neither,1,1
+SGPW,0,neither,3,2
+SGQW,0,neither,1,1
+SGRA,0,55 only,2,1
+SGRA,1,55 only,14,1
+SGRE,1,55 only,1,1
+SGRE,1,neither,1,1
+SGRG,0,55 only,1,1
+SGRG,0,neither,1,1
+SGRG,1,55 only,5,4
+SGRI,1,neither,1,1
+SGRL,0,neither,4,3
+SGRL,1,neither,1,1
+SGRM,1,55 only,1,1
+SGRV,0,neither,2,2
+SGRW,0,neither,4,2
+SGRW,1,neither,1,1
+SGSG,1,55 only,1,1
+SGVW,0,neither,3,3
+SGVW,1,neither,1,1
+SIRP,0,neither,1,1
+SKLL,0,neither,1,1
+SKMG,0,neither,1,1
+SKRG,1,55 only,1,1
+SKRL,0,neither,4,3
+SKRL,1,neither,1,1
+SKRV,0,neither,1,1
+SKRW,0,neither,1,1
+SLRA,1,neither,1,1
+SLRL,0,neither,1,1
+SLRM,0,neither,1,1
+SLRS,0,neither,1,1
+SLRW,0,neither,1,1
+SNPN,0,neither,1,1
+SNRE,1,55 only,1,1
+SNRF,0,neither,1,1
+SNRG,0,55 only,3,1
+SNRG,1,55 only,6,1
+SNRG,1,neither,1,1
+SPGE,0,neither,1,1
+SPRA,1,55 only,1,1
+SPRG,1,55 only,1,1
+SPRL,0,neither,1,1
+SPRV,0,neither,1,1
+SQEQ,0,neither,1,1
+SQFV,0,neither,1,1
+SQHL,0,neither,1,1
+SQLL,0,neither,3,2
+SQPF,0,neither,1,1
+SQPL,0,neither,3,2
+SQQE,0,neither,2,2
+SQQE,1,neither,1,1
+SQRA,0,neither,1,1
+SQRE,1,55 only,1,1
+SQRF,0,55 only,1,1
+SQRF,0,neither,9,3
+SQRF,1,neither,1,1
+SQRG,1,55 only,1,1
+SQRH,0,neither,1,1
+SQRI,0,neither,1,1
+SQRL,0,neither,81,5
+SQRL,1,neither,5,3
+SQRM,0,neither,3,3
+SQRP,0,neither,1,1
+SQRQ,0,neither,1,1
+SQRR,0,neither,2,2
+SQRS,0,neither,6,2
+SQRV,0,neither,2,2
+SQRW,0,neither,4,3
+SQRW,1,neither,1,1
+SQRY,0,neither,1,1
+SRHT,0,neither,1,1
+SRLW,0,neither,2,2
+SRRA,0,neither,1,1
+SRRD,1,55 only,1,1
+SRRG,1,CDR1 only,1,1
+SRRL,0,neither,1,1
+SRRS,0,neither,1,1
+SRRV,0,neither,5,1
+SRRV,1,neither,1,1
+SRRW,0,neither,1,1
+SRVW,0,neither,1,1
+SSQM,0,neither,1,1
+SSRG,1,55 only,1,1
+SSRL,0,neither,1,1
+SSRL,1,55 only,1,1
+SSRW,0,neither,7,1
+STPR,1,neither,1,1
+SVAI,1,neither,1,1
+SVRF,0,neither,1,1
+SVRG,1,55 only,1,1
+SVRL,1,neither,1,1
+SVRR,0,55 only,1,1
+SVRR,1,55 only,1,1
+SYRV,0,neither,1,1
+TALW,0,neither,1,1
+TAPK,0,neither,1,1
+TDRE,1,55 only,1,1
+TECL,1,neither,1,1
+TELW,0,neither,1,1
+TERA,1,55 only,1,1
+TERE,1,55 only,1,1
+TERF,0,neither,1,1
+TERG,0,55 only,1,1
+TERG,1,55 only,5,3
+TERG,1,CDR1 only,1,1
+TERL,0,neither,1,1
+TERV,0,neither,1,1
+TGKL,0,neither,1,1
+TGLL,0,neither,1,1
+TGLW,0,neither,9,3
+TGLW,1,neither,1,1
+TGLY,0,neither,1,1
+TGMW,0,neither,1,1
+TGPW,0,neither,1,1
+TGRW,1,55 only,1,1
+TGYW,0,neither,1,1
+TGYW,1,neither,1,1
+TKLG,0,55 only,1,1
+TKRL,0,neither,1,1
+TKVW,0,neither,1,1
+TMRF,0,neither,1,1
+TNLW,0,neither,1,1
+TQMW,0,neither,1,1
+TQRE,0,neither,2,2
+TQRF,1,neither,1,1
+TQRL,0,neither,2,2
+TRRL,0,neither,1,1
+TWPW,0,neither,1,1
+VADL,0,CDR1 only,1,1
+VADL,0,neither,1,1
+VADL,1,neither,1,1
+VAEW,0,neither,1,1
+VAFW,0,neither,2,1
+VAFY,0,neither,1,1
+VAIW,0,neither,9,2
+VAIW,1,neither,1,1
+VALL,0,neither,1,1
+VALR,0,neither,4,3
+VALS,0,neither,1,1
+VALS,1,neither,1,1
+VALW,0,neither,34,6
+VALW,1,neither,7,2
+VAPW,0,neither,6,3
+VAQW,0,neither,2,1
+VARA,1,55 only,2,1
+VARC,0,neither,1,1
+VARE,1,55 only,2,1
+VARF,0,neither,3,3
+VARG,0,55 only,4,2
+VARG,0,neither,2,1
+VARG,1,55 only,14,1
+VARG,1,neither,5,1
+VARL,0,neither,2,2
+VARL,1,neither,1,1
+VARN,1,55 only,2,1
+VARP,1,55 only,1,1
+VARR,0,neither,1,1
+VARS,0,CDR1 only,1,1
+VARS,1,55 only,1,1
+VARV,1,55 only,1,1
+VARW,0,55 only,2,1
+VARW,0,neither,1,1
+VARW,1,55 only,2,2
+VARW,1,neither,2,2
+VAVW,0,neither,5,2
+VCGW,0,neither,1,1
+VDDE,0,neither,1,1
+VDFR,0,neither,1,1
+VDFW,0,neither,7,2
+VDFW,1,neither,3,2
+VDHG,1,55 only,1,1
+VDIR,0,neither,1,1
+VDIW,0,neither,2,2
+VDLE,1,55 only,1,1
+VDLG,1,55 only,2,2
+VDLL,0,neither,1,1
+VDLR,1,neither,1,1
+VDLW,0,55 only,1,1
+VDLW,0,CDR1 only,2,2
+VDLW,0,neither,43,6
+VDLW,1,neither,10,3
+VDPG,0,55 only,1,1
+VDPW,0,neither,3,2
+VDRA,0,neither,1,1
+VDRA,1,55 only,3,3
+VDRA,1,both CDR1 and 55,1,1
+VDRF,0,neither,6,1
+VDRG,0,55 only,3,1
+VDRG,0,neither,3,3
+VDRG,1,55 only,19,3
+VDRG,1,neither,1,1
+VDRI,0,neither,1,1
+VDRM,1,55 only,1,1
+VDRP,1,neither,1,1
+VDRR,1,55 only,1,1
+VDRR,1,neither,1,1
+VDRS,1,55 only,1,1
+VDRV,1,55 only,2,2
+VDRW,0,55 only,3,1
+VDRW,0,neither,2,1
+VDRW,1,neither,1,1
+VDSF,0,neither,1,1
+VDTW,0,neither,3,2
+VDVW,0,neither,5,2
+VDVY,0,neither,1,1
+VDYG,1,55 only,1,1
+VEAW,0,neither,2,1
+VECA,1,55 only,1,1
+VECE,1,neither,1,1
+VECF,1,neither,1,1
+VECG,1,55 only,1,1
+VECI,1,55 only,1,1
+VECW,0,neither,1,1
+VEDG,1,55 only,2,1
+VEFG,1,55 only,1,1
+VEFH,0,neither,1,1
+VEFR,0,neither,1,1
+VEFT,0,neither,1,1
+VEFW,0,neither,17,5
+VEFW,1,neither,2,1
+VEGA,1,neither,1,1
+VEGF,0,neither,1,1
+VEGG,0,neither,2,1
+VEGG,1,55 only,4,4
+VEGG,1,neither,2,2
+VEGL,0,neither,1,1
+VEGV,0,neither,1,1
+VEHA,0,both CDR1 and 55,1,1
+VEHE,0,neither,1,1
+VEHF,0,neither,1,1
+VEHG,0,neither,1,1
+VEHG,1,55 only,5,3
+VEHG,1,neither,1,1
+VEHW,0,neither,4,1
+VEIG,1,neither,1,1
+VEIR,0,neither,2,1
+VEIW,0,neither,10,5
+VEIY,0,neither,1,1
+VEKW,0,neither,2,1
+VELC,1,55 only,1,1
+VELF,0,55 only,1,1
+VELF,0,CDR1 only,1,1
+VELF,0,neither,2,2
+VELG,0,neither,4,2
+VELG,1,55 only,11,3
+VELG,1,neither,8,1
+VELH,0,neither,1,1
+VELL,0,neither,1,1
+VELL,1,neither,2,2
+VELR,0,neither,2,2
+VELR,1,neither,5,1
+VELS,0,neither,3,1
+VELT,1,CDR1 only,1,1
+VELW,0,55 only,1,1
+VELW,0,CDR1 only,1,1
+VELW,0,neither,123,6
+VELW,1,55 only,4,1
+VELW,1,CDR1 only,1,1
+VELW,1,both CDR1 and 55,1,1
+VELW,1,neither,21,4
+VELY,0,neither,3,2
+VEMW,0,neither,2,2
+VENE,0,CDR1 only,1,1
+VEPA,1,55 only,1,1
+VEPC,0,neither,2,1
+VEPF,0,neither,2,2
+VEPG,0,neither,2,1
+VEPG,1,55 only,7,2
+VEPG,1,neither,2,1
+VEPW,0,55 only,1,1
+VEPW,0,neither,23,3
+VEPW,1,neither,2,1
+VEQG,0,55 only,1,1
+VEQG,1,55 only,3,2
+VEQW,0,neither,2,1
+VERA,0,55 only,7,3
+VERA,0,neither,2,2
+VERA,1,55 only,32,6
+VERA,1,neither,4,2
+VERC,0,CDR1 only,2,2
+VERC,0,neither,3,2
+VERC,1,55 only,1,1
+VERE,0,neither,3,2
+VERE,1,55 only,7,3
+VERE,1,neither,1,1
+VERF,0,CDR1 only,4,1
+VERF,0,neither,77,3
+VERF,1,55 only,1,1
+VERF,1,neither,8,3
+VERG,0,55 only,49,6
+VERG,0,CDR1 only,1,1
+VERG,0,neither,35,3
+VERG,1,55 only,336,6
+VERG,1,CDR1 only,2,2
+VERG,1,both CDR1 and 55,6,4
+VERG,1,neither,62,4
+VERI,0,neither,5,2
+VERI,1,55 only,1,1
+VERK,0,55 only,1,1
+VERK,1,55 only,2,2
+VERL,0,neither,29,4
+VERL,1,55 only,1,1
+VERL,1,neither,6,1
+VERM,1,55 only,2,2
+VERP,0,55 only,1,1
+VERP,0,neither,2,2
+VERP,1,55 only,4,1
+VERP,1,neither,2,1
+VERQ,1,55 only,2,1
+VERQ,1,neither,1,1
+VERR,0,55 only,1,1
+VERR,0,neither,2,2
+VERR,1,55 only,8,2
+VERR,1,neither,2,2
+VERS,0,neither,4,4
+VERS,1,55 only,2,1
+VERS,1,neither,1,1
+VERT,0,55 only,1,1
+VERT,1,55 only,1,1
+VERV,0,55 only,1,1
+VERV,0,CDR1 only,1,1
+VERV,0,neither,9,4
+VERV,1,55 only,13,4
+VERV,1,CDR1 only,1,1
+VERV,1,neither,3,1
+VERW,0,55 only,3,2
+VERW,0,CDR1 only,1,1
+VERW,0,neither,17,4
+VERW,1,55 only,19,3
+VERW,1,CDR1 only,1,1
+VERW,1,neither,5,2
+VERY,0,neither,4,2
+VERY,1,neither,1,1
+VESF,0,neither,1,1
+VESG,1,CDR1 only,1,1
+VESG,1,neither,1,1
+VESQ,0,neither,1,1
+VESV,0,neither,1,1
+VESW,0,neither,5,3
+VETG,1,55 only,1,1
+VETW,0,neither,1,1
+VEVG,1,55 only,1,1
+VEVW,0,neither,19,3
+VEVW,1,neither,1,1
+VEWW,0,neither,1,1
+VEYA,0,neither,1,1
+VEYE,1,neither,1,1
+VEYW,0,neither,1,1
+VGAG,0,neither,2,1
+VGAG,1,CDR1 only,1,1
+VGAW,0,neither,5,3
+VGCW,0,neither,1,1
+VGCW,1,neither,2,2
+VGDL,0,neither,1,1
+VGEW,0,neither,2,2
+VGFF,0,neither,1,1
+VGFG,0,neither,1,1
+VGFL,0,neither,3,3
+VGFR,0,neither,2,2
+VGFR,1,neither,1,1
+VGFW,0,CDR1 only,3,2
+VGFW,0,neither,105,6
+VGFW,1,both CDR1 and 55,1,1
+VGFW,1,neither,17,5
+VGGE,0,neither,3,1
+VGGF,0,neither,1,1
+VGGF,1,neither,1,1
+VGGG,0,neither,2,1
+VGGW,0,neither,3,1
+VGHC,1,neither,1,1
+VGHG,0,neither,1,1
+VGHG,1,55 only,1,1
+VGHG,1,neither,1,1
+VGHW,0,neither,14,3
+VGIC,1,neither,1,1
+VGIE,0,neither,1,1
+VGIF,0,neither,1,1
+VGIG,0,neither,1,1
+VGIL,0,neither,1,1
+VGIR,0,neither,3,2
+VGIS,0,neither,1,1
+VGIW,0,neither,53,6
+VGIW,1,neither,2,2
+VGKE,1,neither,1,1
+VGKL,0,neither,1,1
+VGKR,0,neither,1,1
+VGKW,0,neither,1,1
+VGLA,0,neither,6,4
+VGLA,1,neither,1,1
+VGLC,0,neither,19,6
+VGLC,1,neither,3,3
+VGLE,0,neither,1,1
+VGLF,0,neither,6,4
+VGLF,1,neither,3,1
+VGLG,0,55 only,3,2
+VGLG,0,CDR1 only,4,2
+VGLG,0,both CDR1 and 55,1,1
+VGLG,0,neither,50,5
+VGLG,1,neither,16,3
+VGLH,1,neither,1,1
+VGLK,0,neither,1,1
+VGLL,0,CDR1 only,1,1
+VGLL,0,neither,39,5
+VGLL,1,neither,6,4
+VGLM,0,neither,4,3
+VGLP,0,neither,1,1
+VGLR,0,CDR1 only,1,1
+VGLR,0,neither,53,6
+VGLR,1,neither,7,3
+VGLS,0,neither,8,5
+VGLS,1,neither,1,1
+VGLV,0,neither,2,2
+VGLV,1,neither,1,1
+VGLW,0,55 only,17,6
+VGLW,0,CDR1 only,67,7
+VGLW,0,both CDR1 and 55,2,1
+VGLW,0,neither,3149,8
+VGLW,1,55 only,9,3
+VGLW,1,CDR1 only,5,3
+VGLW,1,neither,420,8
+VGLY,0,neither,19,6
+VGLY,1,neither,1,1
+VGMW,0,neither,3,1
+VGPA,1,neither,1,1
+VGPC,0,neither,6,3
+VGPC,1,neither,1,1
+VGPE,0,neither,1,1
+VGPF,0,neither,1,1
+VGPG,0,55 only,1,1
+VGPG,0,CDR1 only,1,1
+VGPG,0,neither,14,4
+VGPG,1,neither,2,2
+VGPL,0,neither,5,3
+VGPL,1,neither,2,2
+VGPR,0,neither,10,3
+VGPS,0,neither,1,1
+VGPT,0,neither,1,1
+VGPV,0,neither,1,1
+VGPW,0,55 only,6,3
+VGPW,0,CDR1 only,11,3
+VGPW,0,neither,517,6
+VGPW,1,CDR1 only,2,2
+VGPW,1,neither,49,6
+VGPY,0,neither,2,1
+VGQL,0,neither,1,1
+VGQW,0,neither,3,3
+VGRA,0,55 only,1,1
+VGRA,1,55 only,3,3
+VGRA,1,neither,1,1
+VGRC,0,neither,3,2
+VGRF,0,CDR1 only,1,1
+VGRF,0,neither,12,4
+VGRF,1,neither,2,1
+VGRG,0,55 only,10,3
+VGRG,0,neither,22,3
+VGRG,1,55 only,34,4
+VGRG,1,CDR1 only,1,1
+VGRG,1,both CDR1 and 55,3,2
+VGRG,1,neither,22,4
+VGRI,0,CDR1 only,1,1
+VGRL,0,neither,2,2
+VGRL,1,55 only,1,1
+VGRL,1,neither,2,1
+VGRM,0,neither,1,1
+VGRP,1,55 only,5,3
+VGRR,0,CDR1 only,1,1
+VGRR,0,neither,1,1
+VGRV,0,CDR1 only,1,1
+VGRV,0,neither,1,1
+VGRV,1,55 only,2,2
+VGRV,1,neither,2,2
+VGRW,0,55 only,5,1
+VGRW,0,CDR1 only,2,2
+VGRW,0,both CDR1 and 55,1,1
+VGRW,0,neither,118,5
+VGRW,1,55 only,3,1
+VGRW,1,CDR1 only,1,1
+VGRW,1,neither,18,5
+VGRY,0,neither,1,1
+VGSG,0,55 only,1,1
+VGSG,1,55 only,1,1
+VGSW,0,neither,9,4
+VGSW,1,neither,1,1
+VGTW,0,neither,9,4
+VGVC,1,neither,1,1
+VGVF,1,CDR1 only,1,1
+VGVG,0,neither,3,2
+VGVR,0,neither,1,1
+VGVR,1,CDR1 only,1,1
+VGVW,0,55 only,1,1
+VGVW,0,CDR1 only,1,1
+VGVW,0,neither,67,5
+VGVW,1,neither,10,4
+VGVY,0,neither,1,1
+VGWW,0,neither,2,1
+VGYR,0,neither,1,1
+VGYW,0,CDR1 only,1,1
+VGYW,0,neither,1,1
+VHEI,1,neither,1,1
+VHVP,0,neither,1,1
+VIPW,0,55 only,1,1
+VIPW,0,neither,1,1
+VIRA,1,55 only,2,1
+VIRT,0,neither,1,1
+VKAY,0,neither,1,1
+VKGD,1,55 only,1,1
+VKHG,1,55 only,1,1
+VKHR,1,55 only,1,1
+VKQW,0,neither,2,1
+VKRA,1,55 only,1,1
+VKRE,0,55 only,1,1
+VKRE,1,55 only,1,1
+VKRG,0,55 only,2,1
+VKRG,1,55 only,1,1
+VKRG,1,neither,1,1
+VKRM,0,neither,1,1
+VKRR,0,55 only,1,1
+VKRW,0,55 only,1,1
+VKRW,0,neither,1,1
+VLLW,0,neither,3,2
+VLLW,1,neither,1,1
+VLPR,0,neither,1,1
+VMED,0,neither,1,1
+VNIW,0,neither,2,1
+VNLW,0,neither,1,1
+VNRG,0,neither,1,1
+VNRG,1,55 only,2,2
+VNVW,0,neither,1,1
+VPPL,0,neither,1,1
+VPRG,0,neither,1,1
+VPRG,1,55 only,1,1
+VPRN,1,55 only,1,1
+VPVR,0,neither,1,1
+VPVW,0,neither,1,1
+VQEE,1,neither,1,1
+VQHL,0,neither,1,1
+VQLC,0,neither,1,1
+VQLF,0,neither,1,1
+VQLW,0,neither,6,3
+VQPW,0,neither,2,2
+VQQI,1,55 only,1,1
+VQRE,0,neither,2,2
+VQRE,1,55 only,1,1
+VQRF,0,neither,4,3
+VQRG,1,55 only,4,3
+VQRI,0,neither,1,1
+VQRL,0,neither,23,6
+VQRM,0,neither,1,1
+VQRQ,1,neither,1,1
+VQRR,0,neither,1,1
+VQSG,1,55 only,1,1
+VRAW,0,neither,1,1
+VRFR,0,neither,1,1
+VRFW,0,neither,3,1
+VRKR,1,neither,1,1
+VRLC,0,neither,1,1
+VRLW,0,55 only,1,1
+VRLW,0,neither,27,4
+VRLW,1,neither,8,3
+VRPG,1,neither,1,1
+VRPW,0,neither,8,3
+VRQR,0,55 only,1,1
+VRQY,0,neither,2,1
+VRRA,1,55 only,1,1
+VRRG,0,55 only,2,2
+VRRG,1,neither,1,1
+VRRL,0,neither,1,1
+VRRW,0,neither,4,2
+VRRW,1,neither,1,1
+VRVW,0,neither,1,1
+VRVW,1,CDR1 only,1,1
+VSFW,0,neither,1,1
+VSLL,0,neither,1,1
+VSLW,0,neither,3,2
+VSLW,1,neither,2,2
+VSRA,0,neither,1,1
+VSRG,1,55 only,2,2
+VTLF,0,neither,1,1
+VTLW,0,neither,5,4
+VVFW,1,neither,1,1
+VVIS,1,neither,1,1
+VVLW,0,neither,11,5
+VVLW,1,55 only,1,1
+VVPW,0,neither,5,2
+VVQG,1,55 only,1,1
+VVRA,1,55 only,2,2
+VVRF,0,neither,1,1
+VVRG,0,55 only,1,1
+VVRG,1,55 only,4,4
+VVRL,0,neither,1,1
+VVRP,1,55 only,1,1
+VVRW,0,neither,1,1
+VVRW,1,neither,1,1
+VWIW,0,neither,1,1
+VWLG,0,neither,2,2
+VWLW,0,neither,6,3
+VWLW,1,neither,2,2
+VWPA,1,55 only,1,1
+VWRA,1,neither,1,1
+VWRG,1,55 only,1,1
+WAPG,1,55 only,1,1
+WARC,1,55 only,1,1
+WARF,0,neither,1,1
+WARG,0,55 only,2,1
+WARG,1,55 only,21,1
+WARG,1,neither,3,1
+WARH,0,neither,1,1
+WARL,0,neither,1,1
+WDHF,0,neither,1,1
+WDPA,1,55 only,1,1
+WDPG,1,55 only,1,1
+WDRE,1,neither,2,1
+WDRF,0,neither,5,1
+WDRG,1,55 only,1,1
+WDRI,0,neither,1,1
+WDRL,0,neither,1,1
+WDRW,0,neither,1,1
+WDRY,0,neither,2,1
+WDVE,0,neither,1,1
+WDYF,0,neither,1,1
+WEAG,1,55 only,1,1
+WEHG,1,55 only,2,2
+WELF,0,neither,1,1
+WELG,1,55 only,2,1
+WELP,0,55 only,1,1
+WELP,1,55 only,1,1
+WEPG,0,neither,1,1
+WEPG,1,55 only,9,3
+WEPK,1,55 only,1,1
+WEQA,1,55 only,2,1
+WEQR,0,neither,1,1
+WERA,0,neither,1,1
+WERA,1,55 only,9,3
+WERA,1,both CDR1 and 55,1,1
+WERA,1,neither,1,1
+WERE,0,neither,1,1
+WERF,0,CDR1 only,1,1
+WERF,0,neither,28,4
+WERG,0,55 only,3,2
+WERG,0,neither,2,2
+WERG,1,55 only,39,4
+WERG,1,both CDR1 and 55,2,1
+WERG,1,neither,5,2
+WERI,0,neither,1,1
+WERK,0,neither,1,1
+WERL,0,neither,21,5
+WERM,0,neither,3,2
+WERM,1,55 only,1,1
+WERM,1,neither,1,1
+WERP,0,neither,1,1
+WERQ,1,55 only,1,1
+WERQ,1,CDR1 only,1,1
+WERR,0,55 only,1,1
+WERR,0,neither,1,1
+WERR,1,55 only,2,1
+WERT,0,CDR1 only,1,1
+WERV,0,55 only,2,1
+WERV,0,neither,6,2
+WERV,1,55 only,7,1
+WERW,0,neither,4,2
+WERY,0,neither,1,1
+WESA,1,55 only,1,1
+WEYG,1,55 only,1,1
+WGGP,0,neither,1,1
+WGIW,0,neither,1,1
+WGLW,0,neither,1,1
+WGRF,0,neither,1,1
+WGRG,0,55 only,5,2
+WGRG,1,55 only,15,1
+WGRL,0,neither,1,1
+WGRW,0,55 only,1,1
+WGRW,1,55 only,1,1
+WHRM,0,neither,1,1
+WKGW,0,neither,1,1
+WKRF,0,neither,2,1
+WKRL,0,neither,3,2
+WKRW,0,neither,1,1
+WMRL,0,neither,1,1
+WPRI,0,neither,1,1
+WPRL,0,neither,1,1
+WQGR,0,neither,1,1
+WQLL,0,neither,1,1
+WQRA,0,neither,1,1
+WQRE,0,neither,1,1
+WQRF,0,neither,5,2
+WQRL,0,CDR1 only,1,1
+WQRL,0,neither,27,6
+WQRL,1,neither,3,2
+WQRM,0,neither,6,2
+WQRP,0,neither,1,1
+WQRR,0,neither,1,1
+WQRS,0,neither,1,1
+WQRW,0,neither,3,2
+WQSL,0,neither,1,1
+WQYG,0,neither,1,1
+WRRL,0,neither,2,2
+WRRW,0,neither,1,1
+WSRL,0,neither,1,1
+WSRR,0,neither,1,1
+WTLK,0,neither,1,1
+WVRF,0,neither,1,1
+WVRF,1,neither,1,1
+WVRG,1,55 only,1,1
+WVRL,0,neither,2,1
+WYRW,1,neither,1,1
+YAAD,0,neither,1,1
+YAAG,1,55 only,1,1
+YACL,0,neither,2,1
+YACL,1,neither,4,3
+YACM,0,neither,2,1
+YACM,1,neither,1,1
+YACW,1,neither,2,2
+YADE,0,neither,1,1
+YAGE,0,neither,1,1
+YAGL,0,neither,1,1
+YAHF,0,neither,1,1
+YAIS,0,neither,1,1
+YAKS,0,neither,1,1
+YALE,0,neither,1,1
+YALL,0,neither,2,1
+YALW,0,neither,1,1
+YAPG,1,55 only,1,1
+YAPK,0,neither,1,1
+YAPK,1,neither,2,2
+YAPQ,0,neither,1,1
+YAQE,0,neither,4,2
+YARA,0,neither,3,2
+YARA,1,55 only,1,1
+YARC,1,neither,1,1
+YARE,0,neither,2,2
+YARE,1,55 only,1,1
+YARF,0,CDR1 only,1,1
+YARF,0,neither,22,2
+YARF,1,neither,6,2
+YARG,0,55 only,1,1
+YARG,1,55 only,11,4
+YARI,0,neither,2,2
+YARK,0,neither,1,1
+YARL,0,CDR1 only,2,1
+YARL,0,neither,144,6
+YARL,1,CDR1 only,3,2
+YARL,1,neither,2,2
+YARM,0,neither,12,2
+YARP,1,55 only,1,1
+YARQ,0,neither,2,2
+YARR,0,neither,2,2
+YARR,1,55 only,1,1
+YARS,0,neither,4,3
+YART,0,neither,1,1
+YARV,0,55 only,1,1
+YARV,0,neither,4,4
+YARW,0,55 only,1,1
+YARW,0,neither,19,2
+YARW,1,neither,1,1
+YASD,0,neither,1,1
+YASL,0,neither,1,1
+YASM,0,neither,1,1
+YASW,1,neither,1,1
+YCRL,0,neither,1,1
+YDAD,0,neither,2,1
+YDCE,1,neither,2,1
+YDCF,0,CDR1 only,1,1
+YDCL,0,neither,1,1
+YDCL,1,neither,2,2
+YDCQ,1,neither,1,1
+YDCT,1,neither,1,1
+YDCV,1,neither,1,1
+YDCW,1,neither,1,1
+YDDE,0,neither,1,1
+YDDG,1,55 only,1,1
+YDED,0,neither,2,2
+YDEE,0,neither,1,1
+YDEQ,0,neither,2,1
+YDEV,0,neither,1,1
+YDFL,0,neither,1,1
+YDGL,0,neither,1,1
+YDHA,1,55 only,1,1
+YDHL,0,neither,2,2
+YDHQ,0,neither,1,1
+YDHV,1,55 only,1,1
+YDKW,0,neither,2,1
+YDLA,0,neither,1,1
+YDLG,0,neither,3,3
+YDLL,0,neither,3,2
+YDLL,1,55 only,1,1
+YDLW,0,neither,4,1
+YDNR,0,neither,1,1
+YDPV,0,neither,1,1
+YDPW,0,neither,1,1
+YDQE,0,neither,1,1
+YDQF,0,neither,1,1
+YDQL,1,neither,1,1
+YDRD,0,neither,1,1
+YDRE,0,neither,3,1
+YDRE,1,55 only,3,1
+YDRF,0,neither,30,4
+YDRF,1,neither,2,2
+YDRG,0,neither,2,2
+YDRG,1,55 only,11,5
+YDRG,1,neither,3,2
+YDRI,0,neither,1,1
+YDRK,0,neither,1,1
+YDRL,0,neither,81,6
+YDRL,1,CDR1 only,5,2
+YDRL,1,neither,6,4
+YDRM,0,neither,8,3
+YDRM,1,CDR1 only,2,2
+YDRP,0,neither,1,1
+YDRP,1,55 only,1,1
+YDRR,0,neither,3,1
+YDRS,0,neither,1,1
+YDRS,1,55 only,1,1
+YDRT,0,neither,2,2
+YDRT,1,CDR1 only,1,1
+YDRV,0,neither,5,1
+YDRV,1,neither,1,1
+YDRW,0,neither,8,3
+YDRY,0,neither,1,1
+YDSL,0,neither,1,1
+YDYF,0,neither,3,1
+YDYM,0,neither,1,1
+YDYV,0,neither,1,1
+YECA,1,neither,1,1
+YECE,0,neither,1,1
+YECE,1,neither,2,1
+YECF,0,neither,1,1
+YECF,1,neither,3,2
+YECG,0,55 only,1,1
+YECK,1,neither,1,1
+YECL,0,CDR1 only,2,1
+YECL,0,neither,21,4
+YECL,1,55 only,1,1
+YECL,1,neither,84,3
+YECM,1,neither,11,2
+YECP,1,neither,3,1
+YECQ,1,neither,2,2
+YECR,1,neither,4,1
+YECS,1,neither,1,1
+YECV,1,neither,2,2
+YECW,1,neither,4,2
+YEDD,0,neither,1,1
+YEDF,0,neither,2,2
+YEED,0,neither,1,1
+YEEE,0,neither,2,2
+YEEE,1,neither,1,1
+YEEF,0,neither,1,1
+YEEG,1,CDR1 only,1,1
+YEFL,1,neither,1,1
+YEGE,0,neither,1,1
+YEGF,0,neither,1,1
+YEGG,1,55 only,1,1
+YEGL,0,neither,9,3
+YEGV,0,neither,1,1
+YEGW,0,neither,1,1
+YEGW,1,neither,1,1
+YEHF,0,neither,4,2
+YEHG,0,55 only,2,2
+YEHG,1,55 only,6,2
+YEHL,0,neither,9,2
+YEHM,0,neither,2,1
+YEHV,0,neither,1,1
+YEHV,1,55 only,1,1
+YEHW,0,neither,1,1
+YEHW,1,neither,1,1
+YEIF,0,neither,1,1
+YEIL,0,neither,1,1
+YEIL,1,CDR1 only,1,1
+YEKG,1,55 only,1,1
+YEKL,0,neither,2,1
+YEKR,0,neither,1,1
+YEKS,0,neither,1,1
+YELA,0,neither,4,2
+YELA,1,55 only,1,1
+YELF,0,neither,5,3
+YELF,1,neither,1,1
+YELG,0,55 only,1,1
+YELG,0,neither,1,1
+YELG,1,55 only,4,1
+YELI,0,neither,1,1
+YELL,0,CDR1 only,2,1
+YELL,0,neither,17,6
+YELL,1,neither,5,3
+YELM,0,neither,1,1
+YELQ,0,neither,1,1
+YELQ,1,55 only,1,1
+YELS,0,neither,1,1
+YELW,0,neither,2,2
+YEMR,0,neither,1,1
+YEPG,0,55 only,1,1
+YEPG,1,55 only,3,2
+YEPL,0,55 only,1,1
+YEPL,0,neither,13,3
+YEPL,1,neither,2,1
+YEPM,0,neither,1,1
+YEPR,1,55 only,1,1
+YEQD,0,neither,1,1
+YEQE,0,neither,3,2
+YEQL,0,CDR1 only,1,1
+YEQL,0,neither,1,1
+YEQL,1,neither,1,1
+YEQM,0,neither,1,1
+YERA,0,55 only,4,2
+YERA,0,neither,21,3
+YERA,1,55 only,29,5
+YERA,1,neither,5,3
+YERC,0,CDR1 only,1,1
+YERC,0,neither,7,1
+YERC,1,CDR1 only,2,2
+YERD,0,neither,3,2
+YERD,1,55 only,4,3
+YERE,0,55 only,2,1
+YERE,0,neither,28,6
+YERE,1,55 only,21,4
+YERE,1,neither,4,3
+YERF,0,CDR1 only,10,3
+YERF,0,neither,536,7
+YERF,1,CDR1 only,12,3
+YERF,1,neither,37,5
+YERG,0,55 only,40,5
+YERG,0,CDR1 only,1,1
+YERG,0,both CDR1 and 55,1,1
+YERG,0,neither,32,5
+YERG,1,55 only,299,6
+YERG,1,CDR1 only,1,1
+YERG,1,both CDR1 and 55,2,2
+YERG,1,neither,23,4
+YERH,0,neither,6,2
+YERI,0,CDR1 only,1,1
+YERI,0,neither,38,5
+YERI,1,neither,2,1
+YERK,0,neither,15,4
+YERK,1,55 only,2,2
+YERL,0,55 only,4,2
+YERL,0,CDR1 only,51,5
+YERL,0,neither,3578,8
+YERL,1,55 only,8,2
+YERL,1,CDR1 only,140,4
+YERL,1,neither,266,6
+YERM,0,CDR1 only,4,2
+YERM,0,neither,202,6
+YERM,1,55 only,3,1
+YERM,1,CDR1 only,4,2
+YERM,1,neither,7,4
+YERN,0,neither,4,3
+YERP,0,55 only,6,1
+YERP,0,neither,23,3
+YERP,1,55 only,22,3
+YERP,1,neither,1,1
+YERQ,0,neither,32,5
+YERQ,1,55 only,2,2
+YERR,0,neither,60,6
+YERR,1,55 only,21,3
+YERR,1,CDR1 only,1,1
+YERR,1,neither,3,2
+YERS,0,neither,87,6
+YERS,1,55 only,1,1
+YERS,1,CDR1 only,3,1
+YERS,1,both CDR1 and 55,1,1
+YERS,1,neither,3,2
+YERT,0,neither,3,1
+YERT,1,55 only,1,1
+YERT,1,CDR1 only,1,1
+YERV,0,55 only,1,1
+YERV,0,CDR1 only,1,1
+YERV,0,neither,169,6
+YERV,1,55 only,13,4
+YERV,1,CDR1 only,5,2
+YERV,1,neither,19,3
+YERW,0,55 only,7,2
+YERW,0,CDR1 only,2,2
+YERW,0,neither,226,6
+YERW,1,55 only,32,3
+YERW,1,CDR1 only,6,2
+YERW,1,both CDR1 and 55,1,1
+YERW,1,neither,20,5
+YERY,0,55 only,3,1
+YERY,0,neither,37,5
+YERY,1,55 only,1,1
+YERY,1,neither,1,1
+YESF,0,neither,1,1
+YESG,1,55 only,1,1
+YESI,0,neither,1,1
+YESL,0,neither,13,4
+YESM,0,neither,1,1
+YESN,0,neither,1,1
+YESV,0,neither,2,1
+YESW,0,neither,2,2
+YETL,0,neither,1,1
+YEVL,1,neither,1,1
+YEVR,0,neither,1,1
+YEWL,1,neither,1,1
+YEYG,1,55 only,2,2
+YEYL,0,neither,2,2
+YFHP,0,neither,1,1
+YFPK,0,neither,1,1
+YFRL,0,neither,3,2
+YFVS,0,neither,2,1
+YGCF,1,neither,2,1
+YGCL,0,neither,1,1
+YGCL,1,neither,6,2
+YGCM,1,neither,2,1
+YGED,0,neither,2,1
+YGER,0,neither,1,1
+YGEV,0,neither,1,1
+YGEV,1,neither,1,1
+YGFR,0,neither,1,1
+YGGE,0,neither,1,1
+YGHE,0,neither,1,1
+YGIF,0,neither,2,1
+YGIW,0,neither,1,1
+YGKC,1,neither,1,1
+YGKL,0,neither,1,1
+YGKR,0,neither,10,3
+YGKR,1,neither,3,1
+YGLA,1,55 only,1,1
+YGLF,0,neither,2,2
+YGLH,0,neither,2,1
+YGLL,0,neither,1,1
+YGLL,1,neither,1,1
+YGLW,0,neither,11,4
+YGNR,0,CDR1 only,1,1
+YGNR,0,neither,4,2
+YGPC,1,CDR1 only,1,1
+YGPE,0,neither,3,1
+YGPE,1,neither,1,1
+YGPF,0,neither,1,1
+YGPG,0,55 only,1,1
+YGPG,1,55 only,1,1
+YGPL,0,neither,3,2
+YGPT,1,55 only,1,1
+YGPW,0,neither,3,3
+YGQE,0,neither,2,1
+YGQR,0,neither,3,2
+YGRA,0,55 only,1,1
+YGRA,0,neither,3,2
+YGRA,1,55 only,1,1
+YGRC,0,neither,1,1
+YGRE,0,55 only,1,1
+YGRE,0,neither,2,2
+YGRE,1,55 only,4,1
+YGRE,1,neither,1,1
+YGRF,0,neither,39,5
+YGRF,1,55 only,3,1
+YGRF,1,neither,7,2
+YGRG,0,55 only,2,2
+YGRG,1,55 only,20,4
+YGRG,1,both CDR1 and 55,2,1
+YGRH,0,neither,1,1
+YGRK,0,neither,1,1
+YGRL,0,CDR1 only,2,1
+YGRL,0,neither,153,6
+YGRL,1,CDR1 only,13,2
+YGRL,1,neither,12,3
+YGRM,0,neither,14,3
+YGRM,1,CDR1 only,1,1
+YGRP,0,neither,1,1
+YGRQ,0,neither,4,2
+YGRR,0,neither,3,2
+YGRS,0,neither,5,2
+YGRV,0,neither,6,3
+YGRV,1,neither,2,2
+YGRW,0,neither,15,4
+YGRW,1,55 only,1,1
+YGRW,1,neither,5,3
+YGRY,0,neither,4,1
+YGSR,0,neither,2,2
+YGSW,0,neither,1,1
+YGTF,0,neither,2,1
+YGTL,0,neither,1,1
+YGTR,0,neither,2,1
+YGVR,0,neither,1,1
+YHAL,0,neither,2,2
+YHEE,0,neither,1,1
+YHEL,0,neither,1,1
+YHLL,0,neither,1,1
+YHLT,0,neither,1,1
+YHQE,0,neither,3,2
+YHQL,0,neither,2,2
+YHQM,0,neither,1,1
+YHQR,0,neither,1,1
+YHQV,0,neither,2,2
+YHRA,0,neither,2,2
+YHRF,0,neither,4,2
+YHRH,0,neither,1,1
+YHRI,0,neither,2,2
+YHRL,0,CDR1 only,2,1
+YHRL,0,neither,53,5
+YHRL,1,CDR1 only,1,1
+YHRL,1,neither,3,2
+YHRM,0,neither,7,3
+YHRM,1,neither,1,1
+YHRS,0,neither,2,2
+YHRW,0,neither,6,2
+YHRW,1,neither,1,1
+YHRY,0,neither,2,1
+YHSL,0,neither,1,1
+YHTA,0,neither,1,1
+YHTW,0,neither,1,1
+YIAI,0,neither,1,1
+YIGI,0,neither,1,1
+YIPK,0,neither,2,1
+YIRF,0,neither,1,1
+YIRM,0,neither,1,1
+YIRS,0,neither,1,1
+YISL,0,neither,1,1
+YKCL,0,neither,1,1
+YKCL,1,neither,1,1
+YKCM,1,neither,3,1
+YKCN,0,neither,1,1
+YKCW,0,neither,1,1
+YKEA,1,neither,1,1
+YKEE,0,neither,5,2
+YKFE,0,neither,1,1
+YKGE,0,neither,1,1
+YKGL,0,neither,1,1
+YKHG,1,55 only,1,1
+YKHL,0,neither,3,1
+YKLL,0,neither,3,2
+YKLL,1,CDR1 only,1,1
+YKLL,1,neither,1,1
+YKLP,0,neither,2,1
+YKPK,0,neither,1,1
+YKQE,0,neither,5,3
+YKQV,0,neither,1,1
+YKRA,0,neither,1,1
+YKRE,0,neither,2,2
+YKRE,1,55 only,3,2
+YKRF,0,neither,32,3
+YKRF,1,neither,2,2
+YKRG,0,55 only,1,1
+YKRG,1,55 only,7,2
+YKRG,1,neither,1,1
+YKRI,0,neither,1,1
+YKRL,0,neither,175,7
+YKRL,1,CDR1 only,1,1
+YKRL,1,neither,11,3
+YKRM,0,CDR1 only,1,1
+YKRM,0,neither,17,3
+YKRM,1,neither,1,1
+YKRN,0,neither,1,1
+YKRP,0,55 only,10,1
+YKRP,0,neither,1,1
+YKRP,1,55 only,26,1
+YKRQ,0,neither,5,2
+YKRS,0,neither,3,2
+YKRS,1,neither,1,1
+YKRV,0,neither,8,3
+YKRW,0,neither,15,4
+YKRW,1,neither,1,1
+YKRY,0,neither,3,2
+YKSF,0,neither,1,1
+YKSG,1,55 only,2,1
+YKSL,1,neither,1,1
+YKTA,0,neither,1,1
+YKTL,0,neither,1,1
+YKYL,0,neither,1,1
+YLIH,0,neither,1,1
+YLLF,0,CDR1 only,1,1
+YLLL,0,neither,2,2
+YLPF,0,neither,1,1
+YLPL,0,neither,1,1
+YLQL,0,neither,1,1
+YLRF,0,neither,14,3
+YLRL,0,neither,89,6
+YLRL,1,neither,5,4
+YLRM,0,CDR1 only,1,1
+YLRM,0,neither,7,4
+YLRP,0,neither,2,1
+YLRQ,0,neither,1,1
+YLRR,0,neither,3,1
+YLRS,0,neither,1,1
+YLRV,0,neither,9,2
+YLRW,0,neither,4,2
+YLRY,0,neither,2,2
+YLVA,0,neither,2,1
+YLVA,1,CDR1 only,1,1
+YLVI,0,neither,3,2
+YLVQ,0,neither,1,1
+YLVS,0,neither,3,1
+YLVV,0,neither,1,1
+YLVV,1,CDR1 only,1,1
+YLYR,0,neither,1,1
+YMQE,0,neither,2,2
+YMRL,0,neither,12,4
+YMRM,0,neither,1,1
+YMRR,1,55 only,1,1
+YMRW,0,neither,2,2
+YMRW,1,neither,1,1
+YMVI,0,neither,1,1
+YNCW,0,neither,1,1
+YNEE,0,neither,3,2
+YNLE,0,neither,1,1
+YNLW,0,neither,1,1
+YNPP,0,neither,1,1
+YNQE,0,neither,1,1
+YNQP,0,neither,1,1
+YNRE,1,neither,2,1
+YNRF,0,neither,2,1
+YNRL,0,neither,14,2
+YNRL,1,CDR1 only,1,1
+YNRM,0,neither,2,2
+YNRV,0,neither,1,1
+YNRW,0,neither,1,1
+YNRY,0,neither,1,1
+YNVL,0,neither,1,1
+YNVW,0,neither,1,1
+YNYL,0,neither,1,1
+YPAH,0,neither,1,1
+YPAL,0,neither,1,1
+YPCL,1,neither,1,1
+YPDQ,0,neither,1,1
+YPEA,0,neither,1,1
+YPEG,0,neither,1,1
+YPEQ,0,neither,1,1
+YPGE,0,neither,2,2
+YPGE,1,neither,2,1
+YPGH,0,neither,1,1
+YPGQ,0,neither,10,3
+YPLK,0,neither,1,1
+YPLL,0,neither,4,2
+YPLR,0,neither,1,1
+YPPV,0,neither,1,1
+YPQA,0,neither,3,1
+YPQA,1,neither,2,1
+YPQL,0,neither,2,1
+YPQM,0,neither,1,1
+YPQS,0,neither,1,1
+YPRA,0,neither,1,1
+YPRE,0,neither,1,1
+YPRF,0,neither,23,5
+YPRG,1,neither,1,1
+YPRH,0,neither,2,1
+YPRI,0,neither,1,1
+YPRK,0,neither,1,1
+YPRL,0,55 only,1,1
+YPRL,0,CDR1 only,3,3
+YPRL,0,neither,195,7
+YPRL,1,neither,8,5
+YPRM,0,neither,16,4
+YPRP,0,neither,1,1
+YPRQ,0,CDR1 only,1,1
+YPRQ,0,neither,4,3
+YPRR,0,neither,6,2
+YPRS,0,neither,5,3
+YPRT,0,neither,3,2
+YPRV,0,neither,13,4
+YPRW,0,neither,8,2
+YPRY,0,CDR1 only,1,1
+YPSE,0,neither,1,1
+YPSW,0,neither,1,1
+YPVT,0,neither,1,1
+YQAF,0,neither,1,1
+YQAG,0,neither,4,3
+YQAG,1,neither,1,1
+YQAL,0,neither,2,2
+YQAM,0,neither,1,1
+YQAR,0,neither,1,1
+YQCA,1,neither,1,1
+YQCF,0,neither,5,2
+YQCK,0,neither,1,1
+YQCL,0,CDR1 only,1,1
+YQCL,0,neither,14,3
+YQCL,1,neither,9,3
+YQCR,1,neither,1,1
+YQCS,0,neither,1,1
+YQCW,1,neither,1,1
+YQCY,0,neither,1,1
+YQDE,0,neither,1,1
+YQDF,0,neither,3,1
+YQDL,0,neither,1,1
+YQDQ,0,neither,1,1
+YQEE,0,neither,2,1
+YQFL,0,neither,2,2
+YQFQ,0,neither,1,1
+YQFW,0,neither,1,1
+YQGA,0,neither,2,1
+YQGE,0,neither,2,2
+YQGF,0,neither,1,1
+YQGI,0,neither,1,1
+YQGL,0,CDR1 only,1,1
+YQGL,0,neither,22,4
+YQGL,1,neither,2,2
+YQGW,0,neither,1,1
+YQHA,0,neither,1,1
+YQHF,0,neither,7,3
+YQHL,0,neither,59,5
+YQHL,1,neither,4,3
+YQHM,0,neither,2,1
+YQHP,0,neither,1,1
+YQHR,0,neither,1,1
+YQHS,0,neither,1,1
+YQHV,0,neither,3,2
+YQHW,0,neither,8,1
+YQHW,1,neither,1,1
+YQHY,0,neither,1,1
+YQIL,0,CDR1 only,1,1
+YQIL,0,neither,2,2
+YQIL,1,neither,2,2
+YQIS,0,neither,1,1
+YQKD,0,neither,1,1
+YQLA,0,neither,1,1
+YQLE,0,neither,1,1
+YQLF,0,neither,3,2
+YQLK,0,neither,1,1
+YQLL,0,CDR1 only,2,2
+YQLL,0,neither,53,6
+YQLL,1,neither,3,3
+YQLM,0,neither,2,1
+YQLP,0,CDR1 only,1,1
+YQLR,0,neither,3,2
+YQLV,0,neither,5,4
+YQLW,0,neither,3,2
+YQLY,0,neither,1,1
+YQML,0,neither,1,1
+YQNL,0,neither,2,2
+YQNV,0,neither,1,1
+YQPA,1,neither,2,1
+YQPD,1,neither,1,1
+YQPE,0,neither,2,2
+YQPL,0,neither,22,5
+YQPL,1,neither,3,2
+YQPM,0,neither,4,2
+YQPR,0,neither,2,2
+YQPW,0,neither,2,2
+YQQE,0,neither,20,3
+YQQL,0,neither,23,3
+YQQL,1,neither,4,1
+YQQW,1,neither,1,1
+YQRA,0,55 only,1,1
+YQRA,0,neither,36,5
+YQRC,0,neither,1,1
+YQRD,0,CDR1 only,1,1
+YQRD,0,neither,4,3
+YQRE,0,neither,43,5
+YQRE,1,CDR1 only,1,1
+YQRE,1,neither,2,2
+YQRF,0,55 only,3,2
+YQRF,0,CDR1 only,2,2
+YQRF,0,neither,659,6
+YQRF,1,neither,30,5
+YQRG,0,neither,16,4
+YQRG,1,55 only,11,4
+YQRH,0,neither,5,2
+YQRI,0,neither,16,3
+YQRK,0,neither,39,5
+YQRK,1,neither,2,1
+YQRL,0,55 only,10,4
+YQRL,0,CDR1 only,83,6
+YQRL,0,neither,11681,7
+YQRL,1,55 only,6,3
+YQRL,1,CDR1 only,18,4
+YQRL,1,neither,629,7
+YQRM,0,CDR1 only,5,1
+YQRM,0,neither,504,6
+YQRM,1,neither,23,3
+YQRN,0,neither,1,1
+YQRP,0,CDR1 only,1,1
+YQRP,0,neither,56,5
+YQRP,1,55 only,2,1
+YQRP,1,CDR1 only,3,1
+YQRP,1,neither,5,3
+YQRQ,0,neither,56,4
+YQRQ,1,neither,3,2
+YQRR,0,neither,96,6
+YQRR,1,neither,1,1
+YQRS,0,neither,182,5
+YQRS,1,neither,12,3
+YQRT,0,CDR1 only,1,1
+YQRT,0,neither,13,4
+YQRT,1,neither,1,1
+YQRV,0,55 only,3,1
+YQRV,0,CDR1 only,4,3
+YQRV,0,neither,326,6
+YQRV,1,CDR1 only,1,1
+YQRV,1,neither,20,5
+YQRW,0,CDR1 only,9,3
+YQRW,0,neither,511,7
+YQRW,1,55 only,1,1
+YQRW,1,neither,20,5
+YQRY,0,CDR1 only,1,1
+YQRY,0,neither,38,3
+YQRY,1,neither,2,2
+YQSK,0,neither,1,1
+YQSL,0,neither,17,3
+YQSL,1,neither,3,2
+YQSM,1,neither,1,1
+YQSW,0,neither,1,1
+YQTL,0,neither,1,1
+YQVG,1,neither,1,1
+YQVL,0,neither,1,1
+YQVS,0,neither,1,1
+YQWL,0,neither,2,2
+YQWL,1,neither,1,1
+YQYA,1,neither,1,1
+YQYE,1,neither,1,1
+YQYF,0,neither,1,1
+YQYG,0,neither,1,1
+YQYL,0,neither,5,2
+YQYS,1,neither,1,1
+YQYW,0,neither,1,1
+YR-F,0,neither,1,1
+YRAE,0,neither,1,1
+YRAV,0,neither,2,2
+YRCF,1,neither,1,1
+YRCL,1,neither,2,2
+YRDV,0,neither,4,2
+YREA,0,neither,1,1
+YREE,0,neither,2,2
+YREI,0,neither,1,1
+YREI,1,neither,1,1
+YREL,0,neither,2,2
+YREQ,0,neither,1,1
+YREV,0,neither,17,2
+YRGL,0,neither,1,1
+YRGV,0,neither,1,1
+YRHL,0,neither,2,2
+YRHW,0,neither,1,1
+YRKV,0,neither,1,1
+YRLL,0,neither,5,2
+YRNV,0,neither,1,1
+YRPP,0,neither,1,1
+YRPV,0,neither,1,1
+YRQA,0,neither,1,1
+YRQE,0,neither,1,1
+YRQL,0,neither,2,1
+YRQQ,0,neither,1,1
+YRQV,0,neither,2,2
+YRRA,0,neither,2,2
+YRRA,1,55 only,2,1
+YRRE,0,neither,4,2
+YRRE,1,neither,2,2
+YRRF,0,CDR1 only,1,1
+YRRF,0,neither,26,3
+YRRG,1,55 only,7,2
+YRRH,0,neither,2,1
+YRRI,0,neither,1,1
+YRRL,0,neither,238,7
+YRRL,1,neither,8,3
+YRRM,0,neither,25,6
+YRRM,1,neither,2,1
+YRRP,0,neither,1,1
+YRRQ,0,neither,2,2
+YRRR,0,neither,2,2
+YRRR,1,neither,1,1
+YRRS,0,neither,9,3
+YRRT,0,neither,1,1
+YRRV,0,neither,16,4
+YRRV,1,neither,1,1
+YRRW,0,neither,23,5
+YRRW,1,neither,2,2
+YRRY,0,neither,7,3
+YRSE,0,neither,1,1
+YRSL,0,CDR1 only,1,1
+YRSL,0,neither,3,1
+YRSL,1,neither,1,1
+YRVA,1,neither,2,1
+YRVV,0,neither,1,1
+YRYI,0,neither,1,1
+YRYP,0,neither,1,1
+YRYP,1,neither,1,1
+YSAE,0,neither,2,1
+YSEE,0,neither,1,1
+YSGE,0,neither,1,1
+YSHD,0,neither,1,1
+YSLL,0,neither,2,2
+YSPK,0,neither,1,1
+YSQD,0,neither,2,1
+YSQV,0,neither,1,1
+YSRF,0,neither,19,3
+YSRF,1,neither,1,1
+YSRI,0,neither,2,1
+YSRK,0,neither,1,1
+YSRL,0,CDR1 only,1,1
+YSRL,0,neither,108,6
+YSRL,1,CDR1 only,1,1
+YSRL,1,neither,5,2
+YSRM,0,55 only,1,1
+YSRM,0,neither,12,4
+YSRM,1,neither,1,1
+YSRN,0,neither,1,1
+YSRP,0,neither,2,2
+YSRQ,0,neither,1,1
+YSRR,0,neither,4,2
+YSRR,1,55 only,1,1
+YSRT,0,neither,1,1
+YSRV,0,neither,6,2
+YSRW,0,neither,27,3
+YSRW,1,neither,2,1
+YSRY,0,neither,1,1
+YSSK,0,neither,1,1
+YSSL,0,neither,1,1
+YTEE,0,neither,3,2
+YTFS,0,neither,1,1
+YTHL,0,neither,2,1
+YTLL,0,neither,2,1
+YTML,0,neither,1,1
+YTRA,0,neither,1,1
+YTRF,0,CDR1 only,1,1
+YTRF,0,neither,7,3
+YTRL,0,CDR1 only,1,1
+YTRL,0,neither,61,3
+YTRL,1,55 only,2,1
+YTRL,1,CDR1 only,1,1
+YTRL,1,neither,2,2
+YTRM,0,neither,2,1
+YTRP,0,neither,1,1
+YTRR,0,neither,1,1
+YTRS,0,neither,2,2
+YTRT,0,neither,1,1
+YTRV,0,neither,2,2
+YTRW,0,neither,5,3
+YTRW,1,55 only,1,1
+YVAI,0,neither,6,3
+YVAV,0,neither,4,2
+YVCL,1,neither,2,2
+YVCM,1,neither,2,2
+YVCR,1,neither,1,1
+YVER,0,neither,1,1
+YVLL,0,neither,1,1
+YVPG,1,55 only,1,1
+YVPL,0,neither,1,1
+YVPQ,0,neither,1,1
+YVRD,1,55 only,1,1
+YVRF,0,neither,15,5
+YVRG,1,55 only,1,1
+YVRI,0,neither,2,2
+YVRK,0,neither,2,2
+YVRL,0,neither,27,4
+YVRL,1,CDR1 only,1,1
+YVRL,1,neither,1,1
+YVRM,0,neither,1,1
+YVRP,0,neither,4,1
+YVRP,1,neither,1,1
+YVRR,0,neither,1,1
+YVRS,0,neither,1,1
+YVRV,0,neither,1,1
+YVRW,0,neither,3,2
+YVTE,0,neither,1,1
+YWAR,0,neither,1,1
+YWHV,0,neither,1,1
+YWRL,0,neither,10,3
+YWRL,1,neither,2,2
+YWRY,0,neither,1,1
+YYPM,0,neither,1,1
+YYQE,0,neither,1,1
+YYRF,0,neither,1,1
+YYRL,0,neither,4,3
+YYRL,1,neither,1,1
+YYRP,0,neither,4,2
+YYRR,0,neither,1,1
+YYRS,0,neither,5,1
+YYRV,0,neither,1,1
+YYRY,0,neither,1,1

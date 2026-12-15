@@ -1,0 +1,1621 @@
+{
+  "passed": true,
+  "checks": 323,
+  "details": [
+    {
+      "check": "Full-domain panel uniqueness",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Framework-control counts",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All stricter controls match study",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All stricter controls match species",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All stricter controls match V",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All stricter controls match J",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All stricter controls match cdr3_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "All stricter controls have identical three-part framework burden",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Every distant control differs at >=5 CDR3 residues",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed Hamming distance agrees with stored bucket",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Identical-framework condition enforced",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 old_control_same_pairs cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 old_control_same_pairs cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 old_control_same_pairs cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 old_control_same_pairs cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 framework_burden_matched cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 framework_burden_matched cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 framework_burden_matched cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 framework_burden_matched cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 identical_framework_only cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 identical_framework_only cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 identical_framework_only cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 0 identical_framework_only cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 old_control_same_pairs cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 old_control_same_pairs cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 old_control_same_pairs cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 old_control_same_pairs cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 framework_burden_matched cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 framework_burden_matched cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 framework_burden_matched cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 framework_burden_matched cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 identical_framework_only cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 identical_framework_only cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 identical_framework_only cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 1 identical_framework_only cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 old_control_same_pairs cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 old_control_same_pairs cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 old_control_same_pairs cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 old_control_same_pairs cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 framework_burden_matched cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 framework_burden_matched cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 framework_burden_matched cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 framework_burden_matched cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 identical_framework_only cdr1_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 identical_framework_only cdr2_identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 identical_framework_only cdr1_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed framework contrast 2 identical_framework_only cdr2_length_match",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Hanke ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Hanke ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Hanke ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Hanke nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Hanke nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Hanke nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Hanke nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Hanke nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Hanke nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Hanke plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Hanke plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Hanke plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Hanke plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Hanke plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Hanke plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Hanke plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Hanke plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Hanke plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB11899 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB11899 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB11899 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB11899 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB11899 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB11899 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB11899 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB11899 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB11899 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB11899 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB11899 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB11899 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB11899 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB11899 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB11899 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB11899 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB11899 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB11899 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB13473 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB13473 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB13473 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB13473 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB13473 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB13473 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB13473 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB13473 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB13473 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB13473 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB13473 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB13473 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB13473 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB13473 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB13473 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJDB13473 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJDB13473 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJDB13473 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB25673 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB25673 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB25673 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB25673 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB25673 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB25673 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB25673 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB25673 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB25673 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB25673 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB25673 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB25673 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB25673 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB25673 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB25673 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB25673 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB25673 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB25673 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB7678 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB7678 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB7678 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB7678 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB7678 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB7678 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB7678 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB7678 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB7678 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB7678 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB7678 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB7678 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB7678 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB7678 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB7678 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJEB7678 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJEB7678 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJEB7678 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA1066481 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA1066481 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA1066481 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA1066481 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA1066481 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA1066481 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA1066481 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA1066481 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA1066481 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA1066481 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA1066481 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA1066481 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA1066481 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA1066481 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA1066481 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA1066481 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA1066481 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA1066481 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA321369 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA321369 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA321369 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA321369 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA321369 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA321369 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA321369 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA321369 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA321369 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA321369 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA321369 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA321369 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA321369 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA321369 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA321369 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA321369 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA321369 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA321369 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA642677 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA642677 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA642677 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA642677 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA642677 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA642677 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA642677 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA642677 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA642677 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA642677 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA642677 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA642677 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA642677 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA642677 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA642677 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA642677 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA642677 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA642677 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA756264 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA756264 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA756264 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA756264 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA756264 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA756264 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA756264 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA756264 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA756264 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA756264 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA756264 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA756264 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA756264 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA756264 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA756264 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA756264 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA756264 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA756264 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA830746 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA830746 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA830746 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA830746 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA830746 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA830746 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA830746 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA830746 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA830746 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA830746 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA830746 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA830746 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA830746 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA830746 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA830746 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA830746 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA830746 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA830746 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA984324 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA984324 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA984324 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA984324 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA984324 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA984324 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA984324 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA984324 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA984324 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA984324 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA984324 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA984324 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA984324 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA984324 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA984324 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging PRJNA984324 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights PRJNA984324 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics PRJNA984324 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Wang_Zhang ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Wang_Zhang ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Wang_Zhang ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Wang_Zhang nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Wang_Zhang nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Wang_Zhang nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Wang_Zhang nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Wang_Zhang nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Wang_Zhang nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Wang_Zhang plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Wang_Zhang plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Wang_Zhang plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Wang_Zhang plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Wang_Zhang plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Wang_Zhang plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging Wang_Zhang plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights Wang_Zhang plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics Wang_Zhang plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging https://doi.org/10.5281/zenodo.18679417 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights https://doi.org/10.5281/zenodo.18679417 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics https://doi.org/10.5281/zenodo.18679417 ancestry_length",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging https://doi.org/10.5281/zenodo.18679417 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights https://doi.org/10.5281/zenodo.18679417 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics https://doi.org/10.5281/zenodo.18679417 nonlinear_plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging https://doi.org/10.5281/zenodo.18679417 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights https://doi.org/10.5281/zenodo.18679417 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics https://doi.org/10.5281/zenodo.18679417 nonlinear_plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging https://doi.org/10.5281/zenodo.18679417 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights https://doi.org/10.5281/zenodo.18679417 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics https://doi.org/10.5281/zenodo.18679417 plus_exact_exchange",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging https://doi.org/10.5281/zenodo.18679417 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights https://doi.org/10.5281/zenodo.18679417 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics https://doi.org/10.5281/zenodo.18679417 plus_framework",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out support / purging https://doi.org/10.5281/zenodo.18679417 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Held-out rows / component weights https://doi.org/10.5281/zenodo.18679417 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Recomputed prediction metrics https://doi.org/10.5281/zenodo.18679417 plus_position_chemistry",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 0 control",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 0 near",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 1 control",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 1 near",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 2 control",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 2 near",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 3 control",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 3 near",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 4 control",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length partition 4 near",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Length heatmap normalization",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "No 95%-fixed well-supported site",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Site frequencies and occupancies bounded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent BH correction ancestry_only",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent BH correction framework_adjusted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent BH correction provider_labels",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent BH correction same_loop_lengths",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent BH correction without_cevica",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "No primary CDR3 mutation predictor passes FDR",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Weighted fixed-effect algebra matches explicit regression",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Resolved-publication structure census",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "CDR1 position 38 contacts CDR3 in every included structure",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "CDR3 N2 contacts CDR1 in every included structure",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Metal-switch sequence contrast",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent framework superposition",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent cdr1 coordinate RMSD",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Independent cdr2 coordinate RMSD",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00005ivn-A cdr1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00005ivn-A cdr2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00005ivn-A cdr3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Contact partners present pdb_00005ivn-A",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Disulfide partners are cysteine pdb_00005ivn-A",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00009ezu-B cdr1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00009ezu-B cdr2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00009ezu-B cdr3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Contact partners present pdb_00009ezu-B",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Disulfide partners are cysteine pdb_00009ezu-B",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00007on5-A cdr1",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00007on5-A cdr2",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Observed sequence / coordinates pdb_00007on5-A cdr3",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Contact partners present pdb_00007on5-A",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "Disulfide partners are cysteine pdb_00007on5-A",
+      "passed": true,
+      "details": null
+    }
+  ]
+}

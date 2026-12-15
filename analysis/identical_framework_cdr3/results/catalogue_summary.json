@@ -1,0 +1,32 @@
+{
+  "framework": {
+    "all_groups": 1949036.0,
+    "repeated_groups": 1949019.0,
+    "domains_in_repeated_groups": 8900779.0,
+    "largest_group": 28709.0,
+    "repeated_groups_varying_length": 390819.0
+  },
+  "cdr2": {
+    "all_groups": 3901863.0,
+    "repeated_groups": 1624529.0,
+    "domains_in_repeated_groups": 6623462.0,
+    "largest_group": 13692.0,
+    "repeated_groups_varying_length": 291820.0
+  },
+  "cdr1": {
+    "all_groups": 4143768.0,
+    "repeated_groups": 1574962.0,
+    "domains_in_repeated_groups": 6331990.0,
+    "largest_group": 11834.0,
+    "repeated_groups_varying_length": 284592.0
+  },
+  "both": {
+    "all_groups": 5445571.0,
+    "repeated_groups": 1249456.0,
+    "domains_in_repeated_groups": 4704681.0,
+    "largest_group": 6872.0,
+    "repeated_groups_varying_length": 247097.0
+  },
+  "inventory_domains": 38509428,
+  "verified_nonempty_annotations": 38502148
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "prepared_locally_not_ordered",
+  "wetLabAccess": false,
+  "requestAccessUrl": "https://app.tamarind.bio/app/assays",
+  "tamarind_validation_run": false,
+  "quote_requested": false,
+  "lab_sequences_disclosed": false,
+  "assay_submitted": false,
+  "account_checked": "2026-11-30",
+  "public_starting_price_usd_per_unique_protein": 99,
+  "illustrative_four_unique_sequence_floor_usd": 396,
+  "price_is_quote": false,
+  "replicate_cost_unknown": true,
+  "provider_notes": "Tamarind catalog: 1\u20132 weeks; direct Adaptyv website: 2\u20133 weeks. Exact lead time and preparation replicates require quote."
+}

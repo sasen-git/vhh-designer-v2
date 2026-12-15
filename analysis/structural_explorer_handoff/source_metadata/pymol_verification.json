@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "version": [
+    "3.1.0",
+    3.0,
+    3000000,
+    1794255635,
+    "",
+    0
+  ],
+  "cases": [
+    {
+      "id": "5IVN_A",
+      "expected_CA": 121,
+      "observed_CA": 121,
+      "png": "previews/5IVN_A.png"
+    },
+    {
+      "id": "1XFP_A",
+      "expected_CA": 131,
+      "observed_CA": 131,
+      "png": "previews/1XFP_A.png"
+    },
+    {
+      "id": "2P45_B",
+      "expected_CA": 121,
+      "observed_CA": 121,
+      "png": "previews/2P45_B.png"
+    },
+    {
+      "id": "4QGY_A",
+      "expected_CA": 129,
+      "observed_CA": 129,
+      "png": "previews/4QGY_A.png"
+    },
+    {
+      "id": "8HR2_B",
+      "expected_CA": 128,
+      "observed_CA": 128,
+      "png": "previews/8HR2_B.png"
+    },
+    {
+      "id": "6JB2_A",
+      "expected_CA": 126,
+      "observed_CA": 126,
+      "png": "previews/6JB2_A.png"
+    },
+    {
+      "id": "8TNG_H",
+      "expected_CA": 121,
+      "observed_CA": 121,
+      "png": "previews/8TNG_H.png"
+    },
+    {
+      "id": "7F5G_B",
+      "expected_CA": 117,
+      "observed_CA": 117,
+      "png": "previews/7F5G_B.png"
+    },
+    {
+      "id": "8V62_D",
+      "expected_CA": 115,
+      "observed_CA": 115,
+      "png": "previews/8V62_D.png"
+    },
+    {
+      "id": "9YC3_A",
+      "expected_CA": 129,
+      "observed_CA": 129,
+      "png": "previews/9YC3_A.png"
+    },
+    {
+      "id": "8EW6_V",
+      "expected_CA": 123,
+      "observed_CA": 123,
+      "png": "previews/8EW6_V.png"
+    },
+    {
+      "id": "5U65_A",
+      "expected_CA": 127,
+      "observed_CA": 127,
+      "png": "previews/5U65_A.png"
+    },
+    {
+      "id": "5FOJ_A",
+      "expected_CA": 130,
+      "observed_CA": 130,
+      "png": "previews/5FOJ_A.png"
+    },
+    {
+      "id": "5TP3_A",
+      "expected_CA": 125,
+      "observed_CA": 125,
+      "png": "previews/5TP3_A.png"
+    },
+    {
+      "id": "1ZMY_A",
+      "expected_CA": 132,
+      "observed_CA": 132,
+      "png": "previews/1ZMY_A.png"
+    },
+    {
+      "id": "3DWT_A",
+      "expected_CA": 125,
+      "observed_CA": 125,
+      "png": "previews/3DWT_A.png"
+    },
+    {
+      "id": "9ATO_D",
+      "expected_CA": 115,
+      "observed_CA": 115,
+      "png": "previews/9ATO_D.png"
+    },
+    {
+      "id": "7R20_B",
+      "expected_CA": 118,
+      "observed_CA": 118,
+      "png": "previews/7R20_B.png"
+    },
+    {
+      "id": "9R09_J000",
+      "expected_CA": 118,
+      "observed_CA": 118,
+      "png": "previews/9R09_J000.png"
+    },
+    {
+      "id": "4B50_A",
+      "expected_CA": 122,
+      "observed_CA": 122,
+      "png": "previews/4B50_A.png"
+    },
+    {
+      "id": "6U55_A",
+      "expected_CA": 116,
+      "observed_CA": 116,
+      "png": "previews/6U55_A.png"
+    },
+    {
+      "id": "5U4L_B",
+      "expected_CA": 128,
+      "observed_CA": 128,
+      "png": "previews/5U4L_B.png"
+    }
+  ],
+  "pse": "pymol/VHH_structure_explorer.pse",
+  "note": "Actual molecular coordinates rendered with PyMOL; alignment is rigid, no structural remodeling."
+}

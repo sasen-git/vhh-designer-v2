@@ -1,0 +1,44 @@
+[
+  {
+    "path": "benchmarks/nanobodybuilder2/references/7R20.cif",
+    "url": "https://files.rcsb.org/download/7R20.cif",
+    "bytes": 375285,
+    "sha256": "7671adc296997bbe22cde2d25e208cb153f3bd4c1a54944c57253cb2c7f96256"
+  },
+  {
+    "path": "benchmarks/nanobodybuilder2/references/7R63.cif",
+    "url": "https://files.rcsb.org/download/7R63.cif",
+    "bytes": 509474,
+    "sha256": "dc37a6e12e6cafc96773665c08c349c0642ed0240dc1b6d39deae6bf70c9e61d"
+  },
+  {
+    "path": "benchmarks/nanobodybuilder2/references/upstream_nanobody_data.csv",
+    "url": "https://raw.githubusercontent.com/oxpig/ImmuneBuilder/main/data/nanobody_data.csv",
+    "bytes": 15578,
+    "sha256": "a2e002e22ba38ddd24e8b1bbad924bdf1e19007aeec29b92fad0ab4b9aad548e"
+  },
+  {
+    "path": ".cache/nanobodybuilder2/weights/nanobody_model_1",
+    "url": "https://zenodo.org/records/7258553/files/nanobody_model_1?download=1",
+    "bytes": 61050011,
+    "sha256": "2f8f398a95e2fd3fe38527415471a60346cb131864a1a4ef081e11816d74e995"
+  },
+  {
+    "path": ".cache/nanobodybuilder2/weights/nanobody_model_2",
+    "url": "https://zenodo.org/records/7258553/files/nanobody_model_2?download=1",
+    "bytes": 214267291,
+    "sha256": "41c163511ad20d1aa67fbd50f64ced9a25381d0618847b16a19d5e14df73297e"
+  },
+  {
+    "path": ".cache/nanobodybuilder2/weights/nanobody_model_3",
+    "url": "https://zenodo.org/records/7258553/files/nanobody_model_3?download=1",
+    "bytes": 214267291,
+    "sha256": "8de57b3f0b6b89acb0e87fc7b647522666dd90e86ed3138417cbcd785c982c4d"
+  },
+  {
+    "path": ".cache/nanobodybuilder2/weights/nanobody_model_4",
+    "url": "https://zenodo.org/records/7258553/files/nanobody_model_4?download=1",
+    "bytes": 214267291,
+    "sha256": "96f3cfba8de00e4c833bc73efa821f6022ed65e951a4289c7e3b5409527964e0"
+  }
+]

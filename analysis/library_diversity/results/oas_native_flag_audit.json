@@ -1,0 +1,82 @@
+[
+  {
+    "productive": "T",
+    "complete_vdj": "T",
+    "stop_codon": "F",
+    "vj_in_frame": "T",
+    "v_frameshift": "F",
+    "observations": 38326345
+  },
+  {
+    "productive": "T",
+    "complete_vdj": "F",
+    "stop_codon": "F",
+    "vj_in_frame": "T",
+    "v_frameshift": "F",
+    "observations": 26040654
+  },
+  {
+    "productive": "",
+    "complete_vdj": "T",
+    "stop_codon": "F",
+    "vj_in_frame": "",
+    "v_frameshift": "",
+    "observations": 4373067
+  },
+  {
+    "productive": "",
+    "complete_vdj": "F",
+    "stop_codon": "F",
+    "vj_in_frame": "",
+    "v_frameshift": "",
+    "observations": 3700139
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "F",
+    "stop_codon": "F",
+    "vj_in_frame": "F",
+    "v_frameshift": "T",
+    "observations": 454707
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "F",
+    "stop_codon": "F",
+    "vj_in_frame": "F",
+    "v_frameshift": "F",
+    "observations": 108510
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "T",
+    "stop_codon": "F",
+    "vj_in_frame": "F",
+    "v_frameshift": "F",
+    "observations": 51342
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "T",
+    "stop_codon": "F",
+    "vj_in_frame": "T",
+    "v_frameshift": "T",
+    "observations": 4263
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "F",
+    "stop_codon": "F",
+    "vj_in_frame": "T",
+    "v_frameshift": "T",
+    "observations": 3244
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "T",
+    "stop_codon": "F",
+    "vj_in_frame": "F",
+    "v_frameshift": "T",
+    "observations": 1113
+  }
+]

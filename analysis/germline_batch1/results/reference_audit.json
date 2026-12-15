@@ -1,0 +1,9 @@
+{
+  "available_functional_alpaca_V_references": 73,
+  "framework_positions_before_mask": 80,
+  "framework_positions_after_mask": 75,
+  "distinct_unmasked_reference_profiles": 72,
+  "distinct_masked_reference_profiles": 68,
+  "position_62_in_framework_proxy": false,
+  "near_representatives_with_species_matching_provider_calls": 88589
+}

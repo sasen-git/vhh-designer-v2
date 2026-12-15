@@ -1,0 +1,503 @@
+{
+  "date": "2026-11-22",
+  "status": "feasibility inventory only; no new structure predictions or biological labels",
+  "input_manifest_sha256": "6eba26122bbde766b45822752ff555975bbdf37211c0728b05c048b2791d9d76",
+  "parent_cases": 33,
+  "unique_parent_sequences": 32,
+  "matched_pairs": 27,
+  "directed_swaps": 54,
+  "distinct_swap_sequences": 54,
+  "swaps_identical_to_parent": 0,
+  "pair_matching": "Equal complete IMGT CDR3 length and CDR3 cysteine count; excludes identical CDR3s. Species, framework ancestry, full disulfide topology and clone relatedness still require matching.",
+  "pairs": [
+    {
+      "parent_a": "7ANQ",
+      "parent_b": "7ON5",
+      "cdr3_length": 20,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7ANQ",
+      "parent_b": "7R73",
+      "cdr3_length": 20,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7APJ",
+      "parent_b": "7NFQ",
+      "cdr3_length": 10,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7APJ",
+      "parent_b": "7NFR",
+      "cdr3_length": 10,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7AR0",
+      "parent_b": "7F07",
+      "cdr3_length": 19,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7AR0",
+      "parent_b": "7ZMV",
+      "cdr3_length": 19,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7DJX",
+      "parent_b": "7OMN",
+      "cdr3_length": 18,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7DJX",
+      "parent_b": "7VFA",
+      "cdr3_length": 18,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7F07",
+      "parent_b": "7ZMV",
+      "cdr3_length": 19,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7FAU",
+      "parent_b": "7VFB",
+      "cdr3_length": 21,
+      "cdr3_cysteines": 1
+    },
+    {
+      "parent_a": "7NDF",
+      "parent_b": "7W1S",
+      "cdr3_length": 8,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7NFQ",
+      "parent_b": "7NFR",
+      "cdr3_length": 10,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7NP9",
+      "parent_b": "7Q6C",
+      "cdr3_length": 14,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7NP9",
+      "parent_b": "7S7R",
+      "cdr3_length": 14,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7O06",
+      "parent_b": "7OM5",
+      "cdr3_length": 16,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7O0S",
+      "parent_b": "7R20",
+      "cdr3_length": 12,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7O0S",
+      "parent_b": "7VNB",
+      "cdr3_length": 12,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7OLZ",
+      "parent_b": "7R63",
+      "cdr3_length": 17,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7OLZ",
+      "parent_b": "7RG7",
+      "cdr3_length": 17,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7OLZ",
+      "parent_b": "7ZXU",
+      "cdr3_length": 17,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7OMN",
+      "parent_b": "7VFA",
+      "cdr3_length": 18,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7ON5",
+      "parent_b": "7R73",
+      "cdr3_length": 20,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7Q6C",
+      "parent_b": "7S7R",
+      "cdr3_length": 14,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7R20",
+      "parent_b": "7VNB",
+      "cdr3_length": 12,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7R63",
+      "parent_b": "7RG7",
+      "cdr3_length": 17,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7R63",
+      "parent_b": "7ZXU",
+      "cdr3_length": 17,
+      "cdr3_cysteines": 0
+    },
+    {
+      "parent_a": "7RG7",
+      "parent_b": "7ZXU",
+      "cdr3_length": 17,
+      "cdr3_cysteines": 0
+    }
+  ],
+  "swap_identities": [
+    {
+      "recipient": "7ANQ",
+      "donor": "7ON5",
+      "sha256": "a3680d213fc8744d408d7b164b1b5db53ceca1ce8c5f8dd694b83dea2d6ba60a",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ON5",
+      "donor": "7ANQ",
+      "sha256": "095ed6c635e3efc765ed07e3dc00ed64ee8e11a999298d8dcd1d3b7a3e86cbb5",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ANQ",
+      "donor": "7R73",
+      "sha256": "d374b5c0658a74871b2720cbd08ebcabe2c2c73594528a1835a3db9f0d4c318b",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R73",
+      "donor": "7ANQ",
+      "sha256": "6cbc3f2309535a71a5a7829166c1d90c7ea7e2830745df3c66901044c0e5328f",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7APJ",
+      "donor": "7NFQ",
+      "sha256": "427cfe174db0b36a84f576e4e6303cac1f7924cd5e4117e2a3ef52cda471e13b",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NFQ",
+      "donor": "7APJ",
+      "sha256": "d3abd8c913bcc296bb58afae6c092865cad43241cbb4c903f79b61cafa95f62d",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7APJ",
+      "donor": "7NFR",
+      "sha256": "2a629d6d8c6664bf1f31979d02f5c95faa14e6a6fb62b9f24298e0a02a347ba0",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NFR",
+      "donor": "7APJ",
+      "sha256": "b1718142b0d709da27b4b450b7ee1e0b6ae0def347fc5704b83af6dda1bbcee9",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7AR0",
+      "donor": "7F07",
+      "sha256": "b402a10165b05333dae69228819a57523ee565a197334d28ca13a8ef9645a810",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7F07",
+      "donor": "7AR0",
+      "sha256": "233402274b59b43c6b932802f9c1a29cc4e19db6cb466f47e52e6bdef114615e",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7AR0",
+      "donor": "7ZMV",
+      "sha256": "13c73c38b954c6c9b17a39a65d40223ba2d14667088deb856a44e55795cd3618",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ZMV",
+      "donor": "7AR0",
+      "sha256": "48d6492521500eb8891bc3d61eb01201642cc2d583f56ba47f18c2e874d327cb",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7DJX",
+      "donor": "7OMN",
+      "sha256": "5f7771e864bd91ce44cb5c756003947f0622543168d81a0e5e24e14099705090",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7OMN",
+      "donor": "7DJX",
+      "sha256": "956e7acdbbd53e2cd333b556b3e51a1b35334303fa43da9c157a00fa2874add3",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7DJX",
+      "donor": "7VFA",
+      "sha256": "8c2838d5bf85a466dfecaab19ec9f927c613a7bc23ed2a072489fb9984988ea8",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7VFA",
+      "donor": "7DJX",
+      "sha256": "6e97ea1c6758a9ad03bef9f15a344d1e1b7c4297f068964bbd9291b307f7ba83",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7F07",
+      "donor": "7ZMV",
+      "sha256": "0c0eaa29b6b5ea081b53183397056c895b6ba3290317e8cfb10fae712e0826f6",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ZMV",
+      "donor": "7F07",
+      "sha256": "a7d961b26bcf24391b8beae018ced3a4b6882c5339cc7a068d96f078e06dc32c",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7FAU",
+      "donor": "7VFB",
+      "sha256": "aa93cc320fe9e081a145e6d6f4fcefff840cb2553774c76cc552d93e73d70c82",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7VFB",
+      "donor": "7FAU",
+      "sha256": "2ca15786c80628cc964890e2322499e1c9a3436f441e50603255187fc1728dfc",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NDF",
+      "donor": "7W1S",
+      "sha256": "6a27114fccef7affb471cdc1165453af5fed256234adcc3f1fdf88d54fe98023",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7W1S",
+      "donor": "7NDF",
+      "sha256": "9c131e824e59503133e7179a9016ea321781fd40c76a657bcd3a6df804ad6927",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NFQ",
+      "donor": "7NFR",
+      "sha256": "ea9540ed3cfec60ee19e2bded8dbe606a74319d64d766d30421c0de07bda8e81",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NFR",
+      "donor": "7NFQ",
+      "sha256": "154d4e77c0cc7fcf0a7f2d963b9afc6e7b42c1d2535f19feaf64dcda3263dda4",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NP9",
+      "donor": "7Q6C",
+      "sha256": "366ec7b6ea765d7b91cbdfaf791e9e38b889862ab4ff2f5d24d5d7005b7c2b34",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7Q6C",
+      "donor": "7NP9",
+      "sha256": "0ea2f9fd393a0f75fe66b4f540b97ad86ab08d11f5d0f6a095d2e95467b879bd",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7NP9",
+      "donor": "7S7R",
+      "sha256": "57da066d51994092c7ecc153bd684241f4bb9269b489a47a43e5f2b9e7ca8a32",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7S7R",
+      "donor": "7NP9",
+      "sha256": "192a08bccc7604411bd463aaf27a0d795ca4b7840c3acbbbb3392c1bac7b647a",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7O06",
+      "donor": "7OM5",
+      "sha256": "524378ae86444d41cd8c8285f7b8f4f73726d937d1cea6ab18cc18ed0f157cd3",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7OM5",
+      "donor": "7O06",
+      "sha256": "5a8fab4755cfaca31bbe01469b2ad15f421869165e19f6c6e35b676c140beb03",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7O0S",
+      "donor": "7R20",
+      "sha256": "6a75787e8651f5bcb87bad63243642e29f252ec19d4a102788533a5ae4333f77",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R20",
+      "donor": "7O0S",
+      "sha256": "992fe68d7dbaa3b7f4eb99371cdd4115b5c5fe919cdc3e557339cc2c06cdc47f",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7O0S",
+      "donor": "7VNB",
+      "sha256": "af72c8876c72422a3d0eec4e0f783fcdd06e32d1f795074b1edea55f939d24e1",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7VNB",
+      "donor": "7O0S",
+      "sha256": "b1ef01052dafd1638641d529bf0d47ea5b30d6a4746d1ad58041ae5a0bcc9624",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7OLZ",
+      "donor": "7R63",
+      "sha256": "6f572295c09ead05f8cc11bc127f965b44c7506a7c5086534250cc403a2bb96a",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R63",
+      "donor": "7OLZ",
+      "sha256": "197e5c58ef0d3cc49677ce54f900a19d6dc58c98fccbb2356775bd2af2f9d871",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7OLZ",
+      "donor": "7RG7",
+      "sha256": "794b4b2754d2aea212663af4fe33a639fdd9c5e14cfa49d6dee6d7027c657500",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7RG7",
+      "donor": "7OLZ",
+      "sha256": "289ed0afc3b1f577de6005d9ab1d1e407ac3b05d85c9f5183c6dce9e05a6ac67",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7OLZ",
+      "donor": "7ZXU",
+      "sha256": "6018014c8ffb2dd6dfc72a4785d604c780dc76dece96a2c611830a21bbf1742e",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ZXU",
+      "donor": "7OLZ",
+      "sha256": "a8fc2cad82c71eac00801544b79d7e5a0ec4e4c3341613f7b127d83d3629c8a1",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7OMN",
+      "donor": "7VFA",
+      "sha256": "c3d744dc993519824650e1dd5f1e9f70b9681177fcd6a2413ae2d93b839b3bb8",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7VFA",
+      "donor": "7OMN",
+      "sha256": "613df81c582ea4c578548610c6cccd89a002fc6726a4351297c202b196b1b24c",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ON5",
+      "donor": "7R73",
+      "sha256": "9ff19440f4b015817dd0b9a8649c1ae9967e5d5960226dbf177996979f684135",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R73",
+      "donor": "7ON5",
+      "sha256": "e5dc20ed0ae3eda750498f369952b654ccef3ad55cea7772ec4678f0913a1d29",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7Q6C",
+      "donor": "7S7R",
+      "sha256": "5b34a31a1b1ccc6b7c5b51d28e85ede998711b4ac2abfc24fb14d67d3813363e",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7S7R",
+      "donor": "7Q6C",
+      "sha256": "10c418f08f27ea6391f6696b1d9848b8d1d30fb5ce23e396222a7901291e3c38",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R20",
+      "donor": "7VNB",
+      "sha256": "2a88edeab4cbab056afe9d287be483a98516fc8e3efbf9e93c9eb2914c4d0a59",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7VNB",
+      "donor": "7R20",
+      "sha256": "9da13e78566d1db594d60b10ff58c86cccc559142633d26e97e3c4fe8e179b73",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R63",
+      "donor": "7RG7",
+      "sha256": "9ddca2829158805623bc369fe41e8c9a7df25d3a9f25d1f3f5d53ca2e9374ae9",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7RG7",
+      "donor": "7R63",
+      "sha256": "144e6047eb59933e3721a77ef2a379a8e220ce3abc87c90d6474847aff1abd7e",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7R63",
+      "donor": "7ZXU",
+      "sha256": "fe1a04953e04ab91bd77c4f667fed2c1e193e46594eda95c997c25708c22b046",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ZXU",
+      "donor": "7R63",
+      "sha256": "391fe4d7f48474d8ec06b4f52712e03ea5c11e398f6ec6a8047a298b7d2dae12",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7RG7",
+      "donor": "7ZXU",
+      "sha256": "ce6faa6e876cc182dc8cf5835fab99444c37ba6993049803af4f4ad6ab5412ea",
+      "identical_to_any_parent": false
+    },
+    {
+      "recipient": "7ZXU",
+      "donor": "7RG7",
+      "sha256": "2bca1ab0ea16fe697f2fe70ffc6f8cbc95ba7e9188dd4b5b4327279268911e98",
+      "identical_to_any_parent": false
+    }
+  ],
+  "note": "A graft is unlabeled for folding; artificial pairing does not establish nonfunctionality. These old benchmark parents are development cases, not new independent validation."
+}

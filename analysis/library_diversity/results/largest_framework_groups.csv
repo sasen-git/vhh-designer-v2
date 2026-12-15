@@ -1,0 +1,91 @@
+identity_threshold,rank,id,unique_sequences,exact_frameworks,sources
+0.9,1,d5fe8ea27749b95e2beb694fa86f516af48e19500e52691e3d31ad93da81b847,444240,391648,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NanoMelt; NbThermo; Thera-SAbDab; NCBI Protein; NCBI Nucleotide; UniProt
+0.9,2,cfb0007fda522632e31acb6d807e4df53cdd2139aa6e6b1a37aedaa570b0272c,94765,6755,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NanoSaurus; NanoMelt; NbThermo; NCBI Protein
+0.9,3,cf317bca9ca3103b293581614c10f15e84106ba356da7bfdfdc72d0680e34b82,94365,6291,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus
+0.9,4,161363863339dd008d03f90edd377cd7b1a75f3525b2bb4868552926c73926a8,78420,6713,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NanoMelt; NCBI Protein; NCBI Nucleotide
+0.9,5,458a1119d99991ad596629fcb6e0084f1fe966570799b074f1c79f2ddb0578d8,65529,59336,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; SAbDab2; CoV-AbDab; NanoSaurus; NCBI Protein
+0.9,6,5f28b2d3821f2d29db8110537dd80a628d28eb11e47aa1a29cb1b71df47b8fa6,63965,58063,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; SAbDab2; NanoSaurus; NCBI Protein
+0.9,7,770cf3319c9ea867b7f60f33b8e5bcc4a7b2abe2bf105b8171fb515a29a2850a,61427,48576,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2
+0.9,8,ddb98b3e71d4ebaf06787bf28b3b5fff6e811fe2b7da4710ab6361978a2320a6,44275,32844,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NanoSaurus; NCBI Protein
+0.9,9,81869769a02abd5171a1472f117908806f9d4abf7b55d674b5c6b4cfd9011b1a,40555,37199,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NanoSaurus; NCBI Protein
+0.9,10,9dff02612951539cf66a49103785680dae3513b551c059f4b0550ce4441a5c05,36392,32826,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NanoSaurus; NCBI Protein
+0.9,11,0553a9115cbfae39b90e63b882ffdbe485321f8e9a66f9727562bc61b04e4c67,36206,2466,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab; NanoMelt; NbThermo; NCBI Protein; NCBI Nucleotide; UniProt
+0.9,12,857fc4d280e26267c0e955e21df9472d22e14ba70b01195c6be3e6e08eee7897,35207,27796,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; TNP; CoV-AbDab
+0.9,13,7c97d17507baf392a534ab0f82bfe0eb5d4f3b5deb59ddf763ac0b864d2883c0,33148,2707,OAS-nano; INDI2; Legacy library; ANDD; NanoLAS2
+0.9,14,e8c30e1941478ee58e791fb705b61c0444921e28fda84c00f3625414b08dde6e,31934,27410,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NCBI Protein
+0.9,15,3056ee18b2f5c7b1830d96f4fae219c01d629c53db09ec6ca5baf31aa21046cf,31239,26427,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NanoSaurus; NanoMelt; NCBI Protein
+0.9,16,11d4f06a030268c9505a922fd055adc783898bd9bfd6cff07c63936f9231cb24,31237,19893,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; SAbDab2; NanoSaurus; NCBI Protein; NCBI Nucleotide; UniProt
+0.9,17,df1a3a55673c7626dd1ff8ea7795eaf1330a17fb794709324a2ddc9a7fd43220,28880,25119,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; NanoSaurus
+0.9,18,58c56159ac1fc95a9217e869e5d0b808464d2946d7e5e7cc3215723aae269f0b,26431,18821,OAS-nano; INDI2; Legacy library
+0.9,19,6a7c61be847a2b493b61f4e6c5b1bdbd24933eb597e87b6005267317619f0ce5,26425,1590,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NanoSaurus; NCBI Protein
+0.9,20,33fe48c7d2dad8c945d611d273c64a08d8e561b98d662da515d7f321e0646f2b,26177,23253,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NCBI Protein
+0.9,21,1f99120227d17e1cfde7b7177ffda4c4b77fe904fc871c0281493760bf7cfe79,26038,1773,OAS-nano; INDI2
+0.9,22,f6462cee1902b794b38a38aeda657366ebfa7eaa3d7338bd8e757e0df9934340,25720,9081,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.9,23,99f5878e8b148135d43420dbeaea3aad20bde7e9c72a94123ec8d502bafd08c7,23850,16511,OAS-nano; INDI2; Legacy library
+0.9,24,399bc75732022458abdb369f8658efd1c0a4d9ae595352d8d196dd19df4548a2,22795,19883,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; SAbDab2; AVIDbase; NAStructuralDB; NanoSaurus; NCBI Protein; NCBI Nucleotide
+0.9,25,ad14902abba8a803360dad58fb22b01918a36d2da9407eeff979feeb73ed9f90,21332,12455,OAS-nano; INDI2; Legacy library
+0.9,26,658e320fde2b572f28f60b22943d809ed6219e147b7d9953d6015bb88478b9a9,20644,13126,OAS-nano; INDI2
+0.9,27,0b62c401e0a8be41bab7254049834a1354554d1ce3fbd14e2e1b25cf848b464f,20311,16278,OAS-nano; INDI2; Legacy library
+0.9,28,8ef63707a48c2df99ae1bc366540c622a1e69f1641107aaa8fe2b53bf6e6aa2e,19298,14637,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NanoMelt; NbThermo; NCBI Protein; NCBI Nucleotide; UniProt
+0.9,29,dfb199a806f8d262420618e1f1ef263a64670a89603f6c197a93a264b314a40f,18993,15042,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; SAbDab2; AVIDbase; NAStructuralDB; NCBI Protein
+0.9,30,85b42a1fc70c5572226661564d736d1eeb4facc04ef0f1a87e2ed9abef235927,17110,13243,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,1,cf317bca9ca3103b293581614c10f15e84106ba356da7bfdfdc72d0680e34b82,87244,2357,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus
+0.95,2,cfb0007fda522632e31acb6d807e4df53cdd2139aa6e6b1a37aedaa570b0272c,78700,1171,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NanoSaurus; NCBI Protein
+0.95,3,161363863339dd008d03f90edd377cd7b1a75f3525b2bb4868552926c73926a8,72633,2828,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NanoMelt; NCBI Protein; NCBI Nucleotide
+0.95,4,0553a9115cbfae39b90e63b882ffdbe485321f8e9a66f9727562bc61b04e4c67,34991,1663,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab; NanoMelt; NbThermo; NCBI Protein; NCBI Nucleotide; UniProt
+0.95,5,7c97d17507baf392a534ab0f82bfe0eb5d4f3b5deb59ddf763ac0b864d2883c0,32551,2230,OAS-nano; INDI2; Legacy library; ANDD; NanoLAS2
+0.95,6,1f99120227d17e1cfde7b7177ffda4c4b77fe904fc871c0281493760bf7cfe79,24476,970,OAS-nano; INDI2
+0.95,7,6a7c61be847a2b493b61f4e6c5b1bdbd24933eb597e87b6005267317619f0ce5,22732,201,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NanoSaurus; NCBI Protein
+0.95,8,95ee52cc1adf7517c7892b8de61a5bb0c9345db7b76904e0b6675a67ea817011,13320,790,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NanoMelt; NbThermo; NCBI Protein; NCBI Nucleotide
+0.95,9,99f5878e8b148135d43420dbeaea3aad20bde7e9c72a94123ec8d502bafd08c7,13196,6331,OAS-nano; INDI2; Legacy library
+0.95,10,5030aaab3f75feca4757fffd1836a6113be31d0ddeb61aca14f5cbc738f6e6bf,12586,163,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,11,cd5514c00acd9429ba5ecdbd86882a5b7b87d0df194a71e6a6bf7aba7958855f,12145,1028,OAS-nano; INDI2; Legacy library; ASD
+0.95,12,9be7e0655e23cf72d9eaf15e4e67a7004cbdb5fde60b9f9821027459d5585c79,11495,1102,OAS-nano; INDI2; Legacy library
+0.95,13,8992cc88ab84d11ea544e6d3372bd22613b53485d9fb2b41e23d22198b0d397a,11095,993,OAS-nano; INDI2; Legacy library
+0.95,14,5f1595ccf5676c84ecb4809e0a78c6c6d60409c21786bda0303c2b78ee27475c,11058,636,OAS-nano; INDI2
+0.95,15,4f8003e43878e3348a802d164261324209bc6aa64f7d06719d69a352e95ad2d1,10388,1135,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NCBI Protein
+0.95,16,eaf140f42fb9d7c470f5baf0560e49244764126a0cb79bc56a7f97c3045afacd,9698,948,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,17,3fe528b59409f194496906bc7effd381edfe5b33539903ff7f36e8c9f2815f28,9085,196,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoMelt; NbThermo; NCBI Protein; NCBI Nucleotide; UniProt
+0.95,18,0b62c401e0a8be41bab7254049834a1354554d1ce3fbd14e2e1b25cf848b464f,8813,5420,OAS-nano; INDI2; Legacy library
+0.95,19,459944e135bbcd33f9fe3af9c0c369ec745dcf81d49c966b7ff9de574644e04d,8603,615,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,20,1c3c22cde356148d61b359ef73847bfa6a846c5effe477674ec029c5f3cd1469,8573,754,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,21,d5718e419966a95ed30e5a3e5d47818830e38d3ab8e2fc8a551dfa3c8c999d7f,8403,35,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab
+0.95,22,d5be6b6b1fafd6f031f7d0481f17fddb7e04badccd997f673d88480203aa4cbe,8187,338,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,23,2f3c8b23cde882e25c70b15e8e16b786de398710dd6044dbdd5e4b1f2ec0d447,8084,741,OAS-nano; INDI2; Legacy library
+0.95,24,a3af52d21abb8f4ad0612ff569e4eacf924dfce70215263e8a1358f9471c1b46,7964,3035,OAS-nano; INDI2
+0.95,25,38e657b744fdba66a6d34d18c3f0d82d785b91cb3f45ee6298040389dc8230ed,7655,515,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab
+0.95,26,0a59a8c1aa9be962c44c55001891f821147fb9d3e6b38752138f430cc8cd1202,7413,450,OAS-nano; INDI2; CoV-AbDab
+0.95,27,2cffc69d6365c68cc90b9b953c0c01481ccfd7bff3413c71cebcb9ef34c02fb8,6922,801,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+0.95,28,5f3e3e2ec67c48d1bdcdb39a0fe12cd8ca4f67b015a5ca0b954242bd5e9de75a,6809,922,OAS-nano; INDI2; Legacy library
+0.95,29,3deeac7ed1ff2fa236589647c30e131f4a20e4fd53a2efda3d4008442bfff43b,6639,504,OAS-nano; INDI2; Legacy library
+0.95,30,2c39ce338308d3773b7794af0fbb38e665997ee033cbcf6433a391247d66e51e,6610,596,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+1.0,1,62925badff49130fcbc08da7d34bdec5d5dd3ac4869091eee1c93d21b7bd0cd0,28709,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+1.0,2,c5e4333cd2e0575f30c1eb7317b63171c59ba0595b423ce4eafcf596cd56016d,26632,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NanoSaurus; NCBI Protein
+1.0,3,a1d07574b9c5e9e848e01dad218ea1d422076e21d588275e0dff983227accb0a,25585,1,INDI2; Legacy library; ASD
+1.0,4,d8f4541af1120c65789c61c4b716e2f7b3f6c1aeb7bfa38ee3b1ee05882ce6ef,17845,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NanoSaurus
+1.0,5,2cc594b9578da86174352ef6c8239f35a8add3dfe9da24a578b79c770b5982be,15463,1,OAS-nano; INDI2; Legacy library; ANDD; NanoLAS2
+1.0,6,ec36b1cca25b14ecbed4073d5e28bcef70e86d40d0a58471d7ed0f03d46e544f,15171,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NanoSaurus; NCBI Protein
+1.0,7,f53ada8529b32b48cec6da9cafbba7cbffcd3b97562d5052c0bdaa9c60fed9f3,14545,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; NanoSaurus
+1.0,8,fb9eb69ce7c8a85cbd3265ff7fba896b10a8c079173e04bbf89f6a542e626251,14364,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab; NanoMelt; NbThermo
+1.0,9,16fcf4bfb74fba66666d51b39b5c82bcb59a0852b3b5b2e6b3d98cfd91d79da1,10077,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; NCBI Nucleotide
+1.0,10,b96eb0ba6a743ee4c3abe0c46b1314c77cd2291fdd002c20e1ec8ddaaf9f7cb5,9120,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2
+1.0,11,0bd55b4b928160343462cad4c7365e69f69248385642fc823f8ec98fcd9b315e,8138,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; NCBI Protein; NCBI Nucleotide; UniProt
+1.0,12,266b74fc37cbae576e269ce2fe692de6ebfd36104ae798ab1c8edf9601c31d0f,8023,1,OAS-nano; INDI2; Legacy library
+1.0,13,03a6096e57223c7e2cbeb4cda198697c10f099d8ff4ba35cd1ba9ee7bf1f01ce,7764,1,OAS-nano; INDI2
+1.0,14,d4d3cd1ff61cce145a66ee2e74d2f52a0c9efcfa85165927871fab5128cea12b,7581,1,OAS-nano; INDI2; Legacy library; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; NAStructuralDB; NCBI Protein
+1.0,15,c06e8573aa5edf0f640a60a66d91121fb96d5fe6f53dd72c880f5295b3e8670d,6655,1,OAS-nano; INDI2; Legacy library
+1.0,16,ec5551675d5ab69ac0a7e2e1671dc6ca39d336bf234f0e63750bff4271386792,6432,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab; NanoMelt; NbThermo
+1.0,17,5152fa34c55c027ce75af03f7ff5d3f780ac5c66df906fb75e75cc8ad15f4658,5902,1,INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; CoV-AbDab; NanoSaurus; NCBI Protein
+1.0,18,c060ec1161d51203127901e1d4456cfb5ff8b59e1920512113ddc99ea5f98c49,5692,1,OAS-nano; INDI2; Legacy library
+1.0,19,d0ed5859ca4ba55b310246a3673490b8da831cdb872466bdba4bcfcec59b7528,4417,1,OAS-nano; INDI2; Legacy library
+1.0,20,5595c98a4d13d803b6688b2df466cb280b944fb23d2b67dd12cad4f6de5d1443,4226,1,OAS-nano; INDI2; Legacy library
+1.0,21,e31a0ebda608911d381bbb34585f5d3c10130e2845b79fab9183239cdb7e4ce7,4197,1,OAS-nano; INDI2
+1.0,22,e024f98580d9629416619bc73a35608d2bf3fff68dd825980cfa4107024f8106,3886,1,OAS-nano; INDI2; ASD
+1.0,23,2d94482cf7a6ce2814b7f5641c85825377df1ee199e0ca80c2dfb1352a23055f,3591,1,INDI2; Legacy library; ASD; ANDD; NanoLAS2; CoV-AbDab
+1.0,24,303afdc35dbb77cf67b74b5de451eff5bd9e15ea0108ca4a1cb7d7b5c9cfc440,3457,1,OAS-nano; INDI2; Legacy library
+1.0,25,49907aa2d55b4e047b6066593a9010051248982ffe96d88da4f0619ca3535c5f,3452,1,OAS-nano; INDI2; Legacy library
+1.0,26,d2e0f43d35d42152c03b23f8d24ee0a745a5b100c2f570d034cf59c5d16be9c5,3259,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; SAbDab2
+1.0,27,f8c1f967f4f62b12cb04360ea98896e11ecc7ed8a0122c631a07c4cf749b14ed,3221,1,OAS-nano; INDI2
+1.0,28,e02cbcedcb968c0efcb060c8e37eb08cb88b1faf920a514719e56485763ef10f,3153,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2; PLAbDab-nano; TNP; SAbDab2; AVIDbase; NAStructuralDB; NCBI Protein
+1.0,29,4c4b9d742311471e6dffddfa3ae9277d275c5791124afbb023fdf151c1d4575d,3131,1,INDI2; Legacy library
+1.0,30,8f6cf938e1cff413c8682e0ec3dab069e95e10dab2319a3881f95aa0ea329a35,3124,1,OAS-nano; INDI2; Legacy library; ASD; ANDD; NanoLAS2

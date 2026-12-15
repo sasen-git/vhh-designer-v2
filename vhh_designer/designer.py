@@ -172,6 +172,9 @@ from typing import Dict, List, Tuple, Optional, Set, Any
 from collections import defaultdict
 from datetime import datetime
 import warnings
+if __package__ in (None, ''):
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from vhh_designer.schema import cdr3_features as shared_cdr3_features, family_label
 warnings.filterwarnings('ignore')
 
 # Optional imports
@@ -355,7 +358,7 @@ def sprinkle_positions_bernoulli(
         New positions dict with mutations applied probabilistically
     """
     if rng is None:
-        rng = random.Random()
+        rng = random
     
     out = dict(positions)
     for pos, (target_aa, freq) in sprinkle_map.items():
@@ -376,7 +379,7 @@ def weighted_choice(options: List, weights: List[float], rng: random.Random = No
     Replaces 50/50 randomization with frequency-based sampling.
     """
     if rng is None:
-        rng = random.Random()
+        rng = random
     
     s = sum(weights)
     if s <= 0:
@@ -396,7 +399,7 @@ def build_motif_pool_from_archetypes(
     max_len: int = 5
 ) -> List[List[Tuple[int, str]]]:
     """
-    Build motif pool from archetype signatures.
+    Build heuristic consensus-window proposals; joint support is not measured.
     Each motif is a list of (position, amino_acid) tuples.
     
     Args:
@@ -450,9 +453,9 @@ def sample_motif(
     max_len: int,
     rng: random.Random = None
 ) -> Optional[List[Tuple[int, str]]]:
-    """Sample a motif of specified length range."""
+    """Uniformly sample a consensus-window proposal of the requested length."""
     if rng is None:
-        rng = random.Random()
+        rng = random
     
     eligible = [m for m in motifs if min_len <= len(m) <= max_len]
     return rng.choice(eligible) if eligible else None
@@ -581,9 +584,9 @@ def select_with_track_quotas(
     n_controls = len(selected)
     
     # Check if controls alone exceed budget
-    if n_controls >= n_select_total:
-        print(f"    Warning: {n_controls} controls exceed n_select={n_select_total}, truncating")
-        selected = selected[:n_select_total]
+    if n_controls > n_select_total:
+        raise ValueError(f'n_select must include all {n_controls} controls')
+    if n_controls == n_select_total:
         return selected
     
     # =========================================================================
@@ -843,7 +846,16 @@ def select_with_track_quotas(
     # PHASE 4: ENFORCE HALLMARK CAP (v8.9.1) - Max 35% per hallmark
     # =========================================================================
     MAX_HALLMARK_PCT = 0.35  # No single hallmark can exceed 35% of ranked
-    max_per_hallmark = max(5, int(len(ranked_selected) * MAX_HALLMARK_PCT))
+    max_per_hallmark = max(5, int(n_ranked_slots * MAX_HALLMARK_PCT))
+    available_counts = defaultdict(int)
+    for candidate in ranked:
+        hm = getattr(candidate, 'hallmarks', None) or _extract_hallmarks(candidate.imgt_positions)
+        available_counts[hm] += 1
+    if len(ranked) < n_ranked_slots:
+        raise RuntimeError(f'Requested {n_ranked_slots} ranked candidates but only {len(ranked)} available')
+    # Use the tightest feasible cap, including focused or imbalanced searches.
+    while sum(min(n, max_per_hallmark) for n in available_counts.values()) < n_ranked_slots:
+        max_per_hallmark += 1
     
     # Count per hallmark
     hallmark_counts: Dict[str, int] = defaultdict(int)
@@ -1493,7 +1505,7 @@ INVARIANT_VHH_POSITIONS = {4, 41, 47, 76, 89, 94}
 # V8.0 CONSTANTS
 # ============================================================
 
-VERSION = "9.1"
+VERSION = "9.2"
 
 # Load-bearing verniers for focused Track 1 testing (v8.0)
 LOAD_BEARING_VERNIERS = [15, 66, 68, 69, 71, 76, 78, 82, 87, 89, 91, 94]
@@ -1834,42 +1846,24 @@ class CDRConditionalRules:
     def get_matching_rules(self, cdr3_features: Dict[str, str], 
                            min_confidence: float = 0.70,
                            skip_cysteine: bool = True,
-                           cdr3_has_cysteine: bool = False) -> Dict[int, Dict]:
+                           cdr3_has_cysteine: bool = False,
+                           family: str = None) -> Dict[int, Dict]:
         """
         Get framework mutations that apply to this CDR3.
         
         Returns: {position: {'aa': target_aa, 'confidence': conf, 'condition': cond}}
         """
-        # Build list of conditions this CDR3 matches
-        matching_conditions = []
-        
-        # C-terminal residue
-        last_aa = cdr3_features.get('cdr3[-1]', '')
-        if last_aa:
-            matching_conditions.append(f"cdr3[-1]={last_aa}")
-        
-        # Length class
-        len_class = cdr3_features.get('cdr3_len', '')
-        if len_class == 'short':
-            matching_conditions.append("cdr3_len=short")
-        
-        # Charge
-        charge = cdr3_features.get('cdr3_charge', '')
-        if charge == 'negative':
-            matching_conditions.append("cdr3_charge=negative")
-        elif charge == 'positive':
-            matching_conditions.append("cdr3_charge=positive")
-        
-        # Cysteine content
-        cys = cdr3_features.get('cdr3_cys', '')
-        if cys == 'multiple':
-            matching_conditions.append("cdr3_cys=multi_cys")
-        
+        if not family:
+            raise ValueError("A target family is required for CDR-conditional rules")
+        matching_conditions = [f'{key}={value}' for key, value in cdr3_features.items() if value != '']
+
         # Collect matching rules
         best_by_position = {}
         
         for cond in matching_conditions:
             for rule in self.rules_by_condition.get(cond, []):
+                if rule.get('family') != family:
+                    continue
                 pos = rule.get('position_num')
                 aa = rule.get('suggested_aa', '')
                 conf = rule.get('confidence', 0)
@@ -1887,14 +1881,16 @@ class CDRConditionalRules:
                         'aa': aa,
                         'confidence': conf,
                         'condition': cond,
-                        'support': rule.get('support', 0)
+                        'support': rule.get('support', 0),
+                        'family': family,
                     }
         
         return best_by_position
     
     def get_rules_by_confidence_tier(self, cdr3_features: Dict[str, str],
                                       universal_positions: Dict[int, str],
-                                      cdr3_has_cysteine: bool = False) -> Dict[str, List]:
+                                      cdr3_has_cysteine: bool = False,
+                                      family: str = None) -> Dict[str, List]:
         """
         Get CDR-conditional rules organized by confidence tier.
         
@@ -1908,7 +1904,8 @@ class CDRConditionalRules:
         all_rules = self.get_matching_rules(cdr3_features, 
                                             min_confidence=0.80,
                                             skip_cysteine=True,
-                                            cdr3_has_cysteine=cdr3_has_cysteine)
+                                            cdr3_has_cysteine=cdr3_has_cysteine,
+                                            family=family)
         
         tiers = {
             'high': [],
@@ -2377,30 +2374,34 @@ class Mutation:
 class ScoringResult:
     """Comprehensive scoring result for a candidate."""
     # ESM2 Language Model
-    esm2_loss: float = 0.0
-    esm2_perplexity: float = 0.0
+    esm2_loss: float = float("nan")
+    esm2_perplexity: float = float("nan")
     
     # ESMFold Structure Prediction
-    plddt_mean: float = 0.0
-    plddt_median: float = 0.0
-    plddt_min: float = 0.0
-    plddt_cdr1: float = 0.0
-    plddt_cdr2: float = 0.0
-    plddt_cdr3: float = 0.0
-    plddt_framework: float = 0.0
+    plddt_mean: float = float("nan")
+    plddt_median: float = float("nan")
+    plddt_min: float = float("nan")
+    plddt_cdr1: float = float("nan")
+    plddt_cdr2: float = float("nan")
+    plddt_cdr3: float = float("nan")
+    plddt_framework: float = float("nan")
 
     # ESM2 detail: whether the loss above is framework-only (grafted CDRs excluded)
     esm2_framework_only: bool = False
 
     # Exposed hydrophobic patch on the former-VL / FR2 face (higher = worse).
     # patch_score is normalized 0..1; patch_raw is the summed rSASA*hydropathy.
-    patch_score: float = 0.0
-    patch_raw: float = 0.0
+    patch_score: float = float("nan")
+    patch_raw: float = float("nan")
     patch_n_exposed: int = 0
     # IMGT positions on the repairable face that the fold found exposed + apolar
     # (drives structure-informed repair).
     patch_exposed_imgt: List[int] = field(default_factory=list)
     
+    esm2_status: str = 'not_requested'
+    structure_status: str = 'not_requested'
+    patch_status: str = 'not_requested'
+
     # Multi-family probabilistic
     family_probabilities: Dict[str, float] = field(default_factory=dict)
     rule_compliance: Dict[str, float] = field(default_factory=dict)
@@ -2575,7 +2576,7 @@ def extract_cdrs_fixed(sequence: str) -> Optional[CDRSet]:
         return None
     
     try:
-        annotator = SingleChainAnnotator()
+        annotator = SingleChainAnnotator(chains=['H'], scheme='imgt')
         
         # AntPack returns 4 values: (numbering, percent_identity, chain_type, error_message)
         result = annotator.analyze_seq(sequence)
@@ -2590,19 +2591,22 @@ def extract_cdrs_fixed(sequence: str) -> Optional[CDRSet]:
             print(f"ERROR: Unexpected AntPack return: {len(result)} values")
             return None
         
+        if chain_type != 'H' or not numbering or len(numbering) != len(sequence):
+            raise ValueError('Invalid heavy-chain numbering')
         if error_msg:
             print(f"Warning: AntPack error: {error_msg}")
         
-        # Use trim_alignment to get properly aligned sequence
-        # This removes leading/trailing gaps and gives us the aligned portion
-        try:
-            trimmed_numbering, trimmed_seq = annotator.trim_alignment(numbering, sequence)
-        except Exception as e:
-            # Fallback: use raw alignment if trim_alignment fails
-            print(f"Warning: trim_alignment failed ({e}), using raw alignment")
-            trimmed_numbering = numbering
-            trimmed_seq = sequence
-        
+        # analyze_seq returns one label per input residue. Trim only terminal
+        # unnumbered tags; this avoids AntPack trim_alignment API differences.
+        occupied = [i for i, label in enumerate(numbering) if label != '-']
+        if not occupied:
+            raise ValueError('No numbered domain found')
+        start, end = occupied[0], occupied[-1] + 1
+        trimmed_numbering = numbering[start:end]
+        trimmed_seq = sequence[start:end]
+        if '-' in trimmed_numbering:
+            raise ValueError('Unnumbered residues within the VHH domain')
+
         # Build position dict: IMGT position -> AA
         positions = {}
         regions = defaultdict(list)
@@ -2666,65 +2670,20 @@ def extract_cdrs_fixed(sequence: str) -> Optional[CDRSet]:
         traceback.print_exc()
         return None
 
-def number_scaffold_sequence(fr1: str, cdr1: str, fr2: str, cdr2: str, 
-                              fr3: str, cdr3: str, fr4: str) -> Dict[Any, str]:
-    """
-    Create IMGT position mapping for a constructed sequence.
-    
-    This assumes standard IMGT lengths without insertions.
-    For sequences with insertions, use extract_cdrs_fixed() instead.
-    """
-    positions = {}
-    
-    # FR1: positions 1-26
-    for i, aa in enumerate(fr1):
-        positions[1 + i] = aa
-    
-    # CDR1: positions 27-38 (can have insertions, but we map sequentially)
-    for i, aa in enumerate(cdr1):
-        pos = 27 + i
-        if pos <= 38:
-            positions[pos] = aa
-        else:
-            # CDR1 insertions (rare, but handle gracefully)
-            positions[f"38{chr(65 + (pos - 38))}"] = aa  # 38A, 38B, etc.
-    
-    # FR2: positions 39-55
-    # Standard FR2 without insertions has positions: 39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55
-    # But IMGT FR2 often lacks position 41, 47 depending on numbering
-    # We'll map sequentially to the defined positions
-    fr2_positions = [39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]
-    for i, aa in enumerate(fr2):
-        if i < len(fr2_positions):
-            positions[fr2_positions[i]] = aa
-    
-    # CDR2: positions 56-65
-    for i, aa in enumerate(cdr2):
-        pos = 56 + i
-        if pos <= 65:
-            positions[pos] = aa
-    
-    # FR3: positions 66-104
-    for i, aa in enumerate(fr3):
-        pos = 66 + i
-        if pos <= 104:
-            positions[pos] = aa
-    
-    # CDR3: positions 105-117 (often has insertions)
-    for i, aa in enumerate(cdr3):
-        pos = 105 + i
-        if pos <= 117:
-            positions[pos] = aa
-        else:
-            # CDR3 insertions
-            positions[f"117{chr(65 + (pos - 117))}"] = aa
-    
-    # FR4: positions 118-128
-    for i, aa in enumerate(fr4):
-        pos = 118 + i
-        if pos <= 128:
-            positions[pos] = aa
-
+def number_scaffold_sequence(fr1: str, cdr1: str, fr2: str, cdr2: str,
+                             fr3: str, cdr3: str, fr4: str) -> Dict[Any, str]:
+    """Number a complete domain; refuse guessed offsets or altered CDR boundaries."""
+    sequence = fr1 + cdr1 + fr2 + cdr2 + fr3 + cdr3 + fr4
+    numbered = extract_cdrs_fixed(sequence)
+    if numbered is None or numbered.imgt_numbered is None:
+        raise ValueError('Unable to number constructed VHH')
+    if numbered.imgt_numbered.sequence != sequence:
+        raise ValueError('Numbering trimmed the constructed VHH')
+    if (numbered.cdr1, numbered.cdr2, numbered.cdr3) != (cdr1, cdr2, cdr3):
+        raise ValueError('Constructed VHH changed the intended CDR boundaries')
+    positions = numbered.imgt_numbered.positions
+    if ''.join(positions.values()) != sequence:
+        raise ValueError('IMGT map does not reconstruct the constructed sequence')
     return positions
 
 
@@ -2770,9 +2729,7 @@ def number_universal_framework(framework: Dict[str, str] = None) -> Dict[Any, st
     numbering is independent of CDR content, so we number once with placeholder
     CDRs and cache the result.
 
-    Falls back to the legacy sequential numbering (with a warning) only if AntPack
-    is unavailable, in which case CDR extraction of the input would have failed
-    anyway.
+    Raises if numbering fails. Sequential fallback would corrupt framework labels.
     """
     global _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE
     fw = framework or UNIVERSAL_FRAMEWORK
@@ -2804,13 +2761,7 @@ def number_universal_framework(framework: Dict[str, str] = None) -> Dict[Any, st
                     _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE = dict(out)
                 return out
 
-    # Fallback: legacy sequential numbering (last resort)
-    print("Warning: AntPack unavailable; universal framework numbered sequentially "
-          "(hallmark/vernier positions may be misassigned).")
-    legacy = number_scaffold_sequence(fw['FR1'], '', fw['FR2'], '', fw['FR3'], '', fw['FR4'])
-    if framework is None:
-        _UNIVERSAL_FRAMEWORK_POSITIONS_CACHE = dict(legacy)
-    return legacy
+    raise ValueError('AntPack could not number the universal framework')
 
 
 # Former-VL / FR2-face IMGT positions. In a conventional VH these pack against VL;
@@ -2932,146 +2883,38 @@ def compute_patch_repairs(positions: Dict[Any, str], consensus_fn,
 # ============================================================
 
 def classify_family_from_positions(positions: Dict[Any, str], full_sequence: str = None) -> str:
-    """
-    Classify VHH family using IMGT position dict (insertion-safe).
-    
-    C2/C4 classification is based on IMGT positions 55 and 100 (the extra disulfide pair),
-    NOT total cysteine count. This ensures consistency with cysteine validation.
-    
-    Classification logic:
-      - VH_like: pos50 = L (human-like)
-      - VHH_W52: pos52 = W (W52 subtype)
-      - F_C4/Y_C4: pos42 = F/Y AND C at BOTH pos55 AND pos100
-      - F_C2/Y_C2: pos42 = F/Y AND NOT C4
-      - Other_VHH: everything else
-    """
-    # Get hallmark positions directly from dict
-    p42 = positions.get(42, positions.get('42', '-'))
-    p49 = positions.get(49, positions.get('49', '-'))
-    p50 = positions.get(50, positions.get('50', '-'))
-    p52 = positions.get(52, positions.get('52', '-'))
-    
-    # VH-like check (human VH has L at position 50)
-    if p50 == 'L':
-        return "VH_like"
-    
-    # W52 check (VHH_W52 subtype)
-    if p52 == 'W':
-        return "VHH_W52"
-    
-    # Determine C2 vs C4 based on IMGT positions 55 and 100 (NOT total count!)
-    # C4 requires BOTH positions to have cysteine (the extra disulfide pair)
-    c55 = positions.get(55, positions.get('55', '')) == 'C'
-    c100 = positions.get(100, positions.get('100', '')) == 'C'
-    
-    if c55 and c100:
-        c_label = "C4"
-    else:
-        c_label = "C2"  # Includes INVALID cases (one but not both) - treat as C2 for classification
-    
-    # F or Y family based on position 42
-    if p42 == 'F':
-        return f"F_{c_label}"
-    elif p42 == 'Y':
-        return f"Y_{c_label}"
-    
-    return "Other_VHH"
+    """Repertoire count class; not a disulfide-topology prediction."""
+    return family_label(positions, full_sequence)
 
 # ============================================================
 # CYSTEINE VALIDATION (v7.16)
 # ============================================================
 
 def validate_cysteine_count(sequence: str) -> Tuple[bool, str]:
-    """
-    Validate that sequence has even number of cysteines.
-    Disulfides require pairs - odd count is always invalid.
-    
-    Returns:
-        (is_valid, reason)
-    """
+    """Cysteine parity is a risk annotation, not a proof of foldability."""
     n_cys = sequence.count('C')
-    if n_cys % 2 == 1:
-        return False, f"Odd cysteine count ({n_cys}) - unpaired Cys causes aggregation"
-    return True, "OK"
+    return True, f'Odd cysteine count ({n_cys}); topology needs review' if n_cys % 2 else 'OK'
 
 
 def validate_canonical_disulfide(positions: Dict[Any, str], sequence: str) -> Tuple[bool, str]:
-    """
-    v8.9.1: Validate that the canonical disulfide bond is intact.
-    
-    All VH/VHH domains MUST have the conserved C22/C23 - C103/C104 disulfide bond.
-    Without this bond, the domain cannot fold properly.
-    
-    IMGT positions: C22 or C23 (FR1) paired with C103 or C104 (FR3)
-    
-    Returns:
-        (is_valid, reason)
-    """
-    # Check for C at position 22 or 23 (FR1 conserved cysteine)
-    c22 = positions.get(22, positions.get('22', '')) == 'C'
-    c23 = positions.get(23, positions.get('23', '')) == 'C'
-    has_fr1_cys = c22 or c23
-    
-    # Check for C at position 103 or 104 (FR3 conserved cysteine)
-    c103 = positions.get(103, positions.get('103', '')) == 'C'
-    c104 = positions.get(104, positions.get('104', '')) == 'C'
-    has_fr3_cys = c103 or c104
-    
-    if not has_fr1_cys and not has_fr3_cys:
-        return False, "Missing BOTH canonical disulfide cysteines (C22/23 and C103/104) - domain cannot fold"
-    elif not has_fr1_cys:
-        return False, "Missing FR1 disulfide cysteine (C22/23) - domain cannot fold"
-    elif not has_fr3_cys:
-        return False, "Missing FR3 disulfide cysteine (C103/104) - domain cannot fold"
-    
-    return True, "OK"
+    """Search policy: preserve the canonical IMGT23/104 cysteines."""
+    for p in (23, 104):
+        if positions.get(p, positions.get(str(p), '')) != 'C':
+            return False, f'Missing IMGT{p} cysteine required by this search policy'
+    return True, 'Canonical cysteines present; bond formation unverified'
 
 
 def validate_c4_cysteines(positions: Dict[Any, str], target_family: str) -> Tuple[bool, str]:
-    """
-    Validate C4 family candidates have BOTH required cysteines.
-    
-    C4 architecture requires:
-      - Canonical: IMGT 23 + IMGT 104 (standard disulfide)
-      - Extra pair: IMGT 55 + IMGT 100 (CDR1-CDR3 bridge)
-    
-    If targeting C4, BOTH 55 and 100 must be C.
-    If only one is C, that's an unpaired cysteine -> invalid.
-    
-    Returns:
-        (is_valid, reason)
-    """
-    if not target_family.endswith('_C4'):
-        return True, "Not C4 target"
-    
-    c55 = positions.get(55, positions.get('55', '')) == 'C'
-    c100 = positions.get(100, positions.get('100', '')) == 'C'
-    
-    if c55 and c100:
-        return True, "Valid C4 (has both C55 and C100)"
-    elif c55 and not c100:
-        return False, "Invalid C4: has C55 but missing C100 (unpaired)"
-    elif not c55 and c100:
-        return False, "Invalid C4: has C100 but missing C55 (unpaired)"
-    else:
-        return False, "Invalid C4: missing both C55 and C100"
+    """C4 is the training count label; no fixed extra disulfide pair is assumed."""
+    n_cys = sum(aa == 'C' for aa in positions.values())
+    if target_family.endswith('_C4') and n_cys < 4:
+        return False, 'C4 target requires at least four cysteines under the training schema'
+    return True, 'Cysteine count compatible; disulfide topology unverified'
 
 
 def detect_cysteine_class(positions: Dict[Any, str], sequence: str) -> str:
-    """
-    Determine C2 vs C4 based on actual cysteine positions at IMGT 55 and 100.
-    
-    Returns: 'C2', 'C4', or 'INVALID' (one but not both extra Cys)
-    """
-    c55 = positions.get(55, positions.get('55', '')) == 'C'
-    c100 = positions.get(100, positions.get('100', '')) == 'C'
-    
-    if c55 and c100:
-        return 'C4'
-    elif not c55 and not c100:
-        return 'C2'
-    else:
-        return 'INVALID'  # One but not both = unpaired
+    """Count label consistent with analysis; not a structural assertion."""
+    return 'C4' if sequence.count('C') >= 4 else 'C2'
 
 
 def filter_invalid_cysteines(candidates: List, verbose: bool = True) -> Tuple[List, Dict]:
@@ -3080,9 +2923,8 @@ def filter_invalid_cysteines(candidates: List, verbose: bool = True) -> Tuple[Li
     
     Applied BEFORE deduplication per v7.16 design.
     
-    Filters:
-      1. Odd total cysteine count (always invalid)
-      2. C4 targets missing the extra cysteine pair (55 + 100)
+    Require the canonical IMGT23/104 cysteines under this search policy and
+    compatible count labels. Annotate odd counts and unverified bond topology.
     
     Returns:
         (valid_candidates, filter_stats)
@@ -3099,6 +2941,9 @@ def filter_invalid_cysteines(candidates: List, verbose: bool = True) -> Tuple[Li
         
         # Check 1: Odd cysteine count
         is_valid_count, reason_count = validate_cysteine_count(c.sequence)
+        c.generation_debug['disulfide_topology'] = 'unverified'
+        if reason_count != 'OK':
+            c.generation_debug['cysteine_warning'] = reason_count
         if not is_valid_count:
             rejected_odd_cys.append({
                 'id': c.id,
@@ -3162,46 +3007,9 @@ def get_hallmarks_from_positions(positions: Dict[Any, str]) -> str:
     return f"{p42}{p49}{p50}{p52}"
 
 def get_cdr3_features(cdr3: str) -> Dict[str, str]:
-    """Extract CDR3 features for rule matching."""
-    length = len(cdr3)
-    
-    if length <= 8:
-        cdr3_len = "short"
-    elif length <= 14:
-        cdr3_len = "medium"
-    else:
-        cdr3_len = "long"
-    
-    pos_charge = sum(1 for aa in cdr3 if aa in "RKH")
-    neg_charge = sum(1 for aa in cdr3 if aa in "DE")
-    net_charge = pos_charge - neg_charge
-    
-    if net_charge >= 2:
-        cdr3_charge = "positive"
-    elif net_charge <= -2:
-        cdr3_charge = "negative"
-    else:
-        cdr3_charge = "neutral"
-    
-    n_cys = cdr3.count("C")
-    if n_cys == 0:
-        cdr3_cys = "none"
-    elif n_cys == 1:
-        cdr3_cys = "one"
-    else:
-        cdr3_cys = "multiple"
-    
-    cdr3_end = cdr3[-3:] if len(cdr3) >= 3 else cdr3
-    
-    return {
-        "cdr3_len": cdr3_len,
-        "cdr3_charge": cdr3_charge,
-        "cdr3_cys": cdr3_cys,
-        "cdr3_end": cdr3_end,
-        "cdr3[-1]": cdr3[-1] if cdr3 else "",
-        "cdr3[-2]": cdr3[-2] if len(cdr3) >= 2 else "",
-        "cdr3[-3]": cdr3[-3] if len(cdr3) >= 3 else "",
-    }
+    """Shared training/inference feature schema."""
+    return shared_cdr3_features(cdr3)
+
 
 def calculate_framework_identity(cand_positions: Dict[Any, str], 
                                   orig_positions: Dict[Any, str]) -> float:
@@ -3296,7 +3104,7 @@ class ESM2Scorer:
 
         L = len(scored_tokens)
         if L == 0:
-            return 0.0, 1.0
+            raise ValueError("No residues available for ESM2 scoring")
 
         total_nll = 0.0
         for start in range(0, L, mask_batch):
@@ -3332,11 +3140,11 @@ class ESM2Scorer:
         residue indices to score. Use to score framework-only (see _pseudo_perplexity).
         """
         if not ESM2_AVAILABLE or not TORCH_AVAILABLE:
-            return [(0.0, 1.0) for _ in sequences]
+            return [(float("nan"), float("nan")) for _ in sequences]
 
         self.load()
         if self.model is None:
-            return [(0.0, 1.0) for _ in sequences]
+            return [(float("nan"), float("nan")) for _ in sequences]
 
         results = []
         indexer = range(len(sequences))
@@ -3351,7 +3159,7 @@ class ESM2Scorer:
                                                        score_seq_indices=idxs))
             except Exception as e:
                 print(f"    ESM2 error: {e}")
-                results.append((0.0, 1.0))
+                results.append((float("nan"), float("nan")))
 
         return results
 
@@ -3389,7 +3197,7 @@ def parse_residue_plddt_from_pdb(pdb_text: str) -> List[float]:
     for line in pdb_text.split('\n'):
         if line.startswith('ATOM'):
             try:
-                resnum = int(line[22:26].strip())
+                resnum = (line[21], int(line[22:26].strip()), line[26])
                 bfactor = float(line[60:66].strip())
             except Exception:
                 continue
@@ -3428,9 +3236,9 @@ def exposed_hydrophobic_patch_from_pdb(pdb_text: str, sequence: str,
     hydrophobic (KD>0) AND exposed (rSASA>cut). This drives STRUCTURE-INFORMED repair:
     only residues the fold says are actually exposed get neutralized.
 
-    Requires Biopython. Returns zeros/empties if unavailable or on parse failure.
+    Requires Biopython. Missing or invalid measurements are NaN with failed status.
     """
-    empty = {'patch_score': 0.0, 'patch_raw': 0.0, 'patch_n_exposed': 0,
+    empty = {'status': 'failed', 'patch_score': float('nan'), 'patch_raw': float('nan'), 'patch_n_exposed': 0,
              'repair_exposed_indices': []}
     if not interface_seq_indices:
         return empty
@@ -3444,7 +3252,16 @@ def exposed_hydrophobic_patch_from_pdb(pdb_text: str, sequence: str,
         structure = PDBParser(QUIET=True).get_structure('x', StringIO(pdb_text))
         ShrakeRupley().compute(structure, level='R')
         # Residues of the first chain, in order (ESMFold emits residues 1..L in order)
-        residues = [r for r in structure[0].get_residues()]
+        from Bio.SeqUtils import seq1
+        chains = list(structure[0].get_chains())
+        if len(chains) != 1:
+            raise ValueError('Patch scoring requires a single mapped chain')
+        residues = [r for r in chains[0] if r.id[0] == ' ']
+        mapped_sequence = ''.join(seq1(r.resname) for r in residues)
+        if mapped_sequence != sequence or any('CA' not in r for r in residues):
+            raise ValueError('Structure residues do not match the complete input sequence')
+        if any(i < 0 or i >= len(residues) for i in interface_seq_indices):
+            raise ValueError('Interface residue index is outside the structure')
 
         def rsasa_at(i):
             if i < 0 or i >= len(residues) or i >= len(sequence):
@@ -3479,7 +3296,7 @@ def exposed_hydrophobic_patch_from_pdb(pdb_text: str, sequence: str,
                 if KD_HYDROPATHY.get(aa, 0.0) > 0 and rsasa > rsasa_cut:
                     repair_exposed.append(i)
 
-        return {'patch_score': float(score), 'patch_raw': float(raw),
+        return {'status': 'ok', 'patch_score': float(score), 'patch_raw': float(raw),
                 'patch_n_exposed': int(n_exposed),
                 'repair_exposed_indices': repair_exposed}
     except Exception as e:
@@ -3489,6 +3306,10 @@ def exposed_hydrophobic_patch_from_pdb(pdb_text: str, sequence: str,
 
 class ESMFoldPredictor:
     """Predict structure and pLDDT scores using ESMFold."""
+
+    @classmethod
+    def available(cls):
+        return ESMFOLD_AVAILABLE and TORCH_AVAILABLE
 
     def __init__(self):
         self.model = None
@@ -3529,9 +3350,12 @@ class ESMFoldPredictor:
     def predict_plddt(self, sequence: str) -> Dict[str, float]:
         pdb = self.fold(sequence)
         if not pdb:
-            return {'plddt_mean': 0.0, 'plddt_median': 0.0, 'plddt_min': 0.0, 'plddt_scores': []}
+            return {'status': 'failed', 'plddt_scores': []}
         residue_plddts = parse_residue_plddt_from_pdb(pdb)
+        if len(residue_plddts) != len(sequence) or not all(np.isfinite(residue_plddts)):
+            return {'status': 'failed', 'plddt_scores': []}
         return {
+            'status': 'ok',
             'plddt_mean': float(np.mean(residue_plddts)) if residue_plddts else 0.0,
             'plddt_median': float(np.median(residue_plddts)) if residue_plddts else 0.0,
             'plddt_min': float(np.min(residue_plddts)) if residue_plddts else 0.0,
@@ -3664,7 +3488,7 @@ class MultiFamilyProbabilisticScorer:
     
     def compute_family_probability(self, positions: Dict[Any, str], 
                                     cdr3_features: Dict[str, str]) -> Dict[str, float]:
-        """Compute P(family | sequence) using position dict."""
+        """Compute normalized heuristic family similarity weights, not calibrated probabilities."""
         scores = {}
         
         for family, archetype in self.archetypes.items():
@@ -3741,25 +3565,29 @@ class MultiFamilyProbabilisticScorer:
                 continue
             
             condition = rule.get('condition', '')
-            if not self._condition_applies(condition, hallmarks, cdr3_features):
+            if not self._condition_applies(condition, hallmarks, {**cdr3_features, 'family': family}):
                 continue
-            
-            rules_applicable += 1
             
             position_num = rule.get('position_num', 0)
             suggested_aa = rule.get('suggested_aa', '')
-            
-            if position_num and suggested_aa:
+            if rule.get('rule_type') == 'triplet' or rule.get('position') == 'TRIPLET:cdr3_fr4':
+                if len(suggested_aa) != 3:
+                    continue
+                actual_aa = ''.join(positions.get(p, positions.get(str(p), '-')) for p in (118, 119, 120))
+                label = 'IMGT118-120'
+            elif position_num and len(suggested_aa) == 1:
                 actual_aa = positions.get(position_num, positions.get(str(position_num), ''))
-                
-                if actual_aa == suggested_aa:
-                    satisfied_weight += confidence
-                    rules_passed += 1
-                else:
-                    violations.append(f"IMGT{position_num}: expected {suggested_aa}, got {actual_aa} (conf={confidence:.2f})")
-                
-                total_weight += confidence
-        
+                label = f'IMGT{position_num}'
+            else:
+                continue
+            rules_applicable += 1
+            total_weight += confidence
+            if actual_aa == suggested_aa:
+                satisfied_weight += confidence
+                rules_passed += 1
+            else:
+                violations.append(f'{label}: expected {suggested_aa}, got {actual_aa} (conf={confidence:.2f})')
+
         compliance = satisfied_weight / total_weight if total_weight > 0 else 1.0
         return compliance, rules_passed, len(rules), rules_applicable, violations
     
@@ -3847,16 +3675,15 @@ class MultiFamilyProbabilisticScorer:
         
         for part in parts:
             if '=' not in part:
-                continue
+                return False
             key, value = part.split('=', 1)
             key, value = key.strip(), value.strip()
             
             if key == 'hallmarks':
                 if hallmarks != value:
                     return False
-            elif key in cdr3_features:
-                if cdr3_features[key] != value:
-                    return False
+            elif key not in cdr3_features or cdr3_features[key] != value:
+                return False
         
         return True
 
@@ -3880,8 +3707,14 @@ class CombinedScorer:
 
         self.multi_family_scorer = MultiFamilyProbabilisticScorer(rules_file, archetypes_file)
 
-        self.use_esm2 = use_esm2 and ESM2_AVAILABLE and TORCH_AVAILABLE
-        self.use_esmfold = use_esmfold and ESMFOLD_AVAILABLE and TORCH_AVAILABLE
+        if use_esm2 and not (ESM2_AVAILABLE and TORCH_AVAILABLE):
+            raise RuntimeError('ESM2 requested but unavailable; install its dependencies or use --no-esm2')
+        if use_esmfold and not ESMFoldPredictor.available():
+            raise RuntimeError('Folding requested but backend unavailable; configure it or use --no-esmfold')
+        if use_patch and not use_esmfold:
+            raise ValueError('Patch scoring requires structure prediction')
+        self.use_esm2 = use_esm2
+        self.use_esmfold = use_esmfold
         # Exposed-hydrophobic-patch scoring needs a folded structure (ESMFold)
         self.use_patch = use_patch and self.use_esmfold
         if use_patch and not self.use_esmfold:
@@ -3953,8 +3786,14 @@ class CombinedScorer:
             if self.esm_framework_only:
                 score_idx_list = [fw_idx for (fw_idx, _b) in layouts]
             esm2_scores = self.esm2_scorer.score_batch(sequences, score_indices_list=score_idx_list)
+            if len(esm2_scores) != len(candidates):
+                raise RuntimeError('ESM2 returned an incomplete batch; ranking stopped')
 
             for candidate, (loss, perplexity) in zip(candidates, esm2_scores):
+                if not np.isfinite(loss) or loss < 0 or not np.isfinite(perplexity):
+                    candidate.scoring.esm2_status = 'failed'
+                    raise RuntimeError(f'ESM2 scoring failed for {candidate.id}; ranking stopped')
+                candidate.scoring.esm2_status = 'ok'
                 candidate.scoring.esm2_loss = loss
                 candidate.scoring.esm2_perplexity = perplexity
                 candidate.scoring.esm2_framework_only = bool(self.esm_framework_only)
@@ -3970,9 +3809,18 @@ class CombinedScorer:
             for i in iterator:
                 c = candidates[i]
                 plddt = self.esmfold_predictor.predict_plddt(c.sequence)
-                c.scoring.plddt_mean = plddt.get('plddt_mean', 0.0)
-                c.scoring.plddt_median = plddt.get('plddt_median', 0.0)
-                c.scoring.plddt_min = plddt.get('plddt_min', 0.0)
+                values = plddt.get('plddt_scores', [])
+                if (plddt.get('status') == 'failed' or len(values) != len(c.sequence)
+                        or not all(np.isfinite(values)) or any(x < 0 or x > 100 for x in values)):
+                    c.scoring.structure_status = 'failed'
+                    raise RuntimeError(f'Structure scoring failed for {c.id}; ranking stopped')
+                c.scoring.structure_status = 'ok'
+                if self.use_patch and not plddt.get('_pdb'):
+                    c.scoring.patch_status = 'failed'
+                    raise RuntimeError(f'Patch scoring requires a structure for {c.id}')
+                c.scoring.plddt_mean = float(np.mean(values))
+                c.scoring.plddt_median = float(np.median(values))
+                c.scoring.plddt_min = float(np.min(values))
 
                 # Region-resolved pLDDT
                 scores = plddt.get('plddt_scores', [])
@@ -4005,6 +3853,9 @@ class CombinedScorer:
                         patch = exposed_hydrophobic_patch_from_pdb(
                             pdb, c.sequence, interface_indices[i],
                             repair_seq_indices=list(repair_idx_to_imgt.keys()))
+                        c.scoring.patch_status = patch.get('status', 'failed')
+                        if c.scoring.patch_status != 'ok' or not np.isfinite(patch['patch_score']):
+                            raise RuntimeError(f'Patch scoring failed for {c.id}; ranking stopped')
                         c.scoring.patch_score = patch['patch_score']
                         c.scoring.patch_raw = patch['patch_raw']
                         c.scoring.patch_n_exposed = patch['patch_n_exposed']
@@ -4014,19 +3865,7 @@ class CombinedScorer:
         # Combined scores
         print("  Computing combined scores...")
         
-        if self.use_esm2:
-            esm2_losses = [c.scoring.esm2_loss for c in candidates if c.scoring.esm2_loss > 0]
-            if esm2_losses:
-                esm2_min, esm2_max = min(esm2_losses), max(esm2_losses)
-                esm2_range = esm2_max - esm2_min if esm2_max > esm2_min else 1.0
-            else:
-                esm2_min, esm2_range = 0, 1
-        
         for candidate in candidates:
-            if candidate.is_lead:
-                candidate.scoring.combined_score = 999.0
-                continue
-            
             rule_score = candidate.scoring.weighted_naturalness
             
             # ================================================================
@@ -4040,9 +3879,9 @@ class CombinedScorer:
             # Rules: Higher compliance = better = BETTER → invert (1 - rule_score)
             # ================================================================
             
-            if self.use_esm2 and candidate.scoring.esm2_loss > 0:
+            if self.use_esm2:
                 # Lower ESM2 loss = better → normalize to [0,1] where 0=best
-                esm2_normalized = (candidate.scoring.esm2_loss - esm2_min) / esm2_range
+                esm2_normalized = candidate.scoring.esm2_loss / (1.0 + candidate.scoring.esm2_loss)
             else:
                 esm2_normalized = 0.5
             
@@ -4080,8 +3919,9 @@ class CandidateGenerator:
     """Generate VHH candidates using IMGT position-based mutations."""
     
     def __init__(self, rules_file: str, archetypes_file: str, hallmark_db_path: str = None,
-                 sprinkle_temperature: float = 1.0):
+                 sprinkle_temperature: float = 1.0, seed: int = 42):
         print("\nInitializing candidate generator...")
+        self.rng = random.Random(seed)
         
         with open(rules_file, 'r') as f:
             rules = json.load(f)
@@ -4149,7 +3989,7 @@ class CandidateGenerator:
         Track R: consensus-guided patch repair (enable_patch_repair).
         """
         hallmark_profile, epi_pairs = self._get_hallmark_profile(target_hallmarks)
-        rng = random.Random()
+        rng = self.rng
 
         candidates = []
         generation_order = 0
@@ -4637,20 +4477,10 @@ class CandidateGenerator:
         IMGT positions. CDR residues are grafted in only for family classification
         / bookkeeping; the emitted sequence always uses the CDR strings verbatim.
         """
-        positions = dict(self.scaffold_positions)
-
-        # Graft CDRs (informational: used by classification, not for hallmark reads)
-        for i, aa in enumerate(cdrs.cdr1):
-            if i + 27 <= 38:
-                positions[i + 27] = aa
-        for i, aa in enumerate(cdrs.cdr2):
-            if i + 56 <= 65:
-                positions[i + 56] = aa
-        for i, aa in enumerate(cdrs.cdr3):
-            if i + 105 <= 117:
-                positions[i + 105] = aa
-
-        return positions
+        frs = [region_seq_from_positions(self.scaffold_positions, a, b)
+               for a, b in [(1, 26), (39, 55), (66, 104), (118, 128)]]
+        return number_scaffold_sequence(frs[0], cdrs.cdr1, frs[1], cdrs.cdr2,
+                                        frs[2], cdrs.cdr3, frs[3])
 
     def _get_hallmark_mutations_for_universal(self, hallmark: str, positions: Dict) -> List[Mutation]:
         """Get mutations to apply a hallmark to Universal scaffold."""
@@ -4726,7 +4556,7 @@ class CandidateGenerator:
         For YQRL (rigid hallmark): Only Track 0 controls, skip optimization tracks.
         """
         import random
-        rng = random.Random(42 + generation_order)
+        rng = self.rng
         
         candidates = []
         used = set()
@@ -4776,7 +4606,8 @@ class CandidateGenerator:
             cdr_rules_by_tier = self.cdr_conditional_rules.get_rules_by_confidence_tier(
                 cdr3_features, 
                 self.scaffold_positions,
-                cdr3_has_cysteine=cdr3_has_cysteine
+                cdr3_has_cysteine=cdr3_has_cysteine,
+                family=family
             )
             
             print(f"    CDR-conditional rules for {target_hallmarks}:")
@@ -5572,7 +5403,7 @@ class CandidateGenerator:
         # Track 4: Optimized (ranking_exempt=False) - full consensus, rules, diversity
         # =================================================================
         import random
-        rng = random.Random()
+        rng = self.rng
         
         # Print vernier consensus being applied
         print(f"    Vernier consensus ({target_hallmarks}): {len(vernier_consensus_muts)} positions")
@@ -6610,15 +6441,9 @@ class CandidateGenerator:
         fr3 = region_seq_from_positions(positions, 66, 104)
         fr4 = region_seq_from_positions(positions, 118, 128)
 
-        # Add CDRs to positions
-        for i, aa in enumerate(cdrs.cdr1):
-            positions[27 + i] = aa
-        for i, aa in enumerate(cdrs.cdr2):
-            positions[56 + i] = aa
-        for i, aa in enumerate(cdrs.cdr3):
-            positions[105 + i] = aa
-
         sequence = fr1 + cdrs.cdr1 + fr2 + cdrs.cdr2 + fr3 + cdrs.cdr3 + fr4
+        positions = number_scaffold_sequence(fr1, cdrs.cdr1, fr2, cdrs.cdr2,
+                                             fr3, cdrs.cdr3, fr4)
         detected_family = classify_family_from_positions(positions, sequence)
         
         cand = VHHCandidate(
@@ -6684,6 +6509,8 @@ class CandidateGenerator:
         fr4 = region_seq_from_positions(positions, 118, 128)
 
         sequence = fr1 + cdrs.cdr1 + fr2 + cdrs.cdr2 + fr3 + cdrs.cdr3 + fr4
+        positions = number_scaffold_sequence(fr1, cdrs.cdr1, fr2, cdrs.cdr2,
+                                             fr3, cdrs.cdr3, fr4)
         detected_family = classify_family_from_positions(positions, sequence)
         
         cand = VHHCandidate(
@@ -6824,6 +6651,7 @@ def to_dataframe(candidates: List[VHHCandidate], seq_prefix: str = "M69") -> 'pd
         return None
     
     rows = []
+    parent = next((c for c in candidates if c.is_lead), None)
     
     # v8.2: Separate controls and ranked for proper numbering
     controls = [c for c in candidates if c.ranking_exempt or c.is_lead]
@@ -6849,7 +6677,7 @@ def to_dataframe(candidates: List[VHHCandidate], seq_prefix: str = "M69") -> 'pd
         # Get hallmarks from positions
         hallmarks = get_hallmarks_from_positions(c.imgt_positions)
         
-        # Get cysteine class based on IMGT55+IMGT100 positions (v7.16)
+        # Count class consistent with the repertoire analysis schema
         cys_class = detect_cysteine_class(c.imgt_positions, c.sequence)
         n_cys = c.sequence.count('C')
         
@@ -6905,7 +6733,7 @@ def to_dataframe(candidates: List[VHHCandidate], seq_prefix: str = "M69") -> 'pd
             
             'detected_family': c.family,
             'target_family': c.target_family,
-            'detected_cys_class': cys_class,  # v7.16: C2/C4/INVALID based on pos55+pos100
+            'detected_cys_class': cys_class,  # Count class; disulfide topology is not inferred
             'n_cysteines': n_cys,              # v7.16: Total cysteine count
             'top_prob_family': top_family,
             'top_family_prob': round(top_family_prob, 3),
@@ -6949,7 +6777,14 @@ def to_dataframe(candidates: List[VHHCandidate], seq_prefix: str = "M69") -> 'pd
             'plddt_cdr3': round(c.scoring.plddt_cdr3, 1),
             'plddt_framework': round(c.scoring.plddt_framework, 1),
             
-            'combined_score': round(c.scoring.combined_score, 4) if not c.is_lead else 999.0,
+            'combined_score': round(c.scoring.combined_score, 4),
+            'score_version': 'fixed_loss_v1',
+            'esm2_status': c.scoring.esm2_status,
+            'structure_status': c.scoring.structure_status,
+            'patch_status': c.scoring.patch_status,
+            'esm2_loss_delta_vs_parent': c.scoring.esm2_loss - parent.scoring.esm2_loss if parent else float('nan'),
+            'plddt_delta_vs_parent': c.scoring.plddt_mean - parent.scoring.plddt_mean if parent else float('nan'),
+            'patch_delta_vs_parent': c.scoring.patch_raw - parent.scoring.patch_raw if parent else float('nan'),
             
             'top_violations': '; '.join(c.scoring.top_violations[:3]),
             
@@ -7396,12 +7231,13 @@ def build_enhanced_summary(
     
     summary = {
         "datetime": datetime.now().strftime("%Y%m%d_%H%M%S"),
-        "version": "7.16",
+        "version": VERSION,
         
         # Selection summary
         "selection": {
             "n_requested": len(selected) + (1 if lead else 0),
-            "n_selected": len(selected),
+            "n_selected": len(selected) + (1 if lead else 0),
+            "n_designs_selected": len(selected),
             "n_leads": 1 if lead else 0,
             "n_original_framework": sum(1 for c in selected if c.framework_source == 'original'),
             "n_universal_graft": sum(1 for c in selected if c.framework_source == 'universal'),
@@ -7515,6 +7351,10 @@ def build_candidate_detail(candidate: VHHCandidate) -> Dict[str, Any]:
             'vernier_total': candidate.scoring.vernier_total,
             'confidence_pct': candidate.scoring.confidence_pct,
             'family_probabilities': candidate.scoring.family_probabilities,
+            'esm2_status': candidate.scoring.esm2_status,
+            'structure_status': candidate.scoring.structure_status,
+            'patch_status': candidate.scoring.patch_status,
+            'score_version': 'fixed_loss_v1',
             'rule_compliance': candidate.scoring.rule_compliance,
         },
         
@@ -7534,6 +7374,16 @@ def build_candidate_detail(candidate: VHHCandidate) -> Dict[str, Any]:
         'fr3': candidate.fr3,
         'fr4': candidate.fr4,
     }
+
+
+def json_safe(value):
+    if isinstance(value, dict):
+        return {key: json_safe(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_safe(item) for item in value]
+    if isinstance(value, (float, np.floating)) and not math.isfinite(value):
+        return None
+    return value
 
 
 def save_results_enhanced(
@@ -7569,7 +7419,7 @@ def save_results_enhanced(
     # Enhanced summary JSON
     summary_path = os.path.join(output_dir, f"{base_name}_summary.json")
     with open(summary_path, 'w') as f:
-        json.dump(summary_data, f, indent=2)
+        json.dump(json_safe(summary_data), f, indent=2, allow_nan=False)
     print(f"Saved: {summary_path}")
 
     # Enhanced detailed JSONL with rule provenance
@@ -7578,11 +7428,11 @@ def save_results_enhanced(
         # Add lead first if present
         if lead:
             detail = build_candidate_detail(lead)
-            f.write(json.dumps(detail) + "\n")
+            f.write(json.dumps(json_safe(detail), allow_nan=False) + "\n")
         # Then selected candidates
         for c in selected:
             detail = build_candidate_detail(c)
-            f.write(json.dumps(detail) + "\n")
+            f.write(json.dumps(json_safe(detail), allow_nan=False) + "\n")
     print(f"Saved: {detailed_path}")
 
 # ============================================================
@@ -7745,7 +7595,7 @@ Examples:
     generator = CandidateGenerator(
         args.rules, args.archetypes, 
         hallmark_db_path=args.hallmark_db,
-        sprinkle_temperature=args.sprinkle_temp  # v8.6
+        sprinkle_temperature=args.sprinkle_temp, seed=args.seed
     )
     candidates = generator.generate(
         cdrs, args.n_generate,
@@ -7871,6 +7721,15 @@ Examples:
     
     print(f"\nGenerated {len(candidates)} candidates")
     
+    # Reject impossible requested panels before any expensive predictors run.
+    eligible, _ = filter_invalid_cysteines(candidates, verbose=False)
+    controls_count = sum(c.ranking_exempt for c in eligible)
+    unique_ranked_count = len({c.sequence for c in eligible if not c.ranking_exempt})
+    design_slots = args.n_select - (1 if lead_candidate else 0)
+    if not controls_count <= design_slots <= controls_count + unique_ranked_count:
+        raise ValueError(f'Requested {design_slots} design slots; feasible range is '
+                         f'{controls_count}–{controls_count + unique_ranked_count} including controls')
+
     # Score
     print(f"\n{'='*70}")
     print("SCORING")
@@ -7891,7 +7750,8 @@ Examples:
         patch_weight=args.patch_weight,
     )
     
-    candidates = scorer.score_candidates(candidates, cdr3_features, original_positions)
+    scoring_pool = ([lead_candidate] if lead_candidate else []) + candidates
+    scorer.score_candidates(scoring_pool, cdr3_features, original_positions)
 
     # =========================================================================
     # TRACK R*: STRUCTURE-INFORMED PATCH REPAIR (second round)
@@ -7969,14 +7829,17 @@ Examples:
         print(f"\nGlobal deduplication (legacy mode)...")
         # Keep legacy global dedup for backward compatibility
         seq_to_best = {}
+        preserved_controls = [c for c in candidates if c.ranking_exempt]
         for c in candidates:
+            if c.ranking_exempt:
+                continue
             if c.sequence not in seq_to_best:
                 seq_to_best[c.sequence] = c
             elif c.scoring.combined_score < seq_to_best[c.sequence].scoring.combined_score:
                 # lower combined_score = better -> keep the better representative
                 seq_to_best[c.sequence] = c
         before_dedup = len(candidates)
-        candidates = list(seq_to_best.values())
+        candidates = preserved_controls + list(seq_to_best.values())
         print(f"  Before: {before_dedup}, After: {len(candidates)}, Removed: {before_dedup - len(candidates)}")
     else:
         print(f"\nv8.6: Skipping deduplication (dedup_mode=none)")
@@ -8007,6 +7870,16 @@ Examples:
         lead_candidate.rank = 0
         lead_candidate.is_lead = True
     
+    unique_ranked = {}
+    controls = [c for c in candidates if c.ranking_exempt]
+    for c in candidates:
+        if c.ranking_exempt:
+            continue
+        key = (-track_number(c), c.scoring.combined_score, c.id)
+        if c.sequence not in unique_ranked or key < unique_ranked[c.sequence][0]:
+            unique_ranked[c.sequence] = (key, c)
+    candidates = controls + [item[1] for item in unique_ranked.values()]
+
     # Use new selection function
     selected = select_with_track_quotas(
         candidates,
@@ -8044,61 +7917,6 @@ Examples:
         final_selected = [lead_candidate] + selected
     else:
         final_selected = selected
-    
-    # =========================================================================
-    # CROSS-TRACK SEQUENCE DEDUP (v8.9.3)
-    # =========================================================================
-    # Remove duplicate sequences that appear across different tracks.
-    # Priority: Track 4 > Track 3 > Track 2 > Track 1 (higher track = keep)
-    # Tie-breaker: better score (lower)
-    # Lead and controls are exempt from dedup.
-    # =========================================================================
-    print(f"\n  Cross-track sequence dedup...")
-    
-    # Separate by type
-    lead_list = [c for c in final_selected if c.is_lead]
-    control_list = [c for c in final_selected if c.ranking_exempt and not c.is_lead]
-    ranked_list = [c for c in final_selected if not c.ranking_exempt and not c.is_lead]
-    
-    # Group ranked by sequence
-    seq_to_candidates: Dict[str, List] = defaultdict(list)
-    for c in ranked_list:
-        seq_to_candidates[c.sequence].append(c)
-    
-    # For each sequence, keep the best candidate
-    deduped_ranked = []
-    cross_track_removed = 0
-    
-    for seq, candidates in seq_to_candidates.items():
-        if len(candidates) == 1:
-            deduped_ranked.append(candidates[0])
-        else:
-            # Sort by: (1) track number descending (higher = better), (2) score ascending (lower = better)
-            def sort_key(c):
-                t = track_number(c)
-                score = c.scoring.combined_score
-                return (-t, score)  # Negative track for descending sort
-            
-            candidates.sort(key=sort_key)
-            best = candidates[0]
-            deduped_ranked.append(best)
-            cross_track_removed += len(candidates) - 1
-            
-            # Log the collision
-            if len(candidates) > 1:
-                tracks_involved = [f"T{track_number(c)}" for c in candidates]
-                print(f"    Dedup: kept {best.id[:40]} ({tracks_involved[0]}), removed {len(candidates)-1} duplicate(s) from {tracks_involved[1:]}")
-    
-    if cross_track_removed > 0:
-        print(f"    Removed {cross_track_removed} cross-track duplicate sequence(s)")
-    else:
-        print(f"    No cross-track duplicates found")
-    
-    # Rebuild final_selected
-    final_selected = lead_list + control_list + deduped_ranked
-    
-    # Update lists for stats
-    ranked_in_selected = deduped_ranked
     
     # Build selection stats for summary
     selection_stats = {
@@ -8184,7 +8002,7 @@ Examples:
         rules_str = f"{c.scoring.rules_passed}/{c.scoring.rules_applicable}"
         hallmarks = get_hallmarks_from_positions(c.imgt_positions)
         track_str = getattr(c, 'track', c.design_track)[:18]
-        rank_str = f"[{ranked_shown + 1}]"
+        rank_str = str(ranked_shown + 1)
         print(f"{rank_str:>6} {track_str:>18} {c.generation_order:4d} {c.id[:35]:35} {score_str:>7} {c.scoring.plddt_mean:6.1f} {rules_str:>8} {c.framework_identity_pct:5.1f} {hallmarks:>9}")
         ranked_shown += 1
     
@@ -8209,6 +8027,12 @@ Examples:
     }
     
     scoring_config = {
+        'score_version': 'fixed_loss_v1',
+        'esm2_transform': 'loss / (1 + loss); heuristic, not calibrated',
+        'seed': args.seed,
+        'esm2_model': args.esm_model,
+        'patch_weight': scorer.patch_weight,
+        'use_patch': scorer.use_patch,
         'esm2_weight': scorer.esm2_weight,
         'esmfold_weight': scorer.esmfold_weight,
         'rules_weight': scorer.rule_weight,

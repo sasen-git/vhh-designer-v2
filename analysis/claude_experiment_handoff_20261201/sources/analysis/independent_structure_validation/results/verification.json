@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks": 433,
+  "categories": [
+    "frozen scope",
+    "sequence and IMGT mapping",
+    "native ranking",
+    "matched atoms",
+    "independent RMSD agreement",
+    "exhaustive nearest-search cross-check",
+    "control substitutions",
+    "paired-panel matching",
+    "legacy exclusion",
+    "finite embedded report data"
+  ],
+  "browser_status": "Static HTML/JavaScript and data checks; generated figure images visually inspected. Browser rendering not performed.",
+  "wet_lab_status": "Not executed; account access and approval pending"
+}

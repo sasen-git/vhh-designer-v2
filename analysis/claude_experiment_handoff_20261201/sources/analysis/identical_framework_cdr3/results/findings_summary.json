@@ -1,0 +1,59 @@
+{
+  "experimental_same_length_pairs": 41,
+  "experimental_same_length_frameworks": 16,
+  "experimental_same_length_max_rmsd": 1.3869596822041723,
+  "experimental_known_same_length_pairs": 28,
+  "experimental_known_same_length_frameworks": 12,
+  "experimental_known_same_length_median_rmsd": 0.5136677041711178,
+  "experimental_known_same_length_max_rmsd": 1.3869596822041723,
+  "experimental_known_same_length_median_contact_jaccard": 0.8342105263157895,
+  "framework_superposition_outliers": [
+    {
+      "instance_a": "pdb_00009g13-A",
+      "instance_b": "pdb_00008u3s-B",
+      "framework_rmsd": 19.14292774653065
+    },
+    {
+      "instance_a": "pdb_00009g13-A",
+      "instance_b": "pdb_00009en2-B",
+      "framework_rmsd": 18.005250547286604
+    }
+  ],
+  "model_repertoire_pairs": 372,
+  "model_repertoire_shape_rmsd_median": 2.1430769662816775,
+  "model_repertoire_shape_rmsd_max": 5.129395897336198,
+  "model_repertoire_contact_jaccard_median": 0.6760731319554849,
+  "model_repertoire_unanimous": 56,
+  "model_repertoire_n": 114,
+  "calibration_accuracy": 0.8409090909090909,
+  "calibration_majority_baseline": 0.75,
+  "calibration_balanced_accuracy": 0.7818181818181817,
+  "calibration_unanimous_n": 39,
+  "calibration_unanimous_correct": 36,
+  "calibration_confusion": {
+    "contacting": {
+      "contacting": 29,
+      "detached": 0,
+      "mixed": 1
+    },
+    "detached": {
+      "contacting": 3,
+      "detached": 4,
+      "mixed": 1
+    },
+    "mixed": {
+      "contacting": 1,
+      "detached": 1,
+      "mixed": 4
+    }
+  },
+  "identical_outside_length_variable_fraction": 0.19776366674776863,
+  "validation_update": {
+    "status": "model calibration superseded",
+    "report": "../../independent_structure_validation/results/report.html",
+    "active_experimental_domains": 673,
+    "active_experimental_pairs": 44,
+    "active_prediction_cases": 157,
+    "reason": "Synthetic exclusion; independent predictor and training-overlap audit. Historical original model counts below are not the current validation set."
+  }
+}

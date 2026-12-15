@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-27",
+  "report_pages": 12,
+  "source_links_checked": true,
+  "reference_rows": 17,
+  "candidate_hypotheses": 11,
+  "visual_review": "All 12 page layouts inspected in rendered contact sheet; representative tables and figures inspected at full page size. No clipping or overlap observed.",
+  "new_models_fitted": false,
+  "files": {
+    "output/pdf/VHH_Germline_CDR3_Research_Plan.pdf": {
+      "bytes": 551647,
+      "sha256": "83f6fcd1018999b1df619e7bc1a34352bb9098c5bd7af59fc15582a728ebc03d"
+    },
+    "analysis/germline_cdr3_review/COHESIVE_RESEARCH_PLAN.md": {
+      "bytes": 33372,
+      "sha256": "6363b1614fab394c5837a33b04dd01cb5a10e97b43f811ce874b8b9b99cd9a33"
+    },
+    "analysis/germline_cdr3_review/reference_candidate_matrix.csv": {
+      "bytes": 1208,
+      "sha256": "82dc190de974cc625dbb7f25658e7298021fb7d1e6d94ef3eceed16931408107"
+    },
+    "analysis/germline_cdr3_review/existing_length_baselines.csv": {
+      "bytes": 1485,
+      "sha256": "5d9dbbd77ffbde545e8cc4df40eec1fc85e73899aab1aa8ddbbd3c53dbb01d22"
+    },
+    "analysis/germline_cdr3_review/candidate_residue_hypotheses.csv": {
+      "bytes": 1927,
+      "sha256": "343bd857dd1b27af08bbc8a89018ce998116778df329f1796990e684e2ae6750"
+    },
+    "analysis/germline_cdr3_review/analysis_decision_gates.csv": {
+      "bytes": 888,
+      "sha256": "e24af14a2fdaf55adde29d0b9294b81bf24c121be455fe6203efb873c47a5c0a"
+    },
+    "analysis/germline_cdr3_review/priority_reference_contrasts.json": {
+      "bytes": 1731,
+      "sha256": "7148049c6a33ea14613991758cc2999e0899406931e72f1156f2d5abf5c21153"
+    },
+    "analysis/germline_cdr3_review/cohesive_plan_data_verification.json": {
+      "bytes": 690,
+      "sha256": "551e877bffcf5e421ca9f1141730cc0ed8a9297ab2e6bf156df4c3f62cf58d2f"
+    },
+    "analysis/germline_cdr3_review/cohesive_pdf_verification.json": {
+      "bytes": 331,
+      "sha256": "8ccf7c3c3bf0f99c877545aed71057cb2d0a4ff82dab7b314c7d0605ac115980"
+    },
+    "analysis/germline_cdr3_review/figures/reference_candidates.png": {
+      "bytes": 282304,
+      "sha256": "f4adaed9faeec8ed50279bf149a0c424ae8ee5b00e319df65b75640be103f68b"
+    },
+    "analysis/germline_cdr3_review/figures/length_prediction_baseline.png": {
+      "bytes": 101689,
+      "sha256": "5353612a059b3ee2d43821bf53bacacb8956beb2a2ec28eb0055ca98034c1434"
+    },
+    "analysis/germline_cdr3_review/figures/length_prediction_baseline.svg": {
+      "bytes": 63677,
+      "sha256": "302bdb948824c6968ed9e7708061a98580a1c4ddee4cfac9da2cf1b7fc809556"
+    },
+    "analysis/germline_cdr3_review/figures/reference_candidates.svg": {
+      "bytes": 177509,
+      "sha256": "018101f23973ed7157f24286262dfbfc71ece7496642641a627c1c87b71f3ac4"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "unique_near_complete_domain_strings": 20425331,
+  "exact_strings_also_in_complete_inventory": 0,
+  "sources": [
+    {
+      "source": "OAS-nano",
+      "near_complete_domain_strings": 13098895
+    },
+    {
+      "source": "INDI2",
+      "near_complete_domain_strings": 2642839
+    },
+    {
+      "source": "Legacy library",
+      "near_complete_domain_strings": 7499599
+    },
+    {
+      "source": "ASD",
+      "near_complete_domain_strings": 1368
+    },
+    {
+      "source": "ANDD",
+      "near_complete_domain_strings": 1918
+    },
+    {
+      "source": "NanoLAS2",
+      "near_complete_domain_strings": 1730
+    },
+    {
+      "source": "PLAbDab-nano",
+      "near_complete_domain_strings": 172
+    },
+    {
+      "source": "TNP",
+      "near_complete_domain_strings": 1442
+    },
+    {
+      "source": "SAbDab2",
+      "near_complete_domain_strings": 101
+    },
+    {
+      "source": "AVIDbase",
+      "near_complete_domain_strings": 51
+    },
+    {
+      "source": "NAStructuralDB",
+      "near_complete_domain_strings": 50
+    },
+    {
+      "source": "CoV-AbDab",
+      "near_complete_domain_strings": 182
+    },
+    {
+      "source": "NanoSaurus",
+      "near_complete_domain_strings": 29
+    },
+    {
+      "source": "NanoMelt",
+      "near_complete_domain_strings": 0
+    },
+    {
+      "source": "NbThermo",
+      "near_complete_domain_strings": 1
+    },
+    {
+      "source": "Thera-SAbDab",
+      "near_complete_domain_strings": 0
+    },
+    {
+      "source": "NCBI Protein",
+      "near_complete_domain_strings": 77
+    },
+    {
+      "source": "NCBI Nucleotide",
+      "near_complete_domain_strings": 22
+    },
+    {
+      "source": "UniProt",
+      "near_complete_domain_strings": 1
+    }
+  ],
+  "note": "These exact partial-domain strings are also deduplicated, but must not be added to the complete VHH total. Missing residues can hide identity with existing full sequences. No prefix/suffix was imputed; partial-to-full biological equivalence has not been resolved."
+}

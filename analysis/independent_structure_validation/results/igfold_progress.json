@@ -1,0 +1,3146 @@
+{
+  "completed": 157,
+  "total": 157,
+  "records": [
+    {
+      "id": "003fcf28fb316aee589876e0c71d860bef7863a620ade3755f5cf32934f8b3e5",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.182639241218567,
+        1.6781972646713257,
+        1.5587012767791748,
+        1.5986617803573608
+      ],
+      "sequence_verified": true,
+      "seconds": 2.142672061920166
+    },
+    {
+      "id": "00ea7ea435b6f6bdb039a1eb3b68fe01d74847337f86e0b33d22137290f78fe2",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.8862413167953491,
+        2.0223779678344727,
+        2.306382894515991,
+        1.8494194746017456
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8216497898101807
+    },
+    {
+      "id": "031f03e42f2f945e0a053b96bfb90d2560248ae1bed0f9d4c935bec71ee18cac",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9785634875297546,
+        1.659028172492981,
+        1.6021655797958374,
+        1.0058112144470215
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8385908603668213
+    },
+    {
+      "id": "004c6c83f1719b68b9728e9be47e0c797735641ae7221e20eb67b0e34d96797f",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.1431835889816284,
+        1.4975264072418213,
+        1.6722146272659302,
+        1.336873173713684
+      ],
+      "sequence_verified": true,
+      "seconds": 1.925584077835083
+    },
+    {
+      "id": "0010a5ccc8adb2076e37b4a24b557faeabb74d4b0ce389074750ccd5ff59d018",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.8995184302330017,
+        1.0146121978759766,
+        1.2619221210479736,
+        0.9602460861206055
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8419229984283447
+    },
+    {
+      "id": "007d10cd916f3f7cbf443b9dccc4bc2de4e58ffd58a30b88301d732053fa22fc",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.8589156270027161,
+        1.312325358390808,
+        1.5087792873382568,
+        1.1110405921936035
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8498108386993408
+    },
+    {
+      "id": "028e88c961d869f3c78f1aedd4a5c9c2616216a4820e14c2c5eef50ae918f04c",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.8172658681869507,
+        1.0564652681350708,
+        1.5020779371261597,
+        1.143226981163025
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8325309753417969
+    },
+    {
+      "id": "051ecaca802601b4212df05ce5c9ba145563d47a450ff92dc47de36d76067bd7",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        1.2925188541412354,
+        1.4098176956176758,
+        1.4686986207962036,
+        1.6308494806289673
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8217689990997314
+    },
+    {
+      "id": "05e2dbc7aada5e3584a125ae18f797e9e84b4da6975f4630d206159b300c70bb",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.8946576714515686,
+        1.4073604345321655,
+        1.337221622467041,
+        0.9636949896812439
+      ],
+      "sequence_verified": true,
+      "seconds": 1.7695221900939941
+    },
+    {
+      "id": "0431c0d19d3ca5ee496f6e0c4fb50f63955dd195a4c0e521f5b0b8e145135520",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        1.270891547203064,
+        1.3530492782592773,
+        1.331226110458374,
+        1.7346726655960083
+      ],
+      "sequence_verified": true,
+      "seconds": 1.931152105331421
+    },
+    {
+      "id": "0532c65f720821dca4b641676718a3f18b38cd08cb02fb407a18ca8b2c88d0d6",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9258126616477966,
+        1.2588930130004883,
+        1.1208239793777466,
+        0.9356926083564758
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8271818161010742
+    },
+    {
+      "id": "00451376e6356209cff79cdce3e7e2fe594a89a5327ae97b94133360684ceddf",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.1773743629455566,
+        1.4699206352233887,
+        1.225662112236023,
+        1.4456716775894165
+      ],
+      "sequence_verified": true,
+      "seconds": 1.739152193069458
+    },
+    {
+      "id": "0074e53db5d7fee16c93575a60f9a5a903f44b8ff3305060c93b15e24b2a995d",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.9072619676589966,
+        1.5991991758346558,
+        1.3178789615631104,
+        1.5566798448562622
+      ],
+      "sequence_verified": true,
+      "seconds": 1.7242238521575928
+    },
+    {
+      "id": "26424d82e5a527757d4853c1fbdaa93c9bca5259c50b6549f46096c4a4801237",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.3951280117034912,
+        1.9725685119628906,
+        1.6111692190170288,
+        1.5500479936599731
+      ],
+      "sequence_verified": true,
+      "seconds": 1.6730010509490967
+    },
+    {
+      "id": "00d1f44f2d70274d8fd887d738bdd76e11f398dfa5a8bcdfcef44f00e04cdaa6",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.028955340385437,
+        1.842998743057251,
+        1.3245056867599487,
+        1.3062524795532227
+      ],
+      "sequence_verified": true,
+      "seconds": 1.7293550968170166
+    },
+    {
+      "id": "007641653db8af83519fd4247b7afa3bf063838b5302900387285bae85479a91",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        3,
+        2,
+        0
+      ],
+      "scores": [
+        1.467969536781311,
+        1.0336052179336548,
+        1.3908050060272217,
+        1.2572675943374634
+      ],
+      "sequence_verified": true,
+      "seconds": 1.6866731643676758
+    },
+    {
+      "id": "050e3a4207ecde785090ca2e496af301c95b39a0582aa61a726172d33bb1b538",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.2623615264892578,
+        1.964895486831665,
+        1.6763588190078735,
+        1.4797648191452026
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8069539070129395
+    },
+    {
+      "id": "23dc095e715a2ff3ec2718cccd32e0b62dbbffec2722f57f3f3d03fe28aea0bb",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.1571749448776245,
+        1.9162585735321045,
+        1.5744560956954956,
+        1.5640101432800293
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8632030487060547
+    },
+    {
+      "id": "1d5c024392ad6e8a483a5ebc371b693d37e546670842f7e10d696ed3fd33ebaa",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.2730480432510376,
+        1.881345510482788,
+        1.7563916444778442,
+        1.4848999977111816
+      ],
+      "sequence_verified": true,
+      "seconds": 2.268395185470581
+    },
+    {
+      "id": "1d3c7ce84c6420d3eead8bc6286b9d077ddfd636df055a3e5704afb8198ea889",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.298288106918335,
+        1.8407362699508667,
+        1.6432799100875854,
+        1.4406887292861938
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0917890071868896
+    },
+    {
+      "id": "2a7934bf63576e2ee92ab42f168b890f83ea5047048391559d77beee9c12a0b7",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.2496412992477417,
+        1.847713828086853,
+        1.7006906270980835,
+        1.4220671653747559
+      ],
+      "sequence_verified": true,
+      "seconds": 2.264594078063965
+    },
+    {
+      "id": "04037de1eef92521e68923540c0a13ec6e0e8dbae2554197e721dd3020727452",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.0772887468338013,
+        1.5752867460250854,
+        2.1551384925842285,
+        1.5513651371002197
+      ],
+      "sequence_verified": true,
+      "seconds": 2.008359909057617
+    },
+    {
+      "id": "04da81c9c6232443e50c08fb88979caea8fe269fcbef4878f261b5e5bcc5810e",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scores": [
+        1.1370627880096436,
+        1.0165125131607056,
+        1.9625297784805298,
+        1.4818902015686035
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9414052963256836
+    },
+    {
+      "id": "005d9f9f4c4966fe8ff0be135cd822d49386b540d2bb1c84e7f3cd2a8b4bb953",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scores": [
+        1.3808671236038208,
+        1.2206900119781494,
+        2.216062307357788,
+        1.5718587636947632
+      ],
+      "sequence_verified": true,
+      "seconds": 2.1042728424072266
+    },
+    {
+      "id": "0569f5664dda50e47bb4a55ae09484d5626e85d80286709e6ee8edbdec5b193e",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        1.1094536781311035,
+        1.6485594511032104,
+        1.936408519744873,
+        1.8144656419754028
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0671727657318115
+    },
+    {
+      "id": "0500f8cc287802161dc5ae1ed18ade66234f2298fee786a5e9b900f96a8f1272",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        1.0976489782333374,
+        1.1622257232666016,
+        2.122818946838379,
+        1.5537834167480469
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0769331455230713
+    },
+    {
+      "id": "0008ae16225e8ee65146275a1cc34df3fa0be438677aa55ecfe62977432dc914",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "scores": [
+        1.1197494268417358,
+        1.5295544862747192,
+        1.1195669174194336,
+        0.8754249811172485
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8091847896575928
+    },
+    {
+      "id": "1fb6824e5f07ca4a4421c69e391754f461cfd600e01f5dcfd711b9bb893a8b1a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "scores": [
+        1.2268626689910889,
+        1.121724009513855,
+        0.9238989949226379,
+        1.2144451141357422
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8245508670806885
+    },
+    {
+      "id": "0032efa6982d1892cda9128775c600827f12089ba2a4f2299ebf81338eed5624",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.978999137878418,
+        1.3225497007369995,
+        1.4913908243179321,
+        1.3527690172195435
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9360418319702148
+    },
+    {
+      "id": "02502cee57ea54e6e9d0204ec93776091141d910fa4087f09322e7040ec4f0db",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.7971819639205933,
+        1.3403010368347168,
+        1.2149395942687988,
+        1.2332415580749512
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0148143768310547
+    },
+    {
+      "id": "00a242eaad7744f9f43644f2db48df7634e96a8ad4bcdd51b9ea5d3a149298bb",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9291630983352661,
+        1.223244309425354,
+        1.2114381790161133,
+        1.1272084712982178
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0685689449310303
+    },
+    {
+      "id": "005db9eea779752305ce4e47a9d8bd2fbdfcfc30fb3541d8bd7101d97334402c",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scores": [
+        0.9595894813537598,
+        0.9204835295677185,
+        1.0920454263687134,
+        0.8728482723236084
+      ],
+      "sequence_verified": true,
+      "seconds": 2.250342845916748
+    },
+    {
+      "id": "00c9c05d84d97c84178286c8e02e7f3a2eaee5e670ced5c26b6cbf552b740bc4",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.5778329372406006,
+        1.1413275003433228,
+        0.9953891038894653,
+        1.0508476495742798
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8443477153778076
+    },
+    {
+      "id": "005a9021dd7370c3773521d506c3062af4893f2a7e291dea40d72a0668444c13",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9272592067718506,
+        1.2652572393417358,
+        1.1820002794265747,
+        0.9315332174301147
+      ],
+      "sequence_verified": true,
+      "seconds": 1.98773193359375
+    },
+    {
+      "id": "0233f4e23c24362641d1b080aae2d901023a44b7d9858b722eaefddaa3c37b37",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        0.8965864777565002,
+        0.8993093371391296,
+        0.9277199506759644,
+        0.9629999399185181
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9943668842315674
+    },
+    {
+      "id": "019bad79097125704fe99e351035df8ac6f12261c5cb2bb0627f629d084fa160",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "scores": [
+        1.581621766090393,
+        1.9695173501968384,
+        1.5450053215026855,
+        1.3029390573501587
+      ],
+      "sequence_verified": true,
+      "seconds": 2.233692169189453
+    },
+    {
+      "id": "000bea0c55bd3e95efa583cd822ca06cbb819f2279d66309bdf28f6fda8d89a5",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.2032463550567627,
+        1.4471392631530762,
+        1.3650131225585938,
+        1.42767333984375
+      ],
+      "sequence_verified": true,
+      "seconds": 1.932600975036621
+    },
+    {
+      "id": "004aded0cc8a5a857080db4aa625c427e6132bc195cc4c9eb254706cec6f161c",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "scores": [
+        1.1729514598846436,
+        1.1514596939086914,
+        1.2906551361083984,
+        1.3353264331817627
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9875690937042236
+    },
+    {
+      "id": "0142aee01bc0bc0ea4bd2d102befa1490e963cb6e644dead78d76195b7baa23e",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        1.1473174095153809,
+        1.4262853860855103,
+        1.295945167541504,
+        1.6454558372497559
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8371679782867432
+    },
+    {
+      "id": "01070aa06eabc3a464e1f1f5181755d065e0791c8467d3bd569ee7ed0877338f",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.2097036838531494,
+        1.2634682655334473,
+        1.3634653091430664,
+        1.2337148189544678
+      ],
+      "sequence_verified": true,
+      "seconds": 1.840935230255127
+    },
+    {
+      "id": "004d9ea38490995a7bcfa3a40c069c904bcd9a57f4aa0a0aad42365b2219e333",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scores": [
+        1.2698447704315186,
+        1.2274274826049805,
+        1.5896337032318115,
+        1.0726592540740967
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9062860012054443
+    },
+    {
+      "id": "0122a71d97e9af67e92560c147d6303636b4d271a1f5b84d4f1366505a428e1b",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "scores": [
+        1.168776512145996,
+        1.0462582111358643,
+        1.256969690322876,
+        1.497434139251709
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8165102005004883
+    },
+    {
+      "id": "007f8b96dd6330f7113c0983ccf998b6b65f63dc1f9780e9544ab3628699be73",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.4306057691574097,
+        1.4539417028427124,
+        1.5378668308258057,
+        1.1757556200027466
+      ],
+      "sequence_verified": true,
+      "seconds": 1.919663906097412
+    },
+    {
+      "id": "01500b99d2841bad50f4c268c915911fd771a7c47caeee9bb04df1212004d9cd",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "scores": [
+        1.2478106021881104,
+        1.175724744796753,
+        1.1950644254684448,
+        1.332614541053772
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8662610054016113
+    },
+    {
+      "id": "106b62332a555ee172dabb7ccd3446561d2da00b4184113c2d72662ef28271c3",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scores": [
+        1.5729695558547974,
+        2.0288918018341064,
+        1.6791566610336304,
+        1.5086333751678467
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8229210376739502
+    },
+    {
+      "id": "002a4a24150ca29a961c4479a03d4ef198cd14b21708cd0fd82c195b76172a61",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.3880202770233154,
+        1.728132724761963,
+        1.6220688819885254,
+        1.5531281232833862
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9403510093688965
+    },
+    {
+      "id": "005b4b23496b0ade4a274bb21ee317bb7048e7c2ec1952ee334a614467996b4a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        0.7526182532310486,
+        1.3344707489013672,
+        1.1877145767211914,
+        1.353950023651123
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0900180339813232
+    },
+    {
+      "id": "007877ff23f3b8b320d3cb48f7892de5d1fad4238fc69e635492cdcabbf77cb1",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.0272274017333984,
+        1.2557026147842407,
+        1.6440062522888184,
+        1.039440631866455
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8572578430175781
+    },
+    {
+      "id": "00cecd070419e6670c1ce7afadfa6f098c8ff37442a6414abb6a1bffa2abf4b6",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.6449965834617615,
+        1.3190840482711792,
+        1.245225191116333,
+        1.0295734405517578
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9478130340576172
+    },
+    {
+      "id": "00da27ce846e90e1b92b8ac128167a1e96483e15564458d84dd178a4f9a88ad5",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "scores": [
+        1.487030029296875,
+        1.4091854095458984,
+        1.4552359580993652,
+        1.2563261985778809
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9031999111175537
+    },
+    {
+      "id": "0439ba22f656a5ae212a63fa5f73cfcbbcb3e6e90f138389b65e07566fad425a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scores": [
+        1.2331204414367676,
+        1.2027394771575928,
+        2.031681776046753,
+        1.137373447418213
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8852391242980957
+    },
+    {
+      "id": "0455eff6e10401b37ee5f5fa86df64971654f8b534c299f617a3936e68954292",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9779394268989563,
+        1.3958688974380493,
+        1.1750504970550537,
+        1.0193910598754883
+      ],
+      "sequence_verified": true,
+      "seconds": 1.994579792022705
+    },
+    {
+      "id": "02cf387a0bdab61236b84620009a693dfd304015ef609c0ad2e24517efb4d941",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scores": [
+        1.5240492820739746,
+        1.4966357946395874,
+        1.734908103942871,
+        1.4781403541564941
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9649348258972168
+    },
+    {
+      "id": "023e9a9516f0c5c913e51b85adf2e50b36be2d1bd5db1f4f1347177e4eb01fb9",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.910088062286377,
+        1.4120718240737915,
+        1.2348748445510864,
+        1.1373580694198608
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9154860973358154
+    },
+    {
+      "id": "03f2954cb2e338ffb960b74e2a50c58d0c2bc81f0181383e52ac64d03b132c6e",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.928939700126648,
+        1.2708666324615479,
+        1.2784796953201294,
+        1.0371311902999878
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9962680339813232
+    },
+    {
+      "id": "036eaa41779272700f8d982ab59f02e83468fba80dd7e48f9169180a5cf4e823",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.0994255542755127,
+        1.4415783882141113,
+        1.91440749168396,
+        1.0134092569351196
+      ],
+      "sequence_verified": true,
+      "seconds": 1.910099983215332
+    },
+    {
+      "id": "001020277682d52a8221de9e25eaa14c745995b615a07dd96e2cd2c984c564dc",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.871589183807373,
+        1.553959846496582,
+        1.403874397277832,
+        1.4783152341842651
+      ],
+      "sequence_verified": true,
+      "seconds": 2.1311888694763184
+    },
+    {
+      "id": "01d0b9390b5797ac2799cfb3a5e1f58f34385c48722589acd14310da30fc309e",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.8649399876594543,
+        1.5116567611694336,
+        1.302431583404541,
+        1.4980548620224
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0391438007354736
+    },
+    {
+      "id": "02bc6c893df83cfe40b089b628008f695cfff5d272b463285ab5c0effbc8858d",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.8119523525238037,
+        1.6288046836853027,
+        1.3204237222671509,
+        1.581244707107544
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9899530410766602
+    },
+    {
+      "id": "02e3fe6b732ce2e1fbcb30762542fc06e4f9e09f35cefc3da6e15b881f723674",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.8293938636779785,
+        1.5511562824249268,
+        1.418350338935852,
+        1.5155411958694458
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0663652420043945
+    },
+    {
+      "id": "000a42f1612ee1c17c10794a1ba005f0577ee3974fc64454e86cea1c9579f0d5",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.7134697437286377,
+        1.7642719745635986,
+        1.8635355234146118,
+        1.498351812362671
+      ],
+      "sequence_verified": true,
+      "seconds": 2.309507131576538
+    },
+    {
+      "id": "004685c200aef01458632fed201cd88ea60ba1f592e4bb30bf0991cb56505150",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "scores": [
+        1.7909756898880005,
+        1.7377885580062866,
+        1.9638292789459229,
+        1.7696020603179932
+      ],
+      "sequence_verified": true,
+      "seconds": 2.36323618888855
+    },
+    {
+      "id": "00472cd029791774398ac9bf3ddcca8712905925327bcb1dcd340600c3d37ac5",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        1.0180425643920898,
+        1.4127135276794434,
+        1.443070411682129,
+        1.5578471422195435
+      ],
+      "sequence_verified": true,
+      "seconds": 2.2207558155059814
+    },
+    {
+      "id": "009db2ba45ba8f54cc6bbf5015a6422990f2abbe3c1370e239ca4d346869ecfa",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.0548670291900635,
+        1.4829776287078857,
+        1.3242708444595337,
+        1.3647669553756714
+      ],
+      "sequence_verified": true,
+      "seconds": 2.2612359523773193
+    },
+    {
+      "id": "006e0be43ade078edc3a96cd2464bf8b771c7340e79396d11f05f4b072199e3b",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.8782432079315186,
+        1.3858723640441895,
+        1.4429008960723877,
+        1.117457389831543
+      ],
+      "sequence_verified": true,
+      "seconds": 2.3648009300231934
+    },
+    {
+      "id": "037861cf19501ab1b6043aca122bcf0754055700a345713ed7d4158f1721b421",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scores": [
+        1.7514487504959106,
+        1.6299235820770264,
+        1.896388053894043,
+        1.427718997001648
+      ],
+      "sequence_verified": true,
+      "seconds": 2.257067918777466
+    },
+    {
+      "id": "00e5b65c5a5000b11a33b826259c392a2c75b68fa8f26d459e6b448cc73d66d2",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.0235230922698975,
+        1.2092406749725342,
+        1.0101954936981201,
+        1.0507311820983887
+      ],
+      "sequence_verified": true,
+      "seconds": 2.241440773010254
+    },
+    {
+      "id": "063b742ac0d5dbab6ed9b15cba712538ab1f299324301550d8230d1fc3065d20",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9808018207550049,
+        1.4063485860824585,
+        1.0938160419464111,
+        1.0657541751861572
+      ],
+      "sequence_verified": true,
+      "seconds": 2.063667058944702
+    },
+    {
+      "id": "0aefbd40df532f3cc4f73c00c2d6d696ffddc1cd1117b3cbd89aae7ec19fdddf",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.923549473285675,
+        1.2355461120605469,
+        1.0577037334442139,
+        1.1773366928100586
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0746517181396484
+    },
+    {
+      "id": "0385e5387858257fe0effa1193f25035388725601870e07544ba939af49df73e",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.9138141870498657,
+        1.3557955026626587,
+        1.1498985290527344,
+        1.3128032684326172
+      ],
+      "sequence_verified": true,
+      "seconds": 2.2315430641174316
+    },
+    {
+      "id": "018b70045047a0908825e37adb828f92267a7f39894ee510ddd04e2a0e48ed33",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.9723604917526245,
+        1.204326868057251,
+        1.0536922216415405,
+        1.1920534372329712
+      ],
+      "sequence_verified": true,
+      "seconds": 2.2970471382141113
+    },
+    {
+      "id": "004c474bea25d8aaa2a9a463765a21b21e5bdf889c534b963ea85712f65b65a0",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.1367409229278564,
+        1.33882474899292,
+        1.1068387031555176,
+        1.2615318298339844
+      ],
+      "sequence_verified": true,
+      "seconds": 1.862421989440918
+    },
+    {
+      "id": "0dad799d79dfe8a4b8bf2fe54bf93de362cff18f236aad3a46f19d5adb89e16d",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.1192559003829956,
+        1.3360519409179688,
+        1.1030367612838745,
+        1.2023152112960815
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8989827632904053
+    },
+    {
+      "id": "2a49d1e30251d7356efa86302103be5d0e3427d1e97c965515d72b1ea3b84a5c",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.133765459060669,
+        1.2638665437698364,
+        1.1603271961212158,
+        1.1895723342895508
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8318350315093994
+    },
+    {
+      "id": "000e89f781c903ccb5aefbc6966b56118cd0c5627998244d96d3d54464b3bc59",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        1.0905530452728271,
+        1.5955528020858765,
+        1.4769796133041382,
+        1.6615569591522217
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9643957614898682
+    },
+    {
+      "id": "00168d2cb224937179e4efb760511f0fa90958185314215c07257c06d91e9a92",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.1736661195755005,
+        1.5971336364746094,
+        1.9581376314163208,
+        1.057387113571167
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8355588912963867
+    },
+    {
+      "id": "035783e096d1a5918d63974167ce240df69beef7b3c3e5e7be1099dbbb14a736",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        0.7600485682487488,
+        1.2080379724502563,
+        1.1239960193634033,
+        1.2385280132293701
+      ],
+      "sequence_verified": true,
+      "seconds": 1.874680995941162
+    },
+    {
+      "id": "045307472b65f9528a5c8a03b13f8bd556556945e28cf34b06b6822e5187f48a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.993994414806366,
+        2.2953436374664307,
+        3.0025970935821533,
+        1.837135910987854
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8567171096801758
+    },
+    {
+      "id": "01be1c36dc8f461453425d97f0feeb1e0cffc8ec6cb72e243f1e53c898077424",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        1.5707039833068848,
+        1.7970143556594849,
+        2.0871551036834717,
+        2.1112112998962402
+      ],
+      "sequence_verified": true,
+      "seconds": 1.853722095489502
+    },
+    {
+      "id": "02c22ca6d38d78813b9a3b62d952f680638d0677b76173623bc0500f42834f26",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.041007399559021,
+        1.911728024482727,
+        1.6290700435638428,
+        1.434391736984253
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9540972709655762
+    },
+    {
+      "id": "0372f952abba2b8db5f766cf5d526a186069a8beeba3a186063eea6e68d1c648",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        0.8412037491798401,
+        1.6057995557785034,
+        1.6069135665893555,
+        1.656280755996704
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8639180660247803
+    },
+    {
+      "id": "003ddccd11fe63be7ce59ff80389f6346dbcc453b93aad93454f806d633592a4",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.9457101821899414,
+        1.0482149124145508,
+        1.2973668575286865,
+        0.8964002132415771
+      ],
+      "sequence_verified": true,
+      "seconds": 1.773371696472168
+    },
+    {
+      "id": "011135952f84173a27d7e736f435bcfb98752fa03a6e1a44e8e46555126709fd",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scores": [
+        1.5339016914367676,
+        1.4408202171325684,
+        2.001802921295166,
+        1.3015670776367188
+      ],
+      "sequence_verified": true,
+      "seconds": 1.7486138343811035
+    },
+    {
+      "id": "00a52cc91460e91a269552c43d4a6f12895b6628af9abbaec59469a889e34aa0",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.8902059197425842,
+        0.9393559098243713,
+        1.413973331451416,
+        1.0191357135772705
+      ],
+      "sequence_verified": true,
+      "seconds": 1.7803809642791748
+    },
+    {
+      "id": "02885c44401cbba84eefd3a195890e1c49a9ff7ce2dbf5377d460bca53afc615",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.364394187927246,
+        1.6492780447006226,
+        2.0220518112182617,
+        1.472536325454712
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0095572471618652
+    },
+    {
+      "id": "04b02d10971c725bab90cc41a93225d76416447bddece39b5e0a4ff7f0026445",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.1390266418457031,
+        1.569266676902771,
+        1.4023622274398804,
+        1.4162784814834595
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9897899627685547
+    },
+    {
+      "id": "05907d10590a2d6cadcd781fdde9e5d6f01074e990b601116c17cc52da3a17d8",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.9758092164993286,
+        1.375237226486206,
+        1.2017724514007568,
+        1.0652501583099365
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0851380825042725
+    },
+    {
+      "id": "03b8d39f392f245eac6bf28115d9f92a36109f1314deb1a4d8f88283c8c93f4d",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.2836511135101318,
+        1.542755365371704,
+        1.2294316291809082,
+        1.4590530395507812
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0483572483062744
+    },
+    {
+      "id": "00129c39ccb9e2742b7209e5d95cde90b5ffc2c9ac4e93d5f26640a896bd2d4a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.9986632466316223,
+        1.5428582429885864,
+        1.0831996202468872,
+        1.3283230066299438
+      ],
+      "sequence_verified": true,
+      "seconds": 2.061115264892578
+    },
+    {
+      "id": "001cdea30981ea739708ca9854b27c4db6914aaf0c5f44829e3632320eddef98",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scores": [
+        1.0819051265716553,
+        1.3442028760910034,
+        1.1355351209640503,
+        1.0292301177978516
+      ],
+      "sequence_verified": true,
+      "seconds": 1.86142897605896
+    },
+    {
+      "id": "02615868cfa7d3a7cf9b7e6269ad4226546402876cce59a33defb9f713920b73",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scores": [
+        1.4818682670593262,
+        1.5275273323059082,
+        1.4846476316452026,
+        1.193725824356079
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8623700141906738
+    },
+    {
+      "id": "00c1155b6a03a44fa9cdb1599bb9e94d9b27ae7ba0beea29e10acc701ac26c9f",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scores": [
+        1.1024583578109741,
+        1.3781887292861938,
+        1.2969388961791992,
+        0.9404693245887756
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8431308269500732
+    },
+    {
+      "id": "2046c3d0cafaea6187485ab39e020ee643cffabd863cf92fec40b4a2d64cd342",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "scores": [
+        1.5765089988708496,
+        1.637600302696228,
+        1.1874440908432007,
+        1.215092658996582
+      ],
+      "sequence_verified": true,
+      "seconds": 1.689634084701538
+    },
+    {
+      "id": "463e931d11155cb3f428b1ef91069fb6c772c0263565bf141c8df7b0150c8490",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "scores": [
+        1.6042945384979248,
+        1.5864689350128174,
+        1.1250195503234863,
+        1.2142828702926636
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8368449211120605
+    },
+    {
+      "id": "39375c77f1749c397cc956c37277440e680b1890a91c20c35e18c59bd05052b6",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        2,
+        0,
+        1
+      ],
+      "scores": [
+        1.5231956243515015,
+        1.6889811754226685,
+        1.281067132949829,
+        1.2743016481399536
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8344619274139404
+    },
+    {
+      "id": "9985434bc1cde8cfd6f473d2cc41a6b1674d0dbb7325ca8d7eeb979f3107d41a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "scores": [
+        1.359477162361145,
+        1.5103493928909302,
+        1.0889986753463745,
+        1.1816790103912354
+      ],
+      "sequence_verified": true,
+      "seconds": 1.7841598987579346
+    },
+    {
+      "id": "002647d8b818035103e91b6d243a6aecf14a426a44851db21a20b07d77c00dcc",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scores": [
+        1.3488805294036865,
+        1.2258331775665283,
+        2.0653111934661865,
+        1.7210227251052856
+      ],
+      "sequence_verified": true,
+      "seconds": 2.158531904220581
+    },
+    {
+      "id": "04da9105fa9d58fe4855ba696ea32801eaf34afae5288bd8cefa10f09e18f428",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        1.3010773658752441,
+        1.4496955871582031,
+        2.0767669677734375,
+        2.11403751373291
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8358590602874756
+    },
+    {
+      "id": "00c4df1ea651c19f8abef915a768b1ba188712007a3fc9d96e1d4e1ead8cd078",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        1.0705029964447021,
+        1.4601613283157349,
+        2.310161590576172,
+        1.7550996541976929
+      ],
+      "sequence_verified": true,
+      "seconds": 1.831516981124878
+    },
+    {
+      "id": "04e2eb312b8e783a14bf480e9743ece4783327f6e74dc354422a8ffa860d906a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        1.2482081651687622,
+        1.3491158485412598,
+        1.9151073694229126,
+        1.590384602546692
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9196670055389404
+    },
+    {
+      "id": "035b9002b19217fe8cf298e1a4f6702040317f6381d753fbd59bba9e95779c21",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scores": [
+        1.5247182846069336,
+        1.2554690837860107,
+        2.5078585147857666,
+        1.7615339756011963
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0545380115509033
+    },
+    {
+      "id": "0a4ded4be88726a55ac53066f5e77cffcd6f620a8dd1979e12536fc52a3e4861",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.8618858456611633,
+        1.8006380796432495,
+        1.3435428142547607,
+        1.3548736572265625
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8970060348510742
+    },
+    {
+      "id": "0fa0c9a5538c0c6d1280f270372b841f2a12052dc8b0554e0b86e587690cf039",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.1185991764068604,
+        1.45546555519104,
+        1.3263987302780151,
+        1.4548927545547485
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9409239292144775
+    },
+    {
+      "id": "1fc9602fc0c920a84b05dc27d3fcae5cc3690daac396f38226a9e7f6f9040df2",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.2092950344085693,
+        1.6864402294158936,
+        1.580518126487732,
+        1.6108936071395874
+      ],
+      "sequence_verified": true,
+      "seconds": 2.588987112045288
+    },
+    {
+      "id": "204516be980e9db12eec8ec913b00caf39cddb78ffe1279792a6dbcf07e3dc8f",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.8309282064437866,
+        1.189626932144165,
+        1.3277769088745117,
+        1.127516508102417
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8617019653320312
+    },
+    {
+      "id": "093fabf9d06f14755020bfa0a23013eedc098d769e57072dd6cdf1763b654b8c",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        0.8729277849197388,
+        1.4029583930969238,
+        1.3840863704681396,
+        1.4815568923950195
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9312820434570312
+    },
+    {
+      "id": "0e287d1d6d7fec5868fbeddb389703735ebb9eb034572c8e2c363ad35e123a3d",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.4941060543060303,
+        1.789245367050171,
+        1.5624650716781616,
+        1.6204073429107666
+      ],
+      "sequence_verified": true,
+      "seconds": 2.394702911376953
+    },
+    {
+      "id": "006b52ac4d0d782bf4018a4621a2cb002a1d7aa715367ce37dbd49882981b00c",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.3002886772155762,
+        1.6808396577835083,
+        1.4396709203720093,
+        1.5894700288772583
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0628769397735596
+    },
+    {
+      "id": "00e35c1f3afdcce25b27f3fe99ebab4f03cbe28e295bc36a2b34d01eb267de40",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.6594774723052979,
+        1.7988991737365723,
+        1.6367906332015991,
+        1.6894402503967285
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0661587715148926
+    },
+    {
+      "id": "00575a2d56a678bc0c15f341663a1fe409e02738f8cdea67659ce4d0fea488a7",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        1.170511245727539,
+        1.2328234910964966,
+        1.1772847175598145,
+        1.2430174350738525
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9083051681518555
+    },
+    {
+      "id": "040abd90c3ff03930dc925eaed47888346c829190f7e4561f07223d839eb5bb6",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scores": [
+        0.734088122844696,
+        1.0328023433685303,
+        1.1108680963516235,
+        1.2383830547332764
+      ],
+      "sequence_verified": true,
+      "seconds": 1.844496726989746
+    },
+    {
+      "id": "040da8226c451451d1fc5297a7b195b00220e80562a7686edfa83080f6c7d168",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        1.1869786977767944,
+        1.2091953754425049,
+        1.461784839630127,
+        1.3789820671081543
+      ],
+      "sequence_verified": true,
+      "seconds": 2.1655759811401367
+    },
+    {
+      "id": "01300ac2c8ecdbee81bc18b18e90748c625454fd5c8a0c5ddf9a3130a7ed7a81",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.1395798921585083,
+        1.3782557249069214,
+        1.086526870727539,
+        1.1727855205535889
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9966118335723877
+    },
+    {
+      "id": "01bf6cde16d9772411e417ffac2c38bc419141546fe245ea21457d5293a7823a",
+      "source": "repertoire",
+      "instance": "",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.241468906402588,
+        1.2696442604064941,
+        1.351283073425293,
+        1.1990818977355957
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9241981506347656
+    },
+    {
+      "id": "fa8cd0405d0f43832e1a06e821b4e95d635b357a1e1e4b7b377f5e1d88fabdd8",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009ezu-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.9962164163589478,
+        1.074678659439087,
+        1.4932910203933716,
+        1.1258738040924072
+      ],
+      "sequence_verified": true,
+      "seconds": 2.043928861618042
+    },
+    {
+      "id": "e307cacda6d9f04dd6124aa3783f21b676985fec809c61c7c414ef4e7a7ec121",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006jb9-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.0501362085342407,
+        1.2305591106414795,
+        1.2820146083831787,
+        1.053138017654419
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0664870738983154
+    },
+    {
+      "id": "44075e6b3836123f601990e2e1b6d5f05801452909114e245fea356ef60e2034",
+      "source": "experimental_calibration",
+      "instance": "pdb_00005imm-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.665946364402771,
+        0.9507735967636108,
+        1.0371320247650146,
+        0.8165103793144226
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9951159954071045
+    },
+    {
+      "id": "4fd8777191fc20175838e3cfd55e395213437d06190742969443f60b464ce45f",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006dba-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.2352640628814697,
+        1.356606364250183,
+        1.7433559894561768,
+        1.3109424114227295
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9582278728485107
+    },
+    {
+      "id": "607fc5a99fbaf8c1f74dc1d8900a411c31740136ab5cf8f9236b38d647ed7797",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006u14-B",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scores": [
+        1.4249647855758667,
+        1.3429656028747559,
+        1.9612115621566772,
+        1.5688793659210205
+      ],
+      "sequence_verified": true,
+      "seconds": 1.908376932144165
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007tjc-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        0.9379928112030029,
+        1.3025492429733276,
+        1.1077759265899658,
+        1.194314956665039
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9846510887145996
+    },
+    {
+      "id": "6d600e3f1ef401ba5a026cdf547d4b045d461209b356b2a50e523b59fd7fc639",
+      "source": "experimental_calibration",
+      "instance": "pdb_00002p49-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.10191011428833,
+        1.4254631996154785,
+        1.5748909711837769,
+        1.372248888015747
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9499578475952148
+    },
+    {
+      "id": "667bd157add1ddf0c23b02aa7d137ff34ff36af4845925e2bdeed50a41ebbb7f",
+      "source": "experimental_calibration",
+      "instance": "pdb_00001xfp-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.901412844657898,
+        2.3867027759552,
+        3.0344676971435547,
+        2.384700059890747
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0838451385498047
+    },
+    {
+      "id": "0c497bf0c9ed54b386d8ad44a3977d964a1a88c52beeb4df0ab91a873f528127",
+      "source": "experimental_calibration",
+      "instance": "pdb_00004poy-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.0042537450790405,
+        1.2997493743896484,
+        1.7130793333053589,
+        1.2854048013687134
+      ],
+      "sequence_verified": true,
+      "seconds": 2.013763904571533
+    },
+    {
+      "id": "fedd491cb2c4411aaedb7da81f3114a1309d543b7e1a317a2ce0e1f1c506b51a",
+      "source": "experimental_calibration",
+      "instance": "pdb_00004ppt-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.9953815340995789,
+        1.272107481956482,
+        1.6007004976272583,
+        1.3080089092254639
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9685559272766113
+    },
+    {
+      "id": "1194d7a8cac1d9a2acca023f1fa9b09986deeb2416addc380e2800f0b8e478d7",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006jb2-A",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.0154207944869995,
+        1.2368652820587158,
+        1.2907564640045166,
+        0.9999985694885254
+      ],
+      "sequence_verified": true,
+      "seconds": 2.008104085922241
+    },
+    {
+      "id": "7ce7564d6322bb24ac8d62fda15fc34cc09d41d23c790e8d922ad8db6a3a0695",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007z1d-FFF",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.3448657989501953,
+        1.3857882022857666,
+        1.8435606956481934,
+        1.078277587890625
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0760178565979004
+    },
+    {
+      "id": "de1898fca04137b3764236688889835bab6c6845407189a864380cfa38e6347a",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007z1e-FFF",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.2820899486541748,
+        1.5418477058410645,
+        1.959733486175537,
+        1.3316982984542847
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0150961875915527
+    },
+    {
+      "id": "16c0b8974ed198ad15b41f32db6c66e9701b6a6f596c59b013eab41b43d4a8b6",
+      "source": "experimental_calibration",
+      "instance": "pdb_00004i13-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.2021211385726929,
+        1.5164645910263062,
+        1.5002652406692505,
+        1.478762149810791
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0678420066833496
+    },
+    {
+      "id": "b38b3cc4ef6d47b3979e18dd71c5d986d7bfd90502992d6aa9ed87dd5a57b257",
+      "source": "experimental_calibration",
+      "instance": "pdb_00003qsk-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        1.1661899089813232,
+        1.5845729112625122,
+        1.4032878875732422,
+        1.7425084114074707
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9346168041229248
+    },
+    {
+      "id": "29b58ec179c0e3c7e2213961c80b65a522c001f0281c82bf1c153db9a325b960",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009gv3-E",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.9743317365646362,
+        2.5315074920654297,
+        2.9541015625,
+        2.163173198699951
+      ],
+      "sequence_verified": true,
+      "seconds": 2.2042791843414307
+    },
+    {
+      "id": "9deebffdd37eb5731968fafae5ba30778115a60da387e206d02e0ec05167f1e0",
+      "source": "experimental_calibration",
+      "instance": "pdb_00005j56-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.893160343170166,
+        1.6200356483459473,
+        1.1682485342025757,
+        1.0444544553756714
+      ],
+      "sequence_verified": true,
+      "seconds": 2.1287596225738525
+    },
+    {
+      "id": "62ad0d4764a76eef02e3f83e4ce31a2221e78d1ba5dc5e5c63a93a750d3db8db",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006yz5-F",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.2724015712738037,
+        1.4531792402267456,
+        1.845738410949707,
+        1.3061970472335815
+      ],
+      "sequence_verified": true,
+      "seconds": 2.083232879638672
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009y3i-F",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.572799801826477,
+        2.2205731868743896,
+        2.067267894744873,
+        1.7427246570587158
+      ],
+      "sequence_verified": true,
+      "seconds": 2.049386978149414
+    },
+    {
+      "id": "7d5a800751edcf3259877d5bcc2a7e13d20acabf8379155d0062ef5f0a4391fe",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006zbp-FFF",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.3261008262634277,
+        1.6616123914718628,
+        1.906911849975586,
+        1.2526746988296509
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0499088764190674
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "source": "experimental_calibration",
+      "instance": "pdb_00008u3s-B",
+      "status": "ok",
+      "ranking": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "scores": [
+        1.5815373659133911,
+        1.4452292919158936,
+        1.6175541877746582,
+        1.8233208656311035
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9752230644226074
+    },
+    {
+      "id": "34b4c89df05e83cda2e5a49ee5b5ac0aecfcf7ddfcae732c0f7ac8569bd32b40",
+      "source": "experimental_calibration",
+      "instance": "pdb_00004i1n-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.1890605688095093,
+        1.5334357023239136,
+        1.5799509286880493,
+        1.5153493881225586
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9679081439971924
+    },
+    {
+      "id": "33bf8058923f6e5518aaf1481894662f0c929e68f75eab2859d20e71f5e27330",
+      "source": "experimental_calibration",
+      "instance": "pdb_00001jtp-A",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        1.9872422218322754,
+        2.445998430252075,
+        2.9885036945343018,
+        2.1019067764282227
+      ],
+      "sequence_verified": true,
+      "seconds": 2.1933529376983643
+    },
+    {
+      "id": "146724a56f9fe50a7541cf024020da50968baf2fa4c5176203e3b4bc20a803c5",
+      "source": "experimental_calibration",
+      "instance": "pdb_00002p4a-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "scores": [
+        1.2986705303192139,
+        1.7488762140274048,
+        1.4219993352890015,
+        1.7000713348388672
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9318289756774902
+    },
+    {
+      "id": "0eb0ca5ebeb1d3fffff8fe1b2233351585922e107dbf28b098f43d9a11e2acfa",
+      "source": "experimental_calibration",
+      "instance": "pdb_00008f0k-N",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.6396613121032715,
+        0.741529643535614,
+        0.8781834840774536,
+        0.5779993534088135
+      ],
+      "sequence_verified": true,
+      "seconds": 2.1135408878326416
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009ezh-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.8593351244926453,
+        0.951881468296051,
+        1.2637687921524048,
+        0.9100836515426636
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9353699684143066
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009y3j-C",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        1.4174624681472778,
+        2.3142716884613037,
+        2.0742340087890625,
+        1.7732661962509155
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0312340259552
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009ezi-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        0.8398287296295166,
+        1.1823712587356567,
+        1.3164646625518799,
+        0.9590178728103638
+      ],
+      "sequence_verified": true,
+      "seconds": 1.882274866104126
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009jd0-E",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        1.9274705648422241,
+        2.224055051803589,
+        2.4946532249450684,
+        2.355747699737549
+      ],
+      "sequence_verified": true,
+      "seconds": 2.018990993499756
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009u8g-E",
+      "status": "ok",
+      "ranking": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "scores": [
+        2.433445692062378,
+        1.9795639514923096,
+        2.8333654403686523,
+        2.0002615451812744
+      ],
+      "sequence_verified": true,
+      "seconds": 2.049565315246582
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009en2-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scores": [
+        1.6325831413269043,
+        1.8318514823913574,
+        1.7822113037109375,
+        2.0428454875946045
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0294620990753174
+    },
+    {
+      "id": "e6ec93f01cee6b01d4c2d87d3e747a6db4ab5e0a73f302323aaea46c1453169e",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007z1b-E",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.4690539836883545,
+        1.7172337770462036,
+        2.1085004806518555,
+        1.3931337594985962
+      ],
+      "sequence_verified": true,
+      "seconds": 1.968778133392334
+    },
+    {
+      "id": "14f0bf6860ef1832cfdbb1127befd808e86117518742d23465f73082856f00e2",
+      "source": "experimental_calibration",
+      "instance": "pdb_00005u4l-B",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "scores": [
+        0.976579487323761,
+        1.5933499336242676,
+        1.2006711959838867,
+        1.0854967832565308
+      ],
+      "sequence_verified": true,
+      "seconds": 2.148717164993286
+    },
+    {
+      "id": "89301edd740f99ecd744c044725c7687020214f6cf43128ff4ca05eeecff23c2",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006h7n-C",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        0.8468107581138611,
+        0.8810941576957703,
+        1.1815565824508667,
+        0.8154653906822205
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8412349224090576
+    },
+    {
+      "id": "1c4b8256667bedf446ecc39214a1ea0424ea6dc14a293617d30dfa2580ed5905",
+      "source": "experimental_calibration",
+      "instance": "pdb_00005o0w-E",
+      "status": "ok",
+      "ranking": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "scores": [
+        2.0187935829162598,
+        2.6287851333618164,
+        2.6946182250976562,
+        2.0908377170562744
+      ],
+      "sequence_verified": true,
+      "seconds": 2.3039700984954834
+    },
+    {
+      "id": "c497a2a35e4028987c112c8dc79c7b15aaab63933657ad1db4740f42a03fc73f",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007z1a-E",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scores": [
+        1.320080041885376,
+        1.4302003383636475,
+        1.8241947889328003,
+        1.1774643659591675
+      ],
+      "sequence_verified": true,
+      "seconds": 2.008344888687134
+    },
+    {
+      "id": "10f3c15ad7892ff1ec21b68765b86e660a13c733dd88681e1d7639888c9d163e",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006ehg-C",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "scores": [
+        1.212862253189087,
+        1.226367473602295,
+        1.176007866859436,
+        1.3139392137527466
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0054991245269775
+    },
+    {
+      "id": "0491a3309c588d9a57dcd8703cb51dc20446ce5fd3b7d44c358f5624f59bb2ec",
+      "source": "experimental_calibration",
+      "instance": "pdb_00006ibl-C",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scores": [
+        1.4036773443222046,
+        1.4388465881347656,
+        1.38617742061615,
+        1.4214930534362793
+      ],
+      "sequence_verified": true,
+      "seconds": 1.8346788883209229
+    },
+    {
+      "id": "18293744365add7d665d00b09f3286a174c36dfcb3d013647b8674a696f63826",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007qne-G",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.779805064201355,
+        1.1501058340072632,
+        1.2959190607070923,
+        1.2743149995803833
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9552178382873535
+    },
+    {
+      "id": "47a904da364007620bba399d0f28bfeaad04c8cb77106bcaf24f744e2a58f479",
+      "source": "experimental_calibration",
+      "instance": "pdb_00008iq4-N",
+      "status": "ok",
+      "ranking": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scores": [
+        0.6413152813911438,
+        0.9312427639961243,
+        0.9047629237174988,
+        0.6092538237571716
+      ],
+      "sequence_verified": true,
+      "seconds": 2.0595169067382812
+    },
+    {
+      "id": "d6315e4fc8a4a466826857c1e5a0a78e42f04ab4b49165a27d8e375c530cf883",
+      "source": "experimental_calibration",
+      "instance": "pdb_00007qiv-C",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "scores": [
+        1.0570027828216553,
+        1.1883935928344727,
+        1.0454939603805542,
+        1.274554967880249
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9399681091308594
+    },
+    {
+      "id": "362b84841ed54fa09be66e5a53a79ac548b3c883921e5f92888423362cf1fb08",
+      "source": "experimental_calibration",
+      "instance": "pdb_00009ffv-F",
+      "status": "ok",
+      "ranking": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scores": [
+        0.7757269144058228,
+        1.184755563735962,
+        1.4555487632751465,
+        1.2014529705047607
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9824211597442627
+    },
+    {
+      "id": "dd5f980d748bc5af07ef07e7d2ed7866ecee3abf36abd1e8845667729951e215",
+      "source": "experimental_calibration",
+      "instance": "pdb_00008oq3-C",
+      "status": "ok",
+      "ranking": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "scores": [
+        1.2551980018615723,
+        1.291199803352356,
+        1.2336053848266602,
+        1.577120304107666
+      ],
+      "sequence_verified": true,
+      "seconds": 1.9943993091583252
+    }
+  ]
+}

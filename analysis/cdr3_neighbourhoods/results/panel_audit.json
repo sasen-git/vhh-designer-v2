@@ -1,0 +1,13 @@
+{
+  "sample_original_domains": 673346,
+  "verified_domains": 673111,
+  "excluded_annotation_or_empty_loops": 235,
+  "distinct_cdr3": 354355,
+  "single_programme_domains": 672861,
+  "programme_count": 17,
+  "metadata_domains": 476362,
+  "species_matching_provider_calls": 263153,
+  "domains_in_repeated_cdr3_groups": 370044,
+  "length_min": 1,
+  "length_max": 57
+}

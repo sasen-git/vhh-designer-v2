@@ -1,0 +1,61 @@
+<section id="vhh-cdr3-length" data-viz-composition>
+  <div class="vhh-head">
+    <h2>What predicts CDR3 length?</h2>
+    <p class="text-muted">All-VHH scope · study-separated predictions · CDR3 hidden from every model</p>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">Explore the results
+      <select class="form-select" data-view>
+        <option value="models">Compare predictor sets</option>
+        <option value="subsets">How few positions are enough?</option>
+        <option value="studies">Does it transfer across studies?</option>
+        <option value="signals">Which associations survive stricter controls?</option>
+      </select>
+    </label>
+  </div>
+  <div data-chart></div>
+  <p class="vhh-note" data-note aria-live="polite"></p>
+  <details class="vhh-methods">
+    <summary>Population, confidence and limitations</summary>
+    <div class="vhh-methods-text">
+      <p>353,200 representatives from 15 studies, grouped into 13 research programmes. The unrestricted sample contains 4,925 tetrads; it is not restricted to the historical 128-pattern panel. Every reported prediction was made for a programme excluded from fitting and subset selection.</p>
+      <p>Bars show average absolute error in amino acids, with equal weight per programme. Error bars describe 95% bootstrap uncertainty across programmes, not the error range for an individual VHH. Related studies and shared CDR3 sequences were handled together.</p>
+      <p>The stricter residue analysis additionally matches framework-based V/J ancestry proxies, mutation-distance bins and the other core positions among 42, 52 and 55, and collapses near-identical CDR3s. Coverage differs by contrast. These are exploratory associations, not causal mutation effects or complete germline calls.</p>
+      <p>CDR3 length preferences at positions 42 and 52 have published support. A55 is a follow-up candidate; novelty is not established. Synthetic CeVICA sequences remain in the main all-VHH comparison.</p>
+      <p><a href="https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1647230/full" target="_blank" rel="noreferrer">Published CDR3-length associations</a> · <a href="https://www.ncbi.nlm.nih.gov/bioproject/756264" target="_blank" rel="noreferrer">CeVICA provenance</a></p>
+    </div>
+  </details>
+  __CONFIG_BLOCKS__
+  <script type="application/json" data-notes>__NOTES_JSON__</script>
+</section>
+<style>
+  #vhh-cdr3-length { color: var(--foreground); }
+  #vhh-cdr3-length .vhh-head { display: grid; gap: calc(var(--font-size-base) * .25); margin-bottom: var(--font-size-base); padding-right: 90px; }
+  #vhh-cdr3-length [data-chart] { margin-top: var(--font-size-base); }
+  #vhh-cdr3-length .vhh-note { margin-top: calc(var(--font-size-base) * .5); }
+  #vhh-cdr3-length .vhh-methods { margin-top: var(--font-size-base); }
+  #vhh-cdr3-length .vhh-methods-text { display: grid; gap: calc(var(--font-size-base) * .5); margin-top: calc(var(--font-size-base) * .5); }
+  @media (max-width: 480px) { #vhh-cdr3-length .vhh-head { padding-right: 0; } }
+</style>
+<script type="module">
+  import { mountChart } from 'https://persistent.oaistatic.com/plugins/visualize/charts/1.8.1/element.js';
+  const root = document.getElementById('vhh-cdr3-length');
+  const configs = Object.fromEntries([...root.querySelectorAll('[data-viz-chart]')].map(el => [el.dataset.key, JSON.parse(el.textContent)]));
+  const notes = JSON.parse(root.querySelector('[data-notes]').textContent);
+  const control = root.querySelector('[data-view]');
+  const savedView = s => s?.modelContent?.version === 1 && configs[s.modelContent.view] ? s.modelContent.view : 'models';
+  let view = savedView(window.openai?.widgetState);
+  control.value = view;
+  const chart = mountChart(root.querySelector('[data-chart]'), configs[view]);
+  root.querySelector('[data-note]').textContent = notes[view];
+  function render(next, save) {
+    if (!configs[next]) next = 'models';
+    view = next; control.value = view; chart.config = configs[view];
+    root.querySelector('[data-note]').textContent = notes[view];
+    if (save && window.openai?.setWidgetState) window.openai.setWidgetState({modelContent:{version:1,view,analysis:'CDR3 length prediction across all VHHs'},privateContent:null}).catch(()=>{});
+  }
+  control.addEventListener('change',()=>render(control.value,true));
+  window.addEventListener('openai:set_globals',event=>{
+    if (event.detail?.globals?.widgetState) render(savedView(event.detail.globals.widgetState),false);
+  });
+</script>

@@ -1,0 +1,756 @@
+{
+  "count": 186,
+  "totalBytes": 15587368,
+  "totalSizeHuman": "14.9MB",
+  "downloadType": "zip",
+  "expiresInSeconds": 3600,
+  "files": [
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/best.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/input.json",
+      "size": 449
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/metrics.csv",
+      "size": 7331
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/msa.log",
+      "size": 100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/output.log",
+      "size": 8790
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/settings.json",
+      "size": 735
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F.a3m",
+      "size": 2198238
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.cif",
+      "size": 96502
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_0.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_1.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_2.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_3.json",
+      "size": 704
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_4.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.cif",
+      "size": 96502
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_0.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_1.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_2.json",
+      "size": 704
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_3.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_4.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_0.json",
+      "size": 707
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_1.json",
+      "size": 704
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_2.json",
+      "size": 707
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_3.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_4.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.cif",
+      "size": 93664
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_0.json",
+      "size": 707
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_1.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_2.json",
+      "size": 701
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_3.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_4.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.cif",
+      "size": 96502
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_1.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_2.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.cif",
+      "size": 94610
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_3.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.cif",
+      "size": 95556
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_4.pdb",
+      "size": 76715
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_0.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_1.json",
+      "size": 703
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_2.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_3.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qto-F/vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_summary_confidence_sample_4.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/best.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/input.json",
+      "size": 443
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/metrics.csv",
+      "size": 7333
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/msa.log",
+      "size": 100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/output.log",
+      "size": 8798
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/settings.json",
+      "size": 729
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A.a3m",
+      "size": 2012096
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.cif",
+      "size": 91794
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.cif",
+      "size": 91794
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_0.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_1.json",
+      "size": 707
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_2.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_3.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_4.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.cif",
+      "size": 89100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_0.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_1.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_2.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_3.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_4.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.cif",
+      "size": 89100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.cif",
+      "size": 89100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.cif",
+      "size": 89100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_0.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_1.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_2.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_3.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_4.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.cif",
+      "size": 88202
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_0.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_1.json",
+      "size": 704
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_2.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_3.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_4.json",
+      "size": 707
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.cif",
+      "size": 89998
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_1.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_2.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_3.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.cif",
+      "size": 90896
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_4.pdb",
+      "size": 72827
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_0.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_1.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_2.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_3.json",
+      "size": 704
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9vwq-A/vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_summary_confidence_sample_4.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/best.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/input.json",
+      "size": 445
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/metrics.csv",
+      "size": 7339
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/msa.log",
+      "size": 100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/output.log",
+      "size": 8793
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/settings.json",
+      "size": 731
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A.a3m",
+      "size": 1834983
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.cif",
+      "size": 94538
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_1.cif",
+      "size": 94538
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_1.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_2.cif",
+      "size": 94538
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_2.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_3.cif",
+      "size": 93602
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_3.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_4.cif",
+      "size": 93602
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_4.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_summary_confidence_sample_0.json",
+      "size": 708
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_summary_confidence_sample_1.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_summary_confidence_sample_2.json",
+      "size": 706
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_summary_confidence_sample_3.json",
+      "size": 705
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_summary_confidence_sample_4.json",
+      "size": 706
+    }
+  ],
+  "zipLayout": "nested under <jobName>/",
+  "download_sha256": "6adec5488f4190aaad1d2195f523289d07b9e2b66c9dcfae9438233ad1048219",
+  "downloaded": true
+}

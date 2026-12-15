@@ -1,0 +1,72 @@
+{
+  "eligible_positions": 107,
+  "total_positions_observed": 130,
+  "tests": 321,
+  "positive_supported": [
+    {
+      "position": "52",
+      "outcome": "any_contact",
+      "adjusted_effect": 0.19212457532221627,
+      "adjusted_q": 0.0350282967622579,
+      "adjusted_contributing_publications": 103
+    },
+    {
+      "position": "55",
+      "outcome": "partner_count",
+      "adjusted_effect": 0.4705413799613543,
+      "adjusted_q": 0.038143140396389774,
+      "adjusted_contributing_publications": 103
+    },
+    {
+      "position": "57",
+      "outcome": "any_contact",
+      "adjusted_effect": 0.28797640559142473,
+      "adjusted_q": 0.0003059551337335833,
+      "adjusted_contributing_publications": 103
+    },
+    {
+      "position": "57",
+      "outcome": "partner_count",
+      "adjusted_effect": 0.7484682030608657,
+      "adjusted_q": 0.0020041012519693966,
+      "adjusted_contributing_publications": 103
+    },
+    {
+      "position": "57",
+      "outcome": "partner_fraction",
+      "adjusted_effect": 0.03292334527853452,
+      "adjusted_q": 0.025903360381320135,
+      "adjusted_contributing_publications": 103
+    },
+    {
+      "position": "66",
+      "outcome": "any_contact",
+      "adjusted_effect": 0.21324606510226582,
+      "adjusted_q": 0.025903360381320135,
+      "adjusted_contributing_publications": 103
+    },
+    {
+      "position": "66",
+      "outcome": "partner_count",
+      "adjusted_effect": 0.6590567025647448,
+      "adjusted_q": 0.0013859041921168434,
+      "adjusted_contributing_publications": 103
+    }
+  ],
+  "negative_supported": [
+    {
+      "position": "4",
+      "outcome": "partner_fraction",
+      "adjusted_effect": -0.04497215907411178,
+      "adjusted_q": 2.768670023363154e-09,
+      "adjusted_contributing_publications": 102
+    },
+    {
+      "position": "39",
+      "outcome": "partner_fraction",
+      "adjusted_effect": -0.0386100143775034,
+      "adjusted_q": 2.069132153217113e-07,
+      "adjusted_contributing_publications": 103
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "count": 64,
+  "totalBytes": 8892301,
+  "totalSizeHuman": "8.5MB",
+  "downloadType": "zip",
+  "expiresInSeconds": 3600,
+  "files": [
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/best.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/metrics.csv",
+      "size": 7929
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/msa.log",
+      "size": 56355
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/output.log",
+      "size": 12111
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/per_residue_confidence.csv",
+      "size": 174460
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_0.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_1.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_10.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_11.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_12.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_13.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_14.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_15.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_16.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_17.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_18.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_19.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_2.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_20.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_21.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_22.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_23.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_24.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_3.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_4.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_5.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_6.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_7.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_8.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/predictions/result/result_model_9.pdb",
+      "size": 79541
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/settings.json",
+      "size": 985
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qjr-F/vhh-20261128-boltz-screened5-boltz-9qjr-F_1.a3m",
+      "size": 2134928
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/best.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/metrics.csv",
+      "size": 7804
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/msa.log",
+      "size": 56316
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/output.log",
+      "size": 12111
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/per_residue_confidence.csv",
+      "size": 167662
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_0.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_1.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_10.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_11.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_12.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_13.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_14.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_15.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_16.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_17.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_18.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_19.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_2.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_20.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_21.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_22.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_23.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_24.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_3.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_4.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_5.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_6.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_7.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_8.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/predictions/result/result_model_9.pdb",
+      "size": 76706
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/settings.json",
+      "size": 980
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9qto-F/vhh-20261128-boltz-screened5-boltz-9qto-F_1.a3m",
+      "size": 2198238
+    }
+  ],
+  "zipLayout": "nested under <jobName>/",
+  "download_sha256": "b1fa2d71462a1f005c38b2f40d50610ebe86e348825b71359e1322a88e5d265b",
+  "downloaded": true
+}

@@ -1,0 +1,13 @@
+{
+  "analysis/cdr3_support/TETRAD_SITE_IDENTITY_PROTOCOL.md": "21d87cb3df7477f3780bfe3768c8a6afaaef3b738a824ab128fc2633d40d1904",
+  "analysis/cdr3_support/tetrad_site_identity.py": "4e0430b203bc4e58b813b00374aca5abb4eed0a04a210672678cf22f0d69879e",
+  "analysis/cdr3_support/tetrad_site_identity_report.py": "12dd946c60c983a438dc596661092ad5e46f7ea52895ac83d4e39e9f2b0aa9a3",
+  "analysis/cdr3_support/verify_tetrad_site_identity.py": "f1da711666346f238404dbb36d81127a5d3768c9ef87463bec2a32b0fb450de2",
+  "analysis/cdr3_support/verify_tetrad_report.cjs": "5889d8f195b15d24351bb7b3f286da5a8f6cbc2193fa5979f053813d4643f93a",
+  "analysis/cdr3_support/results/tetrad_site_identity/cohorts.json": "2c65338612b850079556db7d3bd011b1cb3fc4323c7f8900a5b219f1cc39f135",
+  "analysis/cdr3_support/results/tetrad_site_identity/verification.json": "053f84d927399d484db180c79edcbefe2656964f95c4e7f7fae7da3ef0892285",
+  "analysis/cdr3_support/results/tetrad_site_identity/report_logic_verification.json": "162135ca65a2275984ceb276920e260e947a2cccda34400957f2a6660bd8af23",
+  "analysis/cdr3_support/results/tetrad_site_identity/tetrad_coverage.csv": "b29512670da07684a98a8eb1cad742744c511691a1167a403843a250eda11152",
+  "analysis/cdr3_support/results/tetrad_site_identity/within_tetrad_prediction_comparisons.csv": "a7675f767ecd44549c67285c9edafb5fa26fbdf394bc4b187b27e691b66283fe",
+  "analysis/cdr3_support/results/tetrad_site_identity/within_tetrad_conditional_associations.csv": "00279d3c43c8175546b7d706ff0e813821f0832a873563b59cadd6a5732e77c2"
+}

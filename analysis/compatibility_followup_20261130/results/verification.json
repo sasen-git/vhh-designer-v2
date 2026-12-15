@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "n_checks": 26,
+  "checks": [
+    {
+      "check": "Frozen protocol unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Simulated binary exposure explicit-dummy coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Simulated binary exposure independent clustered covariance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Simulated binary exposure delete-cluster jackknife",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Simulated continuous exposure explicit-dummy coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Simulated continuous exposure independent clustered covariance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Simulated continuous exposure delete-cluster jackknife",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Perfect confounding explicitly unavailable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Single cluster fails inference",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "9G13 excluded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary publications known",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Primary near-components unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Real IMGT57 fit explicit-dummy coefficient",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Real IMGT57 fit independent clustered covariance",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Real IMGT57 fit delete-cluster jackknife",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Contact fraction denominator",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Three contact zones conserve counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Distance cutoff monotonicity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Matched pair length agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13 designated tests retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "BH recomputation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "BY recomputation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Framework mask reconstructs full framework",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "300 fresh numbering/codon-position checks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Nucleotide target-mask perturbation check",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Independent DNA translation spot check",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Numerical/data checks. No new experiment, no browser-rendering verification, no proof of causal identification."
+}

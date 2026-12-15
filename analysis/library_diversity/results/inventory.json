@@ -1,0 +1,7969 @@
+{
+  "created_at": "2026-11-23T03:03:05Z",
+  "unique_complete_domains": 38509428,
+  "legacy_unique_complete_domains": 3322882,
+  "added_beyond_legacy_domains": 35186546,
+  "shared_across_databases": 7249239,
+  "raw_observations": 114720147,
+  "unique_input_strings": 72401797,
+  "accepted_observations": 80717485,
+  "exact_frameworks": 31556945,
+  "framework_annotation_conflicts": 2,
+  "sources": [
+    {
+      "source": "OAS-nano",
+      "unique_sequences": 34256682,
+      "exclusive_sequences": 29019070,
+      "additional_to_oas": 0,
+      "additional_to_legacy": 33108901,
+      "fair_share": 31508522.1511655,
+      "added_in_display_order": 34256682
+    },
+    {
+      "source": "INDI2",
+      "unique_sequences": 8861774,
+      "exclusive_sequences": 1994658,
+      "additional_to_oas": 3997394,
+      "additional_to_legacy": 6162318,
+      "fair_share": 5296278.747685642,
+      "added_in_display_order": 3997394
+    },
+    {
+      "source": "Legacy library",
+      "unique_sequences": 3322882,
+      "exclusive_sequences": 243365,
+      "additional_to_oas": 2175101,
+      "additional_to_legacy": 0,
+      "fair_share": 1650203.3853840607,
+      "added_in_display_order": 250221
+    },
+    {
+      "source": "ASD",
+      "unique_sequences": 82227,
+      "exclusive_sequences": 62,
+      "additional_to_oas": 82203,
+      "additional_to_legacy": 77398,
+      "fair_share": 39454.93749028748,
+      "added_in_display_order": 71
+    },
+    {
+      "source": "ANDD",
+      "unique_sequences": 19810,
+      "exclusive_sequences": 2567,
+      "additional_to_oas": 19779,
+      "additional_to_legacy": 5005,
+      "fair_share": 7390.758003107997,
+      "added_in_display_order": 4049
+    },
+    {
+      "source": "NanoLAS2",
+      "unique_sequences": 16934,
+      "exclusive_sequences": 0,
+      "additional_to_oas": 16903,
+      "additional_to_legacy": 2308,
+      "fair_share": 4759.128854478853,
+      "added_in_display_order": 0
+    },
+    {
+      "source": "PLAbDab-nano",
+      "unique_sequences": 1499,
+      "exclusive_sequences": 0,
+      "additional_to_oas": 1496,
+      "additional_to_legacy": 0,
+      "fair_share": 200.99039849039846,
+      "added_in_display_order": 0
+    },
+    {
+      "source": "TNP",
+      "unique_sequences": 4168,
+      "exclusive_sequences": 21,
+      "additional_to_oas": 1586,
+      "additional_to_legacy": 162,
+      "fair_share": 942.1403984903991,
+      "added_in_display_order": 22
+    },
+    {
+      "source": "SAbDab2",
+      "unique_sequences": 1220,
+      "exclusive_sequences": 95,
+      "additional_to_oas": 1214,
+      "additional_to_legacy": 426,
+      "fair_share": 290.57885447885457,
+      "added_in_display_order": 266
+    },
+    {
+      "source": "AVIDbase",
+      "unique_sequences": 639,
+      "exclusive_sequences": 0,
+      "additional_to_oas": 637,
+      "additional_to_legacy": 118,
+      "fair_share": 82.08411588411592,
+      "added_in_display_order": 0
+    },
+    {
+      "source": "NAStructuralDB",
+      "unique_sequences": 849,
+      "exclusive_sequences": 3,
+      "additional_to_oas": 846,
+      "additional_to_legacy": 166,
+      "fair_share": 114.02963980463983,
+      "added_in_display_order": 4
+    },
+    {
+      "source": "CoV-AbDab",
+      "unique_sequences": 512,
+      "exclusive_sequences": 42,
+      "additional_to_oas": 498,
+      "additional_to_legacy": 150,
+      "fair_share": 143.70885225885223,
+      "added_in_display_order": 53
+    },
+    {
+      "source": "NanoSaurus",
+      "unique_sequences": 691,
+      "exclusive_sequences": 172,
+      "additional_to_oas": 689,
+      "additional_to_legacy": 342,
+      "fair_share": 259.6416167166167,
+      "added_in_display_order": 195
+    },
+    {
+      "source": "NanoMelt",
+      "unique_sequences": 718,
+      "exclusive_sequences": 116,
+      "additional_to_oas": 717,
+      "additional_to_legacy": 447,
+      "fair_share": 314.6392718392718,
+      "added_in_display_order": 429
+    },
+    {
+      "source": "NbThermo",
+      "unique_sequences": 495,
+      "exclusive_sequences": 12,
+      "additional_to_oas": 494,
+      "additional_to_legacy": 340,
+      "fair_share": 196.00386002885998,
+      "added_in_display_order": 12
+    },
+    {
+      "source": "Thera-SAbDab",
+      "unique_sequences": 30,
+      "exclusive_sequences": 3,
+      "additional_to_oas": 30,
+      "additional_to_legacy": 7,
+      "fair_share": 7.538924963924964,
+      "added_in_display_order": 3
+    },
+    {
+      "source": "NCBI Protein",
+      "unique_sequences": 1022,
+      "exclusive_sequences": 3,
+      "additional_to_oas": 1016,
+      "additional_to_legacy": 299,
+      "fair_share": 184.85897990898,
+      "added_in_display_order": 27
+    },
+    {
+      "source": "NCBI Nucleotide",
+      "unique_sequences": 343,
+      "exclusive_sequences": 0,
+      "additional_to_oas": 342,
+      "additional_to_legacy": 93,
+      "fair_share": 71.66632256632255,
+      "added_in_display_order": 0
+    },
+    {
+      "source": "UniProt",
+      "unique_sequences": 90,
+      "exclusive_sequences": 0,
+      "additional_to_oas": 90,
+      "additional_to_legacy": 2,
+      "fair_share": 11.010181485181487,
+      "added_in_display_order": 0
+    }
+  ],
+  "combinations": [
+    {
+      "mask": 1,
+      "count": 29019070,
+      "sources": [
+        "OAS-nano"
+      ]
+    },
+    {
+      "mask": 3,
+      "count": 4089682,
+      "sources": [
+        "OAS-nano",
+        "INDI2"
+      ]
+    },
+    {
+      "mask": 2,
+      "count": 1994658,
+      "sources": [
+        "INDI2"
+      ]
+    },
+    {
+      "mask": 6,
+      "count": 1916847,
+      "sources": [
+        "INDI2",
+        "Legacy library"
+      ]
+    },
+    {
+      "mask": 7,
+      "count": 772435,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library"
+      ]
+    },
+    {
+      "mask": 5,
+      "count": 372870,
+      "sources": [
+        "OAS-nano",
+        "Legacy library"
+      ]
+    },
+    {
+      "mask": 4,
+      "count": 243365,
+      "sources": [
+        "Legacy library"
+      ]
+    },
+    {
+      "mask": 10,
+      "count": 76675,
+      "sources": [
+        "INDI2",
+        "ASD"
+      ]
+    },
+    {
+      "mask": 52,
+      "count": 6260,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 62,
+      "count": 3539,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 54,
+      "count": 2628,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 16,
+      "count": 2567,
+      "sources": [
+        "ANDD"
+      ]
+    },
+    {
+      "mask": 135,
+      "count": 2110,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 48,
+      "count": 1463,
+      "sources": [
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 58,
+      "count": 434,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 133,
+      "count": 335,
+      "sources": [
+        "OAS-nano",
+        "Legacy library",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 50,
+      "count": 334,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 24576,
+      "count": 313,
+      "sources": [
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 254,
+      "count": 307,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 246,
+      "count": 273,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 4096,
+      "count": 172,
+      "sources": [
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 60,
+      "count": 129,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 2100,
+      "count": 119,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 8192,
+      "count": 116,
+      "sources": [
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 131,
+      "count": 111,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 2110,
+      "count": 108,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 244,
+      "count": 104,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 256,
+      "count": 95,
+      "sources": [
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 26,
+      "count": 85,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD"
+      ]
+    },
+    {
+      "mask": 67582,
+      "count": 82,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 65792,
+      "count": 78,
+      "sources": [
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71678,
+      "count": 72,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 8,
+      "count": 62,
+      "sources": [
+        "ASD"
+      ]
+    },
+    {
+      "mask": 24628,
+      "count": 61,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 132,
+      "count": 58,
+      "sources": [
+        "Legacy library",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 214,
+      "count": 45,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 2058,
+      "count": 44,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 2046,
+      "count": 42,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 2048,
+      "count": 42,
+      "sources": [
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 196662,
+      "count": 39,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 1026,
+      "count": 36,
+      "sources": [
+        "INDI2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 2102,
+      "count": 35,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 4158,
+      "count": 34,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 458998,
+      "count": 30,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 24638,
+      "count": 30,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 458806,
+      "count": 25,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 67062,
+      "count": 24,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196608,
+      "count": 24,
+      "sources": [
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 6142,
+      "count": 24,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 129,
+      "count": 23,
+      "sources": [
+        "OAS-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 1854,
+      "count": 22,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 200704,
+      "count": 22,
+      "sources": [
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 63,
+      "count": 22,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 67390,
+      "count": 21,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196670,
+      "count": 21,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 128,
+      "count": 21,
+      "sources": [
+        "TNP"
+      ]
+    },
+    {
+      "mask": 67550,
+      "count": 21,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 67070,
+      "count": 21,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69888,
+      "count": 20,
+      "sources": [
+        "SAbDab2",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 2050,
+      "count": 20,
+      "sources": [
+        "INDI2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 70400,
+      "count": 20,
+      "sources": [
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66304,
+      "count": 18,
+      "sources": [
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 131074,
+      "count": 17,
+      "sources": [
+        "INDI2",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 768,
+      "count": 17,
+      "sources": [
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 67030,
+      "count": 15,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 8244,
+      "count": 15,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 5426,
+      "count": 14,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 75774,
+      "count": 14,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 67338,
+      "count": 13,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196854,
+      "count": 13,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 222,
+      "count": 13,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 4150,
+      "count": 12,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 4352,
+      "count": 12,
+      "sources": [
+        "SAbDab2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 16384,
+      "count": 12,
+      "sources": [
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 1494,
+      "count": 12,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 131124,
+      "count": 11,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 196656,
+      "count": 11,
+      "sources": [
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 196610,
+      "count": 11,
+      "sources": [
+        "INDI2",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 212,
+      "count": 11,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 79870,
+      "count": 11,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 2051,
+      "count": 11,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 71646,
+      "count": 11,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71486,
+      "count": 10,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 73726,
+      "count": 10,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196660,
+      "count": 10,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 4148,
+      "count": 10,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 73206,
+      "count": 10,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 131318,
+      "count": 10,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 24630,
+      "count": 10,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 1334,
+      "count": 9,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 310,
+      "count": 9,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 24586,
+      "count": 9,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 56,
+      "count": 9,
+      "sources": [
+        "ASD",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 1526,
+      "count": 9,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 131326,
+      "count": 8,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 260,
+      "count": 8,
+      "sources": [
+        "Legacy library",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 10238,
+      "count": 8,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 70914,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1282,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 75582,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 6110,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 67574,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1534,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 4098,
+      "count": 7,
+      "sources": [
+        "INDI2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 6144,
+      "count": 7,
+      "sources": [
+        "CoV-AbDab",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 71158,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 462902,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 458814,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 65794,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71126,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196852,
+      "count": 6,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 66834,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66366,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 463094,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 4106,
+      "count": 6,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 198708,
+      "count": 5,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 4094,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 69110,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 55,
+      "count": 5,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 26686,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 830,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 79358,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66818,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66870,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 24830,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 69630,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5590,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 70930,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71670,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66558,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196862,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 69118,
+      "count": 5,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 4864,
+      "count": 5,
+      "sources": [
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 131126,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 10046,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 70142,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5898,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 70404,
+      "count": 4,
+      "sources": [
+        "Legacy library",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 9718,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 258,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 1342,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 33012,
+      "count": 4,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 24822,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 5394,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 71434,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71166,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66308,
+      "count": 4,
+      "sources": [
+        "Legacy library",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 4146,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 14334,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 75262,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 8254,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 75254,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71426,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1022,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 460798,
+      "count": 4,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 5950,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 65536,
+      "count": 3,
+      "sources": [
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 65810,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 33014,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 24820,
+      "count": 3,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 1306,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 93694,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 131134,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 92158,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 3898,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 459006,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 198900,
+      "count": 3,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "CoV-AbDab",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 66878,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 262,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 1818,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 32966,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "PLAbDab-nano",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 14142,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 2030,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 2006,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 70622,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66006,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 198704,
+      "count": 3,
+      "sources": [
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 1024,
+      "count": 3,
+      "sources": [
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 32768,
+      "count": 3,
+      "sources": [
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 66038,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 462910,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 1806,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 463102,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 5946,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 69598,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 131286,
+      "count": 3,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 134,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 772,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 71442,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 67354,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 8202,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 68918,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66874,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69622,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 25662,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 65808,
+      "count": 2,
+      "sources": [
+        "ANDD",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 458754,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 4340,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 71638,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 198,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 4156,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 1850,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 100350,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "Thera-SAbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 73214,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 67866,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 25918,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 71450,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 8246,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 65846,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 229374,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 8158,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 5386,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 3378,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 18,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ANDD"
+      ]
+    },
+    {
+      "mask": 130,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 198462,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 33022,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 91966,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 32948,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 1802,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 65796,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 26624,
+      "count": 2,
+      "sources": [
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 3382,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 4350,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 91638,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 70102,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 13814,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 32954,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 68606,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5622,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 81910,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5378,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 1286,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 223742,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 2014,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 8694,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 198656,
+      "count": 2,
+      "sources": [
+        "CoV-AbDab",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 1298,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 67580,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66822,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1338,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 252,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 6134,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 3346,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 196820,
+      "count": 2,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 28670,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 502,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 67330,
+      "count": 2,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 3902,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 2302,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 7166,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 4342,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 33742,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 73718,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71998,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 306,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 66305,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 79150,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 91134,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5902,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 26682,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 74230,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5118,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 14,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD"
+      ]
+    },
+    {
+      "mask": 70938,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71430,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 2106,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 32896,
+      "count": 1,
+      "sources": [
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 1524,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 66806,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 2874,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 200916,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 103926,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "Thera-SAbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66866,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 8446,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 500,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 66826,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 30526,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 4406,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 66314,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 68890,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 73018,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 221246,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 100302,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "Thera-SAbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1078,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 71668,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 65852,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 6102,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 78070,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 65854,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 99830,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "Thera-SAbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 70654,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 28930,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 29694,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 8702,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 1330,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 68054,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196830,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 74038,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 65844,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 68354,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 196609,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 304,
+      "count": 1,
+      "sources": [
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 138,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 90358,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 77110,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 75518,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 11774,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 29182,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 458804,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 196,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "PLAbDab-nano",
+        "TNP"
+      ]
+    },
+    {
+      "mask": 32974,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "PLAbDab-nano",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 9526,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 65814,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69078,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66310,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 25406,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 982,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 311,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 316,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 70962,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 34766,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 70918,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 28672,
+      "count": 1,
+      "sources": [
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 32964,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "PLAbDab-nano",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 66358,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 66526,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 14324,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt"
+      ]
+    },
+    {
+      "mask": 71482,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69902,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "SAbDab2",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 274,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 78838,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1034,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 30718,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 70966,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69942,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 308,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 266,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 24798,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 73694,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 65790,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 73984,
+      "count": 1,
+      "sources": [
+        "SAbDab2",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 5918,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 210430,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 80894,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 4154,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 96255,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 78334,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 26102,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 66560,
+      "count": 1,
+      "sources": [
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 202750,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 81918,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 4402,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 86014,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69892,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "SAbDab2",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 69111,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 212982,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 65546,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 70942,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 71438,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 198654,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 211774,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 5630,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 210942,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 65802,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 2049,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 4874,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 5938,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 132598,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 6146,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "CoV-AbDab",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 4144,
+      "count": 1,
+      "sources": [
+        "ANDD",
+        "NanoLAS2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 26430,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 90622,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1794,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 510,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 314,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 458996,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NCBI Protein",
+        "NCBI Nucleotide",
+        "UniProt"
+      ]
+    },
+    {
+      "mask": 197942,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 272,
+      "count": 1,
+      "sources": [
+        "ANDD",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 1822,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 7678,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 73215,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 67378,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 221438,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 1074,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 70462,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NanoSaurus",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 318,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2"
+      ]
+    },
+    {
+      "mask": 826,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 46,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "NanoLAS2"
+      ]
+    },
+    {
+      "mask": 67386,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 778,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "SAbDab2",
+        "AVIDbase"
+      ]
+    },
+    {
+      "mask": 140790,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NanoMelt",
+        "NCBI Nucleotide"
+      ]
+    },
+    {
+      "mask": 2354,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "CoV-AbDab"
+      ]
+    },
+    {
+      "mask": 7442,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ANDD",
+        "SAbDab2",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 24578,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "NanoMelt",
+        "NbThermo"
+      ]
+    },
+    {
+      "mask": 32906,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "ASD",
+        "TNP",
+        "Thera-SAbDab"
+      ]
+    },
+    {
+      "mask": 65793,
+      "count": 1,
+      "sources": [
+        "OAS-nano",
+        "SAbDab2",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 67542,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 4354,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "SAbDab2",
+        "NanoSaurus"
+      ]
+    },
+    {
+      "mask": 1510,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB"
+      ]
+    },
+    {
+      "mask": 67068,
+      "count": 1,
+      "sources": [
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "NAStructuralDB",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 68598,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 90366,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 77822,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 93182,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "PLAbDab-nano",
+        "TNP",
+        "SAbDab2",
+        "AVIDbase",
+        "CoV-AbDab",
+        "NanoMelt",
+        "NbThermo",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 79678,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ASD",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB",
+        "NanoSaurus",
+        "NanoMelt",
+        "NCBI Protein"
+      ]
+    },
+    {
+      "mask": 1846,
+      "count": 1,
+      "sources": [
+        "INDI2",
+        "Legacy library",
+        "ANDD",
+        "NanoLAS2",
+        "SAbDab2",
+        "AVIDbase",
+        "NAStructuralDB"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "a": "OAS-nano",
+      "b": "OAS-nano",
+      "shared": 34256682,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "OAS-nano",
+      "b": "INDI2",
+      "shared": 4864380,
+      "jaccard": 0.12715978292091018,
+      "fraction_of_a": 0.14199799034827718
+    },
+    {
+      "a": "OAS-nano",
+      "b": "Legacy library",
+      "shared": 1147781,
+      "jaccard": 0.03150493622560279,
+      "fraction_of_a": 0.033505317298388675
+    },
+    {
+      "a": "OAS-nano",
+      "b": "ASD",
+      "shared": 24,
+      "jaccard": 6.989161121568159e-07,
+      "fraction_of_a": 7.005932448449036e-07
+    },
+    {
+      "a": "OAS-nano",
+      "b": "ANDD",
+      "shared": 31,
+      "jaccard": 9.044107558245292e-07,
+      "fraction_of_a": 9.049329412580004e-07
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NanoLAS2",
+      "shared": 31,
+      "jaccard": 9.044866476617489e-07,
+      "fraction_of_a": 9.049329412580004e-07
+    },
+    {
+      "a": "OAS-nano",
+      "b": "PLAbDab-nano",
+      "shared": 3,
+      "jaccard": 8.757033138189662e-08,
+      "fraction_of_a": 8.757415560561295e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "TNP",
+      "shared": 2582,
+      "jaccard": 7.536866720757745e-05,
+      "fraction_of_a": 7.537215659123088e-05
+    },
+    {
+      "a": "OAS-nano",
+      "b": "SAbDab2",
+      "shared": 6,
+      "jaccard": 1.7514210446549315e-07,
+      "fraction_of_a": 1.751483112112259e-07
+    },
+    {
+      "a": "OAS-nano",
+      "b": "AVIDbase",
+      "shared": 2,
+      "jaccard": 5.838168480142886e-08,
+      "fraction_of_a": 5.838277040374196e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NAStructuralDB",
+      "shared": 3,
+      "jaccard": 8.757199293539219e-08,
+      "fraction_of_a": 8.757415560561295e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "CoV-AbDab",
+      "shared": 14,
+      "jaccard": 4.086734518136052e-07,
+      "fraction_of_a": 4.086793928261937e-07
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NanoSaurus",
+      "shared": 2,
+      "jaccard": 5.8381596182614245e-08,
+      "fraction_of_a": 5.838277040374196e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NanoMelt",
+      "shared": 1,
+      "jaccard": 2.9190774232451216e-08,
+      "fraction_of_a": 2.919138520187098e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NbThermo",
+      "shared": 1,
+      "jaccard": 2.919096425227812e-08,
+      "fraction_of_a": 2.919138520187098e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "Thera-SAbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NCBI Protein",
+      "shared": 6,
+      "jaccard": 1.7514311673831674e-07,
+      "fraction_of_a": 1.751483112112259e-07
+    },
+    {
+      "a": "OAS-nano",
+      "b": "NCBI Nucleotide",
+      "shared": 1,
+      "jaccard": 2.9191093773936697e-08,
+      "fraction_of_a": 2.919138520187098e-08
+    },
+    {
+      "a": "OAS-nano",
+      "b": "UniProt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "INDI2",
+      "b": "OAS-nano",
+      "shared": 4864380,
+      "jaccard": 0.12715978292091018,
+      "fraction_of_a": 0.5489171806909091
+    },
+    {
+      "a": "INDI2",
+      "b": "INDI2",
+      "shared": 8861774,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "INDI2",
+      "b": "Legacy library",
+      "shared": 2699456,
+      "jaccard": 0.2845966347573061,
+      "fraction_of_a": 0.30461801440659625
+    },
+    {
+      "a": "INDI2",
+      "b": "ASD",
+      "shared": 82018,
+      "jaccard": 0.009255039193823774,
+      "fraction_of_a": 0.009255257468764155
+    },
+    {
+      "a": "INDI2",
+      "b": "ANDD",
+      "shared": 8977,
+      "jaccard": 0.0010117657639969852,
+      "fraction_of_a": 0.0010130025884207835
+    },
+    {
+      "a": "INDI2",
+      "b": "NanoLAS2",
+      "shared": 8685,
+      "jaccard": 0.0009791406403343035,
+      "fraction_of_a": 0.0009800520753519555
+    },
+    {
+      "a": "INDI2",
+      "b": "PLAbDab-nano",
+      "shared": 1351,
+      "jaccard": 0.0001524499989957032,
+      "fraction_of_a": 0.00015245254505474862
+    },
+    {
+      "a": "INDI2",
+      "b": "TNP",
+      "shared": 3580,
+      "jaccard": 0.00040395551434256464,
+      "fraction_of_a": 0.00040398231776165813
+    },
+    {
+      "a": "INDI2",
+      "b": "SAbDab2",
+      "shared": 916,
+      "jaccard": 0.00010336176233158859,
+      "fraction_of_a": 0.00010336530812002202
+    },
+    {
+      "a": "INDI2",
+      "b": "AVIDbase",
+      "shared": 564,
+      "jaccard": 6.36436030449176e-05,
+      "fraction_of_a": 6.364414168088691e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "NAStructuralDB",
+      "shared": 839,
+      "jaccard": 9.467619612484348e-05,
+      "fraction_of_a": 9.467630296146122e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "CoV-AbDab",
+      "shared": 328,
+      "jaccard": 3.7012136595546944e-05,
+      "fraction_of_a": 3.701290509101225e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "NanoSaurus",
+      "shared": 409,
+      "jaccard": 4.6151818494489314e-05,
+      "fraction_of_a": 4.6153287140926864e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "NanoMelt",
+      "shared": 205,
+      "jaccard": 2.313172660736444e-05,
+      "fraction_of_a": 2.3133065681882656e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "NbThermo",
+      "shared": 103,
+      "jaccard": 1.1622440834441603e-05,
+      "fraction_of_a": 1.1622954952360555e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "Thera-SAbDab",
+      "shared": 19,
+      "jaccard": 2.144037572565798e-06,
+      "fraction_of_a": 2.1440402339305875e-06
+    },
+    {
+      "a": "INDI2",
+      "b": "NCBI Protein",
+      "shared": 768,
+      "jaccard": 8.666187919965949e-05,
+      "fraction_of_a": 8.666436313993113e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "NCBI Nucleotide",
+      "shared": 240,
+      "jaccard": 2.708229870489062e-05,
+      "fraction_of_a": 2.7082613481228477e-05
+    },
+    {
+      "a": "INDI2",
+      "b": "UniProt",
+      "shared": 88,
+      "jaccard": 9.930289368632202e-06,
+      "fraction_of_a": 9.930291609783775e-06
+    },
+    {
+      "a": "Legacy library",
+      "b": "OAS-nano",
+      "shared": 1147781,
+      "jaccard": 0.03150493622560279,
+      "fraction_of_a": 0.3454173214697362
+    },
+    {
+      "a": "Legacy library",
+      "b": "INDI2",
+      "shared": 2699456,
+      "jaccard": 0.2845966347573061,
+      "fraction_of_a": 0.8123839486325425
+    },
+    {
+      "a": "Legacy library",
+      "b": "Legacy library",
+      "shared": 3322882,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "Legacy library",
+      "b": "ASD",
+      "shared": 4829,
+      "jaccard": 0.0014201771618807862,
+      "fraction_of_a": 0.0014532565405572632
+    },
+    {
+      "a": "Legacy library",
+      "b": "ANDD",
+      "shared": 14805,
+      "jaccard": 0.004448768843413253,
+      "fraction_of_a": 0.004455469679633523
+    },
+    {
+      "a": "Legacy library",
+      "b": "NanoLAS2",
+      "shared": 14626,
+      "jaccard": 0.004398545647015659,
+      "fraction_of_a": 0.004401600779082736
+    },
+    {
+      "a": "Legacy library",
+      "b": "PLAbDab-nano",
+      "shared": 1499,
+      "jaccard": 0.0004511144241655286,
+      "fraction_of_a": 0.0004511144241655286
+    },
+    {
+      "a": "Legacy library",
+      "b": "TNP",
+      "shared": 4006,
+      "jaccard": 0.0012055212028489542,
+      "fraction_of_a": 0.0012055799754550416
+    },
+    {
+      "a": "Legacy library",
+      "b": "SAbDab2",
+      "shared": 794,
+      "jaccard": 0.00023891857149563027,
+      "fraction_of_a": 0.00023894920132583704
+    },
+    {
+      "a": "Legacy library",
+      "b": "AVIDbase",
+      "shared": 521,
+      "jaccard": 0.00015678603671381283,
+      "fraction_of_a": 0.00015679160439642455
+    },
+    {
+      "a": "Legacy library",
+      "b": "NAStructuralDB",
+      "shared": 683,
+      "jaccard": 0.0002055341963161531,
+      "fraction_of_a": 0.0002055444641127792
+    },
+    {
+      "a": "Legacy library",
+      "b": "CoV-AbDab",
+      "shared": 362,
+      "jaccard": 0.00010893665784741164,
+      "fraction_of_a": 0.00010894157541555793
+    },
+    {
+      "a": "Legacy library",
+      "b": "NanoSaurus",
+      "shared": 349,
+      "jaccard": 0.00010501850010712489,
+      "fraction_of_a": 0.00010502930889510973
+    },
+    {
+      "a": "Legacy library",
+      "b": "NanoMelt",
+      "shared": 271,
+      "jaccard": 8.154474022884884e-05,
+      "fraction_of_a": 8.155570977242044e-05
+    },
+    {
+      "a": "Legacy library",
+      "b": "NbThermo",
+      "shared": 155,
+      "jaccard": 4.664148227232487e-05,
+      "fraction_of_a": 4.6646254666882546e-05
+    },
+    {
+      "a": "Legacy library",
+      "b": "Thera-SAbDab",
+      "shared": 23,
+      "jaccard": 6.921687724146067e-06,
+      "fraction_of_a": 6.921702305408378e-06
+    },
+    {
+      "a": "Legacy library",
+      "b": "NCBI Protein",
+      "shared": 723,
+      "jaccard": 0.00021756263050372519,
+      "fraction_of_a": 0.00021758220725261987
+    },
+    {
+      "a": "Legacy library",
+      "b": "NCBI Nucleotide",
+      "shared": 250,
+      "jaccard": 7.523378899931537e-05,
+      "fraction_of_a": 7.52358946240041e-05
+    },
+    {
+      "a": "Legacy library",
+      "b": "UniProt",
+      "shared": 88,
+      "jaccard": 2.648301896786045e-05,
+      "fraction_of_a": 2.6483034907649444e-05
+    },
+    {
+      "a": "ASD",
+      "b": "OAS-nano",
+      "shared": 24,
+      "jaccard": 6.989161121568159e-07,
+      "fraction_of_a": 0.00029187493159181293
+    },
+    {
+      "a": "ASD",
+      "b": "INDI2",
+      "shared": 82018,
+      "jaccard": 0.009255039193823774,
+      "fraction_of_a": 0.9974582558040547
+    },
+    {
+      "a": "ASD",
+      "b": "Legacy library",
+      "shared": 4829,
+      "jaccard": 0.0014201771618807862,
+      "fraction_of_a": 0.05872766852736935
+    },
+    {
+      "a": "ASD",
+      "b": "ASD",
+      "shared": 82227,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "ASD",
+      "b": "ANDD",
+      "shared": 5378,
+      "jaccard": 0.05563889549860851,
+      "fraction_of_a": 0.06540430758753207
+    },
+    {
+      "a": "ASD",
+      "b": "NanoLAS2",
+      "shared": 5215,
+      "jaccard": 0.0555106124795095,
+      "fraction_of_a": 0.06342199034380434
+    },
+    {
+      "a": "ASD",
+      "b": "PLAbDab-nano",
+      "shared": 802,
+      "jaccard": 0.00967150643963147,
+      "fraction_of_a": 0.009753487297359748
+    },
+    {
+      "a": "ASD",
+      "b": "TNP",
+      "shared": 806,
+      "jaccard": 0.009417097991564337,
+      "fraction_of_a": 0.009802133119291716
+    },
+    {
+      "a": "ASD",
+      "b": "SAbDab2",
+      "shared": 622,
+      "jaccard": 0.0075098098400241476,
+      "fraction_of_a": 0.007564425310421151
+    },
+    {
+      "a": "ASD",
+      "b": "AVIDbase",
+      "shared": 520,
+      "jaccard": 0.006314817963228329,
+      "fraction_of_a": 0.0063239568511559464
+    },
+    {
+      "a": "ASD",
+      "b": "NAStructuralDB",
+      "shared": 562,
+      "jaccard": 0.006810965411930096,
+      "fraction_of_a": 0.0068347379814416185
+    },
+    {
+      "a": "ASD",
+      "b": "CoV-AbDab",
+      "shared": 224,
+      "jaccard": 0.002714657940980428,
+      "fraction_of_a": 0.0027241660281902536
+    },
+    {
+      "a": "ASD",
+      "b": "NanoSaurus",
+      "shared": 275,
+      "jaccard": 0.003327565553041395,
+      "fraction_of_a": 0.0033444002578228564
+    },
+    {
+      "a": "ASD",
+      "b": "NanoMelt",
+      "shared": 161,
+      "jaccard": 0.0019448202551217626,
+      "fraction_of_a": 0.001957994332761745
+    },
+    {
+      "a": "ASD",
+      "b": "NbThermo",
+      "shared": 83,
+      "jaccard": 0.0010043683974878688,
+      "fraction_of_a": 0.001009400805088353
+    },
+    {
+      "a": "ASD",
+      "b": "Thera-SAbDab",
+      "shared": 11,
+      "jaccard": 0.0001337451061449797,
+      "fraction_of_a": 0.00013377601031291426
+    },
+    {
+      "a": "ASD",
+      "b": "NCBI Protein",
+      "shared": 463,
+      "jaccard": 0.005592733070809074,
+      "fraction_of_a": 0.005630753888625391
+    },
+    {
+      "a": "ASD",
+      "b": "NCBI Nucleotide",
+      "shared": 70,
+      "jaccard": 0.0008484848484848485,
+      "fraction_of_a": 0.0008513018838094543
+    },
+    {
+      "a": "ASD",
+      "b": "UniProt",
+      "shared": 19,
+      "jaccard": 0.00023086830785681305,
+      "fraction_of_a": 0.00023106765417685188
+    },
+    {
+      "a": "ANDD",
+      "b": "OAS-nano",
+      "shared": 31,
+      "jaccard": 9.044107558245292e-07,
+      "fraction_of_a": 0.0015648662291771831
+    },
+    {
+      "a": "ANDD",
+      "b": "INDI2",
+      "shared": 8977,
+      "jaccard": 0.0010117657639969852,
+      "fraction_of_a": 0.45315497223624435
+    },
+    {
+      "a": "ANDD",
+      "b": "Legacy library",
+      "shared": 14805,
+      "jaccard": 0.004448768843413253,
+      "fraction_of_a": 0.7473498233215548
+    },
+    {
+      "a": "ANDD",
+      "b": "ASD",
+      "shared": 5378,
+      "jaccard": 0.05563889549860851,
+      "fraction_of_a": 0.2714790509843513
+    },
+    {
+      "a": "ANDD",
+      "b": "ANDD",
+      "shared": 19810,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "ANDD",
+      "b": "NanoLAS2",
+      "shared": 16928,
+      "jaccard": 0.8542591844973758,
+      "fraction_of_a": 0.8545179202423019
+    },
+    {
+      "a": "ANDD",
+      "b": "PLAbDab-nano",
+      "shared": 1484,
+      "jaccard": 0.07485498108448928,
+      "fraction_of_a": 0.07491166077738516
+    },
+    {
+      "a": "ANDD",
+      "b": "TNP",
+      "shared": 1488,
+      "jaccard": 0.06616273899510894,
+      "fraction_of_a": 0.07511357900050479
+    },
+    {
+      "a": "ANDD",
+      "b": "SAbDab2",
+      "shared": 835,
+      "jaccard": 0.04134686803664273,
+      "fraction_of_a": 0.04215042907622413
+    },
+    {
+      "a": "ANDD",
+      "b": "AVIDbase",
+      "shared": 521,
+      "jaccard": 0.02614411882778001,
+      "fraction_of_a": 0.02629984856133266
+    },
+    {
+      "a": "ANDD",
+      "b": "NAStructuralDB",
+      "shared": 736,
+      "jaccard": 0.036942227576168246,
+      "fraction_of_a": 0.03715295305401312
+    },
+    {
+      "a": "ANDD",
+      "b": "CoV-AbDab",
+      "shared": 381,
+      "jaccard": 0.019106363773130734,
+      "fraction_of_a": 0.01923271075214538
+    },
+    {
+      "a": "ANDD",
+      "b": "NanoSaurus",
+      "shared": 381,
+      "jaccard": 0.018936381709741552,
+      "fraction_of_a": 0.01923271075214538
+    },
+    {
+      "a": "ANDD",
+      "b": "NanoMelt",
+      "shared": 271,
+      "jaccard": 0.013378091523917657,
+      "fraction_of_a": 0.013679959616355377
+    },
+    {
+      "a": "ANDD",
+      "b": "NbThermo",
+      "shared": 156,
+      "jaccard": 0.007742319718100154,
+      "fraction_of_a": 0.007874810701665826
+    },
+    {
+      "a": "ANDD",
+      "b": "Thera-SAbDab",
+      "shared": 17,
+      "jaccard": 0.0008575896685668163,
+      "fraction_of_a": 0.0008581524482584554
+    },
+    {
+      "a": "ANDD",
+      "b": "NCBI Protein",
+      "shared": 751,
+      "jaccard": 0.03739853592948558,
+      "fraction_of_a": 0.03791014639071176
+    },
+    {
+      "a": "ANDD",
+      "b": "NCBI Nucleotide",
+      "shared": 264,
+      "jaccard": 0.013273668862185128,
+      "fraction_of_a": 0.013326602725896012
+    },
+    {
+      "a": "ANDD",
+      "b": "UniProt",
+      "shared": 88,
+      "jaccard": 0.004441752473248536,
+      "fraction_of_a": 0.004442200908632004
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "OAS-nano",
+      "shared": 31,
+      "jaccard": 9.044866476617489e-07,
+      "fraction_of_a": 0.0018306365891106648
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "INDI2",
+      "shared": 8685,
+      "jaccard": 0.0009791406403343035,
+      "fraction_of_a": 0.5128735089169718
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "Legacy library",
+      "shared": 14626,
+      "jaccard": 0.004398545647015659,
+      "fraction_of_a": 0.8637061533010512
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "ASD",
+      "shared": 5215,
+      "jaccard": 0.0555106124795095,
+      "fraction_of_a": 0.3079603165229715
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "ANDD",
+      "shared": 16928,
+      "jaccard": 0.8542591844973758,
+      "fraction_of_a": 0.9996456832408173
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NanoLAS2",
+      "shared": 16934,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "PLAbDab-nano",
+      "shared": 1307,
+      "jaccard": 0.07631671143290902,
+      "fraction_of_a": 0.07718200070863351
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "TNP",
+      "shared": 1311,
+      "jaccard": 0.06624223131726542,
+      "fraction_of_a": 0.07741821188142199
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "SAbDab2",
+      "shared": 689,
+      "jaccard": 0.03945032922988835,
+      "fraction_of_a": 0.040687374512814456
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "AVIDbase",
+      "shared": 454,
+      "jaccard": 0.026520240668263334,
+      "fraction_of_a": 0.026809968111491674
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NAStructuralDB",
+      "shared": 611,
+      "jaccard": 0.035581178662939666,
+      "fraction_of_a": 0.03608125664343923
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "CoV-AbDab",
+      "shared": 367,
+      "jaccard": 0.021488377539668597,
+      "fraction_of_a": 0.021672375103342387
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NanoSaurus",
+      "shared": 324,
+      "jaccard": 0.01872724119993064,
+      "fraction_of_a": 0.019133104995866304
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NanoMelt",
+      "shared": 271,
+      "jaccard": 0.01559173810482711,
+      "fraction_of_a": 0.01600330695641904
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NbThermo",
+      "shared": 155,
+      "jaccard": 0.008973023040407549,
+      "fraction_of_a": 0.009153182945553324
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "Thera-SAbDab",
+      "shared": 17,
+      "jaccard": 0.0010031273971794418,
+      "fraction_of_a": 0.0010038974843510097
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NCBI Protein",
+      "shared": 649,
+      "jaccard": 0.037499277748887734,
+      "fraction_of_a": 0.038325262784929724
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "NCBI Nucleotide",
+      "shared": 257,
+      "jaccard": 0.01509988249118684,
+      "fraction_of_a": 0.015176567851659384
+    },
+    {
+      "a": "NanoLAS2",
+      "b": "UniProt",
+      "shared": 88,
+      "jaccard": 0.0051960321209258385,
+      "fraction_of_a": 0.005196645801346404
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "OAS-nano",
+      "shared": 3,
+      "jaccard": 8.757033138189662e-08,
+      "fraction_of_a": 0.0020013342228152103
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "INDI2",
+      "shared": 1351,
+      "jaccard": 0.0001524499989957032,
+      "fraction_of_a": 0.9012675116744496
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "Legacy library",
+      "shared": 1499,
+      "jaccard": 0.0004511144241655286,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "ASD",
+      "shared": 802,
+      "jaccard": 0.00967150643963147,
+      "fraction_of_a": 0.5350233488992662
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "ANDD",
+      "shared": 1484,
+      "jaccard": 0.07485498108448928,
+      "fraction_of_a": 0.989993328885924
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NanoLAS2",
+      "shared": 1307,
+      "jaccard": 0.07631671143290902,
+      "fraction_of_a": 0.8719146097398266
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "PLAbDab-nano",
+      "shared": 1499,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "TNP",
+      "shared": 1499,
+      "jaccard": 0.3596449136276392,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "SAbDab2",
+      "shared": 605,
+      "jaccard": 0.2861873226111637,
+      "fraction_of_a": 0.40360240160106736
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "AVIDbase",
+      "shared": 408,
+      "jaccard": 0.23583815028901733,
+      "fraction_of_a": 0.27218145430286855
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NAStructuralDB",
+      "shared": 555,
+      "jaccard": 0.30953708867819296,
+      "fraction_of_a": 0.37024683122081387
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "CoV-AbDab",
+      "shared": 82,
+      "jaccard": 0.04250907205806117,
+      "fraction_of_a": 0.05470313542361575
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NanoSaurus",
+      "shared": 245,
+      "jaccard": 0.12596401028277635,
+      "fraction_of_a": 0.16344229486324216
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NanoMelt",
+      "shared": 114,
+      "jaccard": 0.05420827389443652,
+      "fraction_of_a": 0.07605070046697798
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NbThermo",
+      "shared": 39,
+      "jaccard": 0.019948849104859334,
+      "fraction_of_a": 0.02601734489659773
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "Thera-SAbDab",
+      "shared": 21,
+      "jaccard": 0.013925729442970823,
+      "fraction_of_a": 0.014009339559706471
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NCBI Protein",
+      "shared": 512,
+      "jaccard": 0.2548531607765057,
+      "fraction_of_a": 0.34156104069379584
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "NCBI Nucleotide",
+      "shared": 111,
+      "jaccard": 0.06412478336221837,
+      "fraction_of_a": 0.07404936624416278
+    },
+    {
+      "a": "PLAbDab-nano",
+      "b": "UniProt",
+      "shared": 47,
+      "jaccard": 0.0304798962386511,
+      "fraction_of_a": 0.03135423615743829
+    },
+    {
+      "a": "TNP",
+      "b": "OAS-nano",
+      "shared": 2582,
+      "jaccard": 7.536866720757745e-05,
+      "fraction_of_a": 0.6194817658349329
+    },
+    {
+      "a": "TNP",
+      "b": "INDI2",
+      "shared": 3580,
+      "jaccard": 0.00040395551434256464,
+      "fraction_of_a": 0.8589251439539347
+    },
+    {
+      "a": "TNP",
+      "b": "Legacy library",
+      "shared": 4006,
+      "jaccard": 0.0012055212028489542,
+      "fraction_of_a": 0.9611324376199616
+    },
+    {
+      "a": "TNP",
+      "b": "ASD",
+      "shared": 806,
+      "jaccard": 0.009417097991564337,
+      "fraction_of_a": 0.1933781190019194
+    },
+    {
+      "a": "TNP",
+      "b": "ANDD",
+      "shared": 1488,
+      "jaccard": 0.06616273899510894,
+      "fraction_of_a": 0.3570057581573896
+    },
+    {
+      "a": "TNP",
+      "b": "NanoLAS2",
+      "shared": 1311,
+      "jaccard": 0.06624223131726542,
+      "fraction_of_a": 0.31453934740882916
+    },
+    {
+      "a": "TNP",
+      "b": "PLAbDab-nano",
+      "shared": 1499,
+      "jaccard": 0.3596449136276392,
+      "fraction_of_a": 0.3596449136276392
+    },
+    {
+      "a": "TNP",
+      "b": "TNP",
+      "shared": 4168,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "TNP",
+      "b": "SAbDab2",
+      "shared": 605,
+      "jaccard": 0.1264896508467489,
+      "fraction_of_a": 0.1451535508637236
+    },
+    {
+      "a": "TNP",
+      "b": "AVIDbase",
+      "shared": 408,
+      "jaccard": 0.09274835189815868,
+      "fraction_of_a": 0.09788867562380038
+    },
+    {
+      "a": "TNP",
+      "b": "NAStructuralDB",
+      "shared": 555,
+      "jaccard": 0.12438368444643658,
+      "fraction_of_a": 0.1331573896353167
+    },
+    {
+      "a": "TNP",
+      "b": "CoV-AbDab",
+      "shared": 82,
+      "jaccard": 0.01783384080034798,
+      "fraction_of_a": 0.019673704414587333
+    },
+    {
+      "a": "TNP",
+      "b": "NanoSaurus",
+      "shared": 245,
+      "jaccard": 0.053099263112267016,
+      "fraction_of_a": 0.05878119001919386
+    },
+    {
+      "a": "TNP",
+      "b": "NanoMelt",
+      "shared": 114,
+      "jaccard": 0.02388935456831517,
+      "fraction_of_a": 0.027351247600767754
+    },
+    {
+      "a": "TNP",
+      "b": "NbThermo",
+      "shared": 39,
+      "jaccard": 0.008434256055363323,
+      "fraction_of_a": 0.00935700575815739
+    },
+    {
+      "a": "TNP",
+      "b": "Thera-SAbDab",
+      "shared": 27,
+      "jaccard": 0.006473267801486454,
+      "fraction_of_a": 0.0064779270633397315
+    },
+    {
+      "a": "TNP",
+      "b": "NCBI Protein",
+      "shared": 512,
+      "jaccard": 0.10944848225737494,
+      "fraction_of_a": 0.12284069097888675
+    },
+    {
+      "a": "TNP",
+      "b": "NCBI Nucleotide",
+      "shared": 111,
+      "jaccard": 0.025227272727272727,
+      "fraction_of_a": 0.02663147792706334
+    },
+    {
+      "a": "TNP",
+      "b": "UniProt",
+      "shared": 47,
+      "jaccard": 0.011161244360009499,
+      "fraction_of_a": 0.011276391554702496
+    },
+    {
+      "a": "SAbDab2",
+      "b": "OAS-nano",
+      "shared": 6,
+      "jaccard": 1.7514210446549315e-07,
+      "fraction_of_a": 0.004918032786885246
+    },
+    {
+      "a": "SAbDab2",
+      "b": "INDI2",
+      "shared": 916,
+      "jaccard": 0.00010336176233158859,
+      "fraction_of_a": 0.7508196721311475
+    },
+    {
+      "a": "SAbDab2",
+      "b": "Legacy library",
+      "shared": 794,
+      "jaccard": 0.00023891857149563027,
+      "fraction_of_a": 0.6508196721311476
+    },
+    {
+      "a": "SAbDab2",
+      "b": "ASD",
+      "shared": 622,
+      "jaccard": 0.0075098098400241476,
+      "fraction_of_a": 0.5098360655737705
+    },
+    {
+      "a": "SAbDab2",
+      "b": "ANDD",
+      "shared": 835,
+      "jaccard": 0.04134686803664273,
+      "fraction_of_a": 0.6844262295081968
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NanoLAS2",
+      "shared": 689,
+      "jaccard": 0.03945032922988835,
+      "fraction_of_a": 0.5647540983606557
+    },
+    {
+      "a": "SAbDab2",
+      "b": "PLAbDab-nano",
+      "shared": 605,
+      "jaccard": 0.2861873226111637,
+      "fraction_of_a": 0.4959016393442623
+    },
+    {
+      "a": "SAbDab2",
+      "b": "TNP",
+      "shared": 605,
+      "jaccard": 0.1264896508467489,
+      "fraction_of_a": 0.4959016393442623
+    },
+    {
+      "a": "SAbDab2",
+      "b": "SAbDab2",
+      "shared": 1220,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "SAbDab2",
+      "b": "AVIDbase",
+      "shared": 638,
+      "jaccard": 0.5225225225225225,
+      "fraction_of_a": 0.5229508196721312
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NAStructuralDB",
+      "shared": 802,
+      "jaccard": 0.632991318074191,
+      "fraction_of_a": 0.6573770491803279
+    },
+    {
+      "a": "SAbDab2",
+      "b": "CoV-AbDab",
+      "shared": 101,
+      "jaccard": 0.061925199264255056,
+      "fraction_of_a": 0.08278688524590164
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NanoSaurus",
+      "shared": 386,
+      "jaccard": 0.25311475409836065,
+      "fraction_of_a": 0.3163934426229508
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NanoMelt",
+      "shared": 124,
+      "jaccard": 0.06835722160970231,
+      "fraction_of_a": 0.10163934426229508
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NbThermo",
+      "shared": 31,
+      "jaccard": 0.01840855106888361,
+      "fraction_of_a": 0.02540983606557377
+    },
+    {
+      "a": "SAbDab2",
+      "b": "Thera-SAbDab",
+      "shared": 7,
+      "jaccard": 0.0056315366049879325,
+      "fraction_of_a": 0.005737704918032787
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NCBI Protein",
+      "shared": 743,
+      "jaccard": 0.49566377585056703,
+      "fraction_of_a": 0.6090163934426229
+    },
+    {
+      "a": "SAbDab2",
+      "b": "NCBI Nucleotide",
+      "shared": 19,
+      "jaccard": 0.012305699481865285,
+      "fraction_of_a": 0.01557377049180328
+    },
+    {
+      "a": "SAbDab2",
+      "b": "UniProt",
+      "shared": 4,
+      "jaccard": 0.0030627871362940277,
+      "fraction_of_a": 0.003278688524590164
+    },
+    {
+      "a": "AVIDbase",
+      "b": "OAS-nano",
+      "shared": 2,
+      "jaccard": 5.838168480142886e-08,
+      "fraction_of_a": 0.003129890453834116
+    },
+    {
+      "a": "AVIDbase",
+      "b": "INDI2",
+      "shared": 564,
+      "jaccard": 6.36436030449176e-05,
+      "fraction_of_a": 0.8826291079812206
+    },
+    {
+      "a": "AVIDbase",
+      "b": "Legacy library",
+      "shared": 521,
+      "jaccard": 0.00015678603671381283,
+      "fraction_of_a": 0.8153364632237872
+    },
+    {
+      "a": "AVIDbase",
+      "b": "ASD",
+      "shared": 520,
+      "jaccard": 0.006314817963228329,
+      "fraction_of_a": 0.8137715179968701
+    },
+    {
+      "a": "AVIDbase",
+      "b": "ANDD",
+      "shared": 521,
+      "jaccard": 0.02614411882778001,
+      "fraction_of_a": 0.8153364632237872
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NanoLAS2",
+      "shared": 454,
+      "jaccard": 0.026520240668263334,
+      "fraction_of_a": 0.7104851330203443
+    },
+    {
+      "a": "AVIDbase",
+      "b": "PLAbDab-nano",
+      "shared": 408,
+      "jaccard": 0.23583815028901733,
+      "fraction_of_a": 0.6384976525821596
+    },
+    {
+      "a": "AVIDbase",
+      "b": "TNP",
+      "shared": 408,
+      "jaccard": 0.09274835189815868,
+      "fraction_of_a": 0.6384976525821596
+    },
+    {
+      "a": "AVIDbase",
+      "b": "SAbDab2",
+      "shared": 638,
+      "jaccard": 0.5225225225225225,
+      "fraction_of_a": 0.9984350547730829
+    },
+    {
+      "a": "AVIDbase",
+      "b": "AVIDbase",
+      "shared": 639,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NAStructuralDB",
+      "shared": 520,
+      "jaccard": 0.5371900826446281,
+      "fraction_of_a": 0.8137715179968701
+    },
+    {
+      "a": "AVIDbase",
+      "b": "CoV-AbDab",
+      "shared": 52,
+      "jaccard": 0.047315741583257506,
+      "fraction_of_a": 0.081377151799687
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NanoSaurus",
+      "shared": 249,
+      "jaccard": 0.2303422756706753,
+      "fraction_of_a": 0.38967136150234744
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NanoMelt",
+      "shared": 80,
+      "jaccard": 0.06264682850430697,
+      "fraction_of_a": 0.12519561815336464
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NbThermo",
+      "shared": 18,
+      "jaccard": 0.016129032258064516,
+      "fraction_of_a": 0.028169014084507043
+    },
+    {
+      "a": "AVIDbase",
+      "b": "Thera-SAbDab",
+      "shared": 5,
+      "jaccard": 0.007530120481927711,
+      "fraction_of_a": 0.00782472613458529
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NCBI Protein",
+      "shared": 427,
+      "jaccard": 0.3460291734197731,
+      "fraction_of_a": 0.6682316118935837
+    },
+    {
+      "a": "AVIDbase",
+      "b": "NCBI Nucleotide",
+      "shared": 13,
+      "jaccard": 0.013415892672858616,
+      "fraction_of_a": 0.02034428794992175
+    },
+    {
+      "a": "AVIDbase",
+      "b": "UniProt",
+      "shared": 4,
+      "jaccard": 0.005517241379310344,
+      "fraction_of_a": 0.006259780907668232
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "OAS-nano",
+      "shared": 3,
+      "jaccard": 8.757199293539219e-08,
+      "fraction_of_a": 0.0035335689045936395
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "INDI2",
+      "shared": 839,
+      "jaccard": 9.467619612484348e-05,
+      "fraction_of_a": 0.9882214369846879
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "Legacy library",
+      "shared": 683,
+      "jaccard": 0.0002055341963161531,
+      "fraction_of_a": 0.8044758539458187
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "ASD",
+      "shared": 562,
+      "jaccard": 0.006810965411930096,
+      "fraction_of_a": 0.6619552414605419
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "ANDD",
+      "shared": 736,
+      "jaccard": 0.036942227576168246,
+      "fraction_of_a": 0.866902237926973
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NanoLAS2",
+      "shared": 611,
+      "jaccard": 0.035581178662939666,
+      "fraction_of_a": 0.7196702002355713
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "PLAbDab-nano",
+      "shared": 555,
+      "jaccard": 0.30953708867819296,
+      "fraction_of_a": 0.6537102473498233
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "TNP",
+      "shared": 555,
+      "jaccard": 0.12438368444643658,
+      "fraction_of_a": 0.6537102473498233
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "SAbDab2",
+      "shared": 802,
+      "jaccard": 0.632991318074191,
+      "fraction_of_a": 0.944640753828033
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "AVIDbase",
+      "shared": 520,
+      "jaccard": 0.5371900826446281,
+      "fraction_of_a": 0.6124852767962309
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NAStructuralDB",
+      "shared": 849,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "CoV-AbDab",
+      "shared": 85,
+      "jaccard": 0.06661442006269593,
+      "fraction_of_a": 0.10011778563015312
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NanoSaurus",
+      "shared": 297,
+      "jaccard": 0.23893805309734514,
+      "fraction_of_a": 0.3498233215547703
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NanoMelt",
+      "shared": 108,
+      "jaccard": 0.07402330363262509,
+      "fraction_of_a": 0.127208480565371
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NbThermo",
+      "shared": 24,
+      "jaccard": 0.01818181818181818,
+      "fraction_of_a": 0.028268551236749116
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "Thera-SAbDab",
+      "shared": 6,
+      "jaccard": 0.006872852233676976,
+      "fraction_of_a": 0.007067137809187279
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NCBI Protein",
+      "shared": 525,
+      "jaccard": 0.3900445765230312,
+      "fraction_of_a": 0.6183745583038869
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "NCBI Nucleotide",
+      "shared": 16,
+      "jaccard": 0.013605442176870748,
+      "fraction_of_a": 0.01884570082449941
+    },
+    {
+      "a": "NAStructuralDB",
+      "b": "UniProt",
+      "shared": 4,
+      "jaccard": 0.0042780748663101605,
+      "fraction_of_a": 0.004711425206124852
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "OAS-nano",
+      "shared": 14,
+      "jaccard": 4.086734518136052e-07,
+      "fraction_of_a": 0.02734375
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "INDI2",
+      "shared": 328,
+      "jaccard": 3.7012136595546944e-05,
+      "fraction_of_a": 0.640625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "Legacy library",
+      "shared": 362,
+      "jaccard": 0.00010893665784741164,
+      "fraction_of_a": 0.70703125
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "ASD",
+      "shared": 224,
+      "jaccard": 0.002714657940980428,
+      "fraction_of_a": 0.4375
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "ANDD",
+      "shared": 381,
+      "jaccard": 0.019106363773130734,
+      "fraction_of_a": 0.744140625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NanoLAS2",
+      "shared": 367,
+      "jaccard": 0.021488377539668597,
+      "fraction_of_a": 0.716796875
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "PLAbDab-nano",
+      "shared": 82,
+      "jaccard": 0.04250907205806117,
+      "fraction_of_a": 0.16015625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "TNP",
+      "shared": 82,
+      "jaccard": 0.01783384080034798,
+      "fraction_of_a": 0.16015625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "SAbDab2",
+      "shared": 101,
+      "jaccard": 0.061925199264255056,
+      "fraction_of_a": 0.197265625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "AVIDbase",
+      "shared": 52,
+      "jaccard": 0.047315741583257506,
+      "fraction_of_a": 0.1015625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NAStructuralDB",
+      "shared": 85,
+      "jaccard": 0.06661442006269593,
+      "fraction_of_a": 0.166015625
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "CoV-AbDab",
+      "shared": 512,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NanoSaurus",
+      "shared": 48,
+      "jaccard": 0.04155844155844156,
+      "fraction_of_a": 0.09375
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NanoMelt",
+      "shared": 27,
+      "jaccard": 0.022443890274314215,
+      "fraction_of_a": 0.052734375
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NbThermo",
+      "shared": 19,
+      "jaccard": 0.019230769230769232,
+      "fraction_of_a": 0.037109375
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "Thera-SAbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NCBI Protein",
+      "shared": 89,
+      "jaccard": 0.061591695501730104,
+      "fraction_of_a": 0.173828125
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "NCBI Nucleotide",
+      "shared": 19,
+      "jaccard": 0.022727272727272728,
+      "fraction_of_a": 0.037109375
+    },
+    {
+      "a": "CoV-AbDab",
+      "b": "UniProt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "OAS-nano",
+      "shared": 2,
+      "jaccard": 5.8381596182614245e-08,
+      "fraction_of_a": 0.002894356005788712
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "INDI2",
+      "shared": 409,
+      "jaccard": 4.6151818494489314e-05,
+      "fraction_of_a": 0.5918958031837916
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "Legacy library",
+      "shared": 349,
+      "jaccard": 0.00010501850010712489,
+      "fraction_of_a": 0.5050651230101303
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "ASD",
+      "shared": 275,
+      "jaccard": 0.003327565553041395,
+      "fraction_of_a": 0.3979739507959479
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "ANDD",
+      "shared": 381,
+      "jaccard": 0.018936381709741552,
+      "fraction_of_a": 0.5513748191027497
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NanoLAS2",
+      "shared": 324,
+      "jaccard": 0.01872724119993064,
+      "fraction_of_a": 0.46888567293777134
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "PLAbDab-nano",
+      "shared": 245,
+      "jaccard": 0.12596401028277635,
+      "fraction_of_a": 0.3545586107091172
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "TNP",
+      "shared": 245,
+      "jaccard": 0.053099263112267016,
+      "fraction_of_a": 0.3545586107091172
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "SAbDab2",
+      "shared": 386,
+      "jaccard": 0.25311475409836065,
+      "fraction_of_a": 0.5586107091172214
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "AVIDbase",
+      "shared": 249,
+      "jaccard": 0.2303422756706753,
+      "fraction_of_a": 0.36034732272069464
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NAStructuralDB",
+      "shared": 297,
+      "jaccard": 0.23893805309734514,
+      "fraction_of_a": 0.42981186685962375
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "CoV-AbDab",
+      "shared": 48,
+      "jaccard": 0.04155844155844156,
+      "fraction_of_a": 0.0694645441389291
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NanoSaurus",
+      "shared": 691,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NanoMelt",
+      "shared": 48,
+      "jaccard": 0.03526818515797208,
+      "fraction_of_a": 0.0694645441389291
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NbThermo",
+      "shared": 9,
+      "jaccard": 0.0076465590484282074,
+      "fraction_of_a": 0.013024602026049204
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "Thera-SAbDab",
+      "shared": 1,
+      "jaccard": 0.001388888888888889,
+      "fraction_of_a": 0.001447178002894356
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NCBI Protein",
+      "shared": 309,
+      "jaccard": 0.22008547008547008,
+      "fraction_of_a": 0.447178002894356
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "NCBI Nucleotide",
+      "shared": 48,
+      "jaccard": 0.0486815415821501,
+      "fraction_of_a": 0.0694645441389291
+    },
+    {
+      "a": "NanoSaurus",
+      "b": "UniProt",
+      "shared": 18,
+      "jaccard": 0.023591087811271297,
+      "fraction_of_a": 0.02604920405209841
+    },
+    {
+      "a": "NanoMelt",
+      "b": "OAS-nano",
+      "shared": 1,
+      "jaccard": 2.9190774232451216e-08,
+      "fraction_of_a": 0.001392757660167131
+    },
+    {
+      "a": "NanoMelt",
+      "b": "INDI2",
+      "shared": 205,
+      "jaccard": 2.313172660736444e-05,
+      "fraction_of_a": 0.28551532033426186
+    },
+    {
+      "a": "NanoMelt",
+      "b": "Legacy library",
+      "shared": 271,
+      "jaccard": 8.154474022884884e-05,
+      "fraction_of_a": 0.3774373259052925
+    },
+    {
+      "a": "NanoMelt",
+      "b": "ASD",
+      "shared": 161,
+      "jaccard": 0.0019448202551217626,
+      "fraction_of_a": 0.22423398328690808
+    },
+    {
+      "a": "NanoMelt",
+      "b": "ANDD",
+      "shared": 271,
+      "jaccard": 0.013378091523917657,
+      "fraction_of_a": 0.3774373259052925
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NanoLAS2",
+      "shared": 271,
+      "jaccard": 0.01559173810482711,
+      "fraction_of_a": 0.3774373259052925
+    },
+    {
+      "a": "NanoMelt",
+      "b": "PLAbDab-nano",
+      "shared": 114,
+      "jaccard": 0.05420827389443652,
+      "fraction_of_a": 0.15877437325905291
+    },
+    {
+      "a": "NanoMelt",
+      "b": "TNP",
+      "shared": 114,
+      "jaccard": 0.02388935456831517,
+      "fraction_of_a": 0.15877437325905291
+    },
+    {
+      "a": "NanoMelt",
+      "b": "SAbDab2",
+      "shared": 124,
+      "jaccard": 0.06835722160970231,
+      "fraction_of_a": 0.17270194986072424
+    },
+    {
+      "a": "NanoMelt",
+      "b": "AVIDbase",
+      "shared": 80,
+      "jaccard": 0.06264682850430697,
+      "fraction_of_a": 0.11142061281337047
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NAStructuralDB",
+      "shared": 108,
+      "jaccard": 0.07402330363262509,
+      "fraction_of_a": 0.15041782729805014
+    },
+    {
+      "a": "NanoMelt",
+      "b": "CoV-AbDab",
+      "shared": 27,
+      "jaccard": 0.022443890274314215,
+      "fraction_of_a": 0.037604456824512536
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NanoSaurus",
+      "shared": 48,
+      "jaccard": 0.03526818515797208,
+      "fraction_of_a": 0.06685236768802229
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NanoMelt",
+      "shared": 718,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NbThermo",
+      "shared": 482,
+      "jaccard": 0.6593707250341997,
+      "fraction_of_a": 0.6713091922005571
+    },
+    {
+      "a": "NanoMelt",
+      "b": "Thera-SAbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NCBI Protein",
+      "shared": 86,
+      "jaccard": 0.05199516324062878,
+      "fraction_of_a": 0.11977715877437325
+    },
+    {
+      "a": "NanoMelt",
+      "b": "NCBI Nucleotide",
+      "shared": 11,
+      "jaccard": 0.010476190476190476,
+      "fraction_of_a": 0.01532033426183844
+    },
+    {
+      "a": "NanoMelt",
+      "b": "UniProt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "NbThermo",
+      "b": "OAS-nano",
+      "shared": 1,
+      "jaccard": 2.919096425227812e-08,
+      "fraction_of_a": 0.00202020202020202
+    },
+    {
+      "a": "NbThermo",
+      "b": "INDI2",
+      "shared": 103,
+      "jaccard": 1.1622440834441603e-05,
+      "fraction_of_a": 0.2080808080808081
+    },
+    {
+      "a": "NbThermo",
+      "b": "Legacy library",
+      "shared": 155,
+      "jaccard": 4.664148227232487e-05,
+      "fraction_of_a": 0.31313131313131315
+    },
+    {
+      "a": "NbThermo",
+      "b": "ASD",
+      "shared": 83,
+      "jaccard": 0.0010043683974878688,
+      "fraction_of_a": 0.16767676767676767
+    },
+    {
+      "a": "NbThermo",
+      "b": "ANDD",
+      "shared": 156,
+      "jaccard": 0.007742319718100154,
+      "fraction_of_a": 0.3151515151515151
+    },
+    {
+      "a": "NbThermo",
+      "b": "NanoLAS2",
+      "shared": 155,
+      "jaccard": 0.008973023040407549,
+      "fraction_of_a": 0.31313131313131315
+    },
+    {
+      "a": "NbThermo",
+      "b": "PLAbDab-nano",
+      "shared": 39,
+      "jaccard": 0.019948849104859334,
+      "fraction_of_a": 0.07878787878787878
+    },
+    {
+      "a": "NbThermo",
+      "b": "TNP",
+      "shared": 39,
+      "jaccard": 0.008434256055363323,
+      "fraction_of_a": 0.07878787878787878
+    },
+    {
+      "a": "NbThermo",
+      "b": "SAbDab2",
+      "shared": 31,
+      "jaccard": 0.01840855106888361,
+      "fraction_of_a": 0.06262626262626263
+    },
+    {
+      "a": "NbThermo",
+      "b": "AVIDbase",
+      "shared": 18,
+      "jaccard": 0.016129032258064516,
+      "fraction_of_a": 0.03636363636363636
+    },
+    {
+      "a": "NbThermo",
+      "b": "NAStructuralDB",
+      "shared": 24,
+      "jaccard": 0.01818181818181818,
+      "fraction_of_a": 0.048484848484848485
+    },
+    {
+      "a": "NbThermo",
+      "b": "CoV-AbDab",
+      "shared": 19,
+      "jaccard": 0.019230769230769232,
+      "fraction_of_a": 0.03838383838383838
+    },
+    {
+      "a": "NbThermo",
+      "b": "NanoSaurus",
+      "shared": 9,
+      "jaccard": 0.0076465590484282074,
+      "fraction_of_a": 0.01818181818181818
+    },
+    {
+      "a": "NbThermo",
+      "b": "NanoMelt",
+      "shared": 482,
+      "jaccard": 0.6593707250341997,
+      "fraction_of_a": 0.9737373737373738
+    },
+    {
+      "a": "NbThermo",
+      "b": "NbThermo",
+      "shared": 495,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NbThermo",
+      "b": "Thera-SAbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "NbThermo",
+      "b": "NCBI Protein",
+      "shared": 23,
+      "jaccard": 0.015394912985274432,
+      "fraction_of_a": 0.046464646464646465
+    },
+    {
+      "a": "NbThermo",
+      "b": "NCBI Nucleotide",
+      "shared": 6,
+      "jaccard": 0.007211538461538462,
+      "fraction_of_a": 0.012121212121212121
+    },
+    {
+      "a": "NbThermo",
+      "b": "UniProt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "OAS-nano",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "INDI2",
+      "shared": 19,
+      "jaccard": 2.144037572565798e-06,
+      "fraction_of_a": 0.6333333333333333
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "Legacy library",
+      "shared": 23,
+      "jaccard": 6.921687724146067e-06,
+      "fraction_of_a": 0.7666666666666667
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "ASD",
+      "shared": 11,
+      "jaccard": 0.0001337451061449797,
+      "fraction_of_a": 0.36666666666666664
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "ANDD",
+      "shared": 17,
+      "jaccard": 0.0008575896685668163,
+      "fraction_of_a": 0.5666666666666667
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NanoLAS2",
+      "shared": 17,
+      "jaccard": 0.0010031273971794418,
+      "fraction_of_a": 0.5666666666666667
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "PLAbDab-nano",
+      "shared": 21,
+      "jaccard": 0.013925729442970823,
+      "fraction_of_a": 0.7
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "TNP",
+      "shared": 27,
+      "jaccard": 0.006473267801486454,
+      "fraction_of_a": 0.9
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "SAbDab2",
+      "shared": 7,
+      "jaccard": 0.0056315366049879325,
+      "fraction_of_a": 0.23333333333333334
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "AVIDbase",
+      "shared": 5,
+      "jaccard": 0.007530120481927711,
+      "fraction_of_a": 0.16666666666666666
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NAStructuralDB",
+      "shared": 6,
+      "jaccard": 0.006872852233676976,
+      "fraction_of_a": 0.2
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "CoV-AbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NanoSaurus",
+      "shared": 1,
+      "jaccard": 0.001388888888888889,
+      "fraction_of_a": 0.03333333333333333
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NanoMelt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NbThermo",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "Thera-SAbDab",
+      "shared": 30,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NCBI Protein",
+      "shared": 5,
+      "jaccard": 0.004775549188156638,
+      "fraction_of_a": 0.16666666666666666
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "NCBI Nucleotide",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "Thera-SAbDab",
+      "b": "UniProt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "OAS-nano",
+      "shared": 6,
+      "jaccard": 1.7514311673831674e-07,
+      "fraction_of_a": 0.005870841487279843
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "INDI2",
+      "shared": 768,
+      "jaccard": 8.666187919965949e-05,
+      "fraction_of_a": 0.7514677103718199
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "Legacy library",
+      "shared": 723,
+      "jaccard": 0.00021756263050372519,
+      "fraction_of_a": 0.7074363992172211
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "ASD",
+      "shared": 463,
+      "jaccard": 0.005592733070809074,
+      "fraction_of_a": 0.45303326810176126
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "ANDD",
+      "shared": 751,
+      "jaccard": 0.03739853592948558,
+      "fraction_of_a": 0.7348336594911937
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NanoLAS2",
+      "shared": 649,
+      "jaccard": 0.037499277748887734,
+      "fraction_of_a": 0.6350293542074364
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "PLAbDab-nano",
+      "shared": 512,
+      "jaccard": 0.2548531607765057,
+      "fraction_of_a": 0.5009784735812133
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "TNP",
+      "shared": 512,
+      "jaccard": 0.10944848225737494,
+      "fraction_of_a": 0.5009784735812133
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "SAbDab2",
+      "shared": 743,
+      "jaccard": 0.49566377585056703,
+      "fraction_of_a": 0.7270058708414873
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "AVIDbase",
+      "shared": 427,
+      "jaccard": 0.3460291734197731,
+      "fraction_of_a": 0.4178082191780822
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NAStructuralDB",
+      "shared": 525,
+      "jaccard": 0.3900445765230312,
+      "fraction_of_a": 0.5136986301369864
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "CoV-AbDab",
+      "shared": 89,
+      "jaccard": 0.061591695501730104,
+      "fraction_of_a": 0.08708414872798434
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NanoSaurus",
+      "shared": 309,
+      "jaccard": 0.22008547008547008,
+      "fraction_of_a": 0.30234833659491195
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NanoMelt",
+      "shared": 86,
+      "jaccard": 0.05199516324062878,
+      "fraction_of_a": 0.08414872798434442
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NbThermo",
+      "shared": 23,
+      "jaccard": 0.015394912985274432,
+      "fraction_of_a": 0.022504892367906065
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "Thera-SAbDab",
+      "shared": 5,
+      "jaccard": 0.004775549188156638,
+      "fraction_of_a": 0.004892367906066536
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NCBI Protein",
+      "shared": 1022,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "NCBI Nucleotide",
+      "shared": 285,
+      "jaccard": 0.2638888888888889,
+      "fraction_of_a": 0.2788649706457926
+    },
+    {
+      "a": "NCBI Protein",
+      "b": "UniProt",
+      "shared": 90,
+      "jaccard": 0.08806262230919765,
+      "fraction_of_a": 0.08806262230919765
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "OAS-nano",
+      "shared": 1,
+      "jaccard": 2.9191093773936697e-08,
+      "fraction_of_a": 0.0029154518950437317
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "INDI2",
+      "shared": 240,
+      "jaccard": 2.708229870489062e-05,
+      "fraction_of_a": 0.6997084548104956
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "Legacy library",
+      "shared": 250,
+      "jaccard": 7.523378899931537e-05,
+      "fraction_of_a": 0.7288629737609329
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "ASD",
+      "shared": 70,
+      "jaccard": 0.0008484848484848485,
+      "fraction_of_a": 0.20408163265306123
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "ANDD",
+      "shared": 264,
+      "jaccard": 0.013273668862185128,
+      "fraction_of_a": 0.7696793002915452
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NanoLAS2",
+      "shared": 257,
+      "jaccard": 0.01509988249118684,
+      "fraction_of_a": 0.749271137026239
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "PLAbDab-nano",
+      "shared": 111,
+      "jaccard": 0.06412478336221837,
+      "fraction_of_a": 0.3236151603498542
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "TNP",
+      "shared": 111,
+      "jaccard": 0.025227272727272727,
+      "fraction_of_a": 0.3236151603498542
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "SAbDab2",
+      "shared": 19,
+      "jaccard": 0.012305699481865285,
+      "fraction_of_a": 0.05539358600583091
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "AVIDbase",
+      "shared": 13,
+      "jaccard": 0.013415892672858616,
+      "fraction_of_a": 0.037900874635568516
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NAStructuralDB",
+      "shared": 16,
+      "jaccard": 0.013605442176870748,
+      "fraction_of_a": 0.04664723032069971
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "CoV-AbDab",
+      "shared": 19,
+      "jaccard": 0.022727272727272728,
+      "fraction_of_a": 0.05539358600583091
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NanoSaurus",
+      "shared": 48,
+      "jaccard": 0.0486815415821501,
+      "fraction_of_a": 0.13994169096209913
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NanoMelt",
+      "shared": 11,
+      "jaccard": 0.010476190476190476,
+      "fraction_of_a": 0.03206997084548105
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NbThermo",
+      "shared": 6,
+      "jaccard": 0.007211538461538462,
+      "fraction_of_a": 0.01749271137026239
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "Thera-SAbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NCBI Protein",
+      "shared": 285,
+      "jaccard": 0.2638888888888889,
+      "fraction_of_a": 0.8309037900874635
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "NCBI Nucleotide",
+      "shared": 343,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "NCBI Nucleotide",
+      "b": "UniProt",
+      "shared": 90,
+      "jaccard": 0.26239067055393583,
+      "fraction_of_a": 0.26239067055393583
+    },
+    {
+      "a": "UniProt",
+      "b": "OAS-nano",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "UniProt",
+      "b": "INDI2",
+      "shared": 88,
+      "jaccard": 9.930289368632202e-06,
+      "fraction_of_a": 0.9777777777777777
+    },
+    {
+      "a": "UniProt",
+      "b": "Legacy library",
+      "shared": 88,
+      "jaccard": 2.648301896786045e-05,
+      "fraction_of_a": 0.9777777777777777
+    },
+    {
+      "a": "UniProt",
+      "b": "ASD",
+      "shared": 19,
+      "jaccard": 0.00023086830785681305,
+      "fraction_of_a": 0.2111111111111111
+    },
+    {
+      "a": "UniProt",
+      "b": "ANDD",
+      "shared": 88,
+      "jaccard": 0.004441752473248536,
+      "fraction_of_a": 0.9777777777777777
+    },
+    {
+      "a": "UniProt",
+      "b": "NanoLAS2",
+      "shared": 88,
+      "jaccard": 0.0051960321209258385,
+      "fraction_of_a": 0.9777777777777777
+    },
+    {
+      "a": "UniProt",
+      "b": "PLAbDab-nano",
+      "shared": 47,
+      "jaccard": 0.0304798962386511,
+      "fraction_of_a": 0.5222222222222223
+    },
+    {
+      "a": "UniProt",
+      "b": "TNP",
+      "shared": 47,
+      "jaccard": 0.011161244360009499,
+      "fraction_of_a": 0.5222222222222223
+    },
+    {
+      "a": "UniProt",
+      "b": "SAbDab2",
+      "shared": 4,
+      "jaccard": 0.0030627871362940277,
+      "fraction_of_a": 0.044444444444444446
+    },
+    {
+      "a": "UniProt",
+      "b": "AVIDbase",
+      "shared": 4,
+      "jaccard": 0.005517241379310344,
+      "fraction_of_a": 0.044444444444444446
+    },
+    {
+      "a": "UniProt",
+      "b": "NAStructuralDB",
+      "shared": 4,
+      "jaccard": 0.0042780748663101605,
+      "fraction_of_a": 0.044444444444444446
+    },
+    {
+      "a": "UniProt",
+      "b": "CoV-AbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "UniProt",
+      "b": "NanoSaurus",
+      "shared": 18,
+      "jaccard": 0.023591087811271297,
+      "fraction_of_a": 0.2
+    },
+    {
+      "a": "UniProt",
+      "b": "NanoMelt",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "UniProt",
+      "b": "NbThermo",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "UniProt",
+      "b": "Thera-SAbDab",
+      "shared": 0,
+      "jaccard": 0.0,
+      "fraction_of_a": 0.0
+    },
+    {
+      "a": "UniProt",
+      "b": "NCBI Protein",
+      "shared": 90,
+      "jaccard": 0.08806262230919765,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "UniProt",
+      "b": "NCBI Nucleotide",
+      "shared": 90,
+      "jaccard": 0.26239067055393583,
+      "fraction_of_a": 1.0
+    },
+    {
+      "a": "UniProt",
+      "b": "UniProt",
+      "shared": 90,
+      "jaccard": 1.0,
+      "fraction_of_a": 1.0
+    }
+  ],
+  "normalization_status": [
+    {
+      "complete": false,
+      "near_complete": true,
+      "count": 22148336
+    },
+    {
+      "complete": false,
+      "near_complete": false,
+      "count": 4315650
+    },
+    {
+      "complete": true,
+      "near_complete": true,
+      "count": 45937811
+    }
+  ],
+  "methods": {
+    "identity": "Exact amino-acid identity of a uniformly numbered complete IMGT 1\u2013128 domain; insertions retained.",
+    "qualification": "Source VHH/single-domain candidates; standard 20 AA, length 90\u2013170, AntPack heavy-chain consensus identity \u22650.80, framework length 80\u2013105, numbered anchors 23/41/104/118. Complete means positions 1 and 128 present. Does not prove folding, binding or natural origin.",
+    "fair_share": "Each sequence shared by k databases contributes 1/k to each. An order-independent average marginal contribution, not independent biological evidence."
+  }
+}

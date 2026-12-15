@@ -1,0 +1,240 @@
+[
+  {
+    "id": "5e4f8c1ae11bebba8a5db19a057325accaedd0a5ece97fc00147f2ddf71f40aa",
+    "instance": "pdb_00009vwq-A",
+    "quality": {
+      "peptide_outliers": [],
+      "peptide_outlier_count": 0,
+      "severe_clashes": [],
+      "severe_clash_count": 0,
+      "missing_h3_backbone": [],
+      "complete_h3_backbone": true
+    },
+    "native_disulfides": [
+      {
+        "i": 21,
+        "j": 95,
+        "imgt_i": "23",
+        "imgt_j": "104",
+        "canonical": true,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.0393209654196167,
+          "angle1": 103.95867840910917,
+          "angle2": 101.23960129074054,
+          "chi3": -76.81375744288569
+        },
+        "prediction": {
+          "distance": 2.0393209654196167,
+          "angle1": 103.95867840910917,
+          "angle2": 101.23960129074054,
+          "chi3": -76.81375744288569
+        }
+      }
+    ]
+  },
+  {
+    "id": "95a5eaf789fb95ad8a3061e0906cd88d02b63cdb92de5b16ab1f33538314bf7d",
+    "instance": "pdb_00009y7f-A",
+    "quality": {
+      "peptide_outliers": [],
+      "peptide_outlier_count": 0,
+      "severe_clashes": [],
+      "severe_clash_count": 0,
+      "missing_h3_backbone": [],
+      "complete_h3_backbone": true
+    },
+    "native_disulfides": [
+      {
+        "i": 21,
+        "j": 95,
+        "imgt_i": "23",
+        "imgt_j": "104",
+        "canonical": true,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.2212872394177205,
+          "angle1": 93.02825372916533,
+          "angle2": 108.99740247362085,
+          "chi3": 72.52434760053426
+        },
+        "prediction": {
+          "distance": 2.2212872394177205,
+          "angle1": 93.02825372916533,
+          "angle2": 108.99740247362085,
+          "chi3": 72.52434760053426
+        }
+      }
+    ]
+  },
+  {
+    "id": "382d4946d2603adbf44b3655123be86407e8b274ed6e683f2f5c9f0de35e93b8",
+    "instance": "pdb_00009yz8-B",
+    "quality": {
+      "peptide_outliers": [],
+      "peptide_outlier_count": 0,
+      "severe_clashes": [],
+      "severe_clash_count": 0,
+      "missing_h3_backbone": [],
+      "complete_h3_backbone": true
+    },
+    "native_disulfides": [
+      {
+        "i": 21,
+        "j": 96,
+        "imgt_i": "23",
+        "imgt_j": "104",
+        "canonical": true,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.3004230045798093,
+          "angle1": 93.80015885355665,
+          "angle2": 96.57446453907816,
+          "chi3": 80.63207338631871
+        },
+        "prediction": {
+          "distance": 2.3004230045798093,
+          "angle1": 93.80015885355665,
+          "angle2": 96.57446453907816,
+          "chi3": 80.63207338631871
+        }
+      },
+      {
+        "i": 49,
+        "j": 101,
+        "imgt_i": "55",
+        "imgt_j": "109",
+        "canonical": false,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.240349526301644,
+          "angle1": 102.50883820834194,
+          "angle2": 101.1150848103562,
+          "chi3": 71.697366860262
+        },
+        "prediction": {
+          "distance": 2.240349526301644,
+          "angle1": 102.50883820834194,
+          "angle2": 101.1150848103562,
+          "chi3": 71.697366860262
+        }
+      }
+    ]
+  },
+  {
+    "id": "e264f3697f5b402be5dddce803f799ca3abc97b96eab84eb76bbc99ceb4ee302",
+    "instance": "pdb_00009qto-F",
+    "quality": {
+      "peptide_outliers": [],
+      "peptide_outlier_count": 0,
+      "severe_clashes": [],
+      "severe_clash_count": 0,
+      "missing_h3_backbone": [],
+      "complete_h3_backbone": true
+    },
+    "native_disulfides": [
+      {
+        "i": 21,
+        "j": 95,
+        "imgt_i": "23",
+        "imgt_j": "104",
+        "canonical": true,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.0349243229171976,
+          "angle1": 104.965970831692,
+          "angle2": 103.25322729671834,
+          "chi3": -106.57364889900333
+        },
+        "prediction": {
+          "distance": 2.0349243229171976,
+          "angle1": 104.965970831692,
+          "angle2": 103.25322729671834,
+          "chi3": -106.57364889900333
+        }
+      },
+      {
+        "i": 49,
+        "j": 103,
+        "imgt_i": "55",
+        "imgt_j": "111A",
+        "canonical": false,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.032415803914146,
+          "angle1": 105.26497566568163,
+          "angle2": 104.22715216001464,
+          "chi3": 153.92752754183752
+        },
+        "prediction": {
+          "distance": 2.032415803914146,
+          "angle1": 105.26497566568163,
+          "angle2": 104.22715216001464,
+          "chi3": 153.92752754183752
+        }
+      }
+    ]
+  },
+  {
+    "id": "4436594f4835116725d8eec499d9d3cc07d634057f7eca7aa39a7a313bf95f2b",
+    "instance": "pdb_00009qjr-F",
+    "quality": {
+      "peptide_outliers": [],
+      "peptide_outlier_count": 0,
+      "severe_clashes": [],
+      "severe_clash_count": 0,
+      "missing_h3_backbone": [],
+      "complete_h3_backbone": true
+    },
+    "native_disulfides": [
+      {
+        "i": 21,
+        "j": 95,
+        "imgt_i": "23",
+        "imgt_j": "104",
+        "canonical": true,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.030334701471649,
+          "angle1": 103.39539132652949,
+          "angle2": 103.22224899076106,
+          "chi3": 66.67699910290737
+        },
+        "prediction": {
+          "distance": 2.030334701471649,
+          "angle1": 103.39539132652949,
+          "angle2": 103.22224899076106,
+          "chi3": 66.67699910290737
+        }
+      },
+      {
+        "i": 49,
+        "j": 104,
+        "imgt_i": "55",
+        "imgt_j": "111B",
+        "canonical": false,
+        "native": true,
+        "predicted": true,
+        "reference": {
+          "distance": 2.026625026984525,
+          "angle1": 104.54167475557303,
+          "angle2": 104.41473150177163,
+          "chi3": -84.65340129703529
+        },
+        "prediction": {
+          "distance": 2.026625026984525,
+          "angle1": 104.54167475557303,
+          "angle2": 104.41473150177163,
+          "chi3": -84.65340129703529
+        }
+      }
+    ]
+  }
+]

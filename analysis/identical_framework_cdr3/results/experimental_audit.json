@@ -1,0 +1,12 @@
+{
+  "experimental_domains": 673,
+  "frameworks": 647,
+  "repeated_frameworks": 17,
+  "domains_in_repeated_frameworks": 43,
+  "pairs": 44,
+  "pairs_both_known_publications": 31,
+  "pairs_with_identical_cdr1": 26,
+  "pairs_with_identical_cdr2": 36,
+  "pairs_with_both_identical": 22,
+  "known_publication_repeated_frameworks": 13
+}

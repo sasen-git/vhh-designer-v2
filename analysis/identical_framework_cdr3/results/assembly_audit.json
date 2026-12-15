@@ -1,0 +1,12 @@
+{
+  "all_selected_domains": 44,
+  "known_swapped_domains": 1,
+  "unflagged_domains": 43,
+  "unflagged_accuracy": 0.8604651162790697,
+  "unflagged_majority_baseline": 0.7674418604651163,
+  "unflagged_balanced_accuracy": 0.8484848484848485,
+  "unflagged_cdr3_rmsd_median": 0.5701720916192397,
+  "all_cdr3_rmsd_90th_percentile": 6.911055265273195,
+  "assembly_audit_complete": false,
+  "interpretation": "9G13 is a confirmed exception identified by outlier review; remaining entries have not all had a full biological-assembly audit."
+}

@@ -1,0 +1,7 @@
+other_region,atom_contact_type,residue_pairs,structures
+CDR1,backbone–backbone,2781,558
+CDR1,backbone–sidechain,2137,530
+CDR1,sidechain–sidechain,2157,556
+CDR2,backbone–backbone,123,70
+CDR2,backbone–sidechain,1127,284
+CDR2,sidechain–sidechain,515,278

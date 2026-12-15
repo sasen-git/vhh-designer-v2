@@ -1,0 +1,7 @@
+Gate,Evidence needed before advancing,Deliverable
+Annotation,"Reliable positions, source grouping, ancestry uncertainty and state overlap",Coverage/identifiability matrix
+Association,"Reproducible direction, meaningful effect, corrected uncertainty and held-out improvement where claimed",Germline/residue evidence atlas including nulls
+Architecture,Reproducible geometry definitions; missing and ambiguous bonds retained,Experimental architecture/bond atlas
+Conditional length,Beats same-input direct model on unseen programmes with calibrated uncertainty,Length-distribution predictor or explicit no-gain conclusion
+Prediction models,"Reproducible inference, benchmarked loop/bond metrics and disclosed training overlap",NbFold/NbForge/NBB2/IgFold comparison
+Design relevance,Measured benefit in matched experiments,Context-dependent rules suitable for later designer evaluation

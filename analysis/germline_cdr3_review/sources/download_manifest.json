@@ -1,0 +1,27 @@
+[
+  {
+    "name": "nbframe_2026",
+    "pmc": "PMC13119344",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13119344/fullTextXML",
+    "bytes": 301920,
+    "sha256": "d13309a8121cf6316358ef19697903d8a83cb35590ef64f24f1ca315b0d356ce"
+  },
+  {
+    "name": "tnp_2026",
+    "pmc": "PMC12963540",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12963540/fullTextXML",
+    "bytes": 131721,
+    "sha256": "e00373d1ad2d9fe03200c9a1d4aa0da05922e6263fad03eb6804477709eb99b4"
+  },
+  {
+    "name": "developability_181_2026",
+    "pmc": "PMC13772841",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13772841/fullTextXML",
+    "bytes": 269741,
+    "sha256": "d879313e5fae71de5f145eef9fc00bcd4b3f42b857a29ce46652209041b6577c"
+  },
+  {
+    "name": "tu_2020",
+    "error": "HTTP Error 500: "
+  }
+]

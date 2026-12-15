@@ -1,0 +1,1722 @@
+other_position,other_bio,cdr3_bio,zone,edges,domains,publications,mean_distance
+1,aliphatic,aromatic,C stem,1,1,1,3.985672590667729
+1,aliphatic,negative,C stem,1,1,1,3.477011072746246
+1,aliphatic,positive,interior,1,1,1,3.8606322021140533
+1,aliphatic,proline,N stem,1,1,1,4.1687168289534675
+1,negative,aliphatic,C stem,3,2,2,3.594651454529631
+1,negative,aromatic,C stem,35,35,31,3.7849700781987523
+1,negative,aromatic,interior,2,2,2,3.950266656238168
+1,negative,glycine,C stem,1,1,1,3.344597104899183
+1,negative,histidine,C stem,1,1,1,3.3235359182653657
+1,negative,negative,C stem,2,2,2,3.3433314295903545
+1,negative,polar,C stem,6,6,6,3.5325778810510946
+1,negative,polar,interior,2,2,2,3.2435219487494757
+1,negative,positive,interior,1,1,1,3.51987016806018
+1,negative,proline,interior,1,1,1,4.274224725023238
+1,polar,aliphatic,C stem,4,4,4,3.9381077335883226
+1,polar,aliphatic,interior,9,7,7,3.7948087975842952
+1,polar,aromatic,C stem,154,154,128,3.534814537143186
+1,polar,aromatic,N stem,1,1,1,3.1407249163210604
+1,polar,aromatic,interior,3,3,3,3.4035507656814254
+1,polar,glycine,C stem,1,1,1,3.652972762011785
+1,polar,histidine,C stem,4,4,3,3.6319989394483736
+1,polar,histidine,interior,1,1,1,3.8936010324633927
+1,polar,negative,C stem,13,12,12,3.616135582136226
+1,polar,negative,interior,4,4,4,3.530465596659532
+1,polar,polar,C stem,19,17,17,3.6065753737421242
+1,polar,polar,interior,6,6,6,3.6676293290763216
+1,polar,positive,C stem,8,8,8,3.6956880892893462
+1,polar,positive,N stem,2,2,2,4.053502854846119
+1,polar,positive,interior,11,11,10,3.6089075648610462
+1,polar,proline,interior,1,1,1,3.8332248825238464
+1,positive,aliphatic,interior,1,1,1,3.9735477850404672
+1,positive,aromatic,C stem,2,2,2,3.4729572394391264
+1,positive,glycine,interior,2,1,1,3.6872342859932923
+1,positive,negative,C stem,1,1,1,3.569577145825538
+1,positive,polar,C stem,1,1,1,3.197527325919202
+1,positive,positive,interior,1,1,1,4.088353458300788
+1,unknown,aromatic,C stem,1,1,1,3.403005436375323
+103,aromatic,aliphatic,C stem,1,1,1,3.562768246757012
+103,aromatic,aliphatic,interior,3,3,3,3.406115276122438
+103,aromatic,aromatic,C stem,12,11,10,3.5862981832814333
+103,aromatic,aromatic,interior,3,3,3,3.647369768885675
+103,aromatic,cysteine,C stem,1,1,1,3.2646157499773234
+103,aromatic,cysteine,interior,1,1,1,3.355953664757606
+103,aromatic,glycine,C stem,2,2,2,3.5963051745149137
+103,aromatic,polar,C stem,3,3,3,3.7015753712233477
+103,aromatic,positive,interior,3,3,3,3.4576602300812973
+103,aromatic,proline,C stem,2,2,2,3.5334873872284165
+103,histidine,aromatic,interior,1,1,1,3.4823057016867436
+104,aliphatic,aromatic,C stem,2,2,2,3.9889423493480924
+104,cysteine,aliphatic,C stem,32,32,29,4.167779816819543
+104,cysteine,aliphatic,interior,1,1,1,4.245477829408606
+104,cysteine,aromatic,C stem,450,450,333,4.147905932122747
+104,cysteine,aromatic,interior,1,1,1,3.9724592833281505
+104,cysteine,glycine,C stem,3,3,3,4.064485813384896
+104,cysteine,histidine,C stem,15,15,12,4.174556060198229
+104,cysteine,negative,C stem,17,17,17,4.255865253889163
+104,cysteine,polar,C stem,72,72,68,4.098099545042496
+104,cysteine,positive,C stem,3,3,3,4.1567676040001365
+104,cysteine,proline,C stem,1,1,1,4.47495214616872
+104,cysteine,unknown,C stem,1,1,1,4.272729689554442
+118,aliphatic,aliphatic,N stem,4,4,4,3.8305023151480375
+118,aliphatic,aliphatic,interior,1,1,1,3.9823986490556194
+118,aliphatic,aromatic,interior,1,1,1,3.606140457608384
+118,aromatic,aliphatic,N stem,435,433,314,3.735426099273302
+118,aromatic,aliphatic,interior,105,104,94,3.586493888441208
+118,aromatic,aromatic,N stem,10,10,10,3.5418246868995373
+118,aromatic,aromatic,interior,20,20,20,3.3492959690809014
+118,aromatic,glycine,N stem,9,9,7,3.857479755987688
+118,aromatic,glycine,interior,23,23,23,3.6105768740726507
+118,aromatic,histidine,N stem,21,21,19,3.4709654143094806
+118,aromatic,histidine,interior,7,7,7,3.507234499658383
+118,aromatic,negative,N stem,7,7,7,3.6387998779217545
+118,aromatic,negative,interior,51,50,47,3.4583452367019363
+118,aromatic,polar,N stem,117,117,100,3.4984350488349447
+118,aromatic,polar,interior,88,87,71,3.578311951554148
+118,aromatic,positive,N stem,20,20,18,3.644356968491631
+118,aromatic,positive,interior,30,29,26,3.6565246897457784
+118,aromatic,proline,interior,69,69,59,3.542004912860408
+118,aromatic,unknown,N stem,1,1,1,3.684923065682649
+118,cysteine,aliphatic,N stem,1,1,1,3.8088834321884946
+118,cysteine,positive,interior,1,1,1,3.4852830588059764
+118,glycine,polar,interior,1,1,1,4.36105007218445
+118,polar,aliphatic,N stem,1,1,1,4.125462155928733
+118,polar,polar,N stem,1,1,1,3.4145380361038646
+118,positive,aliphatic,N stem,26,26,26,4.044587335861654
+118,positive,aliphatic,interior,8,7,7,3.3090439124270676
+118,positive,aromatic,interior,3,3,3,3.214811144540954
+118,positive,histidine,interior,2,2,2,3.554206420064684
+118,positive,negative,interior,2,2,2,2.4444206619365723
+118,positive,polar,N stem,3,3,3,3.925890483117863
+118,positive,polar,interior,10,3,3,3.3599367271426175
+118,positive,positive,N stem,2,2,2,4.106579757779145
+118,positive,positive,interior,2,2,2,3.4676328085034567
+118,positive,proline,interior,1,1,1,2.9451443088582288
+119,glycine,aliphatic,N stem,2,2,1,4.364047275882883
+119,glycine,aromatic,C stem,2,2,2,3.2842087317302306
+119,glycine,aromatic,interior,1,1,1,4.065264872944936
+119,glycine,negative,interior,1,1,1,4.141499849088491
+119,glycine,positive,interior,4,4,4,3.7309096260683763
+120,polar,aliphatic,N stem,1,1,1,3.6692627324845533
+120,polar,aliphatic,interior,1,1,1,3.5431343468742478
+120,polar,aromatic,C stem,1,1,1,3.919990816315773
+121,glycine,aromatic,C stem,1,1,1,4.0026857233612505
+2,aliphatic,aliphatic,C stem,32,29,27,3.7446229930731563
+2,aliphatic,aliphatic,N stem,119,119,107,4.13638800963381
+2,aliphatic,aliphatic,interior,43,40,36,3.8854100642591547
+2,aliphatic,aromatic,C stem,436,434,322,3.5874628940042186
+2,aliphatic,aromatic,N stem,8,8,8,3.9433600914359923
+2,aliphatic,aromatic,interior,15,15,15,3.8476816375992446
+2,aliphatic,glycine,C stem,4,4,4,3.6443150702401557
+2,aliphatic,glycine,interior,3,2,2,4.070810719181327
+2,aliphatic,histidine,C stem,15,15,13,3.5241020883452134
+2,aliphatic,histidine,N stem,1,1,1,3.857138965606501
+2,aliphatic,negative,C stem,21,21,21,3.6016617835885127
+2,aliphatic,negative,N stem,3,3,3,4.102943197715982
+2,aliphatic,negative,interior,9,9,9,3.8271724533606295
+2,aliphatic,polar,C stem,68,68,64,3.4116776716465167
+2,aliphatic,polar,N stem,27,27,25,3.9746478003007155
+2,aliphatic,polar,interior,32,28,28,3.9064358267056463
+2,aliphatic,positive,C stem,4,4,4,3.9742377324561224
+2,aliphatic,positive,N stem,31,31,31,3.8612830796772113
+2,aliphatic,positive,interior,15,15,15,3.8273160764305216
+2,aliphatic,proline,C stem,1,1,1,3.524442367240515
+2,aliphatic,proline,N stem,1,1,1,3.7073228885544727
+2,aliphatic,proline,interior,2,2,2,3.969662747780185
+2,aliphatic,unknown,C stem,1,1,1,3.8214043230205332
+2,aromatic,glycine,interior,1,1,1,4.1347964883413475
+2,aromatic,polar,C stem,2,2,2,2.7236728689451595
+2,aromatic,polar,N stem,2,1,1,3.7182870673355306
+2,aromatic,positive,N stem,1,1,1,3.482101377042324
+2,glycine,aliphatic,C stem,1,1,1,3.358087848761554
+2,glycine,aromatic,C stem,1,1,1,3.7929803585043773
+2,glycine,positive,N stem,1,1,1,3.5437893560424816
+2,positive,aromatic,C stem,1,1,1,3.645644002916363
+23,cysteine,aliphatic,N stem,5,5,5,4.2576861775386705
+23,cysteine,aromatic,C stem,1,1,1,4.434153244983763
+23,cysteine,aromatic,N stem,2,2,2,3.97466760124626
+23,cysteine,proline,N stem,1,1,1,4.16263258047116
+24,aliphatic,aromatic,C stem,1,1,1,3.666097380048708
+24,aliphatic,aromatic,N stem,1,1,1,4.059051243825337
+25,aliphatic,aliphatic,C stem,1,1,1,3.1501276164625467
+25,aliphatic,aliphatic,N stem,32,32,27,4.051540192311493
+25,aliphatic,aliphatic,interior,8,8,8,4.06513624745752
+25,aliphatic,aromatic,C stem,2,2,2,4.110327263546854
+25,aliphatic,aromatic,N stem,6,6,5,3.6959237881381903
+25,aliphatic,aromatic,interior,2,2,2,3.9221511549098826
+25,aliphatic,negative,N stem,1,1,1,3.451472149677582
+25,aliphatic,polar,N stem,6,6,5,3.930703851818032
+25,aliphatic,positive,N stem,7,7,7,3.7638428252042524
+25,aliphatic,proline,N stem,1,1,1,4.080611963909335
+25,aromatic,aliphatic,N stem,1,1,1,4.467962175309902
+25,aromatic,polar,N stem,2,2,2,3.8583135826817614
+25,negative,aromatic,C stem,1,1,1,4.212798594758597
+25,negative,positive,N stem,1,1,1,2.6572589260363793
+25,polar,aliphatic,N stem,1,1,1,3.688547540618123
+25,polar,aromatic,C stem,1,1,1,4.323504365673752
+25,proline,aromatic,interior,1,1,1,4.350754417339591
+26,polar,aromatic,C stem,1,1,1,4.297538016120396
+26,polar,aromatic,interior,1,1,1,4.220281270247282
+26,polar,negative,N stem,1,1,1,2.8175517741471943
+26,polar,polar,N stem,1,1,1,4.309936194423308
+26,polar,positive,N stem,2,2,2,3.83216107703045
+26,proline,polar,N stem,1,1,1,3.6331818011214367
+27,aliphatic,aliphatic,N stem,2,2,2,3.8815144182171464
+27,aliphatic,aliphatic,interior,1,1,1,3.78642166167478
+27,aliphatic,aromatic,C stem,1,1,1,3.7482793385765687
+27,aliphatic,polar,N stem,2,2,2,3.8109024761931023
+27,glycine,aromatic,interior,1,1,1,2.9382710902842186
+27,glycine,polar,interior,1,1,1,3.9911006000851375
+27,glycine,positive,N stem,1,1,1,3.068612227049877
+27,glycine,positive,interior,2,2,2,4.331731075135788
+27,negative,aliphatic,N stem,1,1,1,3.855857559830239
+27,negative,positive,interior,2,2,2,3.049672831045104
+27,positive,aromatic,C stem,1,1,1,3.719694207861714
+28,aliphatic,aliphatic,C stem,1,1,1,3.7409129901669718
+28,aliphatic,aliphatic,N stem,31,30,29,4.034893760266194
+28,aliphatic,aliphatic,interior,2,2,2,3.727603376619763
+28,aliphatic,aromatic,C stem,27,26,25,3.8969335281725335
+28,aliphatic,aromatic,N stem,1,1,1,3.824044586560154
+28,aliphatic,aromatic,interior,2,2,2,3.577185571317976
+28,aliphatic,histidine,C stem,1,1,1,3.593939481961265
+28,aliphatic,negative,interior,1,1,1,2.9405239329071997
+28,aliphatic,polar,N stem,5,5,5,3.773130919910648
+28,aliphatic,polar,interior,3,3,3,4.090963842722356
+28,aliphatic,positive,interior,1,1,1,4.093233330705691
+28,aliphatic,proline,interior,1,1,1,3.9340231316045897
+28,aromatic,aliphatic,C stem,10,9,7,3.855503495718203
+28,aromatic,aliphatic,N stem,65,64,55,3.830589414288853
+28,aromatic,aliphatic,interior,15,15,13,3.6620571607657095
+28,aromatic,aromatic,C stem,43,42,41,3.784329205765151
+28,aromatic,aromatic,N stem,1,1,1,3.3894756231606205
+28,aromatic,aromatic,interior,5,5,5,3.5928748677594013
+28,aromatic,glycine,C stem,1,1,1,4.056649532385068
+28,aromatic,glycine,N stem,4,4,4,3.4847048460277397
+28,aromatic,histidine,C stem,1,1,1,4.206412842315878
+28,aromatic,negative,C stem,1,1,1,4.364786478168204
+28,aromatic,negative,N stem,3,3,3,3.454701573728839
+28,aromatic,negative,interior,3,3,3,3.522409603870455
+28,aromatic,polar,C stem,5,5,5,3.9846193784144823
+28,aromatic,polar,N stem,17,17,17,3.730485883925742
+28,aromatic,polar,interior,3,3,3,3.070821223778784
+28,aromatic,positive,C stem,1,1,1,3.0729544415757304
+28,aromatic,positive,N stem,31,31,29,3.5864414824164847
+28,aromatic,positive,interior,10,10,8,3.7364352375986045
+28,aromatic,proline,N stem,1,1,1,4.337466950260256
+28,glycine,aliphatic,interior,1,1,1,4.181067208261545
+28,glycine,aromatic,N stem,1,1,1,3.618887950738457
+28,glycine,negative,interior,1,1,1,3.399490844229469
+28,glycine,polar,interior,1,1,1,3.538712760312709
+28,glycine,positive,N stem,2,2,2,4.048772076451165
+28,glycine,positive,interior,1,1,1,3.9417433960114656
+28,negative,aliphatic,interior,1,1,1,4.064603055650081
+28,negative,polar,interior,2,1,1,3.63011574337054
+28,negative,positive,interior,2,2,2,2.8828017764984777
+28,polar,aliphatic,N stem,6,6,5,3.906842610942144
+28,polar,aliphatic,interior,14,12,11,3.686452536241321
+28,polar,aromatic,C stem,6,6,6,3.9601715342861312
+28,polar,aromatic,N stem,1,1,1,3.3841224859629477
+28,polar,aromatic,interior,9,9,9,3.8477859609132645
+28,polar,cysteine,interior,1,1,1,4.126170379419637
+28,polar,glycine,interior,1,1,1,3.443405436482901
+28,polar,negative,interior,8,8,8,3.6025761114318997
+28,polar,polar,interior,23,20,18,3.43353729657613
+28,polar,positive,N stem,2,2,2,3.087734265399247
+28,polar,positive,interior,11,11,11,3.6702594356415825
+28,polar,proline,interior,2,2,2,3.3025473346147365
+28,positive,aliphatic,N stem,6,6,6,3.6649734851448468
+28,positive,aliphatic,interior,4,4,4,4.124909268367502
+28,positive,aromatic,C stem,36,36,32,3.418675946543678
+28,positive,aromatic,interior,2,2,2,2.493474456599356
+28,positive,glycine,interior,5,5,5,3.876037387248285
+28,positive,histidine,interior,1,1,1,2.7601798854422515
+28,positive,negative,C stem,3,3,3,3.9695623739598704
+28,positive,negative,N stem,2,2,2,3.172855318901619
+28,positive,negative,interior,6,6,6,3.5576197676225516
+28,positive,polar,N stem,3,3,3,3.7573669964456076
+28,positive,polar,interior,8,7,7,3.6470035109606336
+28,positive,positive,N stem,3,3,3,3.3471788345341227
+28,positive,positive,interior,8,8,8,3.7637858495610046
+28,positive,proline,N stem,1,1,1,2.7765944968612186
+28,positive,proline,interior,1,1,1,4.001894301452749
+29,aliphatic,aliphatic,C stem,2,2,2,4.046481641141341
+29,aliphatic,aliphatic,N stem,21,21,19,3.949346755142475
+29,aliphatic,aliphatic,interior,22,20,18,3.844934428185681
+29,aliphatic,aromatic,C stem,17,16,14,3.8619680780355368
+29,aliphatic,aromatic,N stem,3,3,3,3.766763136105818
+29,aliphatic,aromatic,interior,11,11,11,3.677979318195126
+29,aliphatic,glycine,interior,1,1,1,4.187067828445104
+29,aliphatic,histidine,N stem,1,1,1,4.486871627314514
+29,aliphatic,negative,interior,9,8,8,3.7231572501042507
+29,aliphatic,polar,C stem,1,1,1,3.92509999872615
+29,aliphatic,polar,N stem,5,4,4,3.786024073200261
+29,aliphatic,polar,interior,23,16,16,3.9129688982681268
+29,aliphatic,positive,N stem,4,4,4,3.6665977426218133
+29,aliphatic,positive,interior,13,13,12,3.6120296114486785
+29,aliphatic,proline,interior,3,3,3,4.218038574076783
+29,aromatic,aliphatic,N stem,2,2,2,3.677701007791221
+29,aromatic,aliphatic,interior,5,4,4,3.7178992760665275
+29,aromatic,aromatic,C stem,1,1,1,3.6900588071194744
+29,aromatic,negative,N stem,1,1,1,3.6336904105881116
+29,aromatic,negative,interior,3,3,3,3.5597677321976318
+29,aromatic,polar,N stem,1,1,1,3.9875503187420684
+29,aromatic,polar,interior,2,2,2,3.409444591148958
+29,aromatic,positive,interior,4,4,4,3.841923148782435
+29,glycine,aliphatic,N stem,1,1,1,3.2112030455889875
+29,glycine,aromatic,interior,2,2,2,4.008685845318645
+29,glycine,negative,interior,1,1,1,3.705186095191438
+29,glycine,polar,N stem,1,1,1,3.0086664820149145
+29,glycine,polar,interior,1,1,1,2.9051371740418763
+29,negative,aromatic,interior,1,1,1,4.407183000511775
+29,negative,negative,interior,1,1,1,3.738525110254042
+29,negative,positive,N stem,1,1,1,3.2914115512952806
+29,negative,positive,interior,1,1,1,3.1889255243733725
+29,polar,aliphatic,C stem,1,1,1,2.9210855113467655
+29,polar,aliphatic,N stem,12,12,11,3.7161832883843697
+29,polar,aliphatic,interior,7,7,7,3.969685271927245
+29,polar,aromatic,C stem,7,6,6,3.879188210765013
+29,polar,aromatic,N stem,3,3,3,3.452679110423238
+29,polar,aromatic,interior,4,4,4,3.918799769196764
+29,polar,glycine,N stem,1,1,1,3.9199905612131336
+29,polar,glycine,interior,1,1,1,2.7805114218970552
+29,polar,histidine,N stem,1,1,1,4.324485865394866
+29,polar,histidine,interior,2,2,2,3.1755133490480594
+29,polar,negative,C stem,1,1,1,2.7590949603085417
+29,polar,negative,N stem,4,4,4,3.2738931666306685
+29,polar,negative,interior,4,4,4,3.4188519518763174
+29,polar,polar,N stem,8,8,8,3.8678961936690275
+29,polar,polar,interior,11,9,9,3.6615304302392206
+29,polar,positive,N stem,11,11,10,3.912271918936583
+29,polar,positive,interior,10,10,10,3.8964614620876232
+29,polar,proline,N stem,1,1,1,3.584170913195963
+29,polar,proline,interior,2,2,2,3.5742546353608615
+29,positive,aromatic,C stem,1,1,1,4.369379933125533
+29,positive,negative,N stem,1,1,1,3.8611011382764917
+29,positive,polar,N stem,1,1,1,4.203798770195833
+29,positive,positive,interior,1,1,1,3.6234130319354922
+29,positive,proline,C stem,1,1,1,3.19238147916254
+29,proline,aliphatic,N stem,1,1,1,4.359560184238774
+29,proline,aromatic,C stem,2,2,2,3.306825885151514
+29,proline,aromatic,interior,1,1,1,4.246810214737652
+29,proline,glycine,N stem,1,1,1,3.497913378001235
+3,polar,aliphatic,C stem,10,10,9,3.9087835186284914
+3,polar,aliphatic,N stem,1,1,1,4.132943140184727
+3,polar,aromatic,C stem,32,32,31,3.77487994822121
+3,polar,histidine,C stem,2,2,1,3.410104517769042
+3,polar,negative,C stem,2,2,2,3.5396192150225687
+3,polar,negative,N stem,1,1,1,3.477573291822911
+3,polar,polar,C stem,8,8,8,3.8389207519529642
+3,polar,positive,N stem,3,3,3,2.836693359691589
+3,polar,positive,interior,3,3,3,3.908474211998589
+3,polar,proline,C stem,1,1,1,4.290855975210541
+3,positive,aromatic,C stem,1,1,1,3.943329557620058
+3,positive,aromatic,interior,1,1,1,4.210801467654348
+30,aliphatic,aliphatic,N stem,18,18,18,4.066219576328584
+30,aliphatic,aliphatic,interior,12,12,12,3.793275567459572
+30,aliphatic,aromatic,C stem,5,4,4,3.648026533009871
+30,aliphatic,aromatic,N stem,1,1,1,3.480720327748268
+30,aliphatic,aromatic,interior,3,2,2,3.4564705650684098
+30,aliphatic,glycine,interior,1,1,1,3.8310887486457528
+30,aliphatic,polar,N stem,3,3,3,4.04416450445002
+30,aliphatic,polar,interior,2,2,2,3.904036964578103
+30,aliphatic,positive,interior,3,2,2,3.64947778806634
+30,aliphatic,proline,interior,4,4,4,3.849222761478953
+30,aromatic,aliphatic,C stem,3,3,3,3.6380781178172157
+30,aromatic,aliphatic,N stem,60,59,50,3.877592471923476
+30,aromatic,aliphatic,interior,27,24,23,3.725155889346175
+30,aromatic,aromatic,C stem,46,43,38,3.701140020543062
+30,aromatic,aromatic,N stem,2,2,2,3.399856032918125
+30,aromatic,aromatic,interior,29,29,29,3.3744641757587983
+30,aromatic,cysteine,N stem,1,1,1,3.623066380843719
+30,aromatic,cysteine,interior,1,1,1,3.7972912714196676
+30,aromatic,glycine,N stem,5,5,4,3.6124572725013038
+30,aromatic,glycine,interior,7,7,7,3.8014472079879327
+30,aromatic,histidine,interior,2,2,2,4.0871541798390405
+30,aromatic,negative,C stem,2,2,2,3.2608398662223297
+30,aromatic,negative,N stem,2,2,2,3.800639155811691
+30,aromatic,negative,interior,19,18,18,3.5998385769566403
+30,aromatic,polar,C stem,1,1,1,3.4886299603139337
+30,aromatic,polar,N stem,10,10,9,3.6971009504208254
+30,aromatic,polar,interior,34,31,29,3.7372259621489463
+30,aromatic,positive,C stem,2,2,2,4.111260107495547
+30,aromatic,positive,N stem,8,8,8,3.8514118523125673
+30,aromatic,positive,interior,28,25,22,3.4760716389198416
+30,aromatic,proline,N stem,1,1,1,4.140945716246471
+30,aromatic,proline,interior,2,2,2,3.784670745851719
+30,glycine,aliphatic,interior,2,2,2,3.721539635373619
+30,glycine,glycine,interior,1,1,1,3.6356644564645952
+30,glycine,polar,interior,4,3,3,3.2710566585646563
+30,glycine,positive,interior,1,1,1,4.074117985662663
+30,histidine,aliphatic,N stem,1,1,1,4.366658905845521
+30,histidine,glycine,N stem,1,1,1,3.0536250588439975
+30,histidine,histidine,C stem,1,1,1,2.845826769148115
+30,histidine,polar,interior,1,1,1,2.9162491320187303
+30,negative,aromatic,interior,1,1,1,3.914973563129129
+30,polar,aliphatic,interior,5,5,5,3.486220881967391
+30,polar,aromatic,N stem,2,2,2,2.9634287083717408
+30,polar,aromatic,interior,7,7,7,3.690650658514545
+30,polar,glycine,interior,2,2,2,4.058060688635862
+30,polar,negative,interior,2,2,2,3.2553907717923116
+30,polar,polar,N stem,1,1,1,4.094931745462922
+30,polar,polar,interior,9,7,7,3.143725578516784
+30,polar,positive,interior,5,4,4,3.7746332776916747
+30,polar,proline,interior,2,2,2,3.36156948940115
+30,positive,aliphatic,interior,2,2,2,3.445685070284661
+30,positive,aromatic,interior,3,2,2,3.3206925332325454
+30,positive,glycine,interior,2,2,2,3.359519498793656
+30,positive,negative,interior,2,2,2,3.2483862737216556
+30,positive,polar,interior,6,4,4,3.249202644464391
+30,positive,positive,interior,2,2,2,3.210773453878777
+30,positive,proline,interior,1,1,1,3.5019373209696387
+30,proline,aromatic,C stem,1,1,1,4.3983731083208495
+30,proline,glycine,N stem,1,1,1,3.9594864566001498
+30,proline,negative,interior,1,1,1,4.324938381063947
+30,proline,positive,interior,1,1,1,2.867687047081672
+31,aliphatic,aliphatic,N stem,1,1,1,4.027355956455805
+31,aliphatic,aromatic,N stem,1,1,1,4.40578721683197
+31,aliphatic,aromatic,interior,1,1,1,3.9356719883648954
+31,aromatic,aliphatic,N stem,1,1,1,4.3428600023486865
+31,aromatic,aliphatic,interior,3,3,2,3.8619021701614744
+31,aromatic,aromatic,C stem,1,1,1,3.6992468152314273
+31,aromatic,polar,N stem,1,1,1,4.056283150866069
+31,aromatic,positive,interior,1,1,1,2.8555256959096
+31,histidine,aromatic,C stem,1,1,1,3.7707757822495824
+31,negative,aromatic,C stem,1,1,1,3.0590183065813727
+31,polar,aliphatic,interior,1,1,1,3.5196234173558967
+31,polar,negative,C stem,1,1,1,4.496156247285008
+31,polar,proline,interior,2,2,2,4.307194366856451
+31,positive,positive,interior,1,1,1,3.3415090014393183
+32,glycine,aliphatic,interior,1,1,1,3.87332686459586
+32,glycine,proline,interior,1,1,1,3.6140370778396846
+32A,glycine,negative,interior,2,1,1,3.6409293531662037
+32B,aliphatic,negative,interior,1,1,1,2.7938054692479892
+32C,aliphatic,negative,interior,1,1,1,4.210953573717004
+33,polar,negative,interior,1,1,1,2.960634222594881
+33A,histidine,negative,interior,1,1,1,3.1200033653828
+33A,positive,aromatic,interior,1,1,1,3.426250720539877
+33A,positive,negative,interior,1,1,1,3.4198211941562073
+33A,positive,polar,interior,1,1,1,3.3469253054109225
+34,aliphatic,aliphatic,N stem,3,2,2,4.12688645444945
+34,aliphatic,aromatic,C stem,1,1,1,3.7908462115997223
+34,aliphatic,proline,interior,1,1,1,4.122135975437978
+34,aromatic,aromatic,C stem,1,1,1,4.418957003637848
+34,glycine,negative,interior,1,1,1,3.242400499629865
+34,polar,aromatic,C stem,1,1,1,4.414857415591132
+35,aliphatic,aliphatic,N stem,1,1,1,4.321264976832593
+35,aliphatic,aliphatic,interior,4,2,2,3.586384081352844
+35,aliphatic,aromatic,interior,1,1,1,4.078543367429092
+35,aliphatic,polar,interior,2,2,2,3.703229525224408
+35,aromatic,aliphatic,interior,2,2,2,3.6933126036673736
+35,aromatic,aromatic,interior,1,1,1,3.1379789674247336
+35,aromatic,glycine,interior,1,1,1,4.4480207958147
+35,aromatic,negative,N stem,1,1,1,3.798152972169499
+35,aromatic,polar,interior,1,1,1,3.3469474151829717
+35,cysteine,aliphatic,interior,2,1,1,3.757080134289729
+35,cysteine,aromatic,interior,1,1,1,3.3434271339450454
+35,cysteine,cysteine,interior,2,2,2,2.0465256981773945
+35,cysteine,glycine,interior,1,1,1,3.7296985132849545
+35,cysteine,negative,N stem,1,1,1,4.068249500706662
+35,cysteine,polar,interior,1,1,1,3.1229452444767576
+35,glycine,aliphatic,N stem,2,2,2,4.389234251788695
+35,glycine,aliphatic,interior,9,8,8,3.805430461399494
+35,glycine,aromatic,C stem,1,1,1,3.3558393882902093
+35,glycine,aromatic,interior,3,3,3,3.889639118523974
+35,glycine,glycine,interior,1,1,1,2.9743346613318424
+35,glycine,polar,interior,6,6,6,3.5487218093637707
+35,glycine,positive,interior,2,2,2,3.221274792284006
+35,glycine,proline,interior,1,1,1,2.9216675279880833
+35,histidine,aromatic,interior,1,1,1,3.008695564526275
+35,histidine,positive,N stem,1,1,1,3.7386127106187477
+35,histidine,positive,interior,1,1,1,3.3073676844282045
+35,negative,aliphatic,N stem,2,1,1,3.7665786327150945
+35,negative,aliphatic,interior,6,5,5,3.758323275415386
+35,negative,aromatic,interior,6,6,6,3.9998196251266016
+35,negative,glycine,interior,1,1,1,3.025126278355997
+35,negative,negative,N stem,1,1,1,3.926455016933232
+35,negative,polar,N stem,2,2,1,3.687509489285068
+35,negative,polar,interior,6,6,5,3.195750519204552
+35,negative,positive,N stem,1,1,1,4.332075830361247
+35,negative,positive,interior,4,4,3,3.11822150418597
+35,polar,aliphatic,N stem,9,8,8,4.249039034871269
+35,polar,aliphatic,interior,37,35,32,3.6097756571801263
+35,polar,aromatic,C stem,11,11,10,3.5873892466156065
+35,polar,aromatic,N stem,3,3,3,4.294766697008266
+35,polar,aromatic,interior,25,24,24,3.4313740078586705
+35,polar,cysteine,N stem,1,1,1,4.119868687227786
+35,polar,cysteine,interior,2,2,2,4.1095826744867665
+35,polar,glycine,N stem,5,5,5,4.078753192336912
+35,polar,glycine,interior,18,15,13,3.493651802105405
+35,polar,histidine,N stem,1,1,1,4.378697979993597
+35,polar,histidine,interior,3,3,3,3.6258722418843305
+35,polar,negative,C stem,1,1,1,4.451841866014562
+35,polar,negative,N stem,10,10,10,4.104210531496574
+35,polar,negative,interior,15,14,14,3.268510081815629
+35,polar,polar,C stem,1,1,1,4.037327209924903
+35,polar,polar,N stem,14,12,11,3.955598672175287
+35,polar,polar,interior,40,39,36,3.4347956527836763
+35,polar,positive,N stem,10,10,8,3.8292708902932575
+35,polar,positive,interior,26,26,25,3.3539738010782374
+35,polar,proline,N stem,1,1,1,3.6924079829563796
+35,polar,proline,interior,3,3,3,3.6609880992551758
+35,positive,aliphatic,N stem,3,3,3,4.247059505977107
+35,positive,aliphatic,interior,7,6,6,3.6124268072315107
+35,positive,aromatic,C stem,3,3,3,3.446773481119269
+35,positive,aromatic,interior,8,8,8,3.634716498479204
+35,positive,cysteine,interior,1,1,1,3.5809232502945383
+35,positive,glycine,interior,3,3,3,3.5602092194697987
+35,positive,histidine,C stem,1,1,1,3.3253640402217566
+35,positive,histidine,interior,3,3,3,3.5484873614295283
+35,positive,negative,N stem,6,6,6,4.000987833563369
+35,positive,negative,interior,3,3,3,3.057840170193477
+35,positive,polar,N stem,4,4,4,4.220320660773133
+35,positive,polar,interior,7,6,6,3.0619495999041435
+35,positive,positive,N stem,2,2,2,4.298182177635955
+35,positive,positive,interior,9,7,7,3.341355540138399
+35,positive,proline,interior,1,1,1,3.5932748294557135
+35,proline,glycine,N stem,1,1,1,3.3590995817331786
+36,aliphatic,aliphatic,C stem,2,2,2,3.830593971650271
+36,aliphatic,aliphatic,N stem,91,79,66,3.9092797049567327
+36,aliphatic,aliphatic,interior,47,47,40,3.939530267664097
+36,aliphatic,aromatic,C stem,17,17,15,3.687133698281372
+36,aliphatic,aromatic,N stem,13,13,13,3.626818448785388
+36,aliphatic,aromatic,interior,31,30,29,3.7132217606628863
+36,aliphatic,cysteine,N stem,1,1,1,4.147144042000471
+36,aliphatic,cysteine,interior,1,1,1,4.4848001070281835
+36,aliphatic,glycine,N stem,14,13,12,3.716071942067223
+36,aliphatic,glycine,interior,18,18,16,3.62821501820334
+36,aliphatic,histidine,C stem,2,2,1,3.507640311471306
+36,aliphatic,histidine,N stem,2,2,2,3.98199061206458
+36,aliphatic,histidine,interior,3,3,2,3.287954598367623
+36,aliphatic,negative,C stem,1,1,1,3.721688326552894
+36,aliphatic,negative,N stem,30,30,28,3.688502677305411
+36,aliphatic,negative,interior,15,14,12,3.7566755048759704
+36,aliphatic,polar,N stem,23,23,21,3.786273283608756
+36,aliphatic,polar,interior,32,32,32,3.786541499349
+36,aliphatic,positive,N stem,21,21,21,3.7059585545951172
+36,aliphatic,positive,interior,19,19,17,3.6027781970370607
+36,aliphatic,proline,interior,8,8,8,4.093641092553808
+36,aromatic,aliphatic,C stem,1,1,1,4.134859006060544
+36,aromatic,aliphatic,N stem,22,21,17,3.803889877859794
+36,aromatic,aliphatic,interior,22,19,16,3.6804261677361025
+36,aromatic,aromatic,C stem,5,5,5,3.760531485917432
+36,aromatic,aromatic,interior,23,18,16,3.6214962485276057
+36,aromatic,glycine,N stem,8,8,6,3.5676239120576136
+36,aromatic,glycine,interior,12,12,9,3.4373280110165343
+36,aromatic,histidine,interior,1,1,1,3.5835811697239395
+36,aromatic,negative,C stem,2,2,2,3.3895938112928112
+36,aromatic,negative,N stem,6,6,5,4.112315469757248
+36,aromatic,negative,interior,5,5,5,3.532304411889613
+36,aromatic,polar,C stem,5,5,4,3.4746478454755794
+36,aromatic,polar,N stem,9,9,9,3.728286262651415
+36,aromatic,polar,interior,15,14,13,3.4539107835426703
+36,aromatic,positive,C stem,1,1,1,3.5500042253495976
+36,aromatic,positive,N stem,7,7,6,3.7862698849469916
+36,aromatic,positive,interior,14,12,11,3.6500313669982396
+36,aromatic,proline,interior,9,8,7,3.696486679086124
+36,glycine,aliphatic,interior,5,4,4,3.888244159593728
+36,glycine,negative,interior,1,1,1,3.7869811195726855
+36,glycine,polar,N stem,1,1,1,4.173716569198247
+36,glycine,polar,interior,3,3,3,3.8629341574068228
+36,glycine,positive,N stem,2,2,2,4.428349582066036
+36,glycine,positive,interior,1,1,1,3.3214528447653757
+36,histidine,aliphatic,N stem,2,2,1,4.247210526420991
+36,histidine,aliphatic,interior,2,2,2,3.5359450735377376
+36,histidine,aromatic,interior,3,3,2,2.813708051513908
+36,histidine,glycine,interior,1,1,1,3.0317879213427834
+36,histidine,negative,interior,2,2,2,3.0496701420174506
+36,histidine,polar,N stem,1,1,1,4.391298327374264
+36,histidine,polar,interior,1,1,1,3.544097205213197
+36,histidine,positive,N stem,2,2,2,4.1260308240499155
+36,histidine,positive,interior,3,3,2,3.7019502515933476
+36,histidine,proline,interior,2,2,2,3.274267715334614
+36,negative,aliphatic,N stem,6,6,6,4.204710496105792
+36,negative,aliphatic,interior,11,11,11,3.420186817507182
+36,negative,aromatic,interior,13,12,12,3.5865370269526826
+36,negative,glycine,N stem,2,2,2,4.2656672327730405
+36,negative,glycine,interior,5,5,5,3.575419962469571
+36,negative,histidine,interior,1,1,1,3.196198523246014
+36,negative,negative,N stem,5,5,5,4.006018617826426
+36,negative,negative,interior,4,4,4,3.9950145289960726
+36,negative,polar,N stem,2,2,2,4.335252072200336
+36,negative,polar,interior,17,13,13,3.61604352254941
+36,negative,positive,N stem,4,4,4,3.9618335250009022
+36,negative,positive,interior,12,10,10,3.307519043183442
+36,negative,proline,interior,8,8,8,3.7344739502642206
+36,polar,aliphatic,N stem,25,23,22,3.9751166095473973
+36,polar,aliphatic,interior,53,49,39,3.5969972458473682
+36,polar,aromatic,C stem,5,5,5,3.2926383033859805
+36,polar,aromatic,N stem,2,2,2,3.7404570859475514
+36,polar,aromatic,interior,59,57,52,3.570474582687158
+36,polar,cysteine,N stem,1,1,1,3.314889289252357
+36,polar,cysteine,interior,9,5,3,3.2524995647417696
+36,polar,glycine,N stem,11,10,10,4.009114701278484
+36,polar,glycine,interior,35,31,31,3.4830176500989323
+36,polar,histidine,interior,6,6,6,3.42289160469319
+36,polar,negative,N stem,13,13,13,4.10348060835475
+36,polar,negative,interior,18,17,17,3.584686717061889
+36,polar,polar,N stem,28,25,24,3.8080011571954375
+36,polar,polar,interior,52,48,42,3.5517188496517273
+36,polar,positive,N stem,29,29,26,3.981434283527742
+36,polar,positive,interior,46,44,39,3.3601959502083627
+36,polar,proline,N stem,1,1,1,3.631058385650111
+36,polar,proline,interior,23,23,23,3.4741613804148286
+36,positive,aliphatic,N stem,2,2,2,3.789023562817402
+36,positive,aliphatic,interior,13,13,12,3.3743764852630216
+36,positive,aromatic,C stem,1,1,1,3.8441400858969685
+36,positive,aromatic,interior,12,11,10,3.662454964342888
+36,positive,glycine,N stem,3,3,3,3.6414724521249515
+36,positive,glycine,interior,3,3,3,3.1606674745169574
+36,positive,histidine,interior,1,1,1,2.817885909684777
+36,positive,negative,C stem,1,1,1,3.066559309715042
+36,positive,negative,N stem,5,5,5,4.147951841596088
+36,positive,negative,interior,5,5,5,3.592130779607536
+36,positive,polar,N stem,2,2,2,3.8984506551223066
+36,positive,polar,interior,17,15,15,3.6500648128093647
+36,positive,positive,N stem,3,3,3,4.149541874020179
+36,positive,positive,interior,4,4,4,3.2888187295891615
+36,positive,proline,interior,4,4,4,3.6459749961926637
+36,proline,aliphatic,N stem,6,6,6,4.014254665455222
+36,proline,aliphatic,interior,3,3,2,3.601918192953003
+36,proline,aromatic,C stem,1,1,1,3.4354873016793417
+36,proline,aromatic,N stem,1,1,1,3.112926918512543
+36,proline,cysteine,interior,1,1,1,3.20664887382451
+36,proline,glycine,interior,3,2,2,3.825107643055777
+36,proline,negative,N stem,4,4,4,3.455066401857047
+36,proline,negative,interior,1,1,1,3.453045322610175
+36,proline,polar,N stem,2,2,2,4.024338872515864
+36,proline,polar,interior,1,1,1,4.440018581042201
+36,proline,positive,N stem,1,1,1,3.877974342359681
+36,proline,positive,interior,3,3,3,3.977697013005226
+36,unknown,unknown,interior,1,1,1,4.1722842664420625
+37,aliphatic,aliphatic,C stem,1,1,1,4.161549480974603
+37,aliphatic,aliphatic,N stem,25,21,21,3.8452471844933847
+37,aliphatic,aliphatic,interior,17,17,13,3.68825431634277
+37,aliphatic,aromatic,C stem,4,4,4,4.034495857436048
+37,aliphatic,aromatic,N stem,5,5,5,3.176279462573521
+37,aliphatic,aromatic,interior,15,12,10,3.706407458206866
+37,aliphatic,glycine,N stem,4,4,4,3.4489708427453767
+37,aliphatic,glycine,interior,6,6,5,4.000191921708922
+37,aliphatic,histidine,interior,2,2,2,3.4926059266343934
+37,aliphatic,negative,N stem,2,2,2,3.355148865259328
+37,aliphatic,negative,interior,6,6,6,3.7379720460918406
+37,aliphatic,polar,N stem,16,16,14,3.399428653919939
+37,aliphatic,polar,interior,13,11,9,3.7225853222682828
+37,aliphatic,positive,N stem,4,4,3,3.12234849208113
+37,aliphatic,positive,interior,8,8,6,3.5193280935121636
+37,aliphatic,proline,interior,1,1,1,3.854814781542691
+37,aromatic,aliphatic,C stem,9,9,9,3.916373020425625
+37,aromatic,aliphatic,N stem,273,244,184,3.8166547651818554
+37,aromatic,aliphatic,interior,118,108,91,3.8032234146766593
+37,aromatic,aromatic,C stem,146,144,120,3.783278691615826
+37,aromatic,aromatic,N stem,9,9,9,3.4675548112438737
+37,aromatic,aromatic,interior,94,83,70,3.6984736228889274
+37,aromatic,cysteine,N stem,4,4,4,3.3448694199242435
+37,aromatic,cysteine,interior,13,13,11,3.8810537046160745
+37,aromatic,glycine,N stem,53,52,45,3.497813284864845
+37,aromatic,glycine,interior,48,46,40,3.832644796269045
+37,aromatic,histidine,C stem,3,3,3,3.7989857053972664
+37,aromatic,histidine,N stem,5,5,5,3.5213938536292986
+37,aromatic,histidine,interior,12,11,10,3.708734551051169
+37,aromatic,negative,C stem,37,37,34,3.898527642885516
+37,aromatic,negative,N stem,97,97,87,3.392787391046195
+37,aromatic,negative,interior,48,47,38,3.7240043588113423
+37,aromatic,polar,C stem,10,10,10,3.9864823400551375
+37,aromatic,polar,N stem,86,83,78,3.4965870467961575
+37,aromatic,polar,interior,118,101,90,3.673331183555358
+37,aromatic,positive,C stem,2,2,2,3.517559179088158
+37,aromatic,positive,N stem,106,103,91,3.4167584273790204
+37,aromatic,positive,interior,90,86,76,3.644356594919019
+37,aromatic,proline,C stem,1,1,1,3.5398547992820286
+37,aromatic,proline,N stem,6,6,6,3.7401749223241847
+37,aromatic,proline,interior,41,38,37,3.732144317095389
+37,cysteine,aliphatic,N stem,1,1,1,3.6615513105786146
+37,cysteine,aliphatic,interior,1,1,1,3.3272200107597323
+37,cysteine,aromatic,C stem,1,1,1,4.486074676150633
+37,cysteine,aromatic,interior,1,1,1,3.5258933619722526
+37,cysteine,cysteine,N stem,1,1,1,2.053288338251598
+37,cysteine,cysteine,interior,2,2,2,2.02465276234609
+37,cysteine,histidine,N stem,1,1,1,2.9324116354973224
+37,cysteine,polar,N stem,2,2,2,2.9051452687597203
+37,cysteine,polar,interior,1,1,1,4.192980085810089
+37,glycine,aliphatic,N stem,3,3,3,3.2828568742126243
+37,glycine,aliphatic,interior,5,5,5,3.938299137499837
+37,glycine,aromatic,interior,2,2,2,3.836724380646454
+37,glycine,glycine,interior,1,1,1,3.8813945947300925
+37,glycine,negative,N stem,3,3,3,3.267787040605865
+37,glycine,negative,interior,2,1,1,3.5552059575001254
+37,glycine,polar,N stem,3,3,3,3.1492568399492114
+37,glycine,polar,interior,6,5,5,3.709218586691018
+37,glycine,positive,N stem,3,3,2,2.880844076179887
+37,glycine,positive,interior,9,5,4,3.60442220327547
+37,glycine,proline,interior,1,1,1,3.587943422073432
+37,histidine,aliphatic,N stem,8,7,7,4.057785355495185
+37,histidine,aliphatic,interior,7,6,6,3.6885722424417557
+37,histidine,aromatic,C stem,5,5,5,3.8261040932983974
+37,histidine,aromatic,interior,4,4,4,3.816257558260776
+37,histidine,glycine,N stem,1,1,1,3.649713550403645
+37,histidine,glycine,interior,3,3,3,3.487835300489905
+37,histidine,negative,N stem,2,2,2,3.9063336716071255
+37,histidine,negative,interior,1,1,1,3.7205152868923936
+37,histidine,polar,C stem,1,1,1,2.8882001315698327
+37,histidine,polar,N stem,3,3,3,3.0463079149773313
+37,histidine,polar,interior,5,4,4,3.7171906016959975
+37,histidine,positive,N stem,7,7,7,3.3932601216505547
+37,histidine,positive,interior,5,5,5,3.638908912448089
+37,histidine,proline,interior,1,1,1,3.4618539830558754
+37,negative,aliphatic,N stem,9,9,8,3.6051523474219707
+37,negative,aliphatic,interior,8,8,7,3.8003489300937634
+37,negative,aromatic,C stem,2,2,2,3.2886581956364553
+37,negative,aromatic,N stem,1,1,1,3.3230392715103534
+37,negative,aromatic,interior,10,8,8,3.3903235394054407
+37,negative,glycine,N stem,5,5,5,3.3364545301341457
+37,negative,glycine,interior,4,4,4,3.516387568531041
+37,negative,histidine,interior,2,2,2,3.8136473409275764
+37,negative,negative,N stem,5,5,5,3.076962944678984
+37,negative,negative,interior,6,6,6,3.7535730695699256
+37,negative,polar,N stem,6,6,5,3.0978577987746263
+37,negative,polar,interior,11,10,9,3.6236138322122686
+37,negative,positive,N stem,8,8,7,3.1104577782249847
+37,negative,positive,interior,7,5,4,3.3888946113856764
+37,negative,proline,interior,4,4,4,3.6525148654429183
+37,polar,aliphatic,N stem,49,46,43,3.5787642226740695
+37,polar,aliphatic,interior,44,38,37,3.7606367186179526
+37,polar,aromatic,C stem,6,6,6,3.0214467096115105
+37,polar,aromatic,N stem,13,13,13,3.2764228061501433
+37,polar,aromatic,interior,46,41,36,3.5986008171076884
+37,polar,glycine,N stem,13,13,12,3.4099150964543394
+37,polar,glycine,interior,35,33,29,3.550275475654565
+37,polar,histidine,N stem,5,5,5,3.34761853553265
+37,polar,histidine,interior,2,2,2,3.637407232119819
+37,polar,negative,N stem,25,24,24,3.1252908249425944
+37,polar,negative,interior,21,20,20,3.654698603994303
+37,polar,polar,N stem,33,32,30,3.30043953683375
+37,polar,polar,interior,52,49,46,3.539016922131897
+37,polar,positive,N stem,36,36,33,3.1578671484199705
+37,polar,positive,interior,27,26,25,3.56348542932188
+37,polar,proline,interior,7,7,7,3.675909632290846
+37,positive,aliphatic,N stem,4,4,4,3.6769344908967803
+37,positive,aliphatic,interior,7,5,4,3.966671051531315
+37,positive,aromatic,C stem,5,5,4,3.7491743234745973
+37,positive,aromatic,interior,4,4,4,3.408743787148995
+37,positive,glycine,N stem,3,3,3,3.2928460375358264
+37,positive,glycine,interior,5,5,5,3.8804102117696266
+37,positive,negative,N stem,4,4,4,2.876074499732795
+37,positive,negative,interior,4,4,4,3.8330083674934654
+37,positive,polar,N stem,10,7,6,3.3508179252848285
+37,positive,polar,interior,6,6,6,3.2839380068638264
+37,positive,positive,N stem,2,2,2,3.397683673915866
+37,positive,positive,interior,5,5,4,3.807040279894255
+37,proline,aliphatic,N stem,1,1,1,3.8340273864436605
+37,proline,aliphatic,interior,2,2,2,3.9322413207778277
+37,proline,aromatic,interior,1,1,1,3.5750537058903054
+37,proline,glycine,N stem,1,1,1,3.258035144070731
+37,proline,glycine,interior,3,3,3,4.316468388729273
+37,proline,negative,N stem,1,1,1,3.417866732334659
+37,proline,polar,N stem,1,1,1,4.140018719764438
+37,proline,positive,N stem,4,4,4,3.632556921649077
+37,proline,positive,interior,2,2,2,3.844386291941876
+37,unknown,unknown,N stem,1,1,1,3.4784907646851715
+38,aliphatic,aliphatic,C stem,10,10,10,4.213142917312314
+38,aliphatic,aliphatic,N stem,541,320,242,3.6412106554688632
+38,aliphatic,aliphatic,interior,169,126,107,3.843190046462914
+38,aliphatic,aromatic,C stem,121,121,103,3.9478268065605566
+38,aliphatic,aromatic,N stem,21,21,21,3.2773334571963475
+38,aliphatic,aromatic,interior,171,147,115,3.728889579714263
+38,aliphatic,cysteine,interior,36,36,35,3.952061036864404
+38,aliphatic,glycine,N stem,65,62,52,3.154937620963601
+38,aliphatic,glycine,interior,65,57,48,3.7125652622302705
+38,aliphatic,histidine,C stem,1,1,1,3.0752341467602107
+38,aliphatic,histidine,N stem,13,13,13,3.5732009376580476
+38,aliphatic,histidine,interior,6,5,5,3.4452195047841623
+38,aliphatic,negative,N stem,84,83,80,2.911794631699842
+38,aliphatic,negative,interior,32,31,29,3.8631084960599553
+38,aliphatic,polar,N stem,158,143,111,3.43515128442647
+38,aliphatic,polar,interior,92,82,72,3.7454398862331018
+38,aliphatic,positive,N stem,98,94,79,3.246867042514273
+38,aliphatic,positive,interior,24,24,23,3.9331571711276165
+38,aliphatic,proline,N stem,11,11,10,3.277084040779164
+38,aliphatic,proline,interior,26,26,26,3.878282092847182
+38,aromatic,aliphatic,C stem,2,2,2,3.671374338312984
+38,aromatic,aliphatic,N stem,91,49,41,3.6356125807692283
+38,aromatic,aliphatic,interior,43,27,24,3.572956659939518
+38,aromatic,aromatic,C stem,30,30,24,3.695313422755478
+38,aromatic,aromatic,N stem,1,1,1,2.743776412173558
+38,aromatic,aromatic,interior,23,20,19,3.6535028443755255
+38,aromatic,cysteine,interior,9,5,3,3.3988866758103518
+38,aromatic,glycine,N stem,25,24,19,3.008215624435729
+38,aromatic,glycine,interior,9,9,7,3.4051282974089037
+38,aromatic,histidine,interior,4,4,4,3.389502152393733
+38,aromatic,negative,C stem,1,1,1,2.2810661836299433
+38,aromatic,negative,N stem,3,3,3,3.2697796800868875
+38,aromatic,negative,interior,11,11,8,3.5099052936766224
+38,aromatic,polar,N stem,18,17,15,3.2454338617258616
+38,aromatic,polar,interior,25,20,18,3.5492843449418876
+38,aromatic,positive,N stem,17,15,14,3.453209353839886
+38,aromatic,positive,interior,13,13,13,3.5921295881493083
+38,aromatic,proline,N stem,1,1,1,3.1875434114690857
+38,aromatic,proline,interior,15,13,10,3.6779150019262854
+38,cysteine,aliphatic,C stem,1,1,1,3.50517751889972
+38,cysteine,aliphatic,N stem,52,27,24,3.71035367752003
+38,cysteine,aliphatic,interior,13,10,9,3.8580700551239366
+38,cysteine,aromatic,C stem,17,17,17,3.557220401031632
+38,cysteine,aromatic,interior,16,15,14,3.781816771462942
+38,cysteine,cysteine,N stem,1,1,1,2.080130703321308
+38,cysteine,cysteine,interior,25,25,22,2.218980369202137
+38,cysteine,glycine,N stem,6,6,6,3.1268138038635485
+38,cysteine,glycine,interior,5,5,4,3.779312820265287
+38,cysteine,histidine,N stem,1,1,1,2.7780419363285356
+38,cysteine,histidine,interior,2,1,1,3.5477048809589133
+38,cysteine,negative,N stem,13,13,13,3.0003742670507103
+38,cysteine,negative,interior,1,1,1,3.413612895452564
+38,cysteine,polar,N stem,6,5,5,3.229066804124552
+38,cysteine,polar,interior,13,9,8,3.571999727608326
+38,cysteine,positive,N stem,3,3,3,2.93515986976956
+38,cysteine,positive,interior,5,5,5,3.881978361999032
+38,cysteine,proline,N stem,1,1,1,3.4756636508874097
+38,cysteine,proline,interior,1,1,1,4.309276505400874
+38,glycine,aliphatic,N stem,75,38,35,3.6394061068777637
+38,glycine,aliphatic,interior,12,11,11,3.7072935144075116
+38,glycine,aromatic,C stem,11,11,10,4.069218995380054
+38,glycine,aromatic,N stem,2,2,2,3.0823199120721396
+38,glycine,aromatic,interior,9,9,6,3.872253853850018
+38,glycine,cysteine,N stem,1,1,1,2.7164104991698172
+38,glycine,glycine,N stem,6,6,4,3.0322654592989093
+38,glycine,glycine,interior,12,9,9,3.5039365340947466
+38,glycine,histidine,N stem,3,3,3,3.727064434059356
+38,glycine,negative,N stem,7,7,7,2.9151085782451056
+38,glycine,polar,N stem,10,9,7,3.163436959606724
+38,glycine,polar,interior,5,5,5,3.804439458243099
+38,glycine,positive,N stem,14,13,13,3.1200173258250374
+38,glycine,positive,interior,3,3,3,3.5812772735686633
+38,glycine,proline,interior,2,2,2,4.009695585037038
+38,histidine,aliphatic,C stem,1,1,1,3.4731585048770794
+38,histidine,aliphatic,N stem,19,10,8,3.813890757470701
+38,histidine,aliphatic,interior,1,1,1,3.514940682287558
+38,histidine,aromatic,C stem,7,7,5,3.954590923242466
+38,histidine,aromatic,interior,10,7,6,3.595758436604575
+38,histidine,glycine,N stem,3,3,2,2.939669612920676
+38,histidine,glycine,interior,2,2,1,2.9233630244597206
+38,histidine,histidine,N stem,1,1,1,3.1783059953377535
+38,histidine,negative,N stem,1,1,1,2.8141302386350207
+38,histidine,negative,interior,1,1,1,3.0454800935156325
+38,histidine,polar,N stem,4,3,3,3.2007269473260287
+38,histidine,polar,interior,4,3,3,3.1922997130804185
+38,histidine,positive,N stem,2,2,2,2.7662974896615324
+38,histidine,positive,interior,1,1,1,3.0297915769900756
+38,histidine,proline,interior,2,2,2,3.620736146431593
+38,negative,aliphatic,N stem,47,30,30,3.6146699403864155
+38,negative,aliphatic,interior,5,5,5,3.78509734729993
+38,negative,aromatic,C stem,9,9,9,3.755969103695782
+38,negative,aromatic,N stem,3,3,3,3.3342810484161354
+38,negative,aromatic,interior,4,4,4,4.000336996247626
+38,negative,cysteine,interior,2,2,2,4.015046691111308
+38,negative,glycine,N stem,7,6,6,3.205398849538771
+38,negative,glycine,interior,6,5,5,3.5717464622891733
+38,negative,histidine,N stem,2,2,2,3.829925314320391
+38,negative,negative,N stem,8,8,8,3.1106181347952906
+38,negative,negative,interior,2,2,2,4.407043219816111
+38,negative,polar,N stem,14,12,12,3.560755041562556
+38,negative,polar,interior,7,7,7,3.187464904720094
+38,negative,positive,N stem,10,10,10,3.0548726467170098
+38,negative,positive,interior,7,5,5,3.3006475557503796
+38,negative,proline,N stem,1,1,1,3.3367302857737857
+38,negative,proline,interior,3,3,3,3.1161732347460505
+38,polar,aliphatic,C stem,1,1,1,3.9787467876204436
+38,polar,aliphatic,N stem,184,112,97,3.6295958257363283
+38,polar,aliphatic,interior,50,38,34,3.642691837082643
+38,polar,aromatic,C stem,42,42,35,3.7736304500510904
+38,polar,aromatic,N stem,12,12,12,3.4486791475537526
+38,polar,aromatic,interior,50,42,36,3.663818423241214
+38,polar,cysteine,N stem,2,2,2,2.851262592625399
+38,polar,cysteine,interior,8,8,8,3.7104881193289976
+38,polar,glycine,N stem,18,18,17,3.0388681464080287
+38,polar,glycine,interior,18,18,16,3.0767600739406977
+38,polar,histidine,N stem,11,11,10,3.6764151951388233
+38,polar,negative,N stem,22,22,18,2.833155483312673
+38,polar,negative,interior,13,13,10,3.232086324890923
+38,polar,polar,N stem,60,49,48,3.5821117830478117
+38,polar,polar,interior,33,28,25,3.5885515452013053
+38,polar,positive,N stem,41,39,33,3.0245699120019287
+38,polar,positive,interior,13,11,10,3.614955926364088
+38,polar,proline,N stem,5,5,5,3.4352734058639482
+38,polar,proline,interior,9,9,8,3.3740818195247737
+38,positive,aliphatic,N stem,26,22,22,3.830201135228255
+38,positive,aliphatic,interior,8,6,6,3.4833214213354338
+38,positive,aromatic,C stem,3,3,3,3.62776590020326
+38,positive,aromatic,N stem,7,7,7,3.00304682889838
+38,positive,aromatic,interior,7,5,5,3.634002086756328
+38,positive,cysteine,N stem,3,3,3,2.978489621697626
+38,positive,cysteine,interior,5,5,5,3.839899091081952
+38,positive,glycine,interior,3,2,2,3.4690918895795573
+38,positive,negative,N stem,10,10,10,2.977103580422756
+38,positive,negative,interior,3,3,3,3.7215929686276543
+38,positive,polar,N stem,10,8,8,3.548068090476563
+38,positive,polar,interior,9,7,7,3.2071350812835795
+38,positive,positive,N stem,9,9,9,3.1804219026800093
+38,positive,positive,interior,4,4,4,3.320413052107623
+38,positive,proline,interior,5,5,5,3.3721383180897297
+38,proline,aliphatic,N stem,21,12,11,3.785730007820758
+38,proline,aliphatic,interior,7,4,4,3.9638534805416232
+38,proline,aromatic,C stem,4,4,4,4.151233775967915
+38,proline,aromatic,interior,3,3,3,4.08990874602591
+38,proline,glycine,N stem,1,1,1,2.8057173770713164
+38,proline,glycine,interior,3,3,3,3.778790368119008
+38,proline,negative,N stem,2,2,2,3.7119505099864636
+38,proline,negative,interior,1,1,1,3.8965079237696902
+38,proline,polar,N stem,6,5,5,3.3616124969646237
+38,proline,polar,interior,1,1,1,4.138904444415214
+38,proline,positive,N stem,3,3,3,3.2837638752389204
+38,proline,positive,interior,6,5,5,3.6375833037045755
+38,proline,proline,interior,1,1,1,3.946145714491529
+38,unknown,unknown,N stem,3,1,1,3.6522546666545637
+39,aliphatic,aliphatic,C stem,1,1,1,4.289257511504761
+39,aliphatic,aliphatic,N stem,978,616,430,3.6129491777600924
+39,aliphatic,aliphatic,interior,41,41,35,3.923986494268744
+39,aliphatic,aromatic,C stem,204,202,163,4.084392794112801
+39,aliphatic,aromatic,N stem,32,31,30,3.639536087572667
+39,aliphatic,aromatic,interior,31,31,28,3.8649917894088657
+39,aliphatic,cysteine,N stem,2,2,2,3.404176249237011
+39,aliphatic,cysteine,interior,15,15,14,3.8253139127177875
+39,aliphatic,glycine,N stem,51,51,45,3.779519480636103
+39,aliphatic,glycine,interior,1,1,1,3.2858455532784863
+39,aliphatic,histidine,C stem,1,1,1,3.5677910355008278
+39,aliphatic,histidine,N stem,22,22,19,3.4188621331697404
+39,aliphatic,negative,N stem,15,15,14,3.799691146081653
+39,aliphatic,polar,N stem,187,175,142,3.513909737917792
+39,aliphatic,polar,interior,2,2,2,3.612388692233024
+39,aliphatic,positive,N stem,65,62,57,3.710051809739784
+39,aliphatic,positive,interior,1,1,1,4.232710833496657
+39,aliphatic,proline,N stem,10,10,10,4.048369465685572
+39,aliphatic,proline,interior,8,8,8,3.795147434615293
+39,aromatic,aliphatic,N stem,3,3,3,3.821086306235086
+39,aromatic,aromatic,interior,1,1,1,3.8619637491825305
+39,aromatic,histidine,N stem,1,1,1,3.396354074592342
+39,aromatic,polar,N stem,2,2,2,3.6974057161151195
+39,aromatic,positive,N stem,2,2,2,3.535577318842349
+39,histidine,aliphatic,N stem,2,1,1,3.2418171952609036
+39,polar,aliphatic,N stem,13,9,9,3.6515472574149066
+39,polar,aromatic,C stem,5,5,5,4.17645601839912
+39,polar,polar,N stem,2,2,2,3.279086719412823
+39,polar,positive,N stem,1,1,1,3.446394202641362
+39,positive,aliphatic,N stem,2,1,1,3.6713556414922213
+39,positive,negative,N stem,1,1,1,3.1353463923464537
+39,unknown,unknown,N stem,1,1,1,3.431846441786113
+4,aliphatic,aliphatic,C stem,39,39,35,3.670498232798659
+4,aliphatic,aliphatic,N stem,898,579,401,3.8519534765500154
+4,aliphatic,aliphatic,interior,5,5,4,4.012547245959139
+4,aliphatic,aromatic,C stem,470,469,345,3.582101290885461
+4,aliphatic,aromatic,N stem,15,15,14,3.879832247850057
+4,aliphatic,aromatic,interior,1,1,1,3.508391796820873
+4,aliphatic,glycine,C stem,6,6,5,4.070375187845247
+4,aliphatic,glycine,N stem,31,31,26,3.7978324273893076
+4,aliphatic,histidine,C stem,16,16,13,3.5327890397914743
+4,aliphatic,histidine,N stem,20,20,17,3.9709302864947396
+4,aliphatic,negative,C stem,23,23,23,3.7876601432285657
+4,aliphatic,negative,N stem,8,8,8,3.91368852344917
+4,aliphatic,polar,C stem,75,75,70,3.5619645733908882
+4,aliphatic,polar,N stem,167,157,130,3.9324831763216803
+4,aliphatic,positive,C stem,4,4,4,3.6658582500963606
+4,aliphatic,positive,N stem,55,53,49,4.0337114077378216
+4,aliphatic,positive,interior,3,3,3,3.3543411457512575
+4,aliphatic,proline,C stem,5,5,5,3.800365619170428
+4,aliphatic,proline,N stem,5,5,5,3.7149019129732053
+4,aliphatic,unknown,C stem,1,1,1,3.5583392193550063
+4,aliphatic,unknown,N stem,2,1,1,3.9542728630340633
+40,aliphatic,aliphatic,C stem,6,6,5,3.8038001230890512
+40,aliphatic,aliphatic,N stem,94,91,82,2.906454548577043
+40,aliphatic,aliphatic,interior,16,13,12,3.8326304443986867
+40,aliphatic,aromatic,C stem,72,72,66,3.497270060857182
+40,aliphatic,aromatic,N stem,4,4,4,3.4333184271791546
+40,aliphatic,aromatic,interior,7,7,6,3.647316165213953
+40,aliphatic,cysteine,interior,3,3,3,4.232336708818013
+40,aliphatic,glycine,N stem,1,1,1,4.024012052665868
+40,aliphatic,glycine,interior,3,3,3,3.9869681534681605
+40,aliphatic,histidine,N stem,4,4,3,3.0817569984746216
+40,aliphatic,polar,N stem,16,15,15,2.9467987396244
+40,aliphatic,polar,interior,5,4,3,4.103461664605943
+40,aliphatic,positive,N stem,5,5,4,3.004669282426834
+40,aliphatic,proline,interior,3,3,3,3.8416223124967925
+40,aromatic,aliphatic,C stem,1,1,1,3.4392291287438224
+40,aromatic,aliphatic,N stem,9,8,8,2.8547386824942347
+40,aromatic,aliphatic,interior,4,3,3,3.555223698832662
+40,aromatic,aromatic,C stem,2,2,2,3.4035223416518647
+40,aromatic,aromatic,interior,3,3,3,3.6594366801201983
+40,aromatic,glycine,N stem,3,3,3,3.632304842922841
+40,aromatic,glycine,interior,2,1,1,3.654289796043294
+40,aromatic,negative,C stem,1,1,1,2.726875423813858
+40,aromatic,negative,N stem,1,1,1,4.302706241425275
+40,aromatic,polar,N stem,7,6,6,3.4504299467322412
+40,aromatic,polar,interior,2,2,2,3.6784742064214533
+40,aromatic,positive,N stem,6,6,6,3.7987772056502656
+40,aromatic,positive,interior,1,1,1,2.4628319065661004
+40,aromatic,proline,N stem,1,1,1,3.644981755784246
+40,aromatic,proline,interior,3,2,2,3.731714468974047
+40,cysteine,polar,N stem,1,1,1,2.782735883981806
+40,glycine,aliphatic,C stem,7,7,7,4.253616398252257
+40,glycine,aliphatic,N stem,379,356,270,2.956603294623063
+40,glycine,aliphatic,interior,29,29,27,3.794265306431599
+40,glycine,aromatic,C stem,220,220,170,3.7907545550592303
+40,glycine,aromatic,N stem,16,16,16,3.4786293178880876
+40,glycine,aromatic,interior,25,25,23,3.6540881142364596
+40,glycine,cysteine,N stem,2,2,2,3.6386599473933106
+40,glycine,cysteine,interior,11,11,10,3.690520409413699
+40,glycine,glycine,N stem,10,10,9,2.8832652817898565
+40,glycine,histidine,C stem,1,1,1,3.1023068773253333
+40,glycine,histidine,N stem,14,14,13,2.8582069430113353
+40,glycine,negative,N stem,7,7,7,3.6422155826973786
+40,glycine,polar,N stem,89,89,77,2.860464651822933
+40,glycine,polar,interior,2,2,2,3.8513765613341304
+40,glycine,positive,N stem,10,10,8,2.841552103452806
+40,glycine,positive,interior,1,1,1,3.704977597773026
+40,glycine,proline,interior,6,6,6,3.8480608548185207
+40,histidine,polar,N stem,2,1,1,4.3715361404889475
+40,histidine,positive,N stem,1,1,1,2.90138466942941
+40,negative,histidine,N stem,2,2,2,2.712295343291751
+40,negative,polar,N stem,1,1,1,2.8889335402532192
+40,polar,aliphatic,C stem,2,2,2,3.5193556382827937
+40,polar,aliphatic,N stem,43,42,34,2.9730671138779785
+40,polar,aliphatic,interior,16,13,10,3.8754630798589584
+40,polar,aromatic,C stem,25,25,18,3.1657862453501866
+40,polar,aromatic,N stem,1,1,1,3.7104785405658944
+40,polar,aromatic,interior,6,6,6,3.803551123211557
+40,polar,cysteine,N stem,3,3,3,4.018592890560442
+40,polar,cysteine,interior,3,3,3,3.135502909077854
+40,polar,glycine,N stem,13,13,11,2.9822430251465093
+40,polar,glycine,interior,3,3,3,3.787138261472867
+40,polar,histidine,C stem,1,1,1,2.7269123564940627
+40,polar,histidine,N stem,1,1,1,2.6103128165030345
+40,polar,negative,N stem,5,5,5,3.1181779634903677
+40,polar,negative,interior,1,1,1,3.180906788951858
+40,polar,polar,N stem,11,11,11,2.8369802749994943
+40,polar,polar,interior,13,9,6,3.6012985167369362
+40,polar,positive,N stem,10,10,10,3.3941162258791477
+40,polar,positive,interior,6,6,5,3.636880333095533
+40,polar,proline,N stem,4,4,4,3.6153732008185893
+40,polar,proline,interior,7,7,5,3.8808783436374235
+40,positive,aliphatic,N stem,5,5,5,3.1822238648276424
+40,positive,aliphatic,interior,3,3,3,3.120412417066241
+40,positive,aromatic,N stem,1,1,1,2.8595302061702377
+40,positive,aromatic,interior,3,2,2,3.5357879969631494
+40,positive,cysteine,interior,1,1,1,4.219595241252408
+40,positive,glycine,C stem,1,1,1,3.0655758023575346
+40,positive,glycine,N stem,1,1,1,4.241869163470274
+40,positive,glycine,interior,3,2,2,3.19993922777168
+40,positive,histidine,N stem,2,2,2,2.872362437097228
+40,positive,negative,N stem,1,1,1,2.7932400541306865
+40,positive,negative,interior,1,1,1,3.8446431563930616
+40,positive,polar,C stem,2,2,2,4.040288108717768
+40,positive,polar,N stem,6,6,5,2.8441373119779954
+40,positive,polar,interior,3,2,2,3.161858930752382
+40,positive,positive,N stem,2,2,2,3.440399349570379
+40,positive,positive,interior,2,1,1,3.5344142371251497
+40,unknown,unknown,N stem,1,1,1,2.8863773142124027
+41,aromatic,aliphatic,N stem,11,11,11,4.130748301254652
+41,aromatic,aliphatic,interior,21,21,20,4.128567947706523
+41,aromatic,aromatic,C stem,4,4,4,3.9696100313258342
+41,aromatic,aromatic,N stem,3,3,3,3.814754772713034
+41,aromatic,aromatic,interior,13,13,13,3.9314385647535235
+41,aromatic,cysteine,interior,1,1,1,3.6128807065830455
+41,aromatic,histidine,N stem,3,3,3,3.9449175944104056
+41,aromatic,polar,N stem,10,10,10,4.230155240258
+41,aromatic,polar,interior,1,1,1,3.7851538938331224
+41,aromatic,proline,interior,3,3,3,3.750724254023011
+42,aliphatic,aliphatic,C stem,1,1,1,3.9348641653810623
+42,aliphatic,aliphatic,N stem,14,14,14,4.159152894614219
+42,aliphatic,aliphatic,interior,12,11,11,3.989728026040151
+42,aliphatic,aromatic,C stem,17,17,17,3.8581264566510933
+42,aliphatic,aromatic,interior,3,3,3,3.6927319448842426
+42,aliphatic,glycine,interior,1,1,1,4.1734592366524925
+42,aliphatic,histidine,N stem,1,1,1,4.3854289413921625
+42,aliphatic,negative,interior,1,1,1,4.268972124528344
+42,aliphatic,polar,N stem,1,1,1,4.1359648209335615
+42,aliphatic,polar,interior,9,9,9,3.864200873927073
+42,aliphatic,positive,N stem,1,1,1,3.947085760406027
+42,aliphatic,proline,C stem,1,1,1,4.005505461237069
+42,aliphatic,proline,interior,2,2,2,3.896064428934663
+42,aromatic,aliphatic,C stem,52,52,46,3.8342568280041363
+42,aromatic,aliphatic,N stem,429,404,296,3.958789176618401
+42,aromatic,aliphatic,interior,283,217,177,3.771117288865209
+42,aromatic,aromatic,C stem,329,327,236,3.606306385332855
+42,aromatic,aromatic,N stem,22,22,22,3.5286349700824644
+42,aromatic,aromatic,interior,146,123,102,3.7887546611155214
+42,aromatic,cysteine,C stem,2,2,2,3.918021397036287
+42,aromatic,cysteine,N stem,2,2,2,3.8392492000453027
+42,aromatic,cysteine,interior,26,26,24,3.8565896071750934
+42,aromatic,glycine,C stem,1,1,1,3.628016464970907
+42,aromatic,glycine,N stem,5,5,5,4.012946512078196
+42,aromatic,glycine,interior,58,51,47,3.714170928304388
+42,aromatic,histidine,C stem,2,2,2,3.752996020866471
+42,aromatic,histidine,N stem,22,22,20,3.557225464392506
+42,aromatic,histidine,interior,10,10,10,3.737772880967973
+42,aromatic,negative,C stem,5,5,5,3.937508078807228
+42,aromatic,negative,N stem,14,14,14,3.617002062040843
+42,aromatic,negative,interior,89,80,67,3.8019209691949936
+42,aromatic,polar,C stem,10,10,10,3.677932790334843
+42,aromatic,polar,N stem,124,120,102,3.6956232111131544
+42,aromatic,polar,interior,287,212,165,3.7777249277140577
+42,aromatic,positive,C stem,4,4,4,3.4677123396396903
+42,aromatic,positive,N stem,36,36,32,3.4641858768582163
+42,aromatic,positive,interior,129,118,95,3.835397378950607
+42,aromatic,proline,C stem,11,11,10,3.813255522416162
+42,aromatic,proline,N stem,1,1,1,3.8732312799521775
+42,aromatic,proline,interior,91,87,76,3.769654269261117
+42,histidine,aliphatic,N stem,1,1,1,3.8205431551024276
+42,histidine,glycine,interior,1,1,1,3.8081060909591256
+42,histidine,polar,N stem,1,1,1,3.2927486997947417
+42,histidine,proline,C stem,1,1,1,3.7696548913660535
+42,negative,negative,N stem,1,1,1,2.487179527094896
+42,polar,aliphatic,interior,2,2,2,3.9455924002299536
+43,histidine,cysteine,interior,1,1,1,3.7411794931545326
+43,positive,cysteine,C stem,1,1,1,3.7963359688784135
+44,aliphatic,aromatic,interior,1,1,1,4.209327262164351
+44,aliphatic,cysteine,interior,1,1,1,4.44209421331876
+44,polar,aromatic,C stem,3,3,3,2.9807385773443555
+44,polar,aromatic,interior,1,1,1,3.646077618482635
+44,polar,cysteine,C stem,1,1,1,3.815560817835302
+44,polar,cysteine,interior,1,1,1,3.4053319955622534
+44,polar,negative,C stem,1,1,1,3.3643296509111593
+44,polar,positive,interior,1,1,1,4.208092919850986
+44,positive,proline,C stem,1,1,1,4.086471583163158
+49,aliphatic,positive,interior,1,1,1,4.0122170928303476
+49,glycine,positive,interior,1,1,1,4.325989019865863
+49,negative,aliphatic,interior,5,5,5,4.06240694464407
+49,negative,aromatic,C stem,1,1,1,3.1549798731529184
+49,negative,aromatic,interior,7,7,7,3.1813297200422754
+49,negative,histidine,interior,2,2,2,4.046367664621441
+49,negative,negative,interior,2,2,2,4.165538145868491
+49,negative,polar,interior,4,4,4,3.8242789285006094
+49,negative,positive,interior,14,14,14,3.5878667142430483
+49,negative,proline,interior,1,1,1,4.053228959730748
+49,polar,aromatic,interior,1,1,1,3.3248988927935814
+49,polar,polar,interior,1,1,1,3.9533142274046464
+49,polar,proline,interior,1,1,1,3.2744790425348524
+5,aliphatic,aliphatic,N stem,1,1,1,4.2472473438687235
+5,aliphatic,aromatic,C stem,1,1,1,3.0241972488579365
+5,aliphatic,polar,C stem,1,1,1,4.397534081732632
+50,aliphatic,aliphatic,interior,10,10,10,3.732590498134517
+50,aliphatic,aromatic,C stem,7,7,7,3.8090149728993614
+50,aliphatic,aromatic,interior,4,4,4,3.8386546986367494
+50,aliphatic,glycine,interior,1,1,1,3.8070307327364716
+50,aliphatic,histidine,interior,1,1,1,3.4927094067500137
+50,aliphatic,negative,interior,2,2,2,3.729826114577393
+50,aliphatic,polar,C stem,1,1,1,3.9645617664503607
+50,aliphatic,polar,interior,12,6,6,3.5646271366136975
+50,aliphatic,positive,interior,3,3,3,3.6046834979343347
+50,aliphatic,proline,C stem,2,2,2,3.7511704064943165
+50,aliphatic,proline,interior,3,3,3,3.972161428539233
+50,aromatic,negative,interior,1,1,1,3.173325857834336
+50,aromatic,polar,interior,1,1,1,4.413657553548982
+50,aromatic,positive,interior,1,1,1,3.744560454846472
+50,cysteine,aliphatic,interior,3,2,2,3.6178030281696203
+50,cysteine,cysteine,C stem,1,1,1,2.03620357889382
+50,cysteine,cysteine,interior,2,2,2,2.0754336875345807
+50,cysteine,glycine,C stem,1,1,1,3.9949944351525697
+50,cysteine,polar,interior,1,1,1,4.074675316905631
+50,histidine,negative,interior,1,1,1,2.742495396532133
+50,polar,polar,interior,2,2,2,3.8680187719251227
+50,positive,aliphatic,C stem,3,3,3,3.2577064142495176
+50,positive,aliphatic,N stem,2,2,2,4.107914055789785
+50,positive,aliphatic,interior,62,60,55,3.7159021866245125
+50,positive,aromatic,C stem,15,14,14,3.57333311605368
+50,positive,aromatic,interior,23,22,22,3.4346971614323047
+50,positive,glycine,interior,19,16,16,3.663804857444168
+50,positive,histidine,interior,8,8,8,3.7856745506739022
+50,positive,negative,C stem,1,1,1,2.969439341020457
+50,positive,negative,interior,52,51,49,3.1358340915282343
+50,positive,polar,C stem,2,2,2,3.4642615876086342
+50,positive,polar,N stem,2,2,2,3.1638711123863423
+50,positive,polar,interior,67,65,53,3.560240123878979
+50,positive,positive,N stem,3,3,3,3.972238321777784
+50,positive,positive,interior,26,26,23,3.38015090447439
+50,positive,proline,interior,54,53,44,3.8098137241595413
+50,proline,aliphatic,interior,2,1,1,4.012429815896984
+50,proline,polar,interior,1,1,1,4.216539932219324
+50,proline,positive,interior,1,1,1,3.6174542661656433
+51,negative,aliphatic,interior,12,12,12,4.016716119850106
+51,negative,aromatic,C stem,1,1,1,4.386858899030145
+51,negative,aromatic,interior,9,9,9,4.065938967294824
+51,negative,cysteine,C stem,1,1,1,4.452943969970877
+51,negative,glycine,interior,1,1,1,4.066550626759736
+51,negative,histidine,interior,1,1,1,4.014344653863193
+51,negative,negative,interior,4,4,4,3.8828039459869754
+51,negative,polar,interior,14,14,13,4.0677430644176535
+51,negative,positive,interior,2,2,2,3.992279956885568
+51,negative,proline,interior,4,4,4,3.955359285081662
+52,aliphatic,aliphatic,N stem,11,11,10,4.044754080360685
+52,aliphatic,aliphatic,interior,17,15,15,3.8867809126793524
+52,aliphatic,aromatic,C stem,5,5,5,3.9456849287993023
+52,aliphatic,aromatic,N stem,6,6,6,3.785651370156114
+52,aliphatic,aromatic,interior,10,10,10,3.6861751698512157
+52,aliphatic,cysteine,interior,2,2,2,3.839311827289755
+52,aliphatic,glycine,interior,4,4,4,3.779785961724086
+52,aliphatic,histidine,N stem,3,3,3,4.031207893782271
+52,aliphatic,negative,interior,1,1,1,2.8714938620864228
+52,aliphatic,polar,interior,22,18,16,3.7899634041405097
+52,aliphatic,positive,N stem,1,1,1,3.5701020993803523
+52,aliphatic,positive,interior,9,9,9,3.7457130951716957
+52,aliphatic,proline,interior,5,5,5,3.6299810003726436
+52,aromatic,aliphatic,C stem,1,1,1,3.234995517771229
+52,aromatic,aliphatic,N stem,1,1,1,3.859909973043416
+52,aromatic,aliphatic,interior,135,113,92,3.69686312628532
+52,aromatic,aromatic,C stem,121,121,99,4.097069657697268
+52,aromatic,aromatic,N stem,2,2,2,3.7592570711650097
+52,aromatic,aromatic,interior,93,80,63,3.5908133440572843
+52,aromatic,cysteine,interior,4,4,4,3.7700494011129333
+52,aromatic,glycine,interior,26,24,24,3.6106985361640196
+52,aromatic,histidine,interior,3,3,3,3.6779599150208866
+52,aromatic,negative,interior,23,22,19,3.6000014494536665
+52,aromatic,polar,C stem,1,1,1,4.225887125799745
+52,aromatic,polar,interior,139,117,102,3.614232498682723
+52,aromatic,positive,N stem,1,1,1,3.9640642023055075
+52,aromatic,positive,interior,75,71,56,3.5371068822130542
+52,aromatic,proline,interior,33,30,27,3.824274140284628
+52,glycine,aliphatic,interior,61,59,51,3.6491052353059112
+52,glycine,aromatic,C stem,1,1,1,3.0875197165362325
+52,glycine,aromatic,interior,36,32,30,3.709137844706414
+52,glycine,cysteine,interior,9,9,9,3.6406845034225466
+52,glycine,glycine,interior,4,4,4,4.081559482669418
+52,glycine,histidine,interior,2,2,2,3.8371280745979495
+52,glycine,negative,interior,3,3,3,3.7310544234545904
+52,glycine,polar,interior,13,13,13,3.8688378550852516
+52,glycine,positive,interior,3,3,3,3.8564265181105584
+52,glycine,proline,interior,10,10,8,3.850432330947865
+52,negative,aliphatic,interior,1,1,1,3.3201977350754266
+52,negative,cysteine,interior,1,1,1,3.472624511806595
+52,negative,negative,interior,1,1,1,3.564584828559982
+52,negative,positive,N stem,1,1,1,3.328006418232996
+52,polar,aliphatic,N stem,1,1,1,3.817148407450254
+52,polar,aliphatic,interior,1,1,1,3.5609295134838037
+52,polar,aromatic,C stem,1,1,1,2.514827628287871
+52,polar,aromatic,interior,1,1,1,3.758309859498033
+52,polar,proline,interior,1,1,1,3.8456960358301924
+52,positive,aliphatic,interior,3,2,2,3.3417542292935027
+52,positive,aromatic,C stem,3,3,3,3.5246768959284616
+52,positive,aromatic,interior,2,2,2,3.547949391837344
+52,positive,cysteine,interior,2,2,2,2.832478827558095
+52,positive,negative,interior,1,1,1,2.8667068214241964
+52,positive,polar,interior,4,2,2,3.584477532088046
+52,positive,proline,C stem,1,1,1,4.311393742167374
+53,aliphatic,aliphatic,interior,58,58,51,3.962730195401771
+53,aliphatic,aromatic,C stem,1,1,1,4.405198065921671
+53,aliphatic,aromatic,interior,32,32,29,3.7491730676474186
+53,aliphatic,cysteine,interior,4,4,4,4.315023440784569
+53,aliphatic,glycine,interior,1,1,1,4.249191320310255
+53,aliphatic,histidine,interior,1,1,1,4.022168817938899
+53,aliphatic,polar,interior,1,1,1,3.943455337644893
+53,aliphatic,positive,interior,1,1,1,4.217669261570922
+53,aliphatic,proline,interior,2,2,2,3.9122912823785834
+54,aliphatic,aliphatic,interior,37,37,29,3.716552536556172
+54,aliphatic,aromatic,C stem,2,2,2,4.381538985744788
+54,aliphatic,aromatic,N stem,2,2,2,4.27758099328933
+54,aliphatic,aromatic,interior,19,19,19,3.770088316456904
+54,aliphatic,cysteine,interior,4,4,4,3.7256349256448136
+54,aliphatic,polar,interior,2,2,2,3.6904775280020083
+54,aliphatic,proline,interior,5,5,5,3.9758486402762387
+54,glycine,aliphatic,interior,2,2,2,4.29538995730673
+54,polar,aliphatic,interior,23,23,22,3.684606321267122
+54,polar,aromatic,C stem,2,2,2,4.12267218041829
+54,polar,aromatic,interior,19,19,16,3.5862598949889866
+54,polar,cysteine,interior,11,11,11,3.8994430627863053
+54,polar,histidine,interior,1,1,1,3.7631651571516267
+54,polar,proline,interior,1,1,1,4.0763881071360215
+55,aliphatic,aliphatic,N stem,9,9,7,3.969860937011185
+55,aliphatic,aliphatic,interior,107,90,77,3.7851731338541263
+55,aliphatic,aromatic,C stem,138,138,116,3.6641596317151497
+55,aliphatic,aromatic,N stem,2,2,2,3.867273492714463
+55,aliphatic,aromatic,interior,91,79,66,3.7810768333783664
+55,aliphatic,cysteine,interior,8,8,8,3.7916289555512535
+55,aliphatic,glycine,interior,9,8,8,3.770085987836555
+55,aliphatic,histidine,interior,3,3,3,3.7192912438775525
+55,aliphatic,negative,N stem,3,3,3,3.9386362356710305
+55,aliphatic,negative,interior,4,4,3,3.305867461135431
+55,aliphatic,polar,N stem,4,4,4,4.300161939957969
+55,aliphatic,polar,interior,32,29,28,3.8348164294214944
+55,aliphatic,positive,N stem,4,4,4,4.039755343847409
+55,aliphatic,positive,interior,7,7,7,3.7067398268175302
+55,aliphatic,proline,interior,16,16,15,3.7526848618924586
+55,aromatic,aliphatic,N stem,1,1,1,3.680328653802537
+55,aromatic,aliphatic,interior,9,7,6,3.8496378403856024
+55,aromatic,aromatic,C stem,9,9,8,3.3925642487072674
+55,aromatic,aromatic,interior,13,7,6,3.6074321976615353
+55,aromatic,cysteine,interior,2,2,2,3.570011459331778
+55,aromatic,glycine,interior,3,3,3,3.574690170880803
+55,aromatic,histidine,interior,1,1,1,3.440957249748971
+55,aromatic,negative,N stem,2,2,2,4.005400919090359
+55,aromatic,negative,interior,3,3,3,3.3086104066840054
+55,aromatic,polar,C stem,1,1,1,4.333319282028503
+55,aromatic,polar,interior,4,4,4,3.560082206079278
+55,aromatic,positive,N stem,2,2,2,3.41297935092208
+55,aromatic,positive,interior,4,4,4,3.7110539166505223
+55,aromatic,proline,N stem,1,1,1,4.253546520258124
+55,aromatic,proline,interior,1,1,1,3.3530028332824267
+55,cysteine,aliphatic,C stem,2,2,2,4.397752844868586
+55,cysteine,aliphatic,N stem,7,7,7,4.0448682098380235
+55,cysteine,aliphatic,interior,47,37,36,3.826222377765076
+55,cysteine,aromatic,C stem,30,30,27,3.6603259291868744
+55,cysteine,aromatic,interior,29,28,25,3.83605915636013
+55,cysteine,cysteine,N stem,1,1,1,3.7785607048187044
+55,cysteine,cysteine,interior,77,77,67,2.130741277408378
+55,cysteine,glycine,interior,6,6,6,3.6589066498282903
+55,cysteine,histidine,C stem,1,1,1,4.499972558705221
+55,cysteine,histidine,interior,1,1,1,3.9839068764216874
+55,cysteine,negative,N stem,2,2,2,4.084996254632577
+55,cysteine,negative,interior,2,2,2,4.057644517633303
+55,cysteine,polar,N stem,1,1,1,3.615652223320158
+55,cysteine,polar,interior,19,18,16,3.7405357920755486
+55,cysteine,positive,interior,4,4,4,4.118331628782178
+55,cysteine,proline,interior,8,8,8,4.045203768995081
+55,glycine,aliphatic,interior,37,36,27,3.661953055009532
+55,glycine,aromatic,C stem,7,7,6,4.1396924621764475
+55,glycine,aromatic,N stem,1,1,1,3.5265769522300237
+55,glycine,aromatic,interior,9,8,8,3.6475342314923145
+55,glycine,cysteine,N stem,1,1,1,4.012063042999199
+55,glycine,glycine,interior,2,2,2,3.4916565602876
+55,glycine,polar,interior,3,3,3,3.8889843827543977
+55,glycine,positive,interior,1,1,1,4.3940448336356335
+55,glycine,proline,interior,1,1,1,3.7553258627448023
+55,histidine,aliphatic,N stem,1,1,1,3.354558987408028
+55,histidine,aliphatic,interior,2,2,2,3.3496735367991426
+55,histidine,aromatic,C stem,2,2,2,3.1113189116913804
+55,histidine,aromatic,interior,1,1,1,3.816664643376466
+55,histidine,glycine,N stem,1,1,1,4.034310597859317
+55,histidine,glycine,interior,2,2,2,3.44359454381964
+55,histidine,negative,interior,1,1,1,4.23624527146385
+55,histidine,polar,interior,2,2,2,3.3747145397401788
+55,histidine,positive,N stem,1,1,1,3.7644656991397873
+55,histidine,positive,interior,1,1,1,3.398251462149322
+55,histidine,proline,interior,1,1,1,3.4454215997465165
+55,negative,aliphatic,N stem,1,1,1,3.5071138133798847
+55,negative,aliphatic,interior,1,1,1,2.951431792232373
+55,negative,aromatic,C stem,3,3,3,3.0757784949752733
+55,negative,aromatic,N stem,1,1,1,2.742794187794629
+55,negative,aromatic,interior,3,3,3,3.6697708838414815
+55,negative,glycine,interior,3,3,3,3.255106158554335
+55,negative,histidine,interior,1,1,1,2.966398658306061
+55,negative,polar,interior,2,2,2,3.283801933590068
+55,negative,positive,N stem,3,3,3,3.194106328576872
+55,negative,proline,interior,1,1,1,3.5482127895604023
+55,polar,aliphatic,N stem,4,4,4,3.6317002670832568
+55,polar,aliphatic,interior,29,26,24,3.6859507283163953
+55,polar,aromatic,C stem,54,54,46,3.371375941534121
+55,polar,aromatic,N stem,5,5,5,3.5012453071814655
+55,polar,aromatic,interior,30,24,23,3.675116561932269
+55,polar,cysteine,interior,5,5,5,3.1299613026597313
+55,polar,glycine,N stem,2,2,2,4.205236622470149
+55,polar,glycine,interior,5,4,4,3.2362911750008747
+55,polar,histidine,N stem,2,2,2,3.6887180802780177
+55,polar,histidine,interior,1,1,1,2.8210542355651382
+55,polar,polar,interior,28,26,25,3.7903819702643244
+55,polar,positive,N stem,5,5,4,3.352649055730023
+55,polar,positive,interior,9,9,8,3.6889344077632282
+55,polar,proline,N stem,1,1,1,4.470451705655705
+55,polar,proline,interior,15,15,15,3.441119324806616
+55,positive,aliphatic,N stem,5,5,5,3.655558096047211
+55,positive,aliphatic,interior,12,8,7,3.4012958880673647
+55,positive,aromatic,C stem,13,13,11,3.532355956675592
+55,positive,aromatic,N stem,3,3,3,3.6121278232739393
+55,positive,aromatic,interior,18,16,14,3.4192700138972745
+55,positive,cysteine,interior,5,5,5,3.428269675189566
+55,positive,glycine,interior,7,6,5,3.322988911416656
+55,positive,negative,N stem,7,7,6,3.0262189028671966
+55,positive,negative,interior,3,2,2,3.1341433111869352
+55,positive,polar,N stem,5,4,4,3.8623632695289105
+55,positive,polar,interior,17,13,11,3.366533405730245
+55,positive,positive,interior,5,5,4,3.849965194278128
+56,aliphatic,aliphatic,N stem,1,1,1,3.61510259237549
+56,aliphatic,aliphatic,interior,87,86,68,3.834827240518026
+56,aliphatic,aromatic,C stem,1,1,1,4.478131083387354
+56,aliphatic,aromatic,N stem,2,2,2,3.746514084201761
+56,aliphatic,aromatic,interior,67,66,59,3.8092350399247996
+56,aliphatic,cysteine,N stem,1,1,1,4.196723383664927
+56,aliphatic,cysteine,interior,62,62,55,3.690072951166574
+56,aliphatic,glycine,interior,8,7,7,3.9428078348221733
+56,aliphatic,histidine,interior,2,2,2,4.189644358115398
+56,aliphatic,negative,interior,1,1,1,4.345881383563062
+56,aliphatic,polar,interior,11,11,11,3.9264819632109353
+56,aliphatic,positive,N stem,3,3,2,4.019898728718333
+56,aliphatic,positive,interior,3,3,2,3.2539588152828784
+56,aliphatic,proline,interior,9,9,9,3.9830639249239237
+56,aromatic,cysteine,interior,1,1,1,3.3112850979642316
+56,cysteine,aromatic,interior,1,1,1,4.390868305802396
+56,glycine,aromatic,interior,1,1,1,3.9752611234986754
+56,polar,aromatic,interior,2,2,2,3.910506670034119
+56,polar,cysteine,interior,2,2,2,3.9456937226907605
+57,aliphatic,aliphatic,interior,5,5,5,3.759487116282518
+57,aliphatic,aromatic,interior,11,9,9,3.681737725621477
+57,aliphatic,cysteine,interior,4,4,4,3.7683930316279723
+57,aliphatic,glycine,interior,3,3,3,4.1830151636290624
+57,aliphatic,negative,interior,3,2,2,3.777996957046051
+57,aliphatic,polar,interior,6,5,5,3.7782717841080813
+57,aromatic,aliphatic,N stem,3,3,2,3.646722279460505
+57,aromatic,aliphatic,interior,12,10,9,3.960536413060703
+57,aromatic,aromatic,C stem,1,1,1,3.811600975967983
+57,aromatic,aromatic,interior,10,9,9,3.5079546672775628
+57,aromatic,cysteine,interior,2,2,2,4.143477183622336
+57,aromatic,glycine,interior,5,4,4,3.5129681140988973
+57,aromatic,histidine,interior,1,1,1,3.7691537511754545
+57,aromatic,negative,interior,1,1,1,3.031818761073954
+57,aromatic,polar,interior,6,5,5,3.6556055278358546
+57,aromatic,positive,N stem,2,2,2,3.9015774543774153
+57,aromatic,positive,interior,2,2,2,4.114904791800937
+57,aromatic,proline,interior,3,3,2,4.1936317289966345
+57,cysteine,aliphatic,interior,1,1,1,4.212812480991766
+57,cysteine,aromatic,C stem,1,1,1,4.488860211679577
+57,cysteine,polar,interior,1,1,1,2.987969210015392
+57,glycine,aliphatic,interior,8,6,5,3.7491122361428024
+57,glycine,aromatic,interior,9,7,5,3.8056076977125084
+57,glycine,cysteine,interior,1,1,1,3.785136589345235
+57,glycine,glycine,interior,2,1,1,4.055510517290026
+57,glycine,negative,interior,2,2,2,3.5114286278831464
+57,glycine,polar,interior,6,6,4,3.905672390906332
+57,glycine,positive,N stem,1,1,1,4.351496983797634
+57,glycine,positive,interior,2,2,1,3.6968691843256574
+57,glycine,proline,interior,1,1,1,3.2602315868661873
+57,histidine,aromatic,interior,4,3,3,3.686713433320526
+57,histidine,cysteine,interior,1,1,1,4.041874070279779
+57,histidine,positive,interior,1,1,1,3.6388367646818196
+57,negative,aliphatic,interior,10,9,9,3.7458705845923914
+57,negative,aromatic,interior,13,11,7,3.5118008003153025
+57,negative,cysteine,interior,7,7,6,3.5126015296659503
+57,negative,glycine,interior,5,5,5,3.219422950031523
+57,negative,polar,interior,11,10,8,3.3935547703405606
+57,negative,positive,interior,3,3,3,4.029450861595553
+57,polar,aliphatic,N stem,1,1,1,3.836258415187905
+57,polar,aliphatic,interior,119,102,80,3.7955168709371243
+57,polar,aromatic,C stem,1,1,1,4.042910461536342
+57,polar,aromatic,N stem,2,2,2,3.414788738594556
+57,polar,aromatic,interior,132,109,91,3.557285270601915
+57,polar,cysteine,interior,53,51,45,3.5952079771607366
+57,polar,glycine,interior,41,37,32,3.617397403055164
+57,polar,histidine,interior,4,4,4,3.5857704659658225
+57,polar,negative,interior,31,31,27,3.4884574870943834
+57,polar,polar,interior,67,55,48,3.600680392600536
+57,polar,positive,interior,14,14,14,3.755677709823188
+57,polar,proline,interior,15,13,13,3.8739758432581923
+57,positive,aliphatic,interior,48,25,21,3.582587813615863
+57,positive,aromatic,interior,40,31,28,3.6485053329488712
+57,positive,cysteine,interior,3,3,3,3.7626200508663517
+57,positive,glycine,interior,6,5,5,3.436556571063655
+57,positive,histidine,interior,1,1,1,3.0146305181564124
+57,positive,negative,interior,8,8,8,3.0234444673747247
+57,positive,polar,interior,26,18,15,3.5010673511306667
+57,positive,positive,interior,9,9,7,3.03783304276582
+57,positive,proline,interior,6,4,4,3.876146214657561
+58,aliphatic,aliphatic,interior,4,4,4,3.748338414602444
+58,aliphatic,aromatic,interior,3,3,3,3.8217571287494985
+58,aliphatic,glycine,interior,2,2,2,3.9232152052996376
+58,aliphatic,negative,interior,3,3,3,3.813291811713245
+58,aliphatic,polar,interior,7,7,7,3.6086551104693663
+58,aliphatic,positive,interior,1,1,1,3.7796645353787666
+58,aromatic,aliphatic,N stem,1,1,1,3.94158356501546
+58,aromatic,aliphatic,interior,22,21,18,3.5377564488038202
+58,aromatic,aromatic,interior,34,30,25,3.5924123908856425
+58,aromatic,glycine,N stem,1,1,1,4.373545586820834
+58,aromatic,glycine,interior,25,22,20,3.4160722708916995
+58,aromatic,histidine,interior,2,2,2,2.9260439658577333
+58,aromatic,negative,N stem,2,2,2,4.0324891798525035
+58,aromatic,negative,interior,14,14,11,3.523041378488894
+58,aromatic,polar,N stem,1,1,1,4.412285688846542
+58,aromatic,polar,interior,19,18,16,3.373267684243119
+58,aromatic,positive,N stem,1,1,1,3.730497419916025
+58,aromatic,positive,interior,15,12,10,3.6006590826241447
+58,aromatic,proline,interior,8,6,6,3.591850350218251
+58,cysteine,cysteine,interior,1,1,1,2.0810788067730637
+58,glycine,aliphatic,interior,4,4,3,3.632949821769402
+58,glycine,aromatic,interior,3,3,3,3.40212236681707
+58,glycine,glycine,interior,1,1,1,3.0601112724866715
+58,glycine,histidine,interior,1,1,1,3.0187384782388804
+58,glycine,polar,interior,3,3,3,3.0870254752893778
+58,negative,aromatic,interior,1,1,1,3.0384183385439205
+58,negative,polar,interior,1,1,1,2.5934544530413475
+58,negative,proline,interior,1,1,1,3.6114429249262683
+58,polar,aliphatic,interior,11,10,10,3.5408886585316224
+58,polar,aromatic,interior,24,23,20,3.7275470275491216
+58,polar,cysteine,interior,2,2,2,2.902628750717767
+58,polar,glycine,N stem,1,1,1,4.3929461640225
+58,polar,glycine,interior,18,15,14,3.3919758909882862
+58,polar,histidine,interior,1,1,1,3.6026039193894186
+58,polar,negative,interior,11,11,11,3.0208311994080517
+58,polar,polar,interior,22,19,17,3.485657223809814
+58,polar,positive,interior,10,8,7,3.588852565313902
+58,polar,proline,interior,6,6,6,3.6905177574534833
+58,positive,aliphatic,interior,18,10,10,3.411243886865387
+58,positive,aromatic,interior,15,14,13,3.319629974719066
+58,positive,glycine,interior,15,13,13,3.344043401947796
+58,positive,negative,interior,7,6,5,3.461665729114823
+58,positive,polar,interior,26,23,22,3.4776648958808307
+58,positive,positive,N stem,1,1,1,4.414355898656111
+58,positive,positive,interior,5,5,4,3.645078488881991
+58,positive,proline,interior,7,7,7,3.4229688383574937
+58,proline,aliphatic,interior,3,3,3,3.4432713688347882
+58,proline,aromatic,interior,4,4,2,3.4757095560451847
+58,proline,polar,interior,4,4,2,3.5317761330129116
+58,proline,proline,interior,2,2,2,4.186797057898283
+59,aliphatic,aliphatic,interior,4,4,3,4.024033520837934
+59,aliphatic,aromatic,interior,5,5,5,4.00552893878756
+59,aliphatic,cysteine,interior,1,1,1,4.453360528859063
+59,aliphatic,glycine,interior,1,1,1,3.5915670674512
+59,aliphatic,polar,interior,3,3,3,3.7743907331358564
+59,aliphatic,positive,interior,1,1,1,3.8228995540034796
+59,aliphatic,proline,interior,1,1,1,4.051214756094771
+59,aromatic,aliphatic,interior,2,2,2,3.5187648055626894
+59,aromatic,aromatic,interior,1,1,1,3.365685219981214
+59,aromatic,glycine,interior,2,2,2,3.7020904814182236
+59,aromatic,histidine,interior,1,1,1,3.68537977020008
+59,aromatic,negative,interior,1,1,1,3.1559876425613504
+59,aromatic,polar,interior,5,4,2,3.7144369882994264
+59,aromatic,positive,interior,1,1,1,3.2584094279264546
+59,aromatic,proline,interior,2,1,1,3.825397683076204
+59,glycine,aromatic,interior,1,1,1,4.053148544637864
+59,glycine,cysteine,interior,4,4,2,3.7201270245748184
+59,glycine,negative,interior,1,1,1,2.9028244865992097
+59,negative,aromatic,interior,2,2,2,3.4295399140392
+59,negative,polar,interior,2,2,2,3.476987714651341
+59,negative,positive,interior,3,3,3,2.847578735265289
+59,polar,aliphatic,interior,15,15,14,3.650110760766458
+59,polar,aromatic,interior,25,21,17,3.530595945185644
+59,polar,glycine,interior,7,7,7,3.847916608773577
+59,polar,histidine,interior,2,2,2,2.751749712670475
+59,polar,negative,interior,10,9,8,3.3524485775013693
+59,polar,polar,interior,10,9,8,3.1833136021608963
+59,polar,positive,interior,4,4,3,3.228774124965057
+59,positive,aliphatic,interior,1,1,1,4.055357320878149
+59,positive,aromatic,interior,3,3,3,3.806936566186986
+59,positive,polar,interior,8,6,6,3.4820517463992853
+59,positive,proline,interior,2,2,2,3.7742723085711987
+59,proline,polar,interior,1,1,1,3.541400146834566
+6,negative,aliphatic,N stem,1,1,1,3.7670621178844454
+6,negative,aromatic,C stem,2,2,2,3.7317552240135887
+60,polar,aromatic,interior,3,3,3,2.9697622717867227
+60,polar,glycine,interior,2,2,2,3.751914266325972
+60,polar,positive,interior,2,2,2,3.3369101480709698
+60A,polar,polar,interior,1,1,1,3.993330063994207
+60A,positive,aliphatic,interior,1,1,1,4.3168332142903125
+60C,aromatic,aliphatic,interior,2,1,1,3.606607714610138
+60C,aromatic,polar,interior,1,1,1,3.4621808156131935
+61,aliphatic,aliphatic,interior,1,1,1,3.533789608904291
+61,glycine,cysteine,interior,1,1,1,3.8095151922521584
+61A,aliphatic,aliphatic,interior,1,1,1,3.8587237527452007
+61A,aliphatic,aromatic,interior,1,1,1,3.8404564832842456
+61A,polar,aromatic,interior,1,1,1,3.772608493721552
+61B,polar,aliphatic,interior,1,1,1,4.143502141908462
+61B,polar,glycine,interior,1,1,1,3.484494941881823
+61C,aliphatic,aliphatic,interior,1,1,1,4.213269632957283
+61C,aliphatic,glycine,interior,1,1,1,3.6236451261126557
+61D,glycine,aliphatic,interior,1,1,1,3.732319520083993
+62,aliphatic,aliphatic,interior,2,2,1,3.854751961416801
+62,aliphatic,aromatic,interior,2,2,1,3.6775150965339813
+62,aliphatic,polar,interior,2,2,1,4.117700872097703
+62,aromatic,aliphatic,interior,1,1,1,3.847344408809796
+62,aromatic,aromatic,interior,1,1,1,2.9095971848006745
+62,aromatic,proline,interior,1,1,1,3.6418239935504855
+62,glycine,aromatic,interior,1,1,1,3.9992751843302803
+62,glycine,glycine,interior,1,1,1,3.1789837998958093
+62,glycine,negative,interior,3,3,3,3.3176278903880383
+62,glycine,positive,interior,1,1,1,3.978683324920438
+62,negative,aliphatic,interior,2,2,2,3.9274641112761506
+62,negative,aromatic,interior,4,4,4,3.9507386596437546
+62,negative,polar,interior,2,2,2,3.948768915432822
+62,polar,aliphatic,interior,1,1,1,2.8189233760427004
+62,polar,aromatic,interior,1,1,1,4.463643690977138
+62,polar,negative,interior,1,1,1,3.9753051455202733
+62,polar,polar,interior,2,2,2,4.287411439187419
+62,positive,aromatic,interior,5,4,3,3.54123983614258
+62,positive,cysteine,interior,4,4,2,3.074036106414355
+62,positive,negative,interior,4,4,2,2.84209685452312
+62,positive,polar,interior,2,2,2,4.276011473490809
+63,aliphatic,aromatic,interior,3,3,3,4.069012782741026
+63,aliphatic,negative,interior,1,1,1,3.485125046164055
+63,aliphatic,polar,interior,1,1,1,3.9601755011615323
+63,glycine,aliphatic,interior,1,1,1,4.05544496628915
+63,glycine,aromatic,interior,1,1,1,3.939770170961759
+63,glycine,cysteine,interior,1,1,1,4.275505701083793
+63,glycine,negative,interior,2,2,2,3.561830702699867
+63,glycine,polar,interior,1,1,1,4.2455034195369565
+63,negative,aliphatic,interior,1,1,1,4.145247157890588
+63,negative,aromatic,interior,6,6,6,3.098616190355667
+63,negative,cysteine,interior,2,2,2,4.32380467577691
+63,negative,histidine,interior,1,1,1,3.9531411560934684
+63,negative,polar,interior,1,1,1,3.4623356515797425
+63,polar,aliphatic,interior,4,4,2,3.770026568211699
+63,polar,aromatic,interior,3,3,3,3.9591806545074717
+63,polar,cysteine,interior,1,1,1,4.4162883737364815
+63,polar,histidine,interior,1,1,1,2.988682318347003
+63,positive,aliphatic,interior,1,1,1,3.317779679243336
+63,positive,negative,interior,2,2,1,3.3519396682212785
+64,aliphatic,aliphatic,interior,10,9,9,3.710142330126442
+64,aliphatic,aromatic,interior,23,19,17,3.6597744715317297
+64,aliphatic,cysteine,interior,3,3,3,4.072069024545736
+64,aliphatic,glycine,interior,1,1,1,3.6606147024782585
+64,aliphatic,negative,interior,1,1,1,3.384318690667295
+64,aliphatic,polar,interior,3,3,3,3.9217764354938365
+64,aliphatic,positive,interior,1,1,1,3.9881300129258572
+64,aliphatic,proline,interior,1,1,1,3.7389320667805666
+64,aromatic,aliphatic,interior,12,10,9,3.701109900866545
+64,aromatic,aromatic,interior,5,4,4,3.551385518164806
+64,aromatic,cysteine,interior,1,1,1,3.572841306299514
+64,aromatic,glycine,interior,1,1,1,4.32632985335143
+64,aromatic,polar,interior,1,1,1,3.3399905688489637
+64,glycine,aliphatic,interior,4,4,3,3.9750743110638647
+64,glycine,aromatic,interior,2,2,2,3.462753604683281
+64,histidine,aliphatic,interior,3,3,3,3.9053828303827682
+64,histidine,aromatic,interior,6,5,5,3.5779649939659155
+64,histidine,cysteine,interior,1,1,1,3.167534845901461
+64,histidine,polar,interior,2,2,2,3.1961501111998025
+64,histidine,proline,interior,1,1,1,3.300178929133995
+64,negative,aliphatic,interior,5,5,4,3.6113869159472403
+64,negative,aromatic,interior,3,3,3,3.4058884277976063
+64,negative,polar,interior,4,3,3,3.1378474236247325
+64,negative,positive,interior,1,1,1,4.450644185755586
+64,negative,proline,interior,1,1,1,4.147349032816025
+64,polar,aliphatic,interior,47,43,39,3.703529095145823
+64,polar,aromatic,interior,54,52,51,3.580364562027262
+64,polar,cysteine,interior,12,12,12,3.834844860552107
+64,polar,glycine,interior,5,5,5,3.547076884843726
+64,polar,histidine,interior,2,2,2,3.4202175641034063
+64,polar,negative,interior,13,13,12,3.3554812132244924
+64,polar,polar,interior,23,22,22,3.6082160876639464
+64,polar,positive,interior,3,3,3,3.6279619281829714
+64,polar,proline,interior,10,8,8,3.6256324598502645
+64,positive,aliphatic,interior,10,9,8,3.934990681528975
+64,positive,aromatic,interior,18,12,10,3.5961163812419468
+64,positive,cysteine,interior,4,4,4,3.844452887759846
+64,positive,glycine,interior,1,1,1,3.0057180506494627
+64,positive,histidine,interior,2,2,2,3.5723030775509628
+64,positive,polar,interior,4,4,4,3.520455812353472
+64,positive,positive,interior,5,5,5,3.3633378269753735
+64,positive,proline,interior,1,1,1,3.4736731279727553
+64,proline,negative,interior,1,1,1,3.412606335339607
+65,aliphatic,aliphatic,interior,18,18,13,3.6736882686662904
+65,aliphatic,aromatic,interior,3,3,3,3.7161068760219784
+65,aliphatic,negative,interior,1,1,1,3.8342156955497435
+65,negative,aliphatic,interior,1,1,1,4.383164684893781
+65,polar,aliphatic,interior,36,36,32,4.035639752181099
+65,polar,aromatic,interior,47,46,43,3.7346333097991615
+65,polar,cysteine,interior,10,10,10,3.938208041777904
+65,polar,glycine,interior,2,2,2,4.115498799300628
+65,polar,polar,interior,5,5,5,3.9077532341776484
+65,polar,positive,interior,4,4,4,3.577455251814585
+65,polar,proline,interior,8,8,8,3.958646387453571
+65,positive,aromatic,interior,2,2,2,4.144861671995962
+65,proline,aromatic,interior,2,2,2,4.220456789786632
+66,aliphatic,aliphatic,interior,36,28,22,3.8784713348870548
+66,aliphatic,aromatic,interior,20,19,17,3.721601085812548
+66,aliphatic,cysteine,interior,6,6,5,3.849249731599284
+66,aliphatic,glycine,interior,4,4,4,3.989956441691126
+66,aliphatic,histidine,interior,1,1,1,3.525122692900206
+66,aliphatic,negative,interior,4,4,3,3.4939473394086256
+66,aliphatic,polar,interior,16,15,15,3.84578470367858
+66,aliphatic,positive,interior,17,17,15,3.8654326675789967
+66,aliphatic,proline,interior,4,4,4,4.159704239482207
+66,aromatic,aliphatic,interior,117,92,81,3.7442883059364744
+66,aromatic,aromatic,C stem,3,3,3,3.7079160469544434
+66,aromatic,aromatic,interior,109,89,78,3.6666192273207976
+66,aromatic,cysteine,N stem,1,1,1,3.2013995629568015
+66,aromatic,cysteine,interior,37,37,34,3.711953078579887
+66,aromatic,glycine,interior,28,27,27,3.6088974673765954
+66,aromatic,histidine,interior,4,4,4,3.5109807048555672
+66,aromatic,negative,interior,23,23,20,3.471093918893675
+66,aromatic,polar,interior,71,63,53,3.665082256574398
+66,aromatic,positive,interior,38,38,33,3.636990762700382
+66,aromatic,proline,interior,28,26,26,3.8232064804461388
+66,glycine,aliphatic,interior,2,2,2,3.6993598821289693
+66,glycine,aromatic,interior,2,2,2,3.64197666585331
+66,histidine,aliphatic,interior,8,6,6,3.8370681973797023
+66,histidine,aromatic,interior,13,11,10,3.6446257213782283
+66,histidine,cysteine,interior,2,2,2,3.613123950335441
+66,histidine,glycine,interior,1,1,1,3.2685541145895067
+66,histidine,polar,interior,10,7,7,3.607825273003229
+66,histidine,positive,interior,3,3,3,4.1498051725693
+66,histidine,proline,interior,2,2,2,4.027462748340579
+66,negative,aliphatic,interior,14,13,12,3.8580595514358467
+66,negative,aromatic,C stem,1,1,1,4.073782026569414
+66,negative,aromatic,interior,8,7,7,3.4830044262900506
+66,negative,cysteine,interior,3,3,3,4.026311890647076
+66,negative,glycine,interior,1,1,1,3.5512726223003503
+66,negative,negative,interior,1,1,1,3.642738676888586
+66,negative,polar,interior,8,8,8,3.9291104697286334
+66,negative,positive,interior,18,18,16,3.110260026732411
+66,negative,proline,interior,3,3,3,3.839439526593388
+66,polar,aliphatic,interior,48,40,37,3.6834831499472673
+66,polar,aromatic,N stem,1,1,1,3.992025676270133
+66,polar,aromatic,interior,29,27,25,3.6032570943240105
+66,polar,cysteine,interior,16,16,16,3.5981561917650358
+66,polar,glycine,interior,7,7,7,3.572769313547334
+66,polar,histidine,interior,2,2,2,3.5961723451828234
+66,polar,polar,interior,20,18,18,3.7360373526897677
+66,polar,positive,interior,14,13,12,3.681754972390407
+66,polar,proline,interior,7,7,7,3.897973419064371
+66,positive,aliphatic,interior,12,10,10,3.76282016021096
+66,positive,aromatic,interior,12,8,8,3.220451154810306
+66,positive,cysteine,interior,2,2,2,3.573259881194158
+66,positive,glycine,interior,5,5,4,3.761771420795209
+66,positive,histidine,interior,1,1,1,3.199748740135707
+66,positive,negative,interior,4,4,4,3.5891998360498993
+66,positive,polar,interior,12,11,10,3.2832789565627887
+66,positive,positive,interior,2,2,1,3.555590316546252
+66,positive,proline,interior,4,4,4,3.5436283332870375
+67,aliphatic,aliphatic,interior,2,2,2,3.857078974010026
+67,aliphatic,aromatic,interior,1,1,1,4.341478319651049
+67,aliphatic,positive,interior,3,3,3,3.9327103473090634
+67,aromatic,aliphatic,interior,49,49,42,3.9475053769903616
+67,aromatic,aromatic,C stem,1,1,1,2.7517374511388244
+67,aromatic,aromatic,interior,48,47,43,3.747116892052761
+67,aromatic,cysteine,interior,5,5,5,3.575770417764103
+67,aromatic,glycine,interior,7,6,6,3.2581466910157038
+67,aromatic,histidine,interior,1,1,1,3.43060534016957
+67,aromatic,negative,interior,2,2,2,3.781542906304734
+67,aromatic,polar,interior,15,10,8,3.7397940570659793
+67,aromatic,positive,interior,37,37,35,3.3656336855364835
+67,aromatic,proline,interior,4,3,3,3.632900884972934
+67,histidine,positive,interior,1,1,1,4.47462858793889
+67,negative,cysteine,interior,1,1,1,3.9201535491738078
+67,polar,aromatic,interior,1,1,1,3.1220717480544886
+68,aliphatic,aliphatic,interior,36,36,32,3.860315401595616
+68,aliphatic,aromatic,interior,28,28,27,3.845755861307775
+68,aliphatic,glycine,interior,1,1,1,4.477009157908862
+68,aliphatic,histidine,interior,1,1,1,3.456459604855813
+68,aliphatic,negative,interior,2,2,2,3.4823459752595927
+68,aliphatic,polar,interior,3,3,3,3.875072965637971
+68,aliphatic,positive,interior,18,18,18,4.070736066396518
+68,aliphatic,proline,interior,1,1,1,3.894404832577103
+68,glycine,aliphatic,interior,1,1,1,3.469395768718236
+68,glycine,positive,interior,6,6,6,3.810529164046944
+68,negative,aliphatic,interior,1,1,1,3.869985142090341
+68,negative,aromatic,interior,1,1,1,3.0599812090926277
+68,negative,positive,interior,1,1,1,3.9793781452634063
+68,polar,aliphatic,interior,7,7,6,3.931143562381873
+68,polar,aromatic,interior,7,7,6,3.481547516713867
+68,polar,glycine,interior,2,1,1,4.171235157051618
+68,polar,positive,interior,4,4,4,3.956537720526467
+68,positive,aliphatic,interior,1,1,1,4.411541453959136
+68,positive,aromatic,interior,1,1,1,3.4126964412323577
+68,positive,proline,interior,1,1,1,3.906016385014276
+68,proline,aliphatic,interior,1,1,1,3.835245233358618
+69,aliphatic,negative,interior,1,1,1,3.6889197605803474
+69,histidine,polar,interior,1,1,1,3.612320860610269
+69,negative,aromatic,interior,4,4,4,3.757754029647269
+69,negative,negative,interior,1,1,1,4.209168817949691
+69,negative,polar,interior,1,1,1,2.291097655055331
+69,negative,positive,interior,12,12,11,4.03919644121943
+7,polar,aromatic,C stem,1,1,1,3.657479459955992
+72,positive,aromatic,interior,2,2,2,4.253931364838646
+72,positive,polar,interior,2,2,2,3.8603532178861437
+72,positive,positive,interior,5,5,5,4.024500464844332
+80,positive,polar,N stem,1,1,1,3.37658333230501
+82,polar,positive,interior,1,1,1,4.154264381355652
+85,negative,aliphatic,N stem,1,1,1,3.426111644415565
+85,polar,aliphatic,interior,1,1,1,3.958232560120741
+85,polar,aromatic,N stem,2,2,2,3.924235987007265
+85,polar,aromatic,interior,1,1,1,3.7193393230518783
+85,polar,positive,N stem,1,1,1,4.275390742376653
+85,polar,positive,interior,1,1,1,2.838959140248411
+86,polar,aliphatic,N stem,1,1,1,4.4443259331421725
+87,aliphatic,aliphatic,N stem,8,8,6,4.113809563480788
+87,aliphatic,aromatic,N stem,2,2,2,3.9339770126474436
+87,aliphatic,histidine,N stem,1,1,1,4.285998016798426
+87,aliphatic,polar,N stem,2,2,2,4.086206413592447
+87,aromatic,aliphatic,N stem,1,1,1,3.7408830508317146
+87,aromatic,histidine,N stem,1,1,1,3.382386879113623
+87,negative,polar,N stem,1,1,1,4.229181835769186
+87,polar,aliphatic,N stem,1,1,1,4.47644747539832

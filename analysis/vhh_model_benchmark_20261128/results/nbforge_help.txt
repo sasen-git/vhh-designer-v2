@@ -1,0 +1,45 @@
+                                                                                
+ Usage: nbforge [OPTIONS] COMMAND [ARGS]...                                     
+                                                                                
+ NbForge CLI for VHH prediction.                                                
+                                                                                
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --input        -i                   <file>  FASTA or CSV/TSV with columns:   │
+│                                             VHH_name/sequence.               │
+│ --sequence     -s                   <str>   Single heavy-chain sequence.     │
+│ --VHH_name                          <str>   VHH name/ID for a single         │
+│                                             sequence.                        │
+│ --outdir       -o                   <path>  Output directory.                │
+│ --cpu                               <bool>  Force CPU (default).             │
+│ --gpu                               <str>   GPU index or device string.      │
+│ --cpu-workers                       <int>   Parallel CPU worker processes    │
+│                                             for inference (CPU only).        │
+│                                             [default: 1]                     │
+│ --delimiter                         <str>   Delimiter for paired sequences   │
+│                                             in CSV.                          │
+│                                             [default: /]                     │
+│ --sep                               <str>   CSV/TSV separator (defaults to   │
+│                                             file extension).                 │
+│ --limit                             <int>   Limit number of sequences.       │
+│ --quiet                             <bool>  Reduce console output.           │
+│ --debug                             <bool>  Verbose progress logging.        │
+│ --threads                           <int>   Set torch CPU thread count.      │
+│ --nbframe                           <bool>  Compute NbFrame scores from      │
+│                                             sequence and predicted           │
+│                                             structure.                       │
+│ --minimize         --no-minimize    <bool>  Run OpenMM energy minimization   │
+│                                             (ImmuneBuilder2-style, locked    │
+│                                             settings) after prediction.      │
+│                                             [default: minimize]              │
+│ --zip                               <str>   Zip the output directory at end  │
+│                                             of run (needed by web server).   │
+│                                             Modes: N/no (default) = no zip;  │
+│                                             Y/yes = zip; R/remove = zip and  │
+│                                             remove output folder.            │
+│                                             [default: N]                     │
+│ --help                              <bool>  Show this message and exit.      │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Commands ───────────────────────────────────────────────────────────────────╮
+│ prepare  Prepare an inference-only checkpoint cache.                         │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

@@ -1,0 +1,990 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "frozen target set",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "same experimental targets and exact IMGT CDR3 sequence boundaries",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "synthetic 9G13 excluded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "template pairs complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "all masks, template hashes, donor identities and outside coordinate mappings",
+      "passed": true,
+      "details": {
+        "templates": 86,
+        "CDR3_input_coordinates": 0
+      }
+    },
+    {
+      "check": "inference completion",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "all inference sequences and native ranks",
+      "passed": true,
+      "details": {
+        "new_template_models": 344,
+        "control_models": 4
+      }
+    },
+    {
+      "check": "sequence-only numerical reproduction",
+      "passed": true,
+      "details": {
+        "max_coordinate_component_difference_A": 0
+      }
+    },
+    {
+      "check": "masked-coordinate invariance runtime assertion",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "earlier audit RMSD reproduced",
+      "passed": true,
+      "details": {
+        "rows": 86,
+        "max_delta_A": 0.0
+      }
+    },
+    {
+      "check": "independent framework-fit RMSD calculation",
+      "passed": true,
+      "details": {
+        "selected_template_models": 86,
+        "max_delta_A": 1.1546319456101628e-14
+      }
+    },
+    {
+      "check": "all planned refinement attempts retained",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "independent freezing, full-chain closure, stereochemistry and bond checks",
+      "passed": true,
+      "details": {
+        "completed": 88,
+        "max_fixed_displacement_vs_rounded_graft_A": 0.0008391223096421947,
+        "max_fixed_displacement_vs_exact_template_A": 1.6280579355608324e-14
+      }
+    },
+    {
+      "check": "exported PDB files and IMGT mappings agree with displayed traces",
+      "passed": true,
+      "details": {
+        "exports": 303,
+        "max_CA_difference_A": 0.0014444284839644742
+      }
+    },
+    {
+      "check": "report links, unique IDs and embedded data",
+      "passed": true,
+      "details": {
+        "missing_links": []
+      }
+    }
+  ],
+  "refinement_coordinate_checks": [
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005836417708927215,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005836417708927215,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007448475687197618,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007448475687197618,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.2450882019378137e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.2450882019378137e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.2450882019378137e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.2450882019378137e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007128941583997935,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007128941583997935,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007128941583997935,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007128941583997935,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006702391022911988,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006702391022911988,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006702391022911988,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005227062906038914,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006702391022911988,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005227062906038914,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005227062906038914,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005716435850516641,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005227062906038914,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005716435850516641,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005716435850516641,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "1fd16c24c57735b9c61e294db3dfd92a1e465983b2aad7a281c8a8319fa59f86",
+      "instance": "pdb_00009y3i-F",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005716435850516641,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006152889316071349,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000565605613794625,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006152889316071349,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "da9a171d1bfbe9f127c5ce533c12b44055cd618edfd70dc1c998f0d1e6306f87",
+      "instance": "pdb_00008u3s-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000565605613794625,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0914051545856554e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0914051545856554e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0145947393572593e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0145947393572593e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007616357231816452,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "ab0ab5e1a930a0847025a83b7320c428b5c27f45762d94426b3e98d586d4d934",
+      "instance": "pdb_00009ezh-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007616357231816452,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007616357231816452,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006052893808584095,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007616357231816452,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006052893808584095,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006052893808584095,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000634583011558998,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006052893808584095,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000634583011558998,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000634583011558998,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007716718728244342,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000634583011558998,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007716718728244342,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007716718728244342,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "b9ed0a5a1005048a4c0bd18e5f813bfa1e1cf25ca068260920c4b7c17c34af73",
+      "instance": "pdb_00009y3j-C",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": true,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007716718728244342,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.7749628994846923e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0914051545856554e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0145947393572593e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0914051545856554e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "de153f3ba75e57f6176dec72c4a040995e114d37330a6525a47eda5faa2f1303",
+      "instance": "pdb_00009ezi-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 1.0145947393572593e-06,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000511534946566769,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000658410778211473,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000511534946566769,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000658410778211473,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005663052951777397,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005663052951777397,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0007469315277181917,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "610a4a8b35c27aa7c8b1b8e8a40d58a5b67d04ef8946bc1f79efb2d61e2c9e88",
+      "instance": "pdb_00009jd0-E",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006313535882130789,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006525870483469107,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000542543292157231,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000690629107392724,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006052715983489275,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008391223096421947,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008391223096421947,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000577678073449312,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005801509359150841,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "d2fb5212db779359dbd3a7a9e63321ca1d70037cd0cf83d207ef2e9c08fc0679",
+      "instance": "pdb_00009u8g-E",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0005801509359150841,
+      "passed_basic_geometry": false
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.000577678073449312,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006601433075179818,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "cross",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "own",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0006601433075179818,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "fixed",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    },
+    {
+      "id": "a950fb08facdd68e76478c81f0c5805bc9bf5e27ffa3d92f53e98e9a1160fcee",
+      "instance": "pdb_00009en2-B",
+      "condition": "cross",
+      "method": "NBB2",
+      "mode": "local",
+      "extra_bond": false,
+      "max_fixed_displacement_vs_rounded_graft_A": 0.0008040498370455716,
+      "passed_basic_geometry": true
+    }
+  ],
+  "limitations": [
+    "Checks do not establish biochemical folding, energetic stability, global loop sampling, or complete stereochemical quality.",
+    "Browser rendering was not performed. JavaScript interactions are checked separately in a simulated DOM.",
+    "The protocol was amended during setup and QC. The earlier recorded document hash lacks a byte-identical retained snapshot; see document provenance. Case/input hashes and model records are retained."
+  ]
+}

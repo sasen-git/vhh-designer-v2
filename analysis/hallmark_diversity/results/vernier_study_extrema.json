@@ -1,0 +1,99 @@
+{
+  "1": [
+    {
+      "hallmark": "VGLW",
+      "vernier": "VLWGWYYADVFINLLML",
+      "sequences": 141148,
+      "studies": 15
+    },
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGNYADVFINVLML",
+      "sequences": 129073,
+      "studies": 15
+    },
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGYYADVFINVLML",
+      "sequences": 726538,
+      "studies": 14
+    },
+    {
+      "hallmark": "VGLW",
+      "vernier": "VLWGWYYADVFINVLML",
+      "sequences": 125410,
+      "studies": 14
+    },
+    {
+      "hallmark": "FERF",
+      "vernier": "VLWGFNYADVFINVLML",
+      "sequences": 82634,
+      "studies": 14
+    }
+  ],
+  "10": [
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGYYADVFINVLML",
+      "sequences": 726538,
+      "studies": 14
+    },
+    {
+      "hallmark": "VGLW",
+      "vernier": "VLWGWYYADVFINLLML",
+      "sequences": 141148,
+      "studies": 13
+    },
+    {
+      "hallmark": "VGLW",
+      "vernier": "VLWGWYYADVFINVLML",
+      "sequences": 125410,
+      "studies": 12
+    },
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGYYTDVFINVLML",
+      "sequences": 40356,
+      "studies": 12
+    },
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGYYADVFVNVLML",
+      "sequences": 27151,
+      "studies": 12
+    }
+  ],
+  "100": [
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGYYADVFINVLML",
+      "sequences": 726538,
+      "studies": 11
+    },
+    {
+      "hallmark": "VGLW",
+      "vernier": "VLWGWYYADVFINLLML",
+      "sequences": 141148,
+      "studies": 11
+    },
+    {
+      "hallmark": "YQRL",
+      "vernier": "VLWGLNYADVFINVLML",
+      "sequences": 1328503,
+      "studies": 10
+    },
+    {
+      "hallmark": "VGLW",
+      "vernier": "VLWGWYYADVFINVLML",
+      "sequences": 125410,
+      "studies": 10
+    },
+    {
+      "hallmark": "FERG",
+      "vernier": "VLWGGSYADVFINVLML",
+      "sequences": 26561,
+      "studies": 10
+    }
+  ],
+  "no_indexed_study_groups": 72
+}

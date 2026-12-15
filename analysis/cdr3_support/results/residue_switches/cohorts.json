@@ -1,0 +1,25 @@
+{
+  "source_near_representatives": 255934,
+  "candidate_union_rows": 91705,
+  "selected_candidates": 34,
+  "model_eligible": 28,
+  "cdr3_features": 577,
+  "programme_folds": {
+    "Hanke": 3,
+    "PRJDB11899": 1,
+    "PRJDB13473": 0,
+    "PRJEB25673": 0,
+    "PRJEB7678": 4,
+    "PRJNA1066481": 2,
+    "PRJNA321369": 1,
+    "PRJNA642677": 1,
+    "PRJNA756264": 4,
+    "PRJNA830746": 3,
+    "PRJNA984324": 2,
+    "Wang_Zhang": 0,
+    "https://doi.org/10.5281/zenodo.18679417": 2
+  },
+  "cap": "5000 minimum-SHA per programme/tetrad, before target filtering",
+  "germline": "Primary models use target-masked nearest-alpaca amino-acid ancestry proxies. Inferred provider nucleotide calls are used separately in sensitivity models; verified donor genotypes are unavailable.",
+  "provider_gene_call_audit": "provider_gene_call_audit.json"
+}

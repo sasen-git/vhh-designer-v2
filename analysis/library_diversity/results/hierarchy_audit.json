@@ -1,0 +1,10 @@
+{
+  "frameworks": 5000,
+  "fine_groups": 4825,
+  "broad_groups": 3686,
+  "all_fine_groups_preserved": true,
+  "all_members_pass_independent_similarity_check": true,
+  "minimum_checked_identity": 0.9010989010989011,
+  "members_requiring_gapped_check": 199,
+  "check": "Existence of an alignment with \u226590% identities / longer framework and \u226598% coverage of both. This independently checks identity and coverage, not MMseqs alignment scoring or E-values."
+}

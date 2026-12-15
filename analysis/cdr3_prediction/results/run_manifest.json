@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-23",
+  "scope": "all VHHs; no YQRF focus",
+  "analysis_checks": 8,
+  "visual_checks": 12,
+  "files": {
+    "signals.py": "7ac915f7ee965c28f891d75466dddaa57039157a794a2aec2bbf85de6225c451",
+    "summarize.py": "591d6c41f607d3bceec2242b90e6321f80dc08d9183062a41954a9650018b2a9",
+    "model.py": "122f628d3b9514f1cc84dac6eb5c8fcbdc3a90d5914b6085dfd08fbc4c0c406f",
+    "robustness.py": "4d5113f47276e0188903874a8d013b406644ad8318bbd1fa5b48a520750c5e58",
+    "verify.py": "13ace8bc9cdcb7ad0a1efef901f31ddd70adf80720151ad769d16609ea12cd82",
+    "qa_browser.py": "564b0112bb08ba02b9bcd258700991d7ebaa8300ae95c08f2786ebd4421e0830",
+    "report.py": "2c1ff10c425396a0e74c88b05b8f732cf631e5892edc7881a378e26ed1a0fc7a",
+    "prepare.py": "26d7da4ec6d40c8ae79581eac278c6ec3c4823c9722704156047f6336705675c"
+  },
+  "outputs": [
+    "README.md",
+    "model_comparison.csv",
+    "predictor-comparison.pdf",
+    "controlled-residue-signals.pdf"
+  ],
+  "designer_modified": false
+}

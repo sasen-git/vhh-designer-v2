@@ -1,0 +1,12 @@
+{
+  "javascript_syntax": "passed",
+  "embedded_json": "passed",
+  "unique_element_ids": "passed",
+  "static_element_references": "passed",
+  "local_asset_links": "passed",
+  "hierarchy_order_and_counts": "passed",
+  "annotated_structure_sequences": "passed",
+  "python_syntax": "passed",
+  "browser_interaction_tested": false,
+  "browser_limitation": "Static checks and figure inspection only; local browser navigation denied by policy and alternate routes prohibited."
+}

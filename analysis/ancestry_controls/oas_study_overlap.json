@@ -1,0 +1,248 @@
+[
+  {
+    "name": "Chen_2021",
+    "run": "SRR15527222",
+    "ena": [
+      {
+        "run_accession": "SRR15527222",
+        "study_accession": "PRJNA756264",
+        "secondary_study_accession": "SRP333334",
+        "scientific_name": "Lama glama",
+        "study_title": "A cell-free nanobody engineering platform rapidly generates SARS-CoV-2 neutralizing nanobodies",
+        "sample_accession": "SAMN20862238"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Dietrich_2022",
+    "run": "ERR14275149",
+    "ena": [
+      {
+        "run_accession": "ERR14275149",
+        "study_accession": "PRJEB85614",
+        "secondary_study_accession": "ERP168989",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Next-Generation Sequencing of phage display panning outputs to find nanobodies against domains 13 and 14 of Pfs230",
+        "sample_accession": "SAMEA117661313"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Dizicheh_2023",
+    "run": "SRR24939906",
+    "ena": [
+      {
+        "run_accession": "SRR24939906",
+        "study_accession": "PRJNA984324",
+        "secondary_study_accession": "SRP444223",
+        "scientific_name": "Lama glama",
+        "study_title": "Llama VHH immune repertoire",
+        "sample_accession": "SAMN35764433"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Hanke_2020",
+    "run": "SRR11974622",
+    "ena": [
+      {
+        "run_accession": "SRR11974622",
+        "study_accession": "PRJNA638614",
+        "secondary_study_accession": "SRP266774",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Alpaca nanobodies against SARS-CoV-2: Tyson",
+        "sample_accession": "SAMN15198417"
+      }
+    ],
+    "overlap_current": true
+  },
+  {
+    "name": "Hanke_2022",
+    "run": "SRR18293077",
+    "ena": [
+      {
+        "run_accession": "SRR18293077",
+        "study_accession": "PRJNA814713",
+        "secondary_study_accession": "SRP363481",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Multivariate mining of an alpaca immune repertoire identifies potent cross-neutralizing SARS-CoV-2 nanobodies",
+        "sample_accession": "SAMN26565337"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Khilji_2022",
+    "run": "SRR18887216",
+    "ena": [
+      {
+        "run_accession": "SRR18887216",
+        "study_accession": "PRJNA830746",
+        "secondary_study_accession": "SRP371700",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Alpaca VHH library",
+        "sample_accession": "SAMN27737834"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Kropivsek_2026",
+    "run": null,
+    "archive": "https://doi.org/10.5281/zenodo.18679417",
+    "overlap_current": false
+  },
+  {
+    "name": "Li_2016",
+    "run": "SRR3544218",
+    "ena": [
+      {
+        "run_accession": "SRR3544218",
+        "study_accession": "PRJNA321369",
+        "secondary_study_accession": "SRP075395",
+        "scientific_name": "Camelus bactrianus",
+        "study_title": "Camelus bactrianus",
+        "sample_accession": "SAMN04992859"
+      }
+    ],
+    "overlap_current": true
+  },
+  {
+    "name": "Lyons_2026",
+    "run": "ERR14868975",
+    "ena": [
+      {
+        "run_accession": "ERR14868975",
+        "study_accession": "PRJEB88774",
+        "secondary_study_accession": "ERP171836",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Pfs48/45 nanobodies",
+        "sample_accession": "SAMEA118017750"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Ma_2023",
+    "run": "SRR27638441",
+    "ena": [
+      {
+        "run_accession": "SRR27638441",
+        "study_accession": "PRJNA1066481",
+        "secondary_study_accession": "SRP484614",
+        "scientific_name": "Camelus bactrianus",
+        "study_title": "Screening and Preliminary Identification of Inhibin alpha Subunit-Specific Nanobodies Through High-Throughput Sequencing Combined with Mass Spectrometry",
+        "sample_accession": "SAMN39488830"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Matsuda_2024",
+    "run": "DRR305352",
+    "ena": [
+      {
+        "run_accession": "DRR305352",
+        "study_accession": "PRJDB11899",
+        "secondary_study_accession": "DRP007442",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "VHH repertoire of immunized alpaca",
+        "sample_accession": "SAMD00387608"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "McCoy_2014",
+    "run": "ERR668430",
+    "ena": [
+      {
+        "run_accession": "ERR668430",
+        "study_accession": "PRJEB7678",
+        "secondary_study_accession": "ERP008612",
+        "scientific_name": "Lama glama",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1",
+        "sample_accession": "SAMEA3110673"
+      }
+    ],
+    "overlap_current": true
+  },
+  {
+    "name": "Rafique_2019",
+    "run": "DRR163245",
+    "ena": [
+      {
+        "run_accession": "DRR163245",
+        "study_accession": "PRJDB7792",
+        "secondary_study_accession": "DRP004686",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification",
+        "sample_accession": "SAMD00155278"
+      }
+    ],
+    "overlap_current": true
+  },
+  {
+    "name": "Rafique_2023",
+    "run": "DRR378864",
+    "ena": [
+      {
+        "run_accession": "DRR378864",
+        "study_accession": "PRJDB13473",
+        "secondary_study_accession": "DRP008612",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "A strategy for searching tumor-specific VHH antibodies derived through phage display library combined with high throughput sequencing",
+        "sample_accession": "SAMD00467676"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Tu_2020",
+    "run": "SRR12104911",
+    "ena": [
+      {
+        "run_accession": "SRR12104911",
+        "study_accession": "PRJNA642677",
+        "secondary_study_accession": "SRP269112",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "VHH Repertoire in Alpaca",
+        "sample_accession": "SAMN15395819"
+      }
+    ],
+    "overlap_current": true
+  },
+  {
+    "name": "Wang_2024",
+    "run": "SRR30246842",
+    "ena": [
+      {
+        "run_accession": "SRR30246842",
+        "study_accession": "PRJNA1148326",
+        "secondary_study_accession": "SRP526500",
+        "scientific_name": "Vicugna pacos",
+        "study_title": "Distinct types of VHHs in Alpaca",
+        "sample_accession": "SAMN43195560"
+      }
+    ],
+    "overlap_current": false
+  },
+  {
+    "name": "Zhang_2025",
+    "run": "SRR34534802",
+    "ena": [
+      {
+        "run_accession": "SRR34534802",
+        "study_accession": "PRJNA1291406",
+        "secondary_study_accession": "SRP600768",
+        "scientific_name": "Lama glama",
+        "study_title": "Comparative analysis of CDR3 lengthdependent patterns in VHHs",
+        "sample_accession": "SAMN49963884"
+      }
+    ],
+    "overlap_current": false
+  }
+]

@@ -1,0 +1,70 @@
+id,label,status,potentially_new,evidence_group,rank_effect,strict_studies,strict_direction,strict_OR,near_studies,near_direction,near_OR,display_label,reference_compatible,reference_match_count
+initial_64,49Q ↔ cdr2_len bin 1,survives proxy controls,True,related,2.9572950096680977,5,5,2.9572950096680977,5,5,5.078060906171111,Q49 + short CDR2 (≤7 residues),True,1
+initial_65,42V ↔ aromatic-rich CDR1,survives proxy controls,True,related,2.9358893130667996,5,5,2.9358893130667996,5,5,3.2246752240312038,V42 + aromatic-rich CDR1 (>25% F/W/Y),True,40
+initial_61,52L ↔ cdr2_len bin 1,survives proxy controls,True,related,2.5303139709098046,6,6,2.5303139709098046,5,5,4.830295537939142,L52 + short CDR2 (≤7 residues),True,5
+initial_44,68S ↔ cdr2_gly_frac bin 1,survives proxy controls,True,data_led,2.3933458301922594,5,5,2.933977455716583,4,4,2.3933458301922594,S68 + glycine-poor CDR2 (≤5% G),False,0
+initial_62,42Y ↔ cdr2_len bin 1,survives proxy controls,True,related,2.371409077229182,5,5,2.371409077229182,5,5,3.609605102152746,Y42 + short CDR2 (≤7 residues),True,4
+initial_8,A24 is more common when position 25 is A,survives proxy controls,True,data_led,2.371007701480092,7,7,2.371007701480092,6,6,2.374488823835574,A24 + A25,True,59
+rule_493,F_C2 · hallmarks=FERF → position 15 A,survives proxy controls,True,related,2.2729387730541135,3,3,2.2729387730541135,3,3,2.720819140843577,F_C2 · hallmarks=FERF → position 15 A,True,3
+initial_41,55C ↔ cdr3_cys bin 1,survives proxy controls,False,both,2.1635947436549685,5,5,2.676802228080583,5,5,2.1635947436549685,C55 + cysteine-containing CDR3,,0
+rule_495,F_C2 · hallmarks=FERF → position 39 M,survives proxy controls,True,related,2.00385340336404,3,3,2.00385340336404,3,3,2.276985095898445,F_C2 · hallmarks=FERF → position 39 M,True,4
+initial_63,F42 is more common with long CDR3 loops,survives proxy controls,False,both,1.6380867338425287,7,7,1.6380867338425287,6,6,1.9478661552364926,F42 + long CDR3 (≥15 residues),,0
+rule_2292,VHH_W52 · hallmarks=FERW → position 40 G,insufficient comparable data,False,related,2.4089864539485575,3,3,3.1897756535746082,2,2,2.4089864539485575,VHH_W52 · hallmarks=FERW → position 40 G,False,0
+rule_2826,VH_like · hallmarks=FELG → position 55 C,insufficient comparable data,False,related,2.342634446112841,1,1,3.628334089652015,1,1,2.342634446112841,VH_like · hallmarks=FELG → position 55 C,False,0
+rule_496,F_C2 · hallmarks=FERF → position 54 A,insufficient comparable data,False,related,2.248531532045547,3,3,2.2539955919303996,2,2,2.248531532045547,F_C2 · hallmarks=FERF → position 54 A,True,3
+rule_1857,Other_VHH · hallmarks=VERA → position 15 P,insufficient comparable data,False,related,1.5969412925505666,2,2,2.299150875596184,1,1,1.5969412925505666,Other_VHH · hallmarks=VERA → position 15 P,False,0
+rule_1799,Other_VHH · hallmarks=IERG → position 40 G,insufficient comparable data,False,related,1.5488068482062933,3,2,1.6858620546675591,2,2,1.5488068482062933,Other_VHH · hallmarks=IERG → position 40 G,False,0
+initial_0,55A ↔ 66Y,weaker after controls,False,unchecked,1.4363895582191668,3,3,1.4363895582191668,3,3,1.4486527690431448,55A ↔ 66Y,True,28
+rule_527,F_C2 · hallmarks=FGRF → position 15 A,insufficient comparable data,False,related,1.1591940220563812,2,1,1.1591940220563812,1,1,1.507407218856589,F_C2 · hallmarks=FGRF → position 15 A,False,0
+initial_66,49G ↔ aromatic-rich CDR1,weaker after controls,False,related,1.1482951118369995,7,6,1.1482951118369995,6,5,1.1568178734931276,49G ↔ aromatic-rich CDR1,True,43
+initial_69,50L ↔ aromatic-rich CDR1,weaker after controls,False,related,1.1154089906761402,5,4,1.1154089906761402,3,3,1.1987580745681972,50L ↔ aromatic-rich CDR1,True,39
+rule_1,F_C2 · cdr3[-1]=C → position 54 A,insufficient comparable data,False,unchecked,1.084558148041029,2,1,1.084558148041029,1,1,1.5301980198019791,F_C2 · cdr3[-1]=C → position 54 A,,0
+initial_42,55C ↔ cdr2_aromatic_frac bin 1,direction varies after controls,False,unchecked,1.08208776052778,5,3,1.08208776052778,4,3,1.1165478319628908,55C ↔ cdr2_aromatic_frac bin 1,True,8
+rule_3339,Y_C4 · cdr3_len=medium → position 39 M,insufficient comparable data,False,unchecked,0.988888340740411,2,1,1.517760806688197,1,0,0.988888340740411,Y_C4 · cdr3_len=medium → position 39 M,,0
+rule_570,F_C2 · hallmarks=FQRL → position 80 R,insufficient comparable data,False,related,0.8697094620000633,2,0,0.9509742444013329,1,0,0.8697094620000633,F_C2 · hallmarks=FQRL → position 80 R,False,0
+initial_67,52W ↔ aromatic-rich CDR1,direction varies after controls,False,related,0.8179452744670146,6,4,1.0591727780528606,5,2,0.8179452744670146,52W ↔ aromatic-rich CDR1,True,39
+rule_528,F_C2 · hallmarks=FGRF → position 39 M,insufficient comparable data,False,related,0.7759457401186292,2,0,0.7759457401186292,2,1,0.8716730850812763,F_C2 · hallmarks=FGRF → position 39 M,False,0
+rule_1823,Other_VHH · hallmarks=LERG → position 40 G,insufficient comparable data,False,related,0.7238881457966758,3,2,1.0818231962072409,2,1,0.7238881457966758,Other_VHH · hallmarks=LERG → position 40 G,False,0
+rule_1734,Other_VHH · hallmarks=CERG → position 40 G,insufficient comparable data,False,related,0.7080063388581121,2,0,0.9376496622263014,1,0,0.7080063388581121,Other_VHH · hallmarks=CERG → position 40 G,False,0
+rule_529,F_C2 · hallmarks=FGRF → position 54 A,insufficient comparable data,False,related,0.7042630650931699,2,2,1.2875279752662034,1,0,0.7042630650931699,F_C2 · hallmarks=FGRF → position 54 A,False,0
+rule_1890,Other_VHH · hallmarks=VGRG → position 15 P,insufficient comparable data,False,related,0.5956123119842474,2,0,0.5956123119842474,1,0,0.6042232154781908,Other_VHH · hallmarks=VGRG → position 15 P,False,0
+rule_513,F_C2 · hallmarks=FERS → position 54 A,insufficient comparable data,False,related,0.4964636951089498,2,0,0.6199624291962088,2,1,0.4964636951089498,F_C2 · hallmarks=FERS → position 54 A,False,0
+rule_1836,Other_VHH · hallmarks=SERG → position 40 G,insufficient comparable data,False,related,0.4429945054945055,3,0,0.8557777481357672,1,0,0.4429945054945055,Other_VHH · hallmarks=SERG → position 40 G,False,0
+rule_1958,Other_VHH · hallmarks=WERG → position 40 G,insufficient comparable data,False,related,0.3043112224699295,2,0,0.8329278949368575,1,0,0.3043112224699295,Other_VHH · hallmarks=WERG → position 40 G,False,0
+rule_482,F_C2 · hallmarks=FEPG → position 40 G,insufficient comparable data,False,related,0,3,2,1.7294998455194353,0,0,,F_C2 · hallmarks=FEPG → position 40 G,False,0
+rule_485,F_C2 · hallmarks=FERC → position 39 M,insufficient comparable data,False,related,0,1,0,0.9378177634831886,0,0,,F_C2 · hallmarks=FERC → position 39 M,False,0
+rule_486,F_C2 · hallmarks=FERC → position 54 A,insufficient comparable data,False,related,0,1,0,0.9147977436662281,0,0,,F_C2 · hallmarks=FERC → position 54 A,False,0
+rule_566,F_C2 · hallmarks=FQRL → position 54 A,insufficient comparable data,False,related,0,0,0,,0,0,,F_C2 · hallmarks=FQRL → position 54 A,False,0
+rule_1341,F_C4 · hallmarks=FERF → position 39 M,insufficient comparable data,False,related,0,1,1,60.19156270204185,0,0,,F_C4 · hallmarks=FERF → position 39 M,True,4
+rule_1342,F_C4 · hallmarks=FERF → position 54 A,insufficient comparable data,False,related,0,2,1,0.23384256721086846,0,0,,F_C4 · hallmarks=FERF → position 54 A,True,3
+rule_1537,Other_VHH · cdr3_len=short → position 39 M,insufficient comparable data,False,unchecked,0,3,3,1.1913652799093921,0,0,,Other_VHH · cdr3_len=short → position 39 M,,0
+rule_1540,Other_VHH · cdr3_len=short → position 54 A,insufficient comparable data,False,unchecked,0,2,2,2.7353285171607897,0,0,,Other_VHH · cdr3_len=short → position 54 A,,0
+rule_1763,Other_VHH · hallmarks=HERL → position 39 M,insufficient comparable data,False,related,0,1,0,0.5504142379707027,0,0,,Other_VHH · hallmarks=HERL → position 39 M,False,0
+rule_1765,Other_VHH · hallmarks=HERL → position 53 V,insufficient comparable data,False,related,0,0,0,,0,0,,Other_VHH · hallmarks=HERL → position 53 V,False,0
+rule_1803,Other_VHH · hallmarks=LERA → position 40 G,insufficient comparable data,False,related,0,3,1,0.6276696651252324,0,0,,Other_VHH · hallmarks=LERA → position 40 G,False,0
+rule_1863,Other_VHH · hallmarks=VERF → position 39 M,insufficient comparable data,False,related,0,2,1,1.0862668090875032,0,0,,Other_VHH · hallmarks=VERF → position 39 M,False,0
+rule_1866,Other_VHH · hallmarks=VERF → position 53 V,insufficient comparable data,False,related,0,1,1,1.7736688533088385,0,0,,Other_VHH · hallmarks=VERF → position 53 V,False,0
+rule_1867,Other_VHH · hallmarks=VERF → position 54 A,insufficient comparable data,False,related,0,1,0,0.8345772130004826,0,0,,Other_VHH · hallmarks=VERF → position 54 A,False,0
+rule_1881,Other_VHH · hallmarks=VERL → position 25 A,insufficient comparable data,False,related,0,0,0,,0,0,,Other_VHH · hallmarks=VERL → position 25 A,True,1
+rule_1882,Other_VHH · hallmarks=VERL → position 39 M,insufficient comparable data,False,related,0,1,1,1.3993495072395488,0,0,,Other_VHH · hallmarks=VERL → position 39 M,True,1
+rule_2028,VHH_W52 · cdr3[-1]=P → position 39 M,insufficient comparable data,False,unchecked,0,0,0,,0,0,,VHH_W52 · cdr3[-1]=P → position 39 M,,0
+rule_2333,VHH_W52 · hallmarks=VGFW → position 39 M,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGFW → position 39 M,False,0
+rule_2334,VHH_W52 · hallmarks=VGFW → position 54 S,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGFW → position 54 S,False,0
+rule_2342,VHH_W52 · hallmarks=VGIW → position 15 P,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGIW → position 15 P,False,0
+rule_2344,VHH_W52 · hallmarks=VGIW → position 39 M,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGIW → position 39 M,False,0
+rule_2345,VHH_W52 · hallmarks=VGIW → position 54 S,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGIW → position 54 S,False,0
+rule_2348,VHH_W52 · hallmarks=VGIW → position 85 N,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGIW → position 85 N,False,0
+rule_2352,VHH_W52 · hallmarks=VGPW → position 15 P,insufficient comparable data,False,related,0,2,1,1.3996340434654986,0,0,,VHH_W52 · hallmarks=VGPW → position 15 P,True,5
+rule_2354,VHH_W52 · hallmarks=VGPW → position 24 A,insufficient comparable data,False,related,0,4,4,1.4850988796391666,0,0,,VHH_W52 · hallmarks=VGPW → position 24 A,True,6
+rule_2355,VHH_W52 · hallmarks=VGPW → position 39 M,insufficient comparable data,False,related,0,2,1,2.7419213479058873,0,0,,VHH_W52 · hallmarks=VGPW → position 39 M,True,6
+rule_2357,VHH_W52 · hallmarks=VGPW → position 54 S,insufficient comparable data,False,related,0,2,1,1.3741078408754015,0,0,,VHH_W52 · hallmarks=VGPW → position 54 S,True,6
+rule_2367,VHH_W52 · hallmarks=VGRW → position 15 P,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGRW → position 15 P,False,0
+rule_2368,VHH_W52 · hallmarks=VGRW → position 24 A,insufficient comparable data,False,related,0,2,2,2.655846539714704,0,0,,VHH_W52 · hallmarks=VGRW → position 24 A,False,0
+rule_2369,VHH_W52 · hallmarks=VGRW → position 39 M,insufficient comparable data,False,related,0,2,2,3.2379590719271314,0,0,,VHH_W52 · hallmarks=VGRW → position 39 M,False,0
+rule_2373,VHH_W52 · hallmarks=VGVW → position 24 A,insufficient comparable data,False,related,0,0,0,,0,0,,VHH_W52 · hallmarks=VGVW → position 24 A,False,0
+rule_2377,VHH_W52 · hallmarks=YERW → position 54 A,insufficient comparable data,False,related,0,3,1,0.6477997448160945,0,0,,VHH_W52 · hallmarks=YERW → position 54 A,False,0
+rule_3254,Y_C4 · cdr3[-1]=C → position 39 M,insufficient comparable data,False,unchecked,0,1,0,0.874127619383493,0,0,,Y_C4 · cdr3[-1]=C → position 39 M,,0
+rule_3516,Y_C4 · hallmarks=YERG → position 55 C,insufficient comparable data,False,related,0,0,0,,0,0,,Y_C4 · hallmarks=YERG → position 55 C,False,0
+rule_3520,Y_C4 · hallmarks=YERL → position 25 A,insufficient comparable data,False,related,0,2,2,1.266043668866359,0,0,,Y_C4 · hallmarks=YERL → position 25 A,True,3
+rule_3521,Y_C4 · hallmarks=YERL → position 39 M,insufficient comparable data,False,related,0,2,1,0.5267686889682013,0,0,,Y_C4 · hallmarks=YERL → position 39 M,True,3
+rule_3525,Y_C4 · hallmarks=YERL → position 53 V,insufficient comparable data,False,related,0,0,0,,0,0,,Y_C4 · hallmarks=YERL → position 53 V,True,3

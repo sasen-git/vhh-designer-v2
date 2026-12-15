@@ -5,8 +5,9 @@ pandas>=1.3.0
 biopython>=1.79
 
 # Antibody numbering (IMGT)
-antpack>=0.1.0
-anarci>=1.3
+antpack==0.3.8.6.3  # public GPL release; newer versions require a license key
+# Original ANARCI + HMMER: install via the benchmark conda environment;
+# it is not the ANARCII package. See benchmarks/nanobodybuilder2/environment.yml.
 
 # Machine learning / scoring
 torch>=1.9.0

@@ -1,0 +1,816 @@
+{
+  "schema_version": "1.0",
+  "title": "Why we ran each experiment — and what to do next",
+  "default_selected": "E22",
+  "view": "Top-to-bottom decision tree with expandable branches and explicit cross-links; edges mean reasoning/evidence, not molecular causation.",
+  "branches": [
+    {
+      "id": "ancestry",
+      "label": "Inherited background & residue52"
+    },
+    {
+      "id": "sequence",
+      "label": "Similar loops & shared context"
+    },
+    {
+      "id": "contacts",
+      "label": "Recurring contact surfaces"
+    },
+    {
+      "id": "cysteines",
+      "label": "Cysteine anchors"
+    },
+    {
+      "id": "architecture",
+      "label": "Which kind of loop shape?"
+    },
+    {
+      "id": "prediction",
+      "label": "Can we trust predicted structures?"
+    },
+    {
+      "id": "next",
+      "label": "Next experiments — not yet run"
+    }
+  ],
+  "palette": {
+    "literature": "#2359B8",
+    "project": "#7C3DA8",
+    "both": "#00796B",
+    "negative_or_revised": "#C65102",
+    "insufficient": "#64748B",
+    "planned": "#334155"
+  },
+  "encoding": "Origin controls the left stripe/icon and written badge. Negative/revised results use orange border/status chip while retaining the origin stripe. Insufficient support is grey, planned is dashed/hollow, historical is muted with supersession link. Colors never encode molecular region.",
+  "nodes": [
+    {
+      "id": "L01",
+      "experiment_id": "L01",
+      "title": "Why compare scaffold, ancestry and CDR3?",
+      "branch": "ancestry",
+      "origin": "literature",
+      "status": "prior_evidence",
+      "node_type": "literature"
+    },
+    {
+      "id": "L02",
+      "experiment_id": "L02",
+      "title": "An extra bond can matter without changing the coarse fold",
+      "branch": "cysteines",
+      "origin": "literature",
+      "status": "prior_evidence",
+      "node_type": "literature"
+    },
+    {
+      "id": "L03",
+      "experiment_id": "L03",
+      "title": "More detailed loop shapes are a useful next layer",
+      "branch": "architecture",
+      "origin": "literature",
+      "status": "prior_evidence",
+      "node_type": "literature"
+    },
+    {
+      "id": "E01",
+      "experiment_id": "E01",
+      "title": "Germline labels become less certain when tested sites are hidden",
+      "branch": "ancestry",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E02",
+      "experiment_id": "E02",
+      "title": "Initial residue screen nominated G52, D62 and R80",
+      "branch": "ancestry",
+      "origin": "both",
+      "status": "historical_superseded",
+      "node_type": "finding"
+    },
+    {
+      "id": "E03",
+      "experiment_id": "E03",
+      "title": "Most fully matched architecture tests could not be estimated",
+      "branch": "architecture",
+      "origin": "project",
+      "status": "insufficient_support",
+      "node_type": "finding"
+    },
+    {
+      "id": "E04",
+      "experiment_id": "E04",
+      "title": "Similar CDR3 s travel with similar surrounding sequences",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "supported_observational",
+      "node_type": "finding"
+    },
+    {
+      "id": "E05",
+      "experiment_id": "E05",
+      "title": "Matching framework differences weakens, but does not erase, similarity",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "supported_observational",
+      "node_type": "finding"
+    },
+    {
+      "id": "E06",
+      "experiment_id": "E06",
+      "title": "A fixed CDR3 length does not lock one CDR1/2 amino acid",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "not_supported",
+      "node_type": "finding"
+    },
+    {
+      "id": "E07",
+      "experiment_id": "E07",
+      "title": "The CDR1–CDR3 stem contact is more conserved than its sidechain",
+      "branch": "contacts",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E08",
+      "experiment_id": "E08",
+      "title": "Unchanged CDR1/2 sequence can hide large structural shifts",
+      "branch": "contacts",
+      "origin": "both",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E09",
+      "experiment_id": "E09",
+      "title": "CDR1 and CDR2 lengths do not show a general seesaw rule",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "not_supported",
+      "node_type": "finding"
+    },
+    {
+      "id": "E10",
+      "experiment_id": "E10",
+      "title": "No reproducible CDR3 substitution rule emerged",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "not_supported",
+      "node_type": "finding"
+    },
+    {
+      "id": "E11",
+      "experiment_id": "E11",
+      "title": "The identical outside sequence supports many observed CDR3 s",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E12",
+      "experiment_id": "E12",
+      "title": "An apparent compensation trend was driven by comparison structure",
+      "branch": "sequence",
+      "origin": "project",
+      "status": "revised_interpretation",
+      "node_type": "finding"
+    },
+    {
+      "id": "E13",
+      "experiment_id": "E13",
+      "title": "Some matched frameworks preserve loop geometry despite sequence changes",
+      "branch": "contacts",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E14",
+      "experiment_id": "E14",
+      "title": "Older predictors looked better on exposed structures",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_benchmark",
+      "node_type": "finding"
+    },
+    {
+      "id": "E15",
+      "experiment_id": "E15",
+      "title": "Supplying the rest of the structure did not solve difficult loops",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "not_supported",
+      "node_type": "finding"
+    },
+    {
+      "id": "E16",
+      "experiment_id": "E16",
+      "title": "Local physical refinement had many invalid outputs",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "not_supported",
+      "node_type": "finding"
+    },
+    {
+      "id": "E17",
+      "experiment_id": "E17",
+      "title": "A new model needed a new exposure screen",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_audit",
+      "node_type": "finding"
+    },
+    {
+      "id": "E18",
+      "experiment_id": "E18",
+      "title": "Five-case benchmark: no universal winner, large loop errors remain",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_benchmark",
+      "node_type": "finding"
+    },
+    {
+      "id": "E19",
+      "experiment_id": "E19",
+      "title": "Sampling a good loop is different from selecting it",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_benchmark",
+      "node_type": "finding"
+    },
+    {
+      "id": "E20",
+      "experiment_id": "E20",
+      "title": "Disulfides and valid chemistry need their own scorecard",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_benchmark",
+      "node_type": "finding"
+    },
+    {
+      "id": "E21",
+      "experiment_id": "E21",
+      "title": "Flexibility scores describe assumptions, not measured motion",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E22",
+      "experiment_id": "E22",
+      "title": "Longer loops contact positions 57 and 66 more often after controls",
+      "branch": "contacts",
+      "origin": "both",
+      "status": "supported_observational",
+      "node_type": "finding"
+    },
+    {
+      "id": "E23",
+      "experiment_id": "E23",
+      "title": "A base kink is not the same as a folded-back midpoint",
+      "branch": "architecture",
+      "origin": "both",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E24",
+      "experiment_id": "E24",
+      "title": "G52 remains a conditional lead, not a confirmed independent rule",
+      "branch": "ancestry",
+      "origin": "both",
+      "status": "insufficient_support",
+      "node_type": "finding"
+    },
+    {
+      "id": "E25",
+      "experiment_id": "E25",
+      "title": "Original DNA helps audit ancestry but does not settle G52",
+      "branch": "ancestry",
+      "origin": "project",
+      "status": "insufficient_support",
+      "node_type": "finding"
+    },
+    {
+      "id": "E26",
+      "experiment_id": "E26",
+      "title": "The dramatic pooled cysteine switch was substantially confounded",
+      "branch": "cysteines",
+      "origin": "project",
+      "status": "revised_interpretation",
+      "node_type": "finding"
+    },
+    {
+      "id": "E27",
+      "experiment_id": "E27",
+      "title": "“A cysteine in CDR1” hides different positions",
+      "branch": "cysteines",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E28",
+      "experiment_id": "E28",
+      "title": "Engineering provenance changes what the structure pair proves",
+      "branch": "contacts",
+      "origin": "project",
+      "status": "revised_interpretation",
+      "node_type": "finding"
+    },
+    {
+      "id": "E29",
+      "experiment_id": "E29",
+      "title": "The 57–110 network also touches antigen",
+      "branch": "contacts",
+      "origin": "project",
+      "status": "completed_descriptive",
+      "node_type": "finding"
+    },
+    {
+      "id": "E30",
+      "experiment_id": "E30",
+      "title": "Numbering and predictor definitions needed correction",
+      "branch": "ancestry",
+      "origin": "project",
+      "status": "completed_audit",
+      "node_type": "finding"
+    },
+    {
+      "id": "E31",
+      "experiment_id": "E31",
+      "title": "Method review separated prediction, reconstruction and flexibility",
+      "branch": "prediction",
+      "origin": "project",
+      "status": "completed_review",
+      "node_type": "finding"
+    },
+    {
+      "id": "P01",
+      "experiment_id": "P01",
+      "title": "Prepared: four variants to test 57–110 thermal interaction",
+      "branch": "next",
+      "origin": "project",
+      "status": "planned_not_run",
+      "node_type": "planned_experiment"
+    },
+    {
+      "id": "P02",
+      "experiment_id": "P02",
+      "title": "Prepared candidates: remove the observedC55–C110 bond",
+      "branch": "next",
+      "origin": "both",
+      "status": "planned_not_run",
+      "node_type": "planned_experiment"
+    },
+    {
+      "id": "P03",
+      "experiment_id": "P03",
+      "title": "Prepared candidates: testG52/L52 compatibility across backgrounds",
+      "branch": "next",
+      "origin": "both",
+      "status": "planned_not_run",
+      "node_type": "planned_experiment"
+    },
+    {
+      "id": "P04",
+      "experiment_id": "P04",
+      "title": "Next: resolve donor ancestry and missing contrasts",
+      "branch": "next",
+      "origin": "project",
+      "status": "planned_not_run",
+      "node_type": "planned_experiment"
+    },
+    {
+      "id": "P05",
+      "experiment_id": "P05",
+      "title": "Next: architecture-specific prediction with honest holdouts",
+      "branch": "next",
+      "origin": "project",
+      "status": "planned_not_run",
+      "node_type": "planned_experiment"
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge1",
+      "source": "L01",
+      "target": "E30",
+      "label": "defines inputs",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge2",
+      "source": "E30",
+      "target": "E01",
+      "label": "requires assignment audit",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge3",
+      "source": "E01",
+      "target": "E02",
+      "label": "motivates controlled screen",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge4",
+      "source": "E02",
+      "target": "E03",
+      "label": "tests architecture",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge5",
+      "source": "E02",
+      "target": "E24",
+      "label": "stricter follow-up",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge6",
+      "source": "E24",
+      "target": "E25",
+      "label": "tests ancestry sensitivity",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge7",
+      "source": "E25",
+      "target": "P04",
+      "label": "requires better ancestry",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge8",
+      "source": "E24",
+      "target": "P03",
+      "label": "motivates compatibility test",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge9",
+      "source": "L01",
+      "target": "E04",
+      "label": "motivates sequence matching",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge10",
+      "source": "E04",
+      "target": "E05",
+      "label": "tests shared background",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge11",
+      "source": "E05",
+      "target": "E06",
+      "label": "tests fixed sites",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge12",
+      "source": "E05",
+      "target": "E10",
+      "label": "tests substitution drivers",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge13",
+      "source": "E04",
+      "target": "E09",
+      "label": "tests length compensation",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge14",
+      "source": "E05",
+      "target": "E11",
+      "label": "tightens framework matching",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge15",
+      "source": "E11",
+      "target": "E12",
+      "label": "audits apparent trend",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge16",
+      "source": "E11",
+      "target": "E13",
+      "label": "checks measured geometry",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge17",
+      "source": "L03",
+      "target": "E07",
+      "label": "motivates contact anatomy",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge18",
+      "source": "E07",
+      "target": "E08",
+      "label": "shows sequence/shape distinction",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge19",
+      "source": "E07",
+      "target": "E22",
+      "label": "focuses contact hypotheses",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge20",
+      "source": "L01",
+      "target": "E22",
+      "label": "literature context",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge21",
+      "source": "E13",
+      "target": "E28",
+      "label": "requires provenance correction",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge22",
+      "source": "E28",
+      "target": "E22",
+      "label": "sensitivity check",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge23",
+      "source": "E22",
+      "target": "E29",
+      "label": "selects actual partners",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge24",
+      "source": "E29",
+      "target": "P01",
+      "label": "motivates antigen-free pilot",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge25",
+      "source": "E08",
+      "target": "P01",
+      "label": "requires state control",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge26",
+      "source": "L03",
+      "target": "E23",
+      "label": "tests separate geometry definitions",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge27",
+      "source": "E03",
+      "target": "E23",
+      "label": "measures explicit geometry",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge28",
+      "source": "E23",
+      "target": "P05",
+      "label": "motivates architecture strata",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge29",
+      "source": "L02",
+      "target": "E26",
+      "label": "tests universal anchor-switch idea",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge30",
+      "source": "E26",
+      "target": "E27",
+      "label": "separates cysteine locations",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge31",
+      "source": "E27",
+      "target": "P02",
+      "label": "requires observed topology",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge32",
+      "source": "L02",
+      "target": "P02",
+      "label": "motivates bond perturbation",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge33",
+      "source": "E11",
+      "target": "E14",
+      "label": "needs structural labels",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge34",
+      "source": "E14",
+      "target": "E15",
+      "label": "tests supplied context",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge35",
+      "source": "E15",
+      "target": "E16",
+      "label": "tests physical refinement",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge36",
+      "source": "E16",
+      "target": "E31",
+      "label": "motivates method review",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge37",
+      "source": "E31",
+      "target": "E17",
+      "label": "requires model-specific audit",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge38",
+      "source": "E17",
+      "target": "E18",
+      "label": "selects five-case benchmark",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge39",
+      "source": "E18",
+      "target": "E19",
+      "label": "tests ranking",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge40",
+      "source": "E18",
+      "target": "E20",
+      "label": "tests chemistry",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge41",
+      "source": "E18",
+      "target": "E21",
+      "label": "separates flexibility",
+      "kind": "reasoning",
+      "executed": true
+    },
+    {
+      "id": "edge42",
+      "source": "E19",
+      "target": "P05",
+      "label": "requires calibrated selection",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge43",
+      "source": "E20",
+      "target": "P05",
+      "label": "requires valid geometry",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge44",
+      "source": "E21",
+      "target": "P05",
+      "label": "requires motion validation",
+      "kind": "proposed_dependency",
+      "executed": false
+    },
+    {
+      "id": "edge45",
+      "source": "P04",
+      "target": "P03",
+      "label": "would improve background selection",
+      "kind": "proposed_dependency",
+      "executed": false
+    }
+  ],
+  "conditional_decisions": [
+    {
+      "experiment_id": "P01",
+      "pending": true,
+      "branches": [
+        {
+          "if": "Reproducible thermal interaction and acceptable QC",
+          "then": "Confirm with more independent preparations, reversible unfolding and structural checks."
+        },
+        {
+          "if": "Binding changes without a thermal effect",
+          "then": "Investigate direct antigen contacts; do not call this improved folding."
+        },
+        {
+          "if": "Small effect but wide interval",
+          "then": "Improve precision; do not conclude dispensability."
+        },
+        {
+          "if": "Expression, aggregation or transition failure",
+          "then": "Retain as outcome; equilibrium energy interpretation may be unavailable."
+        }
+      ]
+    },
+    {
+      "experiment_id": "P05",
+      "pending": true,
+      "branches": [
+        {
+          "if": "Architecture-gated model improves held-out calibrated prediction",
+          "then": "Validate in independent cohorts and prospective measurements."
+        },
+        {
+          "if": "No reliable gain over same-input direct model",
+          "then": "Retain simpler predictor and preserve descriptive architecture findings."
+        }
+      ]
+    }
+  ],
+  "supersessions": [
+    {
+      "old": "E02",
+      "new": "E24",
+      "reason": "Stricter support/uncertainty and ancestry audit; G52 is conditional, not confirmed."
+    },
+    {
+      "old": "E13",
+      "new": "E28",
+      "reason": "Correct engineered 9EZU provenance; retain measured geometric comparison."
+    },
+    {
+      "old": "E14",
+      "new": "E17",
+      "reason": "Independence label does not transfer from older predictors to NbForge."
+    }
+  ],
+  "novelty_notice": "Data-led means discovered/reanalysed in this project, not proven absent from literature. Both means the broad phenomenon has literature support; the exact conditional estimate remains a project result."
+}

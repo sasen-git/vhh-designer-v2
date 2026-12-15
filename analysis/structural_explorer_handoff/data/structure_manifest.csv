@@ -1,0 +1,23 @@
+id,pdb,auth_chain,label_chain,tetrad,site55,site57,site66,cdr3_length,method,resolution,all_loops_ca_complete,all_cysteine_SG_observed,purpose
+5IVN_A,5IVN,A,A,FERG,C,N,Y,15,X-RAY DIFFRACTION,1.0,True,True,C55 bridge; high-resolution default
+1XFP_A,1XFP,A,A,FERG,A,N,Y,26,X-RAY DIFFRACTION,1.5,True,True,A55 with alternative CDR1–CDR3 bridge
+2P45_B,2P45,B,B,FERG,A,D,L,14,X-RAY DIFFRACTION,1.1,True,True,A55 canonical-bond comparison
+4QGY_A,4QGY,A,A,FERG,C,S,Y,22,X-RAY DIFFRACTION,1.38,True,True,Longer CDR3; insertion-coded C55 partner
+8HR2_B,8HR2,B,B,FERG,A,Y,Y,21,X-RAY DIFFRACTION,1.94,True,True,A55 alternative bridge; 21-residue CDR3
+6JB2_A,6JB2,A,A,FARG,A,Y,Y,20,X-RAY DIFFRACTION,1.5,True,True,A55 experimental example
+8TNG_H,8TNG,H,G,FARG,C,S,G,17,ELECTRON MICROSCOPY,3.58,True,True,C55 example outside the earlier 3 Å filter
+7F5G_B,7F5G,B,B,FQRL,R,T,Y,11,X-RAY DIFFRACTION,1.75,True,True,T57 experimental example
+8V62_D,8V62,D,D,FQRL,R,S,F,9,ELECTRON MICROSCOPY,3.4,True,True,S57 example outside the earlier 3 Å filter
+9YC3_A,9YC3,A,A,FGRG,C,S,Y,22,X-RAY DIFFRACTION,2.8,True,True,C55 experimental example
+8EW6_V,8EW6,V,B,FGRG,C,R,Y,17,X-RAY DIFFRACTION,1.904,True,True,C55 alternate; original-file mapping audit
+5U65_A,5U65,A,A,FGRG,S,N,Y,21,X-RAY DIFFRACTION,2.3,True,True,S55 with alternative CDR1 bridge
+5FOJ_A,5FOJ,A,A,FGRG,A,N,S,24,ELECTRON MICROSCOPY,2.8,True,True,A55 experimental example
+5TP3_A,5TP3,A,A,FERA,C,S,Y,18,X-RAY DIFFRACTION,1.874,True,True,C55 experimental example
+1ZMY_A,1ZMY,A,A,FERA,A,N,Y,26,X-RAY DIFFRACTION,3.0,True,True,A55 experimental example
+3DWT_A,3DWT,A,A,FERA,A,A,Y,18,X-RAY DIFFRACTION,2.9,False,True,Same-length A55 comparator; incomplete loop warning
+9ATO_D,9ATO,D,D,FQRG,F,S,S,9,ELECTRON MICROSCOPY,3.2,True,True,F55 family context only; not the A/C/T outcome states
+7R20_B,7R20,B,A,YQRV,V,S,N,12,X-RAY DIFFRACTION,1.42,True,True,S57 example
+9R09_J000,9R09,J000,C,YQRV,T,T,D,12,X-RAY DIFFRACTION,2.45,True,True,T57 example; same CDR3 length as S57 comparator
+4B50_A,4B50,A,A,YQRL,F,T,N,16,X-RAY DIFFRACTION,1.3,True,True,Additional framework-family context
+6U55_A,6U55,A,A,FERL,L,A,H,11,X-RAY DIFFRACTION,1.93,True,True,Published short-loop geometry example
+5U4L_B,5U4L,B,B,FERG,S,S,S,17,X-RAY DIFFRACTION,2.5,True,True,Published longer-loop geometry example

@@ -1,0 +1,17 @@
+{
+  "cases": 157,
+  "experimental_references": 43,
+  "model_sequence_verified": 1256,
+  "atom_set": [
+    "C",
+    "CA",
+    "CB",
+    "N",
+    "O"
+  ],
+  "glycine_CB": "excluded",
+  "calibration_contacts": "exact same observed atom keys for both structures",
+  "contact_definition": "minimum atom distance <=4.5 A, sequence separation >=4, CDR3 versus outside",
+  "midpoint": "within +/-2 residues; >=half contact framework=contacting; none=detached; otherwise mixed",
+  "shape": "CDR3 CA RMSD following Kabsch fit on all shared framework CA; no CDR fit"
+}

@@ -60,9 +60,10 @@ def main():
                     raise SystemExit(f"Key column '{args.key}' not found in header of {f}\nAvailable: {header_out[:40]} ...")
                 key_idx_out = header_out.index(args.key)
             else:
-                # minimal schema check: ensure key exists; don’t force strict identical headers
-                if args.key not in header_kept:
-                    raise SystemExit(f"Key column '{args.key}' not found in header of {f}")
+                if set(header_kept) != set(header_out):
+                    raise SystemExit(f"Incompatible column schema in {f}")
+                # Normalize each input to the output schema before hashing or writing.
+                keep_idx = [header.index(name) for name in header_out]
 
             for row in r:
                 total_in += 1

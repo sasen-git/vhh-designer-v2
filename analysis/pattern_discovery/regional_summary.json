@@ -1,0 +1,635 @@
+{
+  "associations": [
+    {
+      "feature": "charge",
+      "region_a": "fr1",
+      "region_b": "cdr1",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.015628575042241695,
+        "PRJEB7678": -0.03788122137221078,
+        "PRJNA321369": -0.00218337097135461,
+        "PRJDB7792": -0.0797140530074622,
+        "PRJNA638614": -0.14674326793070133,
+        "PRJDB2382": -0.041806391955663394,
+        "PRJEB25673": 0.05226039136700215
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr1",
+      "region_b": "fr2",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.04163916452829055,
+        "PRJEB7678": 0.011357918263471118,
+        "PRJNA321369": 0.01354273443310163,
+        "PRJDB7792": 0.030414869956034027,
+        "PRJNA638614": -0.06039273963879177,
+        "PRJDB2382": -0.05939844293452626,
+        "PRJEB25673": 0.008977001618401564
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr1",
+      "region_b": "cdr2",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.001524930572079711,
+        "PRJEB7678": -0.020394530113862334,
+        "PRJNA321369": -0.01971244663592042,
+        "PRJDB7792": -0.0416652809682788,
+        "PRJNA638614": 0.04951705635497815,
+        "PRJDB2382": -0.038184835508961006,
+        "PRJEB25673": -0.015493927645486317
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr1",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.0129324890563664,
+        "PRJEB7678": 0.0021612754900624245,
+        "PRJNA321369": -0.011990279971456507,
+        "PRJDB7792": -0.08381689428320639,
+        "PRJNA638614": -0.15788812893725054,
+        "PRJDB2382": -0.025695140551109545,
+        "PRJEB25673": -0.027166980538607687
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr1",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.013443640836662035,
+        "PRJEB7678": -0.005078188816245153,
+        "PRJNA321369": 0.00672168583708189,
+        "PRJDB7792": 0.006707343721431213,
+        "PRJNA638614": 0.0658660020216168,
+        "PRJDB2382": -0.0006370678052969472,
+        "PRJEB25673": 0.017938690197335985
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr1",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.008438268492256866,
+        "PRJEB7678": 0.011111931820364131,
+        "PRJNA321369": -0.0020538244833164525,
+        "PRJDB7792": 0.014706443611394818,
+        "PRJNA638614": -0.06561726252427112,
+        "PRJDB2382": -0.026138983960644773,
+        "PRJEB25673": -0.07044286499606336
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr1",
+      "region_b": "fr2",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.03867537719582851,
+        "PRJEB7678": -0.02375569050425574,
+        "PRJNA321369": 0.012100130741418698,
+        "PRJDB7792": -0.038928031103007465,
+        "PRJNA638614": 0.004503038100965285,
+        "PRJDB2382": 0.04820039762181308,
+        "PRJEB25673": -0.006725987037471928
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr1",
+      "region_b": "cdr2",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.040793659544036506,
+        "PRJEB7678": -0.00836755839862662,
+        "PRJNA321369": -0.027694624178295397,
+        "PRJDB7792": -0.1366074284032803,
+        "PRJNA638614": -0.16220499150069376,
+        "PRJDB2382": -0.05832660495172859,
+        "PRJEB25673": 0.010105895192448491
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr1",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.010488402636693706,
+        "PRJEB7678": 0.007906393265734219,
+        "PRJNA321369": -0.014309185679067289,
+        "PRJDB7792": -0.014296876349810382,
+        "PRJNA638614": -0.0809914706804257,
+        "PRJDB2382": -0.03949929550901223,
+        "PRJEB25673": -0.12613259506073096
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr1",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.009334265967533287,
+        "PRJEB7678": 0.0014554225622882943,
+        "PRJNA321369": 0.00540589606666766,
+        "PRJDB7792": -0.002780127091211823,
+        "PRJNA638614": -0.06538303249760805,
+        "PRJDB2382": -0.03143450123530428,
+        "PRJEB25673": 0.13521208861298126
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr1",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.0012784770907041936,
+        "PRJEB7678": -0.01146244088488144,
+        "PRJNA321369": 0.0033283632488555212,
+        "PRJDB7792": -0.01903304684782495,
+        "PRJNA638614": -0.014903804356440606,
+        "PRJDB2382": -0.009555106288557262,
+        "PRJEB25673": -0.15929578208220993
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr2",
+      "region_b": "cdr2",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.0038294815937893445,
+        "PRJEB7678": -0.006589024069172426,
+        "PRJNA321369": 0.033094018712116494,
+        "PRJDB7792": -0.01341355633943185,
+        "PRJNA638614": 0.034050350525585416,
+        "PRJDB2382": -0.007407894728754729,
+        "PRJEB25673": -0.014578767014432888
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr2",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.0134607366332716,
+        "PRJEB7678": -0.014561733839961385,
+        "PRJNA321369": -0.015686796004670604,
+        "PRJDB7792": -0.012062528702417983,
+        "PRJNA638614": -0.00800387950014156,
+        "PRJDB2382": -0.05931528805375792,
+        "PRJEB25673": -0.019704395844509698
+      },
+      "same_sign_all_studies": true
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr2",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.02799238129930511,
+        "PRJEB7678": -0.006144167452927239,
+        "PRJNA321369": -0.0037745667378221697,
+        "PRJDB7792": -0.020675888084381554,
+        "PRJNA638614": 0.03268770241888903,
+        "PRJDB2382": -0.05632583425181337,
+        "PRJEB25673": -0.01200499661138946
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr2",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.020207325824236795,
+        "PRJEB7678": 0.0009874520844642789,
+        "PRJNA321369": -0.004202144589507644,
+        "PRJDB7792": 0.006322213644409211,
+        "PRJNA638614": 0.01649349262539498,
+        "PRJDB2382": -0.007066514947016913,
+        "PRJEB25673": -0.014115368709750817
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr2",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.027602308787748914,
+        "PRJEB7678": -0.004020250235412213,
+        "PRJNA321369": -0.06470648731750078,
+        "PRJDB7792": -0.078051437041776,
+        "PRJNA638614": -0.10528886325313491,
+        "PRJDB2382": -0.07223690128240445,
+        "PRJEB25673": -0.02697983831768509
+      },
+      "same_sign_all_studies": true
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr2",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.013049850224774803,
+        "PRJEB7678": -0.009368576884161092,
+        "PRJNA321369": 0.0039029414369661604,
+        "PRJDB7792": -0.019025834611720062,
+        "PRJNA638614": 0.0873176378892453,
+        "PRJDB2382": -0.0352591812508243,
+        "PRJEB25673": 0.008054032740483339
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr2",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.013139654001444616,
+        "PRJEB7678": -0.004744215573499445,
+        "PRJNA321369": 0.004207621260233584,
+        "PRJDB7792": -0.055457543549102914,
+        "PRJNA638614": -0.0519438307890096,
+        "PRJDB2382": 0.00523199950320708,
+        "PRJEB25673": -0.016768491037215602
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr3",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.013195439848646028,
+        "PRJEB7678": -0.023058054483800987,
+        "PRJNA321369": -0.038061045296718145,
+        "PRJDB7792": -0.00945052502395625,
+        "PRJNA638614": -0.07276258006912036,
+        "PRJDB2382": -0.06163923886954495,
+        "PRJEB25673": -0.10399904629850747
+      },
+      "same_sign_all_studies": true
+    },
+    {
+      "feature": "charge",
+      "region_a": "fr3",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.031414110038887104,
+        "PRJEB7678": -0.01517712557683557,
+        "PRJNA321369": -0.014405517128295624,
+        "PRJDB7792": 0.00806011127353592,
+        "PRJNA638614": 0.04974751596185818,
+        "PRJDB2382": -0.002680803571786329,
+        "PRJEB25673": 0.08277953046804792
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "charge",
+      "region_a": "cdr3",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.020616519715266658,
+        "PRJEB7678": -0.01855849421185381,
+        "PRJNA321369": 0.004442932158350746,
+        "PRJDB7792": 0.04762617126016763,
+        "PRJNA638614": -0.03253636674162146,
+        "PRJDB2382": 0.021249636171187004,
+        "PRJEB25673": -0.11338716462458064
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr1",
+      "region_b": "cdr1",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.061210509395588086,
+        "PRJEB7678": -0.07048080591255956,
+        "PRJNA321369": -0.00993877704816882,
+        "PRJDB7792": -0.06553227227519143,
+        "PRJNA638614": -0.06852352295568773,
+        "PRJDB2382": -0.12787411161918405,
+        "PRJEB25673": 0.017986589325576473
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr1",
+      "region_b": "fr2",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.00048533884730917316,
+        "PRJEB7678": 0.004827648519781166,
+        "PRJNA321369": -0.0126421525827226,
+        "PRJDB7792": 0.03493573489263151,
+        "PRJNA638614": 0.12346183299152458,
+        "PRJDB2382": -0.024755982450158233,
+        "PRJEB25673": 0.42299841537788746
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr1",
+      "region_b": "cdr2",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.03014896555797091,
+        "PRJEB7678": -0.01184473269133467,
+        "PRJNA321369": -0.0210078139814581,
+        "PRJDB7792": -0.0640412432743844,
+        "PRJNA638614": 0.03448777395633652,
+        "PRJDB2382": -0.06224989331300844,
+        "PRJEB25673": 0.26208878969653115
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr1",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.011616780106235982,
+        "PRJEB7678": 0.007439991207681759,
+        "PRJNA321369": -0.006341624458986302,
+        "PRJDB7792": 0.027969313571429105,
+        "PRJNA638614": -0.019738025092076016,
+        "PRJDB2382": -0.009494164974716463,
+        "PRJEB25673": 0.3599785524446636
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr1",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.0220387849822373,
+        "PRJEB7678": 0.010083961168022364,
+        "PRJNA321369": -0.003770171190304164,
+        "PRJDB7792": 0.02387914241300362,
+        "PRJNA638614": 0.05025164622454345,
+        "PRJDB2382": 0.05199711481037406,
+        "PRJEB25673": 0.21740693276401651
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr1",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.003577988254412388,
+        "PRJEB7678": 0.006986483681925828,
+        "PRJNA321369": -0.002734997133374666,
+        "PRJDB7792": -0.016487594267412854,
+        "PRJNA638614": 0.0953330234406212,
+        "PRJDB2382": -0.02696691992248091,
+        "PRJEB25673": 0.032282211752122404
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr1",
+      "region_b": "fr2",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.04578228497900357,
+        "PRJEB7678": -0.012961983179324302,
+        "PRJNA321369": 0.02252340431027488,
+        "PRJDB7792": -0.03684277927014844,
+        "PRJNA638614": -0.08782475046650547,
+        "PRJDB2382": 0.001105827122425412,
+        "PRJEB25673": -0.009639087641342702
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr1",
+      "region_b": "cdr2",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.08631737383471103,
+        "PRJEB7678": -0.061794231280211595,
+        "PRJNA321369": -0.015538805040200011,
+        "PRJDB7792": 0.0323727830128451,
+        "PRJNA638614": 0.06021268237909825,
+        "PRJDB2382": -0.05959519110049521,
+        "PRJEB25673": -0.040370245360688936
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr1",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.03786141947210964,
+        "PRJEB7678": 0.0051984709221648395,
+        "PRJNA321369": -0.005028266971414261,
+        "PRJDB7792": -0.011794399563779652,
+        "PRJNA638614": -0.05907455432563221,
+        "PRJDB2382": 0.015436918347159727,
+        "PRJEB25673": 0.02770808082840743
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr1",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.0003038893484478909,
+        "PRJEB7678": -0.006752053762760692,
+        "PRJNA321369": 0.006897389871147825,
+        "PRJDB7792": -0.04122321459140398,
+        "PRJNA638614": -0.005343823266880909,
+        "PRJDB2382": -0.0696923663784837,
+        "PRJEB25673": 0.017437392081321643
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr1",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.006095451513778917,
+        "PRJEB7678": 0.008759382616140253,
+        "PRJNA321369": -0.0009439014608131101,
+        "PRJDB7792": -0.002106151335146818,
+        "PRJNA638614": 0.031880199206209284,
+        "PRJDB2382": -0.0075399345822170045,
+        "PRJEB25673": 0.012248273486462073
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr2",
+      "region_b": "cdr2",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.007132091475395467,
+        "PRJEB7678": -0.03691578023295769,
+        "PRJNA321369": -0.0213708747231041,
+        "PRJDB7792": 0.00840300952911817,
+        "PRJNA638614": -0.045622120554765784,
+        "PRJDB2382": -0.08925865422014295,
+        "PRJEB25673": 0.36478262717149706
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr2",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.012137947325741055,
+        "PRJEB7678": -0.004696539925395013,
+        "PRJNA321369": -0.0010425457185013428,
+        "PRJDB7792": -0.0007482368139259328,
+        "PRJNA638614": -0.04738920957624456,
+        "PRJDB2382": -0.032564181993481885,
+        "PRJEB25673": 0.43000336859970956
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr2",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.00018410082755310775,
+        "PRJEB7678": 0.004058021328840854,
+        "PRJNA321369": 0.004759961298391292,
+        "PRJDB7792": 0.05261666166619632,
+        "PRJNA638614": 0.018875232384074934,
+        "PRJDB2382": -0.023545896241393634,
+        "PRJEB25673": 0.2594103174483895
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr2",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.0010814260816688222,
+        "PRJEB7678": 0.014779626069060959,
+        "PRJNA321369": 0.005954444772878861,
+        "PRJDB7792": 0.008088590744290957,
+        "PRJNA638614": 0.12786444706827899,
+        "PRJDB2382": 0.0035722226811483846,
+        "PRJEB25673": 0.040820291650766324
+      },
+      "same_sign_all_studies": true
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr2",
+      "region_b": "fr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.03157252729691425,
+        "PRJEB7678": -0.03379576706113256,
+        "PRJNA321369": -0.008896838976923435,
+        "PRJDB7792": -0.09023580782370107,
+        "PRJNA638614": -0.053590807947494185,
+        "PRJDB2382": -0.004923896392977188,
+        "PRJEB25673": 0.2786791226495489
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr2",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.04391683038323386,
+        "PRJEB7678": -0.019264307644848974,
+        "PRJNA321369": -0.0045649915715202044,
+        "PRJDB7792": -0.028841376946291478,
+        "PRJNA638614": -0.04685887769845633,
+        "PRJDB2382": -0.054708116363702194,
+        "PRJEB25673": 0.17007185626571555
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr2",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": -0.003611655036616046,
+        "PRJEB7678": -0.001962025794246156,
+        "PRJNA321369": -0.00020389115233802052,
+        "PRJDB7792": 0.017958006752225558,
+        "PRJNA638614": 0.050512046150507986,
+        "PRJDB2382": 0.01768956112857294,
+        "PRJEB25673": 0.025895624269219725
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr3",
+      "region_b": "cdr3",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.031459664083173945,
+        "PRJEB7678": 0.0024808823965387387,
+        "PRJNA321369": 0.0024106727922584273,
+        "PRJDB7792": 0.00918482385242413,
+        "PRJNA638614": 0.002278031884747209,
+        "PRJDB2382": -0.00914442187546498,
+        "PRJEB25673": 0.2355835321469248
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "fr3",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.009417228021326716,
+        "PRJEB7678": 0.0033681582088216193,
+        "PRJNA321369": 0.0006843642195031725,
+        "PRJDB7792": -0.030462543832850478,
+        "PRJNA638614": -0.09109961489340197,
+        "PRJDB2382": -0.0031095899976858136,
+        "PRJEB25673": 0.02764629507101914
+      },
+      "same_sign_all_studies": false
+    },
+    {
+      "feature": "hydrophobic_frac",
+      "region_a": "cdr3",
+      "region_b": "fr4",
+      "adjusted_by_study": {
+        "PRJNA642677": 0.022491966047626828,
+        "PRJEB7678": 0.00258932167392488,
+        "PRJNA321369": 0.04315453782748546,
+        "PRJDB7792": 0.09509242754788291,
+        "PRJNA638614": 0.03451318302340936,
+        "PRJDB2382": 0.03350335303328398,
+        "PRJEB25673": 0.010210420435380905
+      },
+      "same_sign_all_studies": true
+    }
+  ],
+  "warning": "Descriptive rank/Pearson associations; no inference of charge compensation or folding. Length adjustment is linear and within hallmark/study. Study-level effect replication is more informative than row-level p-values."
+}

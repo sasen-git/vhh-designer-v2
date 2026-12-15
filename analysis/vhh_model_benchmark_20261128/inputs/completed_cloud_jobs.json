@@ -1,0 +1,132 @@
+{
+  "boltz": {
+    "jobs": [
+      {
+        "JobName": "vhh-20261128-boltz-screened5-boltz-9yz8-B",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:50:47",
+        "Type": "boltz",
+        "Score": "{\"confidence_score\": 0.8660674095153809, \"ptm\": 0.9209188222885132, \"iptm\": 0.0, \"ligand_iptm\": 0.0, \"protein_iptm\": 0.0, \"complex_plddt\": 0.8523545861244202, \"complex_pde\": 0.4823318123817444, \"complex_ipde\": 0.0, \"filename\": \"confidence_result_model_0.json\", \"pdb_filepath\": \"predictions/result/result_model_0.pdb\", \"sequence\": \"QVQLVQSGGGLVQPGGSLRLSCTASGFRLDDYAIGWFRQAPGKERVGISCMSASNDDFTYYSDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCATAACSGTYYHTNEYDYWGQGTQVTVSS\", \"model\": 0, \"seed\": 20261128, \"seedIndex\": 0, \"sample\": 0}",
+        "Started": "2026-11-29 01:51:32",
+        "Completed": "2026-11-29 01:57:17",
+        "Batch": "vhh-20261128-boltz-screened5",
+        "TamarindSchemaVersion": "4.2"
+      },
+      {
+        "JobName": "vhh-20261128-boltz-screened5-boltz-9qjr-F",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:50:47",
+        "Type": "boltz",
+        "Score": "{\"confidence_score\": 0.9103771448135376, \"ptm\": 0.9333620071411132, \"iptm\": 0.0, \"ligand_iptm\": 0.0, \"protein_iptm\": 0.0, \"complex_plddt\": 0.9046308994293212, \"complex_pde\": 0.4740379750728607, \"complex_ipde\": 0.0, \"filename\": \"confidence_result_model_15.json\", \"pdb_filepath\": \"predictions/result/result_model_15.pdb\", \"sequence\": \"QVQLVESGGGLVQAGGSLRLSCAASGFTFDDYAIGWFRQAPGKEREGVSCISSSGGGTYYADSVKGRFTISSDNAKNTVYLQMSSLKPEDTAVYYCGADSSWGWCGSGWYVSVPREYEYWGQGTQVTVSS\", \"model\": 15, \"seed\": 3384590609, \"seedIndex\": 3, \"sample\": 0}",
+        "Started": "2026-11-29 01:51:39",
+        "Completed": "2026-11-29 02:00:41",
+        "Batch": "vhh-20261128-boltz-screened5",
+        "TamarindSchemaVersion": "4.2"
+      },
+      {
+        "JobName": "vhh-20261128-boltz-screened5-boltz-9qto-F",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:50:47",
+        "Type": "boltz",
+        "Score": "{\"confidence_score\": 0.9357792139053344, \"ptm\": 0.9450756907463074, \"iptm\": 0.0, \"ligand_iptm\": 0.0, \"protein_iptm\": 0.0, \"complex_plddt\": 0.9334550499916076, \"complex_pde\": 0.4116807878017425, \"complex_ipde\": 0.0, \"filename\": \"confidence_result_model_0.json\", \"pdb_filepath\": \"predictions/result/result_model_0.pdb\", \"sequence\": \"QLQLVESGGGLVQPGGSLRLSCAASGFTLDYYTIGWFRQAPGKEREGVSCIRGSGGSTNYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADFLSTCSLAGYRYEEVWGQGTLVTVSS\", \"model\": 0, \"seed\": 20261128, \"seedIndex\": 0, \"sample\": 0}",
+        "Started": "2026-11-29 01:51:29",
+        "Completed": "2026-11-29 01:58:31",
+        "Batch": "vhh-20261128-boltz-screened5",
+        "TamarindSchemaVersion": "4.2"
+      },
+      {
+        "JobName": "vhh-20261128-boltz-screened5-boltz-9vwq-A",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:50:47",
+        "Type": "boltz",
+        "Score": "{\"confidence_score\": 0.9417963027954102, \"ptm\": 0.9396719336509703, \"iptm\": 0.0, \"ligand_iptm\": 0.0, \"protein_iptm\": 0.0, \"complex_plddt\": 0.9423273801803588, \"complex_pde\": 0.4032109379768371, \"complex_ipde\": 0.0, \"filename\": \"confidence_result_model_0.json\", \"pdb_filepath\": \"predictions/result/result_model_0.pdb\", \"sequence\": \"QVQLQESGGGLVQPGGSLRLSCAASGFTFYLSSMSWHRQAPGKERELVAAISTTGSSTDYADSVKGRFTISRDNAKNTLYLQMNSLKSEDTALYYCAKGGYYTGTPAYWGQGTQVTVSS\", \"model\": 0, \"seed\": 20261128, \"seedIndex\": 0, \"sample\": 0}",
+        "Started": "2026-11-29 01:51:38",
+        "Completed": "2026-11-29 01:56:34",
+        "Batch": "vhh-20261128-boltz-screened5",
+        "TamarindSchemaVersion": "4.2"
+      },
+      {
+        "JobName": "vhh-20261128-boltz-screened5-boltz-9y7f-A",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:50:47",
+        "Type": "boltz",
+        "Score": "{\"confidence_score\": 0.9135770797729492, \"ptm\": 0.9130397439002992, \"iptm\": 0.0, \"ligand_iptm\": 0.0, \"protein_iptm\": 0.0, \"complex_plddt\": 0.913711428642273, \"complex_pde\": 0.4901559948921203, \"complex_ipde\": 0.0, \"filename\": \"confidence_result_model_15.json\", \"pdb_filepath\": \"predictions/result/result_model_15.pdb\", \"sequence\": \"QVQLQESGGGLVQDGGSLRLSCVASGFIFDDYAIGWFRQAPGKEREFVAAISWNGLSTRYADSVKGRFTISRDNAKIAVYLQMDNLTPDDTARYYCTMRAWSENTGNFASRGQGTQVTVSS\", \"model\": 15, \"seed\": 3384590609, \"seedIndex\": 3, \"sample\": 0}",
+        "Started": "2026-11-29 01:51:29",
+        "Completed": "2026-11-29 01:56:18",
+        "Batch": "vhh-20261128-boltz-screened5",
+        "TamarindSchemaVersion": "4.2"
+      }
+    ],
+    "statuses": {
+      "Complete": 5,
+      "In Queue": 0,
+      "Running": 0,
+      "Stopped": 0
+    }
+  },
+  "protenix": {
+    "jobs": [
+      {
+        "JobName": "vhh-20261128-protenix-screened5-protenix-9yz8-B",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:51:11",
+        "Type": "protenix",
+        "Score": "{\"ranking_score\": 0.1846863627433776, \"ptm\": 0.9234318137168884, \"iptm\": 0.0, \"plddt\": 90.50538635253906, \"gpde\": 0.4254142940044403, \"has_clash\": false, \"disorder\": 0.0, \"num_recycles\": 10, \"filename\": \"vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.cif\", \"pdb_filepath\": \"vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.pdb\"}",
+        "Started": "2026-11-29 01:51:39",
+        "Completed": "2026-11-29 01:54:09",
+        "Batch": "vhh-20261128-protenix-screened5",
+        "TamarindSchemaVersion": "2.4"
+      },
+      {
+        "JobName": "vhh-20261128-protenix-screened5-protenix-9vwq-A",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:51:11",
+        "Type": "protenix",
+        "Score": "{\"ranking_score\": 0.1917453855276107, \"ptm\": 0.9587268829345704, \"iptm\": 0.0, \"plddt\": 95.61520385742188, \"gpde\": 0.3396197557449341, \"has_clash\": false, \"disorder\": 0.0, \"num_recycles\": 10, \"filename\": \"vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.cif\", \"pdb_filepath\": \"vhh-20261128-protenix-screened5-protenix-9vwq-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9vwq-A_sample_0.pdb\"}",
+        "Started": "2026-11-29 01:51:43",
+        "Completed": "2026-11-29 01:55:03",
+        "Batch": "vhh-20261128-protenix-screened5",
+        "TamarindSchemaVersion": "2.4"
+      },
+      {
+        "JobName": "vhh-20261128-protenix-screened5-protenix-9qjr-F",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:51:11",
+        "Type": "protenix",
+        "Score": "{\"ranking_score\": 0.1840570569038391, \"ptm\": 0.9202852845191956, \"iptm\": 0.0, \"plddt\": 88.62820434570312, \"gpde\": 0.4702069163322449, \"has_clash\": false, \"disorder\": 0.0, \"num_recycles\": 10, \"filename\": \"vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.cif\", \"pdb_filepath\": \"vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.pdb\"}",
+        "Started": "2026-11-29 01:51:44",
+        "Completed": "2026-11-29 01:56:24",
+        "Batch": "vhh-20261128-protenix-screened5",
+        "TamarindSchemaVersion": "2.4"
+      },
+      {
+        "JobName": "vhh-20261128-protenix-screened5-protenix-9y7f-A",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:51:11",
+        "Type": "protenix",
+        "Score": "{\"ranking_score\": 0.1836998909711837, \"ptm\": 0.91849946975708, \"iptm\": 0.0, \"plddt\": 90.01927947998047, \"gpde\": 0.4365401566028595, \"has_clash\": false, \"disorder\": 0.0, \"num_recycles\": 10, \"filename\": \"vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.cif\", \"pdb_filepath\": \"vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.pdb\"}",
+        "Started": "2026-11-29 01:51:37",
+        "Completed": "2026-11-29 01:54:37",
+        "Batch": "vhh-20261128-protenix-screened5",
+        "TamarindSchemaVersion": "2.4"
+      },
+      {
+        "JobName": "vhh-20261128-protenix-screened5-protenix-9qto-F",
+        "JobStatus": "Complete",
+        "Created": "2026-11-29 01:51:11",
+        "Type": "protenix",
+        "Score": "{\"ranking_score\": 0.190015360713005, \"ptm\": 0.9500767588615416, \"iptm\": 0.0, \"plddt\": 93.65479278564452, \"gpde\": 0.3657606542110443, \"has_clash\": false, \"disorder\": 0.0, \"num_recycles\": 10, \"filename\": \"vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.cif\", \"pdb_filepath\": \"vhh-20261128-protenix-screened5-protenix-9qto-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qto-F_sample_0.pdb\"}",
+        "Started": "2026-11-29 01:51:40",
+        "Completed": "2026-11-29 01:54:32",
+        "Batch": "vhh-20261128-protenix-screened5",
+        "TamarindSchemaVersion": "2.4"
+      }
+    ],
+    "statuses": {
+      "Complete": 5,
+      "In Queue": 0,
+      "Running": 0,
+      "Stopped": 0
+    }
+  }
+}

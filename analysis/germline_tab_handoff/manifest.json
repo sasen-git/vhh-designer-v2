@@ -1,0 +1,91 @@
+{
+  "prepared_date": "2026-11-27",
+  "files": [
+    {
+      "path": "START_HERE.md",
+      "bytes": 3356,
+      "sha256": "0ed8694e69919c6b79f37a1ba7983176116da364de8da80faf9b24718381bd22"
+    },
+    {
+      "path": "CLAUDE_GERMLINE_TAB_HANDOFF.md",
+      "bytes": 46599,
+      "sha256": "0d512ac2e0cf503a3269c8a95ff91be24cd02bf9baf2650ae54bbc64bde5090d"
+    },
+    {
+      "path": "germline_tab_data.json",
+      "bytes": 436987,
+      "sha256": "4a40b044677c5b1cc904082d96f391fc64131d34b309e7833b6d5efdfae7644a"
+    },
+    {
+      "path": "sources/source_registry.json",
+      "bytes": 4518,
+      "sha256": "14b09db27c39c705eaa18f4d267d1e749bff80d622a0fdcd6b53b1e0c526207d"
+    },
+    {
+      "path": "data/alignment.json",
+      "bytes": 239155,
+      "sha256": "73c5d4dfa93a5b96a02ad66f18e49dd092288a4d6c0a292c705be44dfa2d4412"
+    },
+    {
+      "path": "data/aligned_references.csv",
+      "bytes": 5366,
+      "sha256": "3626221b7b43d4d0d8cc885a7253a62ca26baff0ddd12890a4d54960675e9d1d"
+    },
+    {
+      "path": "data/aligned_references.fasta",
+      "bytes": 2447,
+      "sha256": "03cbf285ce5b87ef528c7976bc9b3e6bb3c1b0f6a3c85703462b9cc9e107d3d5"
+    },
+    {
+      "path": "data/pairwise_identity.csv",
+      "bytes": 18094,
+      "sha256": "f50b1ef0ad9884480971263fa0ff9bba429371b73e17e30bbaeae602353da0a7"
+    },
+    {
+      "path": "data/s61_s62_assignment_audit.json",
+      "bytes": 634,
+      "sha256": "93635cc189d5b36fe9485a4b735323122e5df7cca581ef037e99a77131ffdad2"
+    },
+    {
+      "path": "methods/s61_s62_confidence.md",
+      "bytes": 3832,
+      "sha256": "800ce7a65e399eb1b8c3f1d7f7d832ca42cdfb00317ac09ac87590e56c7bb0aa"
+    },
+    {
+      "path": "methods/reference_alignment.md",
+      "bytes": 3111,
+      "sha256": "63617acb5e8adf32a641ca46911fedd5a0456b62f747612fc71ee87a3fe3f04e"
+    },
+    {
+      "path": "methods/germline_relationships.md",
+      "bytes": 8772,
+      "sha256": "f0ec55d090b7615c5c2902820a8a0a461d25621d9acee9a8d5a06e710170a949"
+    },
+    {
+      "path": "methods/ancestry_proxy_controls.md",
+      "bytes": 8515,
+      "sha256": "bbdd6fbd7426f6cd5fbc9f428a8b1966333e8bf4832989573c5f00c1b41fb914"
+    },
+    {
+      "path": "sources/AM939757.embl",
+      "bytes": 2251,
+      "sha256": "39c022265c2f711938961d5e56165acfbe228c7093b6fe01c8666137b018ed62"
+    },
+    {
+      "path": "sources/AM939758.embl",
+      "bytes": 2251,
+      "sha256": "5532ed6bc0a0b2abad975452a89ec7c1f433659992e113db122145ef8d2c82a0"
+    },
+    {
+      "path": "sources/alpaca_IGHV_snapshot.fasta",
+      "bytes": 35027,
+      "sha256": "1008c346a4c3f8c646b843598059d7f2d9a631727014f82b3c9a710b5e403453"
+    },
+    {
+      "path": "sources/alpaca_IGHJ_snapshot.fasta",
+      "bytes": 961,
+      "sha256": "bfbfe40904f033eb82b3efd1ee907ac311af86e9b020cfdf0f72263e9ff50145"
+    }
+  ],
+  "validation": "17 references; 136 pairs; 65 invariant/31 variable columns; exact published feature examples; 123-aa worked translation; codon annotations; seven loop examples; one-base S61/S62 difference and 285-base mask equality; vernier-set definitions; candidate-overlap arithmetic."
+}

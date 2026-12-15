@@ -1,0 +1,17 @@
+{
+  "passed": 12,
+  "checks": [
+    "Each structure has at most one edge per residue pair",
+    "Every primary contact is within 4.5 \u00c5",
+    "Independent numbering confirms nonlocal separation, amino-acid labels and distinct-site counts",
+    "Regional distinct-site counts sum to the total",
+    "Opposite-charge edges have the stated residue chemistry",
+    "Ionic-contact edges and domain rates reconstruct from charged-atom distances",
+    "Every matrix probability has an explicit valid observed-domain denominator",
+    "Held-out mean absolute contact-count error recalculates",
+    "Held-out reference-interval coverage recalculates",
+    "Contact-count prediction holds every publication/CDR3 group in a single test fold",
+    "Exact-length query reproduces the saved underlying structural subset",
+    "Query exposes sparse site support rather than treating n=1 as a robust rule"
+  ]
+}

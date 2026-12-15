@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "n_checks": 15,
+  "checks": [
+    {
+      "check": "Independent vector formula reproduces 672 base geometries",
+      "passed": true,
+      "detail": {
+        "n": 672,
+        "max_error_degrees": 6.423306331271306e-12
+      }
+    },
+    {
+      "check": "pdb_00005imm selected atom distance from original CIF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pdb_00005ivn selected atom distance from original CIF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "pdb_00009ezu selected atom distance from original CIF",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All three nominated contact distances checked",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 20 panel sequences have exactly the stated IMGT substitutions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Parent and proposed-mutant status separated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Cysteine percentages reconstruct from integer counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Whole-EvolveX exclusion leaves six identifying contact contrasts unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Report IDs are unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every report anchor resolves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All local download links resolve",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "check": "No externally loaded scripts, images or fonts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Annotated sequence has one residue control per parent amino acid",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Eight inline scientific figures",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Independent coordinate and sequence checks; static HTML integrity. Not a browser-rendering or assay validation."
+}

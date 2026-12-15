@@ -84,6 +84,7 @@ logs/
 data/databases/
 data/archive/
 data/raw/
+/data_library/
 
 # ── Model weights (9.7GB PKLs) ────────────
 # Exclude binary models but keep JSON configs
@@ -117,6 +118,20 @@ dist/
 venv/
 ENV/
 .venv/
+.venv-tools/
+.local-python/
+.cache/
+.local-bin/
+.micromamba/
+.venv-nbb/
+.venv-nbb-*/
+.venv-igfold/
+benchmarks/structure_comparison/references/
+benchmarks/structure_comparison/runs/
+docs/walkthrough/qa/
+.pytest_cache/
+benchmarks/nanobodybuilder2/runs/
+benchmarks/nanobodybuilder2/references/
 
 # ── Jupyter ───────────────────────────────
 .ipynb_checkpoints/
@@ -158,3 +173,17 @@ audit_kasearch.sh
 !data/VHH_DATABASE_CONSOLIDATION_README.md
 !models/analysis/**/*.json
 models/analysis/**/analysis_vernier_clusters_v7.json
+
+# Local VHH prediction benchmark environments (recreated from saved manifests).
+.venv-nbforge/
+.venv-itsflexible/
+
+# Local environments, separate site repository, and reference papers
+.venv-*/
+/sites/
+/Papers/
+*.log
+
+# Publish only the standalone walkthrough
+/docs/walkthrough/*
+!/docs/walkthrough/vhh-walkthrough.html

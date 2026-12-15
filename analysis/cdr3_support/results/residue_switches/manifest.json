@@ -1,0 +1,186 @@
+{
+  "residue-switch-validation.png": {
+    "bytes": 135458,
+    "sha256": "a71a170024b34294f2444050ee056bdb7f0a27cac9c4f7eefac393b1b71d852e"
+  },
+  "prediction_scores.csv": {
+    "bytes": 45717,
+    "sha256": "a7dd19b5b91559a1eed004fb3978b5904c9bf6347ba9d9bbc2d02cdb206bce77"
+  },
+  "residue-switch-validation.pdf": {
+    "bytes": 32068,
+    "sha256": "4801f6d956bcad4643a2b90841a2ce6f3d376c0893804fe0b44e9ff8bd6ec6c3"
+  },
+  "input_manifest.json": {
+    "bytes": 1378,
+    "sha256": "ab3217e2ed5231f3a6421578126829e59ccaf5bfb259eb6dabdeab43774b0d2c"
+  },
+  "prediction_per_study.csv": {
+    "bytes": 399642,
+    "sha256": "0441887a8e505366ec707c1c82f1589b51761aa3512befc9349d52f194f63453"
+  },
+  "gene_prediction_per_study.csv": {
+    "bytes": 460951,
+    "sha256": "2381bd38bd5d3eaf36c20861a8218ff092e6fb31f87851cad924a917c88a1e89"
+  },
+  "residue-switch-analysis.html": {
+    "bytes": 1470941,
+    "sha256": "e61cb2989028a8fdedea49518bf1e051785301d63b93e55757e29a21364e8097"
+  },
+  "cysteine_matched_studies.csv": {
+    "bytes": 25203,
+    "sha256": "1ccfca2be5a675a947688707466a753e8fa8a527539515978fb90ba6976aa8be"
+  },
+  "numbering_audit.json": {
+    "bytes": 323,
+    "sha256": "bff0ff5e61fadc3c99a3224f29180e00765a9f5e52c576a31b663fae730bd03a"
+  },
+  "gene_model_cohorts.csv": {
+    "bytes": 5082,
+    "sha256": "e3d23eded848467ef3f14ca0341ecf99e36c78c2fb499ab1e7c402e0bff0e612"
+  },
+  "length_bin_states.csv": {
+    "bytes": 6706,
+    "sha256": "f30d6532ed8a60d19a4af214e22d0bef7945dc6a21d05328e979ca0d071f0ca5"
+  },
+  "cohorts.json": {
+    "bytes": 836,
+    "sha256": "1a47cfcca11790ce6ef94c96339b6d5142743d169ad4371f95270d84f50f573d"
+  },
+  "residue-switch-validation.svg": {
+    "bytes": 102972,
+    "sha256": "049ed500a4b8d6128828f00419ce719187ecc36c78ad762737ecf7325af00157"
+  },
+  "within_gene_associations.csv.gz": {
+    "bytes": 3072100,
+    "sha256": "e8bdea6a6d8d3659f0c9d10070199abd9b3b11aae7e819fbf9623b55697585f1"
+  },
+  "runtime_versions.json": {
+    "bytes": 222,
+    "sha256": "c07094a0111523f96cfbb0f893aab305a79e58f28e7955700da1b42c987d7168"
+  },
+  "cysteine_state_summary.csv": {
+    "bytes": 15037,
+    "sha256": "3e5250cb31e2455be65b3403ba0f52998b1fab32b20cb1fe679d2d195b0d6ff7"
+  },
+  "prior_baseline_sanity.csv": {
+    "bytes": 8142,
+    "sha256": "195c0cf1cb0158ff0e6ba420a9ab5c9afab77669717a469d776e7e55d0ccb841"
+  },
+  "README.md": {
+    "bytes": 9130,
+    "sha256": "72fea3cdc21fc18e387963e61c6e5df0fd575da0c52c3f1b48453a20c819c914"
+  },
+  "candidates.csv": {
+    "bytes": 6286,
+    "sha256": "b88991152a328dd033a2d873058eb0717be9b0bc02401b18108d9ce3b5356a75"
+  },
+  "prediction_comparisons.csv": {
+    "bytes": 62703,
+    "sha256": "c5802ae15adc38f25b8b952331f47872e081f21fcbf378df334642992c1f2bf8"
+  },
+  "provider_gene_call_coverage.csv": {
+    "bytes": 9859,
+    "sha256": "1110a19b60480477e08081e37039103e50c41d6ffa3344e8b415045b09b3068a"
+  },
+  "seed_gene_state_counts.csv": {
+    "bytes": 2677,
+    "sha256": "1fd4fe2563016eb552c91cc31d723c408f38968bcde7d201e21cef0b0bf53de1"
+  },
+  "residue-switch-all-candidates.svg": {
+    "bytes": 209926,
+    "sha256": "c20396e61aae60309b08ce342c437048d43e0aabe7d6374b60a88ed6f50adeb3"
+  },
+  "gene_prediction_comparisons.csv": {
+    "bytes": 102251,
+    "sha256": "67b8fa8d33db1787783ac77df03e6cad7d379f13dc44927de6a754a5f903a414"
+  },
+  "residue-switch-overview.svg": {
+    "bytes": 117706,
+    "sha256": "14298c2960c949c258c896e07fc2242581b48da07c60a754503272d2609a13d1"
+  },
+  "cysteine_states_by_study.csv": {
+    "bytes": 107718,
+    "sha256": "50d482556e39fa47411bac353c1a9121c74e87c621bb26d8fd53ecf5e598846b"
+  },
+  "candidate_screen.csv": {
+    "bytes": 862767,
+    "sha256": "8ea0d04af38e0b8433fafee85be9a95b28ce15dc88c6ffb2525463046e023042"
+  },
+  "verification.json": {
+    "bytes": 4769,
+    "sha256": "3345293222f7d52fc32523d272fac9ee6b7703104f233e6a1dcbe499e5329c2e"
+  },
+  "gene_prediction_scores.csv": {
+    "bytes": 68167,
+    "sha256": "cfc61803f6c1fdb5d130bfdc116a38ebe9f2b7bcf38fc5601dfb424aaab7ba51"
+  },
+  "residue-switch-overview.pdf": {
+    "bytes": 40108,
+    "sha256": "af8513426ff9e43b7f29b64592be7686903f7d127f1290b13ad8b6a827f0c9c3"
+  },
+  "residue-switch-overview.png": {
+    "bytes": 177380,
+    "sha256": "f26e5015b0cd9581c926cf2cd9df7bb63db9804379176afce16531d0dc1594f3"
+  },
+  "provider_gene_call_audit.json": {
+    "bytes": 597,
+    "sha256": "9129f6efca2ac058171f4705e5cb38603d4a25bbdd70579779fdeb3f84828164"
+  },
+  "residue-switch-all-candidates.png": {
+    "bytes": 343458,
+    "sha256": "90f824bd160e461faedbfb3adfa2a98ebe4e1f6f02431f6d02e8d089edca43ca"
+  },
+  "candidate_study_states.csv": {
+    "bytes": 16958,
+    "sha256": "f93f7568de034ac2e8e0668155718f1824de22cd6776d2a269d67b9178160a97"
+  },
+  "report_data.json": {
+    "bytes": 571850,
+    "sha256": "11a8e8c461afc71ccfd241b449c011465e1c4ccdbd442fec449746688d9e0317"
+  },
+  "report_ui_audit.json": {
+    "bytes": 474,
+    "sha256": "462adfa0aefb14104976d55a2a0410ac4377b0cff18da15a1d4f8c7bfd5ca8c6"
+  },
+  "residue-switch-all-candidates.pdf": {
+    "bytes": 59742,
+    "sha256": "50d8d3549e834bfbcf4ef2566c588a9ef5b9efbf752b9490e44b294df267fde6"
+  },
+  "methods/residue_switch_associations.py": {
+    "bytes": 7903,
+    "sha256": "373f5d40411f04093d30070aa4291cfa33fec5080ae5554591b7e54e009d4ce4"
+  },
+  "methods/residue_switch_package.py": {
+    "bytes": 11145,
+    "sha256": "8f09fe4eec7404db0ee9571136051373bfb9fcd2ea484a986185aecce16c9941"
+  },
+  "methods/residue_switch_data.py": {
+    "bytes": 10314,
+    "sha256": "df0b636a0ac52eabdcfc864d475e42d44f5642f8e19ef2662a7bea0eada2f4ae"
+  },
+  "methods/residue_switch_report.py": {
+    "bytes": 37010,
+    "sha256": "c6f6c2b0474fadecf43c7ba2dce65b52378f739e72009f6cddd77ee8f9a2aa0c"
+  },
+  "methods/residue_switch_gene_calls.py": {
+    "bytes": 4594,
+    "sha256": "fb5e10b236b3df2314b779cb26c662dfe1a0cfa19896e52c0d081131a42c2acd"
+  },
+  "methods/residue_switch_verify.py": {
+    "bytes": 6446,
+    "sha256": "598e156be1e8bd849ade0a3f0490bd756e8b288b6126c18866e6b04f3318250b"
+  },
+  "methods/residue_switch_models.py": {
+    "bytes": 14095,
+    "sha256": "659077756b14b7ac214374f59a57c876d607ea786d40f2dcd9c29d4d232d3bcf"
+  },
+  "methods/residue_switch_gene_models.py": {
+    "bytes": 9828,
+    "sha256": "6e3d266452f42881cede63aa04729ca524b5c4418ffc9e6d1277729a76a6b865"
+  },
+  "methods/RESIDUE_SWITCH_PROTOCOL.md": {
+    "bytes": 9607,
+    "sha256": "085c9f1d3f59edf301262e47831b86262634d69247e4cede0ec970bac1a377ea"
+  }
+}

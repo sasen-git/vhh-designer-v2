@@ -1,0 +1,90 @@
+[
+  {
+    "from": "cdr1",
+    "to": "cdr12_joint",
+    "gain": 0.02010235067691851,
+    "interval": [
+      -0.05205129092175585,
+      0.06836845925488219
+    ],
+    "programmes_improved": 11,
+    "programmes": 13
+  },
+  {
+    "from": "cdr2",
+    "to": "cdr12_joint",
+    "gain": 0.2614127237070421,
+    "interval": [
+      0.14650199855852808,
+      0.36796938189866873
+    ],
+    "programmes_improved": 12,
+    "programmes": 13
+  },
+  {
+    "from": "cdr12_additive",
+    "to": "cdr12_joint",
+    "gain": 0.01349699568840074,
+    "interval": [
+      8.089076947749913e-05,
+      0.032416404737275986
+    ],
+    "programmes_improved": 7,
+    "programmes": 13
+  },
+  {
+    "from": "cdr12_joint",
+    "to": "cdr12_explicit",
+    "gain": -0.002632013305111288,
+    "interval": [
+      -0.008792204072391821,
+      0.0026836237532832817
+    ],
+    "programmes_improved": 8,
+    "programmes": 13
+  },
+  {
+    "from": "cdr12_explicit",
+    "to": "cdr12_cys",
+    "gain": 0.08830287819318003,
+    "interval": [
+      0.03231376626420618,
+      0.1602901644660041
+    ],
+    "programmes_improved": 10,
+    "programmes": 13
+  },
+  {
+    "from": "tetrad",
+    "to": "tetrad_cdr12",
+    "gain": 0.03491904529114351,
+    "interval": [
+      -0.032814977168013335,
+      0.10341216387609602
+    ],
+    "programmes_improved": 9,
+    "programmes": 13
+  },
+  {
+    "from": "framework",
+    "to": "all_support",
+    "gain": 0.04639443107961897,
+    "interval": [
+      0.021798716072797715,
+      0.07384219417946282
+    ],
+    "programmes_improved": 11,
+    "programmes": 13
+  },
+  {
+    "from": "previous_full",
+    "to": "all_support",
+    "gain": 0.0025942098763471412,
+    "interval": [
+      -0.0027517257645263836,
+      0.008861140962101735
+    ],
+    "programmes_improved": 6,
+    "programmes": 13
+  }
+]

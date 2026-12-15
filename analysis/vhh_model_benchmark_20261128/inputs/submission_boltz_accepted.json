@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "batchName": "vhh-20261128-boltz-screened5",
+  "type": "boltz",
+  "count": 5,
+  "jobNames": [
+    "vhh-20261128-boltz-screened5-boltz-9vwq-A",
+    "vhh-20261128-boltz-screened5-boltz-9y7f-A",
+    "vhh-20261128-boltz-screened5-boltz-9yz8-B",
+    "vhh-20261128-boltz-screened5-boltz-9qto-F",
+    "vhh-20261128-boltz-screened5-boltz-9qjr-F"
+  ],
+  "backendStatus": 200,
+  "backendResponse": "vhh-20261128-boltz-screened5 batch submitted to queue.",
+  "endpoint": "/submit-batch",
+  "note": "Submitted 5 boltz jobs as ONE batch."
+}

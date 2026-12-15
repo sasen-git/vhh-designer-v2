@@ -1,0 +1,9 @@
+pdb,target,site,aa,nearest_antigen_A,own_atom,antigen_author_position,antigen_atom,antigen_aa,within4,within4p5
+5IMK,human,57,R,3.907534260886268,NH2,45,CG,P,True,True
+5IMK,human,110,D,2.7376298142736557,OD2,93,OG1,T,True,True
+5IML,human,57,R,3.454891749389551,NH2,45,CG,P,True,True
+5IML,human,110,D,2.5800195735691616,OD2,93,OG1,T,True,True
+5IMM,mouse,57,R,2.8601129348331673,NH1,43,OD1,D,True,True
+5IMM,mouse,110,D,2.6842922717170725,OD2,92,OG1,T,True,True
+5IMO,mouse,57,R,3.0258410401076907,NH2,45,OG,S,True,True
+5IMO,mouse,110,D,2.6284666632848888,OD2,93,OG1,T,True,True

@@ -1,0 +1,175 @@
+{
+  "boltz": {
+    "type": "boltz",
+    "batchName": "vhh-20261128-boltz-screened5",
+    "jobNames": [
+      "boltz-9vwq-A",
+      "boltz-9y7f-A",
+      "boltz-9yz8-B",
+      "boltz-9qto-F",
+      "boltz-9qjr-F"
+    ],
+    "settings": [
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLQESGGGLVQPGGSLRLSCAASGFTFYLSSMSWHRQAPGKERELVAAISTTGSSTDYADSVKGRFTISRDNAKNTLYLQMNSLKSEDTALYYCAKGGYYTGTPAYWGQGTQVTVSS",
+        "version": "2.2.1",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 3,
+        "useMSA": true,
+        "usePotentials": true,
+        "useBoltzServer": false,
+        "predictAffinity": false,
+        "runIpsae": false,
+        "outputType": "pdb",
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLQESGGGLVQDGGSLRLSCVASGFIFDDYAIGWFRQAPGKEREFVAAISWNGLSTRYADSVKGRFTISRDNAKIAVYLQMDNLTPDDTARYYCTMRAWSENTGNFASRGQGTQVTVSS",
+        "version": "2.2.1",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 3,
+        "useMSA": true,
+        "usePotentials": true,
+        "useBoltzServer": false,
+        "predictAffinity": false,
+        "runIpsae": false,
+        "outputType": "pdb",
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLVQSGGGLVQPGGSLRLSCTASGFRLDDYAIGWFRQAPGKERVGISCMSASNDDFTYYSDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCATAACSGTYYHTNEYDYWGQGTQVTVSS",
+        "version": "2.2.1",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 3,
+        "useMSA": true,
+        "usePotentials": true,
+        "useBoltzServer": false,
+        "predictAffinity": false,
+        "runIpsae": false,
+        "outputType": "pdb",
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QLQLVESGGGLVQPGGSLRLSCAASGFTLDYYTIGWFRQAPGKEREGVSCIRGSGGSTNYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADFLSTCSLAGYRYEEVWGQGTLVTVSS",
+        "version": "2.2.1",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 3,
+        "useMSA": true,
+        "usePotentials": true,
+        "useBoltzServer": false,
+        "predictAffinity": false,
+        "runIpsae": false,
+        "outputType": "pdb",
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGFTFDDYAIGWFRQAPGKEREGVSCISSSGGGTYYADSVKGRFTISSDNAKNTVYLQMSSLKPEDTAVYYCGADSSWGWCGSGWYVSVPREYEYWGQGTQVTVSS",
+        "version": "2.2.1",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 3,
+        "useMSA": true,
+        "usePotentials": true,
+        "useBoltzServer": false,
+        "predictAffinity": false,
+        "runIpsae": false,
+        "outputType": "pdb",
+        "claude_inference_optimization": "off"
+      }
+    ],
+    "maxRuntimeSeconds": 7200
+  },
+  "protenix": {
+    "type": "protenix",
+    "batchName": "vhh-20261128-protenix-screened5",
+    "jobNames": [
+      "protenix-9vwq-A",
+      "protenix-9y7f-A",
+      "protenix-9yz8-B",
+      "protenix-9qto-F",
+      "protenix-9qjr-F"
+    ],
+    "settings": [
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLQESGGGLVQPGGSLRLSCAASGFTFYLSSMSWHRQAPGKERELVAAISTTGSSTDYADSVKGRFTISRDNAKNTLYLQMNSLKSEDTALYYCAKGGYYTGTPAYWGQGTQVTVSS",
+        "model": "protenix_base_default_v1.0.0",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 10,
+        "useTemplate": false,
+        "useGuidance": false,
+        "runIpsae": false,
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLQESGGGLVQDGGSLRLSCVASGFIFDDYAIGWFRQAPGKEREFVAAISWNGLSTRYADSVKGRFTISRDNAKIAVYLQMDNLTPDDTARYYCTMRAWSENTGNFASRGQGTQVTVSS",
+        "model": "protenix_base_default_v1.0.0",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 10,
+        "useTemplate": false,
+        "useGuidance": false,
+        "runIpsae": false,
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLVQSGGGLVQPGGSLRLSCTASGFRLDDYAIGWFRQAPGKERVGISCMSASNDDFTYYSDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCATAACSGTYYHTNEYDYWGQGTQVTVSS",
+        "model": "protenix_base_default_v1.0.0",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 10,
+        "useTemplate": false,
+        "useGuidance": false,
+        "runIpsae": false,
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QLQLVESGGGLVQPGGSLRLSCAASGFTLDYYTIGWFRQAPGKEREGVSCIRGSGGSTNYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADFLSTCSLAGYRYEEVWGQGTLVTVSS",
+        "model": "protenix_base_default_v1.0.0",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 10,
+        "useTemplate": false,
+        "useGuidance": false,
+        "runIpsae": false,
+        "claude_inference_optimization": "off"
+      },
+      {
+        "inputFormat": "sequence",
+        "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGFTFDDYAIGWFRQAPGKEREGVSCISSSGGGTYYADSVKGRFTISSDNAKNTVYLQMSSLKPEDTAVYYCGADSSWGWCGSGWYVSVPREYEYWGQGTQVTVSS",
+        "model": "protenix_base_default_v1.0.0",
+        "numSamples": 5,
+        "numSeeds": 5,
+        "seed": 20261128,
+        "numRecycles": 10,
+        "useTemplate": false,
+        "useGuidance": false,
+        "runIpsae": false,
+        "claude_inference_optimization": "off"
+      }
+    ],
+    "maxRuntimeSeconds": 7200
+  }
+}

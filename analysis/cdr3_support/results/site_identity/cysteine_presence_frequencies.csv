@@ -1,0 +1,5 @@
+cohort,cdr3_cysteine,n,C55_n,C55_frequency,groups
+structures,False,549,3,0.00546448087431694,362
+structures,True,124,77,0.6209677419354839,105
+repertoire,False,15229,1546,0.10151684286558539,13
+repertoire,True,10749,5478,0.509628802679319,13

@@ -1,0 +1,9 @@
+{
+  "all_exact_context_groups": 340979,
+  "groups_at_least_10_distinct_cdr3s": 343,
+  "domains_in_these_groups": 6693,
+  "groups_with_multiple_lengths": 82,
+  "median_within_context_length_sd": 0.0,
+  "median_observed_length_span": 0.0,
+  "definition": "Identical full framework sequence and full CDR1/CDR2 strings, with distinct CDR3 sequences after primary collapse. Descriptive sample statistic, not an estimated irreducible prediction bound."
+}

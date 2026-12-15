@@ -1,0 +1,32 @@
+{
+  "all": {
+    "domains": 674,
+    "citation_groups": 464,
+    "canonical_geometrically_observed": 576,
+    "all_cysteine_sulfurs_observed": 672
+  },
+  "no_extra": {
+    "domains": 560,
+    "citation_groups": 398,
+    "canonical_geometrically_observed": 471,
+    "all_cysteine_sulfurs_observed": 558
+  },
+  "no_extra_no_cdr3_cys": {
+    "domains": 549,
+    "citation_groups": 388,
+    "canonical_geometrically_observed": 461,
+    "all_cysteine_sulfurs_observed": 547
+  },
+  "no_extra_confirmed_canonical": {
+    "domains": 471,
+    "citation_groups": 343,
+    "canonical_geometrically_observed": 471,
+    "all_cysteine_sulfurs_observed": 471
+  },
+  "extra_only": {
+    "domains": 114,
+    "citation_groups": 102,
+    "canonical_geometrically_observed": 105,
+    "all_cysteine_sulfurs_observed": 114
+  }
+}

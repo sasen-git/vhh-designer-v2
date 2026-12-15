@@ -1,0 +1,18 @@
+{
+  "removed_comparison_cache_paths": [
+    "shared_linclust_pref/pref.index",
+    "shared_linclust_pref/pref.3",
+    "shared_linclust_pref/pref.2",
+    "shared_linclust_pref/pref.0",
+    "shared_linclust_pref/pref.1",
+    "shared_linclust_pref/pref.dbtype",
+    "clusters_09/hierarchical-workflow",
+    "clusters_095/shared-workflow"
+  ],
+  "free_bytes_before": 335658770432,
+  "free_bytes_after": 335658582016,
+  "preserved": "All raw downloads, normalized sequences, provenance, assays, framework memberships, cluster exports, methods and audit records.",
+  "completed_at": "2026-11-23T08:21:42Z",
+  "free_bytes_rechecked": 335612973056,
+  "rechecked_at": "2026-11-23T08:23:36Z"
+}

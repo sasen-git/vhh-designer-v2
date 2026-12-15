@@ -1,0 +1,26 @@
+{
+  "mode": "validate",
+  "assayType": "adaptyv_thermostability",
+  "modality": "antibody",
+  "name": "Nb119 IMGT57\u2013110 four-variant thermal pilot",
+  "sequences": [
+    {
+      "name": "5IMM_B_parent",
+      "heavy": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIRWNGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWDKYGSSFQDEYDYWGQGTQVTVSS"
+    },
+    {
+      "name": "5IMM_B_R57G",
+      "heavy": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGWNGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWDKYGSSFQDEYDYWGQGTQVTVSS"
+    },
+    {
+      "name": "5IMM_B_D110N",
+      "heavy": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIRWNGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNKYGSSFQDEYDYWGQGTQVTVSS"
+    },
+    {
+      "name": "5IMM_B_R57G_D110N",
+      "heavy": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGWNGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNKYGSSFQDEYDYWGQGTQVTVSS"
+    }
+  ],
+  "settings": {},
+  "notes": "Four-variant Nb119 contact-cycle pilot. Antigen-free nanoDSF on monomeric VHH domains (no Fc). Please quote THREE independent expression/purification preparations per sequence as paired blocks, with two technical assay repeats per preparation. Do not treat technical aliquots as independent preparations. Identical vector, tags, host, buffer, concentration and ramp across all variants; please confirm exact produced construct and appended tags. Return expression/QC flags, raw fluorescence-temperature traces, Tm, Tonset, transition width and per-preparation identifiers. Please separately confirm availability/cost of SEC monomer recovery, aggregation/scattering and heating-cooling reversibility. These are requests, not assumed inclusions. No substitutions or replacement sequences without review."
+}

@@ -1,0 +1,176 @@
+{
+  "checks": [
+    "Seven final study sources",
+    "477 unique evidence statements",
+    "CSV and JSON registry agreement",
+    "174 rule-screen passes retained",
+    "160 later higher-order and 15 earlier tests retained",
+    "73 functional V references",
+    "Reference download checksum",
+    "881880 final FERG representatives",
+    "879995 complete-loop recoveries",
+    "All raw tables sum to correct denominators",
+    "Odds-modulation orientation independently verified",
+    "All eligible strata meet eight-cell support and coverage checks",
+    "All clone/component denominators reconcile",
+    "No unsupported mathematical novelty claims",
+    "Active rule/archetype files unchanged",
+    "Browser QA passed every entry and layout",
+    "Only matching publications enter the overlap group",
+    "Every statement has a shared evidence style",
+    "Numerical follow-up results unchanged by presentation revision",
+    "69 unique controlled tests across seven studies",
+    "56 framework rules plus 13 earlier binary hypotheses",
+    "23 exact and 95 inheritance-plausible junction patterns",
+    "3565942 representatives with over 99.6% recovery per study",
+    "All assignment masks exclude tested residues and both V-encoded CDRs",
+    "All controlled denominators, count-model intervals and matched populations reconcile",
+    "All 69 recurrence/effect criteria independently recomputed",
+    "Reference compatibility and novelty labels reconcile",
+    "10 survivors, 54 insufficient, 3 weaker, 2 variable",
+    "Eight potentially new candidates and two published counterparts",
+    "Controlled CSV agrees with JSON",
+    "28 resources with access terms, sources and download routes",
+    "347 unique OAS download links and 73063384 provider records",
+    "17 OAS studies, 12 additional and 282 additional units",
+    "Ten INDI2 read projects, six additional, all six also in OAS",
+    "Served downloads match research outputs",
+    "All new views, filters, local downloads and mobile layouts pass",
+    "Project test report has no failures or errors"
+  ],
+  "checks_passed": 37,
+  "project_tests_passed": 60,
+  "browser_qa": {
+    "counts": {
+      "entries": 477,
+      "dots": 180,
+      "rows": 477
+    },
+    "candidateRows": 8,
+    "searchRows": 39,
+    "filteredDots": 4,
+    "overflow": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "errors": []
+  },
+  "ancestry_browser_qa": {
+    "initial": "ancestry",
+    "hashPanel": "databases",
+    "counts": {
+      "controlled": 69,
+      "survivors": 10,
+      "new": 8,
+      "junction": 118,
+      "databases": 28,
+      "visibleRows": 8
+    },
+    "filters": {
+      "new": 8,
+      "survivors": 10,
+      "all": 69,
+      "insufficient": 54,
+      "weakened": 5
+    },
+    "inherited": {
+      "all": 118,
+      "exact": 23,
+      "plausible": 95,
+      "v": 24
+    },
+    "access": {
+      "all": 28,
+      "free": 25,
+      "restricted": 6,
+      "unresolved": 2
+    },
+    "empty": 1,
+    "repertoire": 2,
+    "errors": [],
+    "overflow": [
+      {
+        "tab": "ancestry",
+        "value": false
+      },
+      {
+        "tab": "inherited",
+        "value": false
+      },
+      {
+        "tab": "databases",
+        "value": false
+      },
+      {
+        "tab": "atlas",
+        "value": false
+      },
+      {
+        "tab": "deep",
+        "value": false
+      },
+      {
+        "tab": "literature",
+        "value": false
+      },
+      {
+        "tab": "novelty",
+        "value": false
+      },
+      {
+        "tab": "registry",
+        "value": false
+      }
+    ],
+    "broken": []
+  },
+  "outputs": {
+    "DESIGN.md": "48d6a3258bf427d79badd8a42f127e5b181d2fa775e0f4f26d60ded172f6da6c",
+    "PLAN.md": "c0664093f049b86f633ad53f19a350ae467cbaf09c17aaeba43cf52a5b5f4067",
+    "README.md": "fd938d0af079712c03cc6ad38a1547f1cdbca59d69bca244533c08bcfd35a5e0",
+    "analyze.py": "fdddb50aa51791385479baba4e67f13aa5e2d1c1aaac1c0547b3433387f95189",
+    "ancestry.css": "2db9daf98e230520e35243e2fe2b063293af9d98f70f424351b76a486913a518",
+    "ancestry.fragment.html": "5c31fddc14ba7a40550f5a4c5a26fbe648705d5b918461a974f4bcba11016df9",
+    "ancestry.js": "67a52f789c1342d91129b3bf79f95d15368b75353ac2dfb1f64cf091445f76d6",
+    "ancestry_controls.png": "d0cdeaca2da5d29abf6c4914d21c36743c3617383daf8727b0bf01e5f261dd89",
+    "ancestry_controls.svg": "5145f48ac347a021e7cda1f8bc564935109e08489d53217565b5c01a46c28af5",
+    "ancestry_methods.md": "bbdd6fbd7426f6cd5fbc9f428a8b1966333e8bf4832989573c5f00c1b41fb914",
+    "ancestry_results.csv": "72affec16b163cbce737d68aaea3fc20c1bf1ee942dbf791563fac14cb4be0f7",
+    "ancestry_results.json": "d6afe1404faeeff2811b574f02ec4d45af0101469c646a7ac82ccf00e994b67b",
+    "atlas.html": "8a5f4dde11b862551638f47a4182beabdf198176f38b3806055b005957044dfb",
+    "atlas.template.html": "984a8c57da87c36b122d67eaeff69cbcca564f6606d56eb6dad070822c360f71",
+    "audit.py": "62b0a4e11ba4f99fd42500830f4eacf7c4cc943a9b650bf54604ef2fa012cf89",
+    "build_atlas.py": "dc7351517df57882880b70ffef2b090fc2cdb893e10da463754b0c64b2434b34",
+    "build_registry.py": "da57727e36bfbe03b998a01de65fe777de9e8147479b3342d220b88e50c2063d",
+    "confirmed_patterns.png": "8e82180bbc67b6e8073f39b78b16fef620da03e6fb3a4f469351cf1d8a5e144b",
+    "confirmed_patterns.svg": "516705698e76e2f69d76bd07b225512c9ca0ade31bcf4a055ab5e9cfa8112aa1",
+    "database_catalog.csv": "9aa45ca066d34b683ce836d39ef79b4d1e1fcf170f6f66ae6d13f2a9a483ce96",
+    "database_catalog.json": "11752fa6ad48b974f2336a9e5ac908b68cae18536f8b65d41e97a3dde88b7c04",
+    "database_review.md": "e9305021baf6c66a1298e4042994390a79afdfe4466220b915bf688d51f3e01c",
+    "evidence_labels.py": "d75aaa4fda4b7c151aa0007d0d02936bdff8592e9e9216cd313ea81774316574",
+    "evidence_registry.csv": "eb85c0bed1fa67f59d999f4a53fbac148ff3f929e5dae1e77e34a1aa599f7183",
+    "evidence_registry.json": "28608b0c57aa12d8b58a3e1d39bb4720323db9c1f171e8ae4aae99f0a61e2a06",
+    "evidence_sources.png": "8135d1f82edc48576c811ee041c0ccf09b1761bd67897965d5cbaba85c54a43e",
+    "evidence_sources.svg": "c83f0359d95c299fc62685112478c8d758c4537ab9d830ac2406908b8bbe3c3a",
+    "fetch_metadata.py": "2eb9dcc532e780a52e763d1579566bf427de365c8b3179cf378951e50a71e2da",
+    "germline_results.json": "588c89c5f8789522b0624adb143585293b507be4b88d0922c7fba0d8f8597adb",
+    "indi2_folder_inventory.json": "f9a26d90833fa6ab684adb17a5e26589c445df00fb7d87a6b37e1d059f462909",
+    "literature_checks.json": "169317eeb253a65ba0670246fc6683bd4dc5f6470d88d58c49e9cfb6e1c40af2",
+    "literature_checks.png": "f214106dcf8ff099aa0a6ab58b17435dc3ad34888b5651bc85f32bb4993b671a",
+    "literature_checks.svg": "93b79eaa75561791fa5a3d1a25c0960ef04f90754c2798e4056a009508a69c6a",
+    "oas_nano_download_manifest.csv": "e895d7c29a39e1850522564f776dc25def7430753a2dc4126daad9ad0b0dee7c",
+    "p15_i39_controls.png": "06f8b194cac2910d8b7db195419d01b6bece4675294c0fbed37b6d6c979ab3fa",
+    "p15_i39_controls.svg": "2be9b97520ecf7d7e2d4151446c1a118bbc33c417bb72a8ca8170f0b28f83420",
+    "plot_figures.py": "c3383655788f3c1616355933bd7a9d33b717e9aa95f4a93200be0d22b53db2ff",
+    "prepare.py": "47355e0d987db6d2ebe7259e2b545d81f14e8aa0ea07384a75af759f30179f09",
+    "references/IGHJ.fasta": "bfbfe40904f033eb82b3efd1ee907ac311af86e9b020cfdf0f72263e9ff50145",
+    "references/IGHV.fasta": "1008c346a4c3f8c646b843598059d7f2d9a631727014f82b3c9a710b5e403453",
+    "references/assignment_positions.json": "7cef86f115b616bfc146d1098587a64c553053edde3d4e34f9846d73087c7603",
+    "references/mathematical_methods.md": "9cd82d660563ef79dbb8574a2ad871aea9234d1d1c6523133db72c5aeb272b8b",
+    "references/run_metadata.json": "87d5cdf753579c42e580f8b3147f60fddcfb2586c98feddeb875aa1d1d93ad66",
+    "references/translated.json": "48df35d48390492cb039b779eb475c4e2cff00a0a3322cd3eeee3552f9509042"
+  }
+}

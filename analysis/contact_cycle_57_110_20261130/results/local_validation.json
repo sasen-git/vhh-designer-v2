@@ -1,0 +1,20 @@
+{
+  "panel_sequences": 4,
+  "untested_mutants": 3,
+  "identical_length": 125,
+  "identical_CDR3_length": 18,
+  "canonical_cysteines": 2,
+  "sequence_positions": {
+    "IMGT57": 52,
+    "IMGT110": 102
+  },
+  "crystal_forms": 4,
+  "independent_parent_sequences": 1,
+  "independent_publications": 1,
+  "R57_D110_range_A": [
+    2.6406459437039267,
+    2.9474628072292965
+  ],
+  "local_validation_passed": true,
+  "tamarind_validation_passed": null
+}

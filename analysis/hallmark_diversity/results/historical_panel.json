@@ -1,0 +1,522 @@
+{
+  "workbook": "/Users/sasenefrem/Documents/Research/VHH_Designer/20260214_Combined_Subfamily_Analysis.xlsx",
+  "workbook_sha256": "4c0b2421b251b12df142ac8de0f6382cc30a018911d781c257ea4f38b533dc44",
+  "sheet": "SUB_Summary",
+  "patterns": [
+    {
+      "hallmark": "FERG",
+      "legacy_count": 3664062
+    },
+    {
+      "hallmark": "VGLW",
+      "legacy_count": 1315816
+    },
+    {
+      "hallmark": "YQRL",
+      "legacy_count": 1105608
+    },
+    {
+      "hallmark": "FERF",
+      "legacy_count": 1085360
+    },
+    {
+      "hallmark": "FERA",
+      "legacy_count": 362407
+    },
+    {
+      "hallmark": "YERL",
+      "legacy_count": 279551
+    },
+    {
+      "hallmark": "FGRG",
+      "legacy_count": 173979
+    },
+    {
+      "hallmark": "FERE",
+      "legacy_count": 159262
+    },
+    {
+      "hallmark": "FARG",
+      "legacy_count": 152596
+    },
+    {
+      "hallmark": "FERR",
+      "legacy_count": 141830
+    },
+    {
+      "hallmark": "FERW",
+      "legacy_count": 125127
+    },
+    {
+      "hallmark": "VGPW",
+      "legacy_count": 122581
+    },
+    {
+      "hallmark": "FERL",
+      "legacy_count": 113345
+    },
+    {
+      "hallmark": "VERG",
+      "legacy_count": 96399
+    },
+    {
+      "hallmark": "FERV",
+      "legacy_count": 94758
+    },
+    {
+      "hallmark": "YERG",
+      "legacy_count": 90132
+    },
+    {
+      "hallmark": "FDRG",
+      "legacy_count": 85291
+    },
+    {
+      "hallmark": "FQRL",
+      "legacy_count": 84041
+    },
+    {
+      "hallmark": "YERW",
+      "legacy_count": 69577
+    },
+    {
+      "hallmark": "FGLW",
+      "legacy_count": 67541
+    },
+    {
+      "hallmark": "FKRG",
+      "legacy_count": 65818
+    },
+    {
+      "hallmark": "AGLW",
+      "legacy_count": 60936
+    },
+    {
+      "hallmark": "YECL",
+      "legacy_count": 57104
+    },
+    {
+      "hallmark": "LERG",
+      "legacy_count": 53950
+    },
+    {
+      "hallmark": "YERF",
+      "legacy_count": 53446
+    },
+    {
+      "hallmark": "FQRG",
+      "legacy_count": 50871
+    },
+    {
+      "hallmark": "FERP",
+      "legacy_count": 46116
+    },
+    {
+      "hallmark": "IGLW",
+      "legacy_count": 43177
+    },
+    {
+      "hallmark": "YQRF",
+      "legacy_count": 42909
+    },
+    {
+      "hallmark": "FEPG",
+      "legacy_count": 35955
+    },
+    {
+      "hallmark": "HQRL",
+      "legacy_count": 35049
+    },
+    {
+      "hallmark": "YQRW",
+      "legacy_count": 34865
+    },
+    {
+      "hallmark": "FERI",
+      "legacy_count": 33953
+    },
+    {
+      "hallmark": "VALW",
+      "legacy_count": 33017
+    },
+    {
+      "hallmark": "VGFW",
+      "legacy_count": 32996
+    },
+    {
+      "hallmark": "YARG",
+      "legacy_count": 31264
+    },
+    {
+      "hallmark": "FDRF",
+      "legacy_count": 29029
+    },
+    {
+      "hallmark": "YGLW",
+      "legacy_count": 28893
+    },
+    {
+      "hallmark": "FGRF",
+      "legacy_count": 25481
+    },
+    {
+      "hallmark": "VQRL",
+      "legacy_count": 24677
+    },
+    {
+      "hallmark": "IERG",
+      "legacy_count": 24208
+    },
+    {
+      "hallmark": "FERK",
+      "legacy_count": 23594
+    },
+    {
+      "hallmark": "VELW",
+      "legacy_count": 23473
+    },
+    {
+      "hallmark": "YQRV",
+      "legacy_count": 22312
+    },
+    {
+      "hallmark": "VERF",
+      "legacy_count": 21334
+    },
+    {
+      "hallmark": "YQRM",
+      "legacy_count": 21287
+    },
+    {
+      "hallmark": "FERS",
+      "legacy_count": 21014
+    },
+    {
+      "hallmark": "VEVW",
+      "legacy_count": 19654
+    },
+    {
+      "hallmark": "FEHG",
+      "legacy_count": 18749
+    },
+    {
+      "hallmark": "FERQ",
+      "legacy_count": 18421
+    },
+    {
+      "hallmark": "FVRG",
+      "legacy_count": 18353
+    },
+    {
+      "hallmark": "LGLW",
+      "legacy_count": 18294
+    },
+    {
+      "hallmark": "VGRW",
+      "legacy_count": 18270
+    },
+    {
+      "hallmark": "SERG",
+      "legacy_count": 18260
+    },
+    {
+      "hallmark": "FGRA",
+      "legacy_count": 17988
+    },
+    {
+      "hallmark": "FQCM",
+      "legacy_count": 17314
+    },
+    {
+      "hallmark": "FEGG",
+      "legacy_count": 17078
+    },
+    {
+      "hallmark": "FERY",
+      "legacy_count": 16789
+    },
+    {
+      "hallmark": "FELG",
+      "legacy_count": 16735
+    },
+    {
+      "hallmark": "FRRG",
+      "legacy_count": 16176
+    },
+    {
+      "hallmark": "VGRG",
+      "legacy_count": 14878
+    },
+    {
+      "hallmark": "FARF",
+      "legacy_count": 14281
+    },
+    {
+      "hallmark": "FECL",
+      "legacy_count": 13806
+    },
+    {
+      "hallmark": "YQRS",
+      "legacy_count": 13663
+    },
+    {
+      "hallmark": "FERC",
+      "legacy_count": 13111
+    },
+    {
+      "hallmark": "VGLG",
+      "legacy_count": 13108
+    },
+    {
+      "hallmark": "FDRA",
+      "legacy_count": 12883
+    },
+    {
+      "hallmark": "YGRL",
+      "legacy_count": 12771
+    },
+    {
+      "hallmark": "VGLR",
+      "legacy_count": 12709
+    },
+    {
+      "hallmark": "FEHF",
+      "legacy_count": 12029
+    },
+    {
+      "hallmark": "LERF",
+      "legacy_count": 11765
+    },
+    {
+      "hallmark": "YRRL",
+      "legacy_count": 11360
+    },
+    {
+      "hallmark": "YERV",
+      "legacy_count": 11314
+    },
+    {
+      "hallmark": "YKRL",
+      "legacy_count": 11191
+    },
+    {
+      "hallmark": "FKRA",
+      "legacy_count": 11183
+    },
+    {
+      "hallmark": "FEHE",
+      "legacy_count": 11174
+    },
+    {
+      "hallmark": "FERD",
+      "legacy_count": 10579
+    },
+    {
+      "hallmark": "FESG",
+      "legacy_count": 10029
+    },
+    {
+      "hallmark": "FERM",
+      "legacy_count": 9839
+    },
+    {
+      "hallmark": "VERA",
+      "legacy_count": 9758
+    },
+    {
+      "hallmark": "HERL",
+      "legacy_count": 9724
+    },
+    {
+      "hallmark": "FSRG",
+      "legacy_count": 9601
+    },
+    {
+      "hallmark": "YERA",
+      "legacy_count": 9459
+    },
+    {
+      "hallmark": "VRLW",
+      "legacy_count": 9407
+    },
+    {
+      "hallmark": "FDRR",
+      "legacy_count": 9100
+    },
+    {
+      "hallmark": "VGLL",
+      "legacy_count": 9030
+    },
+    {
+      "hallmark": "FQRF",
+      "legacy_count": 8991
+    },
+    {
+      "hallmark": "FGRE",
+      "legacy_count": 8898
+    },
+    {
+      "hallmark": "LERA",
+      "legacy_count": 8709
+    },
+    {
+      "hallmark": "FDRE",
+      "legacy_count": 8463
+    },
+    {
+      "hallmark": "CERG",
+      "legacy_count": 8143
+    },
+    {
+      "hallmark": "VGVW",
+      "legacy_count": 8001
+    },
+    {
+      "hallmark": "SQRL",
+      "legacy_count": 8001
+    },
+    {
+      "hallmark": "YPRL",
+      "legacy_count": 7573
+    },
+    {
+      "hallmark": "YQRP",
+      "legacy_count": 7552
+    },
+    {
+      "hallmark": "FERT",
+      "legacy_count": 7527
+    },
+    {
+      "hallmark": "FGRW",
+      "legacy_count": 7247
+    },
+    {
+      "hallmark": "YERM",
+      "legacy_count": 7237
+    },
+    {
+      "hallmark": "VGIW",
+      "legacy_count": 7165
+    },
+    {
+      "hallmark": "FQRW",
+      "legacy_count": 7018
+    },
+    {
+      "hallmark": "YLRL",
+      "legacy_count": 6814
+    },
+    {
+      "hallmark": "FARA",
+      "legacy_count": 6775
+    },
+    {
+      "hallmark": "FTRG",
+      "legacy_count": 6659
+    },
+    {
+      "hallmark": "WGRG",
+      "legacy_count": 6586
+    },
+    {
+      "hallmark": "WERG",
+      "legacy_count": 6581
+    },
+    {
+      "hallmark": "YDRL",
+      "legacy_count": 6555
+    },
+    {
+      "hallmark": "VERL",
+      "legacy_count": 6537
+    },
+    {
+      "hallmark": "FGRV",
+      "legacy_count": 6532
+    },
+    {
+      "hallmark": "WARG",
+      "legacy_count": 6424
+    },
+    {
+      "hallmark": "FKRF",
+      "legacy_count": 6379
+    },
+    {
+      "hallmark": "VGLC",
+      "legacy_count": 6364
+    },
+    {
+      "hallmark": "YARL",
+      "legacy_count": 6243
+    },
+    {
+      "hallmark": "FEYG",
+      "legacy_count": 6227
+    },
+    {
+      "hallmark": "VERW",
+      "legacy_count": 6188
+    },
+    {
+      "hallmark": "FECG",
+      "legacy_count": 6058
+    },
+    {
+      "hallmark": "FPRG",
+      "legacy_count": 6032
+    },
+    {
+      "hallmark": "YQRG",
+      "legacy_count": 5998
+    },
+    {
+      "hallmark": "FQRA",
+      "legacy_count": 5941
+    },
+    {
+      "hallmark": "LGRG",
+      "legacy_count": 5858
+    },
+    {
+      "hallmark": "DERL",
+      "legacy_count": 5771
+    },
+    {
+      "hallmark": "FGPW",
+      "legacy_count": 5592
+    },
+    {
+      "hallmark": "AGVW",
+      "legacy_count": 5424
+    },
+    {
+      "hallmark": "VDLW",
+      "legacy_count": 5420
+    },
+    {
+      "hallmark": "GGLW",
+      "legacy_count": 5387
+    },
+    {
+      "hallmark": "YERE",
+      "legacy_count": 5276
+    },
+    {
+      "hallmark": "FNRG",
+      "legacy_count": 5145
+    },
+    {
+      "hallmark": "VARG",
+      "legacy_count": 5145
+    },
+    {
+      "hallmark": "YERR",
+      "legacy_count": 5091
+    }
+  ],
+  "minimum_panel_legacy_count": 5091,
+  "all_fw_summary_rows": 13037,
+  "note": "Historical selected analysis panel; not an exhaustive list of every observed tetrad. Historical CDR3 statistics are not reused."
+}

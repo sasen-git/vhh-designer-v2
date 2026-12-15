@@ -1,0 +1,19 @@
+{
+  "null": {
+    "comparisons_checked": 843860,
+    "all_matching_covariates_agree": true,
+    "all_controls_at_least_five_differences": true
+  },
+  "null_balanced": {
+    "comparisons_checked": 858224,
+    "all_matching_covariates_agree": true,
+    "all_controls_at_least_five_differences": true
+  },
+  "null_provider": {
+    "comparisons_checked": 350375,
+    "all_matching_covariates_agree": true,
+    "all_controls_at_least_five_differences": true
+  },
+  "all_selected_hamming_distances_verified": 956771,
+  "negative_control_comparisons": 57344
+}

@@ -1,0 +1,10 @@
+{
+  "distinct_cdr3": 13240812,
+  "domains": 38502148,
+  "domains_with_shared_cdr3": 28136973,
+  "shared_cdr3_groups": 2875637,
+  "max_domains_in_exact_group": 94413,
+  "groups_varying_cdr1": 1556516,
+  "groups_varying_cdr2": 1432756,
+  "groups_varying_tetrad": 1122456
+}

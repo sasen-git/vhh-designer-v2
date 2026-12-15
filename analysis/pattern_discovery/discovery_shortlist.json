@@ -1,0 +1,751 @@
+{
+  "pairs": [
+    {
+      "p": 55,
+      "q": 66,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.14763749444455782,
+      "conditional_mi_bits": 0.3753982223455723,
+      "valid_pair_records": 150144,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 68,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.05624500919121924,
+      "conditional_mi_bits": 0.32067316428634796,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 101,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.1092131809066798,
+      "conditional_mi_bits": 0.28557461109702903,
+      "valid_pair_records": 150127,
+      "hallmark_defining": false
+    },
+    {
+      "p": 24,
+      "q": 66,
+      "region_p": "FR1",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.07686005864763618,
+      "conditional_mi_bits": 0.2737851989838365,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 39,
+      "q": 66,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.11499984314730849,
+      "conditional_mi_bits": 0.26883761521657007,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 80,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.12957075451184188,
+      "conditional_mi_bits": 0.26221188176168814,
+      "valid_pair_records": 150038,
+      "hallmark_defining": false
+    },
+    {
+      "p": 120,
+      "q": 123,
+      "region_p": "FR4",
+      "region_q": "FR4",
+      "relation": "intra",
+      "pooled_mi_bits": 0.3689161214882091,
+      "conditional_mi_bits": 0.2387571563850961,
+      "valid_pair_records": 141415,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 78,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.04939607295188134,
+      "conditional_mi_bits": 0.23301145456179403,
+      "valid_pair_records": 150145,
+      "hallmark_defining": false
+    },
+    {
+      "p": 24,
+      "q": 25,
+      "region_p": "FR1",
+      "region_q": "FR1",
+      "relation": "intra",
+      "pooled_mi_bits": 0.14748455530489038,
+      "conditional_mi_bits": 0.23238755711496895,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 55,
+      "q": 101,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.2029954660709177,
+      "conditional_mi_bits": 0.22640504393420524,
+      "valid_pair_records": 150123,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 93,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.04792799171392341,
+      "conditional_mi_bits": 0.2259120866247661,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 82,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.044170991310524724,
+      "conditional_mi_bits": 0.22438887935935048,
+      "valid_pair_records": 150146,
+      "hallmark_defining": false
+    },
+    {
+      "p": 39,
+      "q": 55,
+      "region_p": "FR2",
+      "region_q": "FR2",
+      "relation": "intra",
+      "pooled_mi_bits": 0.48643101482776785,
+      "conditional_mi_bits": 0.22064434275626107,
+      "valid_pair_records": 150144,
+      "hallmark_defining": false
+    },
+    {
+      "p": 55,
+      "q": 80,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.18928910478532573,
+      "conditional_mi_bits": 0.22021795615294165,
+      "valid_pair_records": 150034,
+      "hallmark_defining": false
+    },
+    {
+      "p": 12,
+      "q": 66,
+      "region_p": "FR1",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.06541665952106006,
+      "conditional_mi_bits": 0.21371671970353404,
+      "valid_pair_records": 149941,
+      "hallmark_defining": false
+    },
+    {
+      "p": 15,
+      "q": 66,
+      "region_p": "FR1",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.03380991377760337,
+      "conditional_mi_bits": 0.21305861533106063,
+      "valid_pair_records": 150031,
+      "hallmark_defining": false
+    },
+    {
+      "p": 39,
+      "q": 101,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.20766101898332906,
+      "conditional_mi_bits": 0.20527500289966716,
+      "valid_pair_records": 150127,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 83,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.052167769595115224,
+      "conditional_mi_bits": 0.20474046183619649,
+      "valid_pair_records": 150034,
+      "hallmark_defining": false
+    },
+    {
+      "p": 25,
+      "q": 66,
+      "region_p": "FR1",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.03327983660268824,
+      "conditional_mi_bits": 0.20349072206105587,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 39,
+      "q": 80,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.2151566157241505,
+      "conditional_mi_bits": 0.20277783956415082,
+      "valid_pair_records": 150038,
+      "hallmark_defining": false
+    },
+    {
+      "p": 66,
+      "q": 123,
+      "region_p": "FR3",
+      "region_q": "FR4",
+      "relation": "inter",
+      "pooled_mi_bits": 0.05365002574027855,
+      "conditional_mi_bits": 0.20138633999945743,
+      "valid_pair_records": 141655,
+      "hallmark_defining": false
+    },
+    {
+      "p": 78,
+      "q": 80,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.15363085519346992,
+      "conditional_mi_bits": 0.1998562337230053,
+      "valid_pair_records": 150035,
+      "hallmark_defining": false
+    },
+    {
+      "p": 12,
+      "q": 15,
+      "region_p": "FR1",
+      "region_q": "FR1",
+      "relation": "intra",
+      "pooled_mi_bits": 0.20215770424087576,
+      "conditional_mi_bits": 0.19892779831613702,
+      "valid_pair_records": 149939,
+      "hallmark_defining": false
+    },
+    {
+      "p": 54,
+      "q": 66,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.04003835983969573,
+      "conditional_mi_bits": 0.19733854396375355,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 24,
+      "q": 68,
+      "region_p": "FR1",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.07818842024128043,
+      "conditional_mi_bits": 0.1934774389777304,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    },
+    {
+      "p": 82,
+      "q": 83,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.07868156477179127,
+      "conditional_mi_bits": 0.18973099200016444,
+      "valid_pair_records": 150032,
+      "hallmark_defining": false
+    },
+    {
+      "p": 80,
+      "q": 101,
+      "region_p": "FR3",
+      "region_q": "FR3",
+      "relation": "intra",
+      "pooled_mi_bits": 0.26191714095770446,
+      "conditional_mi_bits": 0.18724015098837277,
+      "valid_pair_records": 150017,
+      "hallmark_defining": false
+    },
+    {
+      "p": 15,
+      "q": 39,
+      "region_p": "FR1",
+      "region_q": "FR2",
+      "relation": "inter",
+      "pooled_mi_bits": 0.1233727362936769,
+      "conditional_mi_bits": 0.18602362621129928,
+      "valid_pair_records": 150031,
+      "hallmark_defining": false
+    },
+    {
+      "p": 15,
+      "q": 55,
+      "region_p": "FR1",
+      "region_q": "FR2",
+      "relation": "inter",
+      "pooled_mi_bits": 0.17698188662062697,
+      "conditional_mi_bits": 0.18437483265111107,
+      "valid_pair_records": 150027,
+      "hallmark_defining": false
+    },
+    {
+      "p": 40,
+      "q": 66,
+      "region_p": "FR2",
+      "region_q": "FR3",
+      "relation": "inter",
+      "pooled_mi_bits": 0.07098853648094566,
+      "conditional_mi_bits": 0.18435511257647777,
+      "valid_pair_records": 150148,
+      "hallmark_defining": false
+    }
+  ],
+  "cdr": [
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.17381539285518366,
+      "study_only_mi_bits": 0.06320023691388946,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.017094007197337953,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_len",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.1579832475616694,
+      "study_only_mi_bits": 0.12121206366553575,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.06554425999433824,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_hydrophobic_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.14573852511818838,
+      "study_only_mi_bits": 0.053332337877395636,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.01575577985107161,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 55,
+      "region": "FR2",
+      "conditional_mi_bits": 0.12954394305413472,
+      "study_only_mi_bits": 0.07286420195442182,
+      "valid_records": 150144,
+      "pooled_mi_bits": 0.03703266543097325,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_aromatic_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.11770652617581584,
+      "study_only_mi_bits": 0.046411484233690216,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.03098133796181069,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr1_gly_frac",
+      "position": 24,
+      "region": "FR1",
+      "conditional_mi_bits": 0.10977655296671719,
+      "study_only_mi_bits": 0.06649937607853085,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.05661051165587911,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 80,
+      "region": "FR3",
+      "conditional_mi_bits": 0.10365019904623715,
+      "study_only_mi_bits": 0.0678293129361309,
+      "valid_records": 150038,
+      "pooled_mi_bits": 0.04749510758950399,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_hydrophobic_frac",
+      "position": 55,
+      "region": "FR2",
+      "conditional_mi_bits": 0.10015849041513482,
+      "study_only_mi_bits": 0.06547964622865657,
+      "valid_records": 150144,
+      "pooled_mi_bits": 0.026829680789942228,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr1_gly_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.09991756431814114,
+      "study_only_mi_bits": 0.03020767480067596,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.012520753894128963,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_charge",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.09744417851547701,
+      "study_only_mi_bits": 0.048332755852140835,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.033739035920419706,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 101,
+      "region": "FR3",
+      "conditional_mi_bits": 0.09638846831267654,
+      "study_only_mi_bits": 0.051250601731351736,
+      "valid_records": 150127,
+      "pooled_mi_bits": 0.03192961751020064,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr3_cys",
+      "position": 55,
+      "region": "FR2",
+      "conditional_mi_bits": 0.09507431167531455,
+      "study_only_mi_bits": 0.1373656410782463,
+      "valid_records": 150144,
+      "pooled_mi_bits": 0.14020746521057986,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_aromatic_frac",
+      "position": 55,
+      "region": "FR2",
+      "conditional_mi_bits": 0.09436098740171511,
+      "study_only_mi_bits": 0.06677234774864849,
+      "valid_records": 150144,
+      "pooled_mi_bits": 0.052509409548089886,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr1_gly_frac",
+      "position": 25,
+      "region": "FR1",
+      "conditional_mi_bits": 0.09282893288257643,
+      "study_only_mi_bits": 0.04939846203333777,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.03843570523230144,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 68,
+      "region": "FR3",
+      "conditional_mi_bits": 0.09226568242040498,
+      "study_only_mi_bits": 0.03194643631631639,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.01618068522213422,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 39,
+      "region": "FR2",
+      "conditional_mi_bits": 0.08987088426728304,
+      "study_only_mi_bits": 0.05170637765382951,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.02888756233976584,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr1_aromatic_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.08507869592234135,
+      "study_only_mi_bits": 0.035919924762683623,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.010296171928425437,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 78,
+      "region": "FR3",
+      "conditional_mi_bits": 0.08281091482239715,
+      "study_only_mi_bits": 0.037725769262483146,
+      "valid_records": 150145,
+      "pooled_mi_bits": 0.008882298561747212,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr3_aromatic_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07709907869197143,
+      "study_only_mi_bits": 0.025379869603682676,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.01412167010862537,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr3_cys",
+      "position": 101,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07663182948214652,
+      "study_only_mi_bits": 0.0510775300654134,
+      "valid_records": 150127,
+      "pooled_mi_bits": 0.03050323675205025,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_len",
+      "position": 55,
+      "region": "FR2",
+      "conditional_mi_bits": 0.07595536026538342,
+      "study_only_mi_bits": 0.08660031601066182,
+      "valid_records": 150144,
+      "pooled_mi_bits": 0.14045115562572838,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_aromatic_frac",
+      "position": 80,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07569718096937457,
+      "study_only_mi_bits": 0.04407747204224431,
+      "valid_records": 150038,
+      "pooled_mi_bits": 0.049657350099528715,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_hydrophobic_frac",
+      "position": 68,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07439559795806326,
+      "study_only_mi_bits": 0.02516462590108207,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.011222733797873146,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 24,
+      "region": "FR1",
+      "conditional_mi_bits": 0.0737514813469674,
+      "study_only_mi_bits": 0.02876553124142631,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.021537597120897842,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr3_pro_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07367709797921604,
+      "study_only_mi_bits": 0.02589664548772834,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.008286156427273554,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_gly_frac",
+      "position": 82,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07337998847977494,
+      "study_only_mi_bits": 0.032717991830114014,
+      "valid_records": 150146,
+      "pooled_mi_bits": 0.01798510228306441,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr3_gly_frac",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.0729320212084737,
+      "study_only_mi_bits": 0.018888206482669097,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.00575940658739903,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr3_cys",
+      "position": 66,
+      "region": "FR3",
+      "conditional_mi_bits": 0.07256880844161728,
+      "study_only_mi_bits": 0.050242986107138884,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.013321357303093265,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr2_hydrophobic_frac",
+      "position": 80,
+      "region": "FR3",
+      "conditional_mi_bits": 0.0713179401147918,
+      "study_only_mi_bits": 0.03943840971493948,
+      "valid_records": 150038,
+      "pooled_mi_bits": 0.01934889354653574,
+      "hallmark_defining": false
+    },
+    {
+      "feature": "cdr1_aromatic_frac",
+      "position": 24,
+      "region": "FR1",
+      "conditional_mi_bits": 0.07120502533387942,
+      "study_only_mi_bits": 0.04007113705685226,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.027586528380141504,
+      "hallmark_defining": false
+    }
+  ],
+  "hallmark_cdr": [
+    {
+      "feature": "cdr3_len",
+      "position": 52,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.11616529458921898,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.16453439822831684,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr2_len",
+      "position": 52,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.10685849275131397,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.10028656681645151,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr2_len",
+      "position": 42,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.10660217053359064,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.0846847962772039,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr3_len",
+      "position": 42,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.10174385325079177,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.14753908571535734,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr2_len",
+      "position": 49,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.09754884955107516,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.09014106767227453,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr1_aromatic_frac",
+      "position": 42,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.0974361560730578,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.08892022733042709,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr1_aromatic_frac",
+      "position": 49,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.08734702904525556,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.08342303576587244,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr1_aromatic_frac",
+      "position": 52,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.07920062503144082,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.06302934274235221,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr2_len",
+      "position": 50,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.0783139795282006,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.029933991950339377,
+      "hallmark_defining": true
+    },
+    {
+      "feature": "cdr1_aromatic_frac",
+      "position": 50,
+      "region": "FR2",
+      "conditional_mi_bits": 0.0,
+      "study_only_mi_bits": 0.07575820501292893,
+      "valid_records": 150148,
+      "pooled_mi_bits": 0.06413465582447989,
+      "hallmark_defining": true
+    }
+  ],
+  "discovery_studies": [
+    "PRJNA321369",
+    "PRJDB7792",
+    "PRJNA638614",
+    "PRJDB2382",
+    "PRJEB25673"
+  ],
+  "heldout_not_inspected": true,
+  "conditional_strata_minimum": 200,
+  "conditional_rows": 150148,
+  "interpretation": "Descriptive MI; no null calibration or causal/functional interpretation. Rare states may inflate MI. Shortlist must be replicated independently.",
+  "minimum_valid_coverage": 0.5,
+  "discovery_amendment": "Before validation: exclude <50% observed coverage from primary shortlist. IMGT10/73 are largely absent; their high uncalibrated MI was based on tiny subsets. Full matrices retain those cells with explicit support."
+}

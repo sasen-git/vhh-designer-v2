@@ -1,0 +1,29 @@
+{
+  "anchor_count": 14,
+  "anchor_bin_min_rate": 0.6949152542372882,
+  "anchor_bin_max_rate": 1.0,
+  "site_rank_correlations": [
+    {
+      "reference_bin": "9\u201312",
+      "comparison_bin": "13\u201316",
+      "spearman": 0.9176260166429988,
+      "top10_shared": 10,
+      "positions": 56
+    },
+    {
+      "reference_bin": "9\u201312",
+      "comparison_bin": "17\u201320",
+      "spearman": 0.812470640463771,
+      "top10_shared": 9,
+      "positions": 56
+    },
+    {
+      "reference_bin": "9\u201312",
+      "comparison_bin": "21\u201326",
+      "spearman": 0.7782297375417745,
+      "top10_shared": 9,
+      "positions": 56
+    }
+  ],
+  "note": "Anchors selected from pooled >=80% contacts, so conservation is descriptive. Relative maps normalize within each domain before averaging. Fixed offsets avoid positional warping."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "file": "a1_disulfide_free.py",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a1_disulfide_free.py",
+    "sha256": "e60b4d51182153cb04cdb9f780b137aa4675c5b3b1a2c720df623b77f7246d2b",
+    "bytes": 3174
+  },
+  {
+    "file": "a1_results.csv",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a1_results.csv",
+    "sha256": "34c84fcc50ef2ddad4e0bda19384186af11a69b47388f24807f5da04a2192fc1",
+    "bytes": 12297
+  },
+  {
+    "file": "a1b.py",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a1b.py",
+    "sha256": "67007f4d0039a1aff4c8d9f991e55aa00b6a9be05b0ab7a904e12cb4ce1b0d8a",
+    "bytes": 3156
+  },
+  {
+    "file": "a1b_results.csv",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a1b_results.csv",
+    "sha256": "332ad1fce581662629c84b7886201081d106852b2eac33833dc9e43afa803a16",
+    "bytes": 7042
+  },
+  {
+    "file": "a2_c55_profile.py",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a2_c55_profile.py",
+    "sha256": "6a7f175602670bc27ba00b1877b40e63eab73e1aa4314099e5a9b7f330c2735e",
+    "bytes": 4756
+  },
+  {
+    "file": "a2_profiles.csv",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a2_profiles.csv",
+    "sha256": "dba24cbd1f939e3ba6c98af8270283c39c0dd4406cd986a1966a10f6b09f4640",
+    "bytes": 124425
+  },
+  {
+    "file": "a2b_cdr2.py",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a2b_cdr2.py",
+    "sha256": "fb2dc770ee14ac8b1a5e6ccc467fdc040cf2c7b78c39e0c6393422139312a781",
+    "bytes": 2550
+  },
+  {
+    "file": "submitted_note.txt",
+    "source": "/Users/sasenefrem/.codex/attachments/c327dba4-130b-4037-a0b9-7fb741cb532d/Pasted text.txt",
+    "sha256": "ca6f610c7ef59b6463d907ca1f13197012f3bfb3a35a36363d1ca805584f9a9d",
+    "bytes": 5757
+  },
+  {
+    "file": "cdr3-support.original.html",
+    "source": "/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/cdr3-support.html",
+    "sha256": "bb5b4a0d7e1fb8de4fe65981418aefe74ecdd58d17c019d11080913c4b869552",
+    "bytes": 109600
+  }
+]

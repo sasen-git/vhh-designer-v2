@@ -1,0 +1,468 @@
+{
+  "targets": [
+    {
+      "position": 66,
+      "aa_code": 5,
+      "aa": "F",
+      "train_n": 100000,
+      "interaction_partners": [
+        55,
+        68,
+        101
+      ],
+      "models": {
+        "hallmark": {
+          "converged": true,
+          "iterations": 33,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.022054846657719198,
+              "cross_entropy_bits": 0.15872569414259824
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.01964908063934623,
+              "cross_entropy_bits": 0.13810920748626557
+            }
+          }
+        },
+        "framework": {
+          "converged": true,
+          "iterations": 255,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.022054846657719198,
+              "cross_entropy_bits": 0.16205403980374125
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.01964908063934623,
+              "cross_entropy_bits": 0.13612990678687412
+            }
+          }
+        },
+        "framework_cdr": {
+          "converged": true,
+          "iterations": 305,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.022054846657719198,
+              "cross_entropy_bits": 0.162892265647987
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.01964908063934623,
+              "cross_entropy_bits": 0.13670484099746766
+            }
+          }
+        },
+        "framework_cdr_interactions": {
+          "converged": true,
+          "iterations": 265,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.022054846657719198,
+              "cross_entropy_bits": 0.16490777255786473
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.01964908063934623,
+              "cross_entropy_bits": 0.13785098676719618
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": 66,
+      "aa_code": 20,
+      "aa": "Y",
+      "train_n": 100000,
+      "interaction_partners": [
+        55,
+        68,
+        101
+      ],
+      "models": {
+        "hallmark": {
+          "converged": true,
+          "iterations": 69,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.3216482041625769,
+              "cross_entropy_bits": 0.8842233842635808
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.3957657332852622,
+              "cross_entropy_bits": 0.9173104094872194
+            }
+          }
+        },
+        "framework": {
+          "converged": true,
+          "iterations": 581,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.3216482041625769,
+              "cross_entropy_bits": 0.9291000264094113
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.3957657332852622,
+              "cross_entropy_bits": 0.8370489234009315
+            }
+          }
+        },
+        "framework_cdr": {
+          "converged": true,
+          "iterations": 730,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.3216482041625769,
+              "cross_entropy_bits": 0.9206539248844451
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.3957657332852622,
+              "cross_entropy_bits": 0.8073438415926348
+            }
+          }
+        },
+        "framework_cdr_interactions": {
+          "converged": true,
+          "iterations": 801,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.3216482041625769,
+              "cross_entropy_bits": 0.9206330145923911
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.3957657332852622,
+              "cross_entropy_bits": 0.8011159035753596
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": 55,
+      "aa_code": 19,
+      "aa": "W",
+      "train_n": 99996,
+      "interaction_partners": [
+        66,
+        101,
+        39
+      ],
+      "models": {
+        "hallmark": {
+          "converged": true,
+          "iterations": 22,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.008853989303098896,
+              "cross_entropy_bits": 0.07308668831049452
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.0017028608061543393,
+              "cross_entropy_bits": 0.023741160839022495
+            }
+          }
+        },
+        "framework": {
+          "converged": true,
+          "iterations": 128,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.008853989303098896,
+              "cross_entropy_bits": 0.07769055232720362
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.0017028608061543393,
+              "cross_entropy_bits": 0.020247550145658755
+            }
+          }
+        },
+        "framework_cdr": {
+          "converged": true,
+          "iterations": 140,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.008853989303098896,
+              "cross_entropy_bits": 0.0809103787021072
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.0017028608061543393,
+              "cross_entropy_bits": 0.020996700906061216
+            }
+          }
+        },
+        "framework_cdr_interactions": {
+          "converged": true,
+          "iterations": 130,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.008853989303098896,
+              "cross_entropy_bits": 0.08107173926325521
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.0017028608061543393,
+              "cross_entropy_bits": 0.020985259079513357
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": 24,
+      "aa_code": 4,
+      "aa": "E",
+      "train_n": 100000,
+      "interaction_partners": [
+        66,
+        25,
+        68
+      ],
+      "models": {
+        "hallmark": {
+          "converged": true,
+          "iterations": 34,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.03154984876104245,
+              "cross_entropy_bits": 0.20479116887003002
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.0163041301125666,
+              "cross_entropy_bits": 0.13101483189113705
+            }
+          }
+        },
+        "framework": {
+          "converged": true,
+          "iterations": 274,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.03154984876104245,
+              "cross_entropy_bits": 0.20731941094794232
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.0163041301125666,
+              "cross_entropy_bits": 0.12612292182489657
+            }
+          }
+        },
+        "framework_cdr": {
+          "converged": true,
+          "iterations": 329,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.03154984876104245,
+              "cross_entropy_bits": 0.2101829042034581
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.0163041301125666,
+              "cross_entropy_bits": 0.12535717886334846
+            }
+          }
+        },
+        "framework_cdr_interactions": {
+          "converged": true,
+          "iterations": 322,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.03154984876104245,
+              "cross_entropy_bits": 0.2120001156684879
+            },
+            "PRJEB7678": {
+              "n": 49926,
+              "positive_fraction": 0.0163041301125666,
+              "cross_entropy_bits": 0.1253771017254316
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": 80,
+      "aa_code": 10,
+      "aa": "L",
+      "train_n": 99927,
+      "interaction_partners": [
+        66,
+        55,
+        39
+      ],
+      "models": {
+        "hallmark": {
+          "converged": true,
+          "iterations": 27,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49920,
+              "positive_fraction": 0.0019431089743589744,
+              "cross_entropy_bits": 0.06866058355540605
+            },
+            "PRJEB7678": {
+              "n": 49907,
+              "positive_fraction": 0.001763279700242451,
+              "cross_entropy_bits": 0.05177720671012812
+            }
+          }
+        },
+        "framework": {
+          "converged": true,
+          "iterations": 140,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49920,
+              "positive_fraction": 0.0019431089743589744,
+              "cross_entropy_bits": 0.02128023408600356
+            },
+            "PRJEB7678": {
+              "n": 49907,
+              "positive_fraction": 0.001763279700242451,
+              "cross_entropy_bits": 0.021792057008291815
+            }
+          }
+        },
+        "framework_cdr": {
+          "converged": true,
+          "iterations": 153,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49920,
+              "positive_fraction": 0.0019431089743589744,
+              "cross_entropy_bits": 0.02142344511421318
+            },
+            "PRJEB7678": {
+              "n": 49907,
+              "positive_fraction": 0.001763279700242451,
+              "cross_entropy_bits": 0.021754506316166138
+            }
+          }
+        },
+        "framework_cdr_interactions": {
+          "converged": true,
+          "iterations": 161,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49920,
+              "positive_fraction": 0.0019431089743589744,
+              "cross_entropy_bits": 0.021637085932775055
+            },
+            "PRJEB7678": {
+              "n": 49907,
+              "positive_fraction": 0.001763279700242451,
+              "cross_entropy_bits": 0.02179402391635892
+            }
+          }
+        }
+      }
+    },
+    {
+      "position": 55,
+      "aa_code": 2,
+      "aa": "C",
+      "train_n": 99996,
+      "interaction_partners": [
+        66,
+        101,
+        39
+      ],
+      "models": {
+        "hallmark": {
+          "converged": true,
+          "iterations": 70,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.45752288616013304,
+              "cross_entropy_bits": 0.5565222933061388
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.2383804792050645,
+              "cross_entropy_bits": 0.3523699373745801
+            }
+          }
+        },
+        "framework": {
+          "converged": true,
+          "iterations": 396,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.45752288616013304,
+              "cross_entropy_bits": 0.31624590395809
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.2383804792050645,
+              "cross_entropy_bits": 0.2839703385136663
+            }
+          }
+        },
+        "framework_cdr": {
+          "converged": true,
+          "iterations": 412,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.45752288616013304,
+              "cross_entropy_bits": 0.3038212222708842
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.2383804792050645,
+              "cross_entropy_bits": 0.2843375632216218
+            }
+          }
+        },
+        "framework_cdr_interactions": {
+          "converged": true,
+          "iterations": 413,
+          "validation": {
+            "PRJNA642677": {
+              "n": 49921,
+              "positive_fraction": 0.45752288616013304,
+              "cross_entropy_bits": 0.3057262752458257
+            },
+            "PRJEB7678": {
+              "n": 49916,
+              "positive_fraction": 0.2383804792050645,
+              "cross_entropy_bits": 0.28079846855757945
+            }
+          }
+        }
+      }
+    }
+  ],
+  "settings": "C=0.1, L2 binary logistic; max 20k proxies/discovery study; equal study weights. Targets from discovery shortlist only. No heldout tuning. Nonconverged fits rerun with identical settings except iteration limit increased from 400 to 2000.",
+  "warning": "Tests statistical predictability beyond other framework residues. This neither identifies causal epistasis nor predicts folding. Six correlated targets and two heldout studies give limited generalization evidence."
+}

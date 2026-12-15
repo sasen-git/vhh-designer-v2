@@ -1,0 +1,4 @@
+pdb,chain,position1,atom1,position2,atom2,distance
+pdb_00005imm,B,57,NE,110,OD1,2.8102323747334483
+pdb_00005ivn,A,55,SG,110,SG,2.054494585050055
+pdb_00009ezu,B,57,CA,110,O,4.162382777364428

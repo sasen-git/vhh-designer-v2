@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "legacy_normalized_filter_rows": 11350359,
+    "canonical_filter_rows": 11350359,
+    "legacy_only_rows": 0,
+    "canonical_only_rows": 0
+  },
+  "noncanonical_nonempty_tokens_in_discrepant_rows": {},
+  "legacy_only_by_shard": {
+    "vhh_annotated.csv.imgtfull.dedup.csv": 0,
+    "vhh_indi_ngs_000.csv.imgtfull.dedup.csv": 0,
+    "vhh_indi_ngs_001.csv.imgtfull.dedup.csv": 0,
+    "vhh_indi_ngs_002.csv.imgtfull.dedup.csv": 0,
+    "vhh_indi_ngs_003.csv.imgtfull.dedup.csv": 0,
+    "vhh_indi_ngs_004.csv.imgtfull.dedup.csv": 0,
+    "vhh_indi_ngs_005.csv.imgtfull.dedup.csv": 0,
+    "vhh_oas_camel.csv.imgtfull.dedup.csv": 0
+  }
+}

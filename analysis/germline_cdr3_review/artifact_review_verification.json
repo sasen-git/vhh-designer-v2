@@ -1,0 +1,9 @@
+{
+  "date": "2026-11-27",
+  "source_artifact_unchanged": true,
+  "unique_numbered_sequences": 12,
+  "coordinate_checks_passed": 84,
+  "report_words": 1634,
+  "report_sha256": "e2da5c60772aeef4dbe26723e308165220701aad497135573ea4ec78f1ac8572",
+  "scope": "Content review and example-set numbering audit; no new predictive model or repertoire-wide association fit."
+}

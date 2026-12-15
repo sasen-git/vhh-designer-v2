@@ -1,0 +1,13 @@
+site,a,b,aa_a,aa_b,length,other_framework_edits,other_outside_edits,cdr3_edits,same_publication,same_species,topology_a,topology_b,matched_h3_atoms,h3_CA_rmsd,contact_Jaccard,citation_a,citation_b
+52,pdb_00004nc2-B,pdb_00008tao-C,F,S,16,2,12,12,False,True,canonical only,canonical only,16,3.3927358342176315,0.40384615384615385,pmid:24311789,pmid:38632403
+52,pdb_00008f8v-A,pdb_00005hvf-B,F,L,14,2,15,12,False,False,canonical only,canonical only,14,10.683149362945914,0.4,pmid:37202422,pmid:27279497
+57,pdb_00009ezu-B,pdb_00005imm-B,G,R,18,0,4,7,False,True,canonical only,canonical only,18,0.8659835498757272,0.6545454545454545,pmid:41519125,pmid:27889311
+57,pdb_00009j3l-C,pdb_00009j3j-B,Y,D,14,2,6,7,True,True,canonical only,canonical only,14,8.985145879309865,0.6296296296296297,pmid:40074904,pmid:40074904
+57,pdb_00008zp2-B,pdb_00009j3j-B,Q,D,14,1,7,6,False,False,canonical only,canonical only,14,6.11015478741123,0.5588235294117647,pmid:39223283,pmid:40074904
+57,pdb_00008zp2-B,pdb_00009j3l-C,Q,Y,14,2,7,6,False,False,canonical only,canonical only,14,8.270145568663485,0.6206896551724138,pmid:39223283,pmid:40074904
+66,pdb_00008sos-D,pdb_00006v7y-F,Y,I,20,2,3,2,False,True,canonical only,canonical only,20,3.0576572090551943,0.5740740740740741,pmid:38040419,doi:10.1038/s43018-020-00111-6
+66,pdb_00009j3l-C,pdb_00009j3j-B,R,E,14,1,6,7,True,True,canonical only,canonical only,14,8.988402721386304,0.6296296296296297,pmid:40074904,pmid:40074904
+66,pdb_00008zp2-B,pdb_00009j3j-B,I,E,14,0,7,6,False,False,canonical only,canonical only,14,6.111126897987194,0.5588235294117647,pmid:39223283,pmid:40074904
+66,pdb_00008zp2-B,pdb_00009j3l-C,I,R,14,1,7,6,False,False,canonical only,canonical only,14,8.279042086673977,0.6206896551724138,pmid:39223283,pmid:40074904
+66,pdb_00004nc2-B,pdb_00008tao-C,N,H,16,2,12,12,False,True,canonical only,canonical only,16,3.390526525181839,0.40384615384615385,pmid:24311789,pmid:38632403
+66,pdb_00008f8v-A,pdb_00005hvf-B,Y,T,14,2,15,12,False,False,canonical only,canonical only,14,10.67630286971834,0.4,pmid:37202422,pmid:27279497

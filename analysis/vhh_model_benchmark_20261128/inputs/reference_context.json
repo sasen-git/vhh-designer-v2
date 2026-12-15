@@ -1,0 +1,7 @@
+{
+  "9vwq-A": {"name":"Nb3.30","method":"X-ray","bound":false,"description":"Unbound VHH crystal; two copies in the asymmetric unit. Origin recorded as alpaca; primary paper not yet published.","url":"https://www.rcsb.org/structure/9VWQ"},
+  "9y7f-A": {"name":"R3D8","method":"X-ray","bound":true,"description":"Bound to an engineered Nav1.7 extracellular peptide. The VHH is recorded without mutations. Starting crystallographic model used AlphaFold; experimental refinement is distinct from a predicted reference.","url":"https://www.rcsb.org/structure/9Y7F"},
+  "9yz8-B": {"name":"MOD203","method":"X-ray","bound":true,"description":"Bound to SARS-CoV-2 KP.3 RBD; llama VHH, no mutation recorded. Study DOI: 10.1126/scitranslmed.aeh1292.","url":"https://www.rcsb.org/structure/9YZ8"},
+  "9qto-F": {"name":"E6","method":"Cryo-EM","bound":true,"description":"Bound to human alpha7 nicotinic receptor, in a pentameric VHH assembly. Public release is six days after the NbForge weight commit; prepublication exposure cannot be excluded. Study DOI: 10.1073/pnas.2514734123.","url":"https://www.rcsb.org/structure/9QTO"},
+  "9qjr-F": {"name":"alpha2 NB29","method":"Cryo-EM","bound":true,"description":"Llama nanobody bound to a GABA-A receptor, alongside megabodies. Synthetic components in the complex do not identify this VHH as synthetic. Study DOI: 10.1126/sciadv.aeg3548.","url":"https://www.rcsb.org/structure/9QJR"}
+}

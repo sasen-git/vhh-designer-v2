@@ -1,0 +1,5 @@
+# Reproducible downloaded code/weights, input databases and native model outputs.
+tools/
+predictions/
+inputs/audit/
+vendor/3Dmol-min.js

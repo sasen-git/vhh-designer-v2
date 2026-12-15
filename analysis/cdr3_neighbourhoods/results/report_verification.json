@@ -1,0 +1,15 @@
+{
+  "unique_html_ids": 1144,
+  "local_links_exist": true,
+  "javascript_syntax_valid": true,
+  "examples_checked": 139,
+  "fixed_anchor_sets": 28,
+  "example_lengths_hamming_penalties_numbering_and_gap_alignments_verified": true,
+  "browser_interaction_check": "Not completed: browser security policy blocks local file URLs. No workaround attempted.",
+  "standalone_figures_visually_inspected": [
+    "context_summary",
+    "catalogue",
+    "position_map",
+    "substitution_tests"
+  ]
+}

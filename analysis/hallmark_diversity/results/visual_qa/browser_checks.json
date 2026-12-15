@@ -1,0 +1,14 @@
+{
+  "initial": {
+    "overflow": false,
+    "replicated": "100%",
+    "range": "5\u201318",
+    "detail": "FERG \u00b7 CDR detail"
+  },
+  "control_states": 24,
+  "chart_configs_validated": 78,
+  "page_errors": [],
+  "validation_output": "{\"status\":\"passed\",\"chartPayloads\":\"checked\",\"charts\":0,\"scripts\":1,\"checks\":[\"supplied-state-payload\",\"literal-imports\",\"javascript-syntax\",\"static-dom-dereferences\"],\"coverage\":{\"staticCharts\":0,\"stateFiles\":78,\"stateCharts\":78,\"standardImports\":1,\"literalImports\":1,\"dynamicImports\":0,\"externalScripts\":0},\"rendering\":\"not-checked\",\"dynamicUpdates\":\"not-checked\"}\n",
+  "mobile_and_dark_no_overflow": true,
+  "saved_state_restoration": true
+}

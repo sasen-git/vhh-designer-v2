@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "scope": "Composition/cohort checks and reproduction of existing E22 fits only; no mechanism-specific slopes or new significance tests.",
+  "contacts": 7099,
+  "domains": 673,
+  "citation_or_PDB_labels": 463,
+  "known_publications": 360,
+  "fallback_labels": 103,
+  "six_motif_examples": {
+    "exact_frameworks": 6,
+    "known_publications": 5,
+    "unresolved_publication_records": 1,
+    "retained_in_E22": [
+      "8IM0-B",
+      "8YVO-A"
+    ]
+  },
+  "existing_fit_checks": [
+    {
+      "site": 57,
+      "n": 262,
+      "reproduced_effect": 26.574218760109652,
+      "active_publications": 76,
+      "fit_reproduced": true
+    },
+    {
+      "site": 66,
+      "n": 262,
+      "reproduced_effect": 20.562138200112734,
+      "active_publications": 78,
+      "fit_reproduced": true
+    }
+  ],
+  "source_sha256": "ad8cfaf0ff604b500d498cddb69f7f34b620a51b7c82c5a742e4a732d8175b16"
+}

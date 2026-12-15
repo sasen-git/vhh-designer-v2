@@ -1,0 +1,16 @@
+{
+  "structures": {
+    "input_n": 674,
+    "valid_tetrad_n": 673,
+    "unknown_tetrad_n": 1,
+    "exact_tetrads": 97,
+    "study_groups": 464
+  },
+  "repertoire": {
+    "input_n": 330836,
+    "valid_tetrad_n": 330789,
+    "unknown_tetrad_n": 47,
+    "exact_tetrads": 4644,
+    "study_groups": 13
+  }
+}

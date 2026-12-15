@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tabs": 4,
+  "caseFilters": {
+    "primary": 9,
+    "all": 43
+  },
+  "modelsChecked": 436,
+  "residueClicks": 6484,
+  "failuresVisible": 88,
+  "canvasDrawingInvoked": true,
+  "scope": "JavaScript interaction checks with a simulated DOM; no browser rendering"
+}

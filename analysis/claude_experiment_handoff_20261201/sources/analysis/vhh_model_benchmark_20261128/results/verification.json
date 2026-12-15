@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cases": 5,
+  "scored_structures": 255,
+  "expected_structures": 255,
+  "identical_query_sequences": 255,
+  "full_observed_atom_coverage": 255,
+  "complete_h3_backbones": 255,
+  "flexibility_evaluations": 40,
+  "frozen_input_hashes_match": true,
+  "ranking_reference_blind": true,
+  "normalized_pdb_roundtrip_tolerance_angstrom": 0.002,
+  "local_links_checked": 13,
+  "geometry_unit_tests": {
+    "rigid_transform": true,
+    "contact_set_math": true,
+    "angle": true
+  },
+  "limitations": [
+    "Five cases only; incomplete structural-training/distillation provenance.",
+    "Sequence-only monomer predictions compared with four bound references and one unbound reference.",
+    "UI tests use simulated DOM; WebGL rendering not verified in a browser."
+  ],
+  "independent_biopython_rmsd_check": {
+    "top_structures_checked": 15,
+    "max_difference_angstrom": 2.220446049250313e-15
+  },
+  "scientific_figure_visual_inspection": "Accuracy, contact/disulfide and flexibility figures inspected as rendered PNGs."
+}

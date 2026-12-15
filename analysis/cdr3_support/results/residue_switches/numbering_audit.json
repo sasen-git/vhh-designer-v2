@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "canonical_sequences_renumbered": 136,
+  "tetrads": 34,
+  "checked_positions": [
+    42,
+    49,
+    50,
+    52,
+    55,
+    57,
+    66
+  ],
+  "checked_loops": [
+    "CDR1",
+    "CDR2",
+    "CDR3"
+  ],
+  "method": "Fresh AntPack IMGT numbering of canonical sequences from the cross-database store."
+}

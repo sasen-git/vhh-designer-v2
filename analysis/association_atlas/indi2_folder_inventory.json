@@ -1,0 +1,84 @@
+{
+  "source": "https://drive.google.com/drive/u/0/folders/1fb2PSrkexx4aIThAxL-RiYDt0kwbpqyK",
+  "checked": "2026-11-22",
+  "annotated_reads": [
+    {
+      "name": "LICENSE.txt",
+      "url": "https://drive.google.com/file/d/1UpwbUuOiXbipaaWLy2op-aWcdUSNkPpu/view?usp=drivesdk",
+      "size": "19346",
+      "type": "file"
+    },
+    {
+      "name": "bioproject=PRJNA830746",
+      "url": "https://drive.google.com/drive/folders/11mwIguNZjJSe--sMJO_IQK9bk-jGVuJP",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJNA814713",
+      "url": "https://drive.google.com/drive/folders/1tYE2iOHSnxYS03xdXuOEf8vH2_au3ND7",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJNA638614",
+      "url": "https://drive.google.com/drive/folders/1OUSXAC_Iu7oT7igMIQeL-y-mbt1FPh9F",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJNA756264",
+      "url": "https://drive.google.com/drive/folders/1oNsdZBxKJ1CdREK3tOPsd1tEWFkOAnud",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJNA321369",
+      "url": "https://drive.google.com/drive/folders/12xWuxYQ1nde72X0WjtLNOqL4PmHpqmFa",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJEB7678",
+      "url": "https://drive.google.com/drive/folders/1HhKZ2yCfT1mCYxCeUxlfLmryuZeCLHCh",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJNA1066481",
+      "url": "https://drive.google.com/drive/folders/1Z0pd6JCUBRIDxPiSjsHnZzVAitPewLGv",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJDB7792",
+      "url": "https://drive.google.com/drive/folders/1s4last9ZlKZ3c0Qx6HZy0cmScPyakDOE",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJDB11899",
+      "url": "https://drive.google.com/drive/folders/1zh0RKhDJkAgNIhoAYE6Ny9Re5fJkUFQI",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "bioproject=PRJDB13473",
+      "url": "https://drive.google.com/drive/folders/12OcUhKR4HkW196D3r5-hsckspb8ELnN3",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "_delta_log",
+      "url": "https://drive.google.com/drive/folders/1BqAlhunNwpc99QKb0iq6GYmDFdl6XPiz",
+      "size": null,
+      "type": "folder"
+    },
+    {
+      "name": "_delta_log_$folder$",
+      "url": "https://drive.google.com/file/d/1IkCJKSUvcXSF_coL71sgdDFEh2r5oYRk/view?usp=drivesdk",
+      "size": "0",
+      "type": "file"
+    }
+  ]
+}

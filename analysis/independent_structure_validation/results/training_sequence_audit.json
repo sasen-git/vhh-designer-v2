@@ -1,0 +1,31 @@
+{
+  "counts": {
+    "sabdab_heavy_input": 4161,
+    "sabdab_annotated": 4161,
+    "af_oas_paired_heavy_input": 16141,
+    "af_oas_paired_annotated": 16136,
+    "af_oas_paired_failed_annotation": 5,
+    "af_oas_unpaired_heavy_input": 20052,
+    "af_oas_unpaired_annotated": 19986,
+    "af_oas_unpaired_failed_annotation": 66,
+    "nbb2_manifest_pdbs": 1016,
+    "nbb2_recovered_pdbs": 1015,
+    "nbb2_sequence_rows": 1923,
+    "igfold_unique_domains": 38648,
+    "nbb2_unique_domains": 662
+  },
+  "nbb2_missing_training_pdbs": [
+    "7joo"
+  ],
+  "nbb2_manifest_sha256": "a2e002e22ba38ddd24e8b1bbad924bdf1e19007aeec29b92fad0ab4b9aad548e",
+  "nbb2_chain_provenance": "Current public SAbDab/PDB heavy domains from PDB IDs marked train/val; conservative candidate pool, not an original chain-level training dump. Validation is not separable.",
+  "igfold_scope": "Published SAbDab and AlphaFold OAS augmentation FASTA archives; train versus validation not separable. AntiBERTy language-model pretraining overlap not fully audited.",
+  "annotation": "IMGT via AntPack; 71 unannotated IgFold heavy sequences retained separately and included in exact/substring checks; their CDR3 similarity cannot be assessed.",
+  "nbb2_unresolved": "7joo-K has extensive X residues in current public sequence; no reliable full-domain similarity claim for that entry.",
+  "similarity": "1 - global unit-cost Levenshtein distance / max(lengths), exhaustive nearest search, including insertions/deletions. Not substitution-matrix identity.",
+  "thresholds": {
+    "domain_close": 0.9,
+    "cdr3_close": 0.8
+  },
+  "threshold_meaning": "Conservative screening thresholds, not established boundaries of model independence; calibration selection was not prospectively held out."
+}

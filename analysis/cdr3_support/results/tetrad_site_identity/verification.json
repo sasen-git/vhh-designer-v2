@@ -1,0 +1,16 @@
+{
+  "passed": 5661,
+  "failed": 0,
+  "scopes": [
+    "raw frequency denominators",
+    "study weighting",
+    "bin totals",
+    "fixed study folds",
+    "target leakage",
+    "model scoring",
+    "multiple-testing correction",
+    "original benchmark reproduction",
+    "viewer data"
+  ],
+  "limitations": "Internal computational checks; not independent biological replication or a full statistical-method validation."
+}

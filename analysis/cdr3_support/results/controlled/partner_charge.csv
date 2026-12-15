@@ -1,0 +1,589 @@
+other_position,other_charge,cdr3_charge,zone,edges,domains,publications,mean_distance
+1,negative,histidine,C stem,1,1,1,3.3235359182653657
+1,negative,negative,C stem,2,2,2,3.3433314295903545
+1,negative,neutral,C stem,45,41,37,3.7288438109277995
+1,negative,neutral,interior,5,5,5,3.732360386999705
+1,negative,positive,interior,1,1,1,3.51987016806018
+1,neutral,histidine,C stem,4,4,3,3.6319989394483736
+1,neutral,histidine,interior,1,1,1,3.8936010324633927
+1,neutral,negative,C stem,14,13,13,3.6061981171797988
+1,neutral,negative,interior,4,4,4,3.530465596659532
+1,neutral,neutral,C stem,179,173,143,3.554622609542926
+1,neutral,neutral,N stem,2,2,2,3.654720872637264
+1,neutral,neutral,interior,19,15,15,3.694891175383406
+1,neutral,positive,C stem,8,8,8,3.6956880892893462
+1,neutral,positive,N stem,2,2,2,4.053502854846119
+1,neutral,positive,interior,12,12,11,3.629884617965464
+1,positive,negative,C stem,1,1,1,3.569577145825538
+1,positive,neutral,C stem,3,2,2,3.3811472682658184
+1,positive,neutral,interior,3,1,1,3.7826721190090176
+1,positive,positive,interior,1,1,1,4.088353458300788
+1,unknown,neutral,C stem,1,1,1,3.403005436375323
+103,histidine,neutral,interior,1,1,1,3.4823057016867436
+103,neutral,neutral,C stem,21,19,18,3.582251115869916
+103,neutral,neutral,interior,7,6,6,3.502344114254563
+103,neutral,positive,interior,3,3,3,3.4576602300812973
+104,neutral,histidine,C stem,15,15,12,4.174556060198229
+104,neutral,negative,C stem,17,17,17,4.255865253889163
+104,neutral,neutral,C stem,560,559,405,4.142207294859895
+104,neutral,neutral,interior,2,2,2,4.108968556368378
+104,neutral,positive,C stem,3,3,3,4.1567676040001365
+104,neutral,unknown,C stem,1,1,1,4.272729689554442
+118,neutral,histidine,N stem,21,21,19,3.4709654143094806
+118,neutral,histidine,interior,7,7,7,3.507234499658383
+118,neutral,negative,N stem,7,7,7,3.6387998779217545
+118,neutral,negative,interior,51,50,47,3.4583452367019363
+118,neutral,neutral,N stem,578,576,406,3.686909535389745
+118,neutral,neutral,interior,308,281,215,3.5644494340084334
+118,neutral,positive,N stem,20,20,18,3.644356968491631
+118,neutral,positive,interior,31,30,27,3.651000766167075
+118,neutral,unknown,N stem,1,1,1,3.684923065682649
+118,positive,histidine,interior,2,2,2,3.554206420064684
+118,positive,negative,interior,2,2,2,2.4444206619365723
+118,positive,neutral,N stem,29,29,29,4.032308351095055
+118,positive,neutral,interior,22,9,9,3.3027861960601728
+118,positive,positive,N stem,2,2,2,4.106579757779145
+118,positive,positive,interior,2,2,2,3.4676328085034567
+119,neutral,negative,interior,1,1,1,4.141499849088491
+119,neutral,neutral,C stem,2,2,2,3.2842087317302306
+119,neutral,neutral,N stem,2,2,1,4.364047275882883
+119,neutral,neutral,interior,1,1,1,4.065264872944936
+119,neutral,positive,interior,4,4,4,3.7309096260683763
+120,neutral,neutral,C stem,1,1,1,3.919990816315773
+120,neutral,neutral,N stem,1,1,1,3.6692627324845533
+120,neutral,neutral,interior,1,1,1,3.5431343468742478
+121,neutral,neutral,C stem,1,1,1,4.0026857233612505
+2,neutral,histidine,C stem,15,15,13,3.5241020883452134
+2,neutral,histidine,N stem,1,1,1,3.857138965606501
+2,neutral,negative,C stem,21,21,21,3.6016617835885127
+2,neutral,negative,N stem,3,3,3,4.102943197715982
+2,neutral,negative,interior,9,9,9,3.8271724533606295
+2,neutral,neutral,C stem,545,533,390,3.5718457905128456
+2,neutral,neutral,N stem,157,156,137,4.090677971396537
+2,neutral,neutral,interior,96,79,69,3.8966703950329027
+2,neutral,positive,C stem,4,4,4,3.9742377324561224
+2,neutral,positive,N stem,33,33,33,3.8401717031235867
+2,neutral,positive,interior,15,15,15,3.8273160764305216
+2,neutral,unknown,C stem,1,1,1,3.8214043230205332
+2,positive,neutral,C stem,1,1,1,3.645644002916363
+23,neutral,neutral,C stem,1,1,1,4.434153244983763
+23,neutral,neutral,N stem,8,8,8,4.175049833832129
+24,neutral,neutral,C stem,1,1,1,3.666097380048708
+24,neutral,neutral,N stem,1,1,1,4.059051243825337
+25,negative,neutral,C stem,1,1,1,4.212798594758597
+25,negative,positive,N stem,1,1,1,2.6572589260363793
+25,neutral,negative,N stem,1,1,1,3.451472149677582
+25,neutral,neutral,C stem,4,4,4,3.923571627307502
+25,neutral,neutral,N stem,49,48,41,3.9869959354878777
+25,neutral,neutral,interior,11,11,11,4.065104246074501
+25,neutral,positive,N stem,7,7,7,3.7638428252042524
+26,neutral,negative,N stem,1,1,1,2.8175517741471943
+26,neutral,neutral,C stem,1,1,1,4.297538016120396
+26,neutral,neutral,N stem,2,2,2,3.971558997772372
+26,neutral,neutral,interior,1,1,1,4.220281270247282
+26,neutral,positive,N stem,2,2,2,3.83216107703045
+27,negative,neutral,N stem,1,1,1,3.855857559830239
+27,negative,positive,interior,2,2,2,3.049672831045104
+27,neutral,neutral,C stem,1,1,1,3.7482793385765687
+27,neutral,neutral,N stem,4,4,4,3.8462084472051243
+27,neutral,neutral,interior,3,3,3,3.5719311173480452
+27,neutral,positive,N stem,1,1,1,3.068612227049877
+27,neutral,positive,interior,2,2,2,4.331731075135788
+27,positive,neutral,C stem,1,1,1,3.719694207861714
+28,negative,neutral,interior,3,2,2,3.7749448474637206
+28,negative,positive,interior,2,2,2,2.8828017764984777
+28,neutral,histidine,C stem,2,2,2,3.900176162138571
+28,neutral,negative,C stem,1,1,1,4.364786478168204
+28,neutral,negative,N stem,3,3,3,3.454701573728839
+28,neutral,negative,interior,13,13,13,3.517527113861787
+28,neutral,neutral,C stem,93,88,79,3.849248222431002
+28,neutral,neutral,N stem,133,126,107,3.8517880133065003
+28,neutral,neutral,interior,83,61,53,3.614824161540015
+28,neutral,positive,C stem,1,1,1,3.0729544415757304
+28,neutral,positive,N stem,35,35,33,3.5843628182460527
+28,neutral,positive,interior,23,23,21,3.729225343250461
+28,positive,histidine,interior,1,1,1,2.7601798854422515
+28,positive,negative,C stem,3,3,3,3.9695623739598704
+28,positive,negative,N stem,2,2,2,3.172855318901619
+28,positive,negative,interior,6,6,6,3.5576197676225516
+28,positive,neutral,C stem,36,36,32,3.418675946543678
+28,positive,neutral,N stem,10,9,8,3.603853639706712
+28,positive,neutral,interior,20,17,17,3.702234765602398
+28,positive,positive,N stem,3,3,3,3.3471788345341227
+28,positive,positive,interior,8,8,8,3.7637858495610046
+29,negative,negative,interior,1,1,1,3.738525110254042
+29,negative,neutral,interior,1,1,1,4.407183000511775
+29,negative,positive,N stem,1,1,1,3.2914115512952806
+29,negative,positive,interior,1,1,1,3.1889255243733725
+29,neutral,histidine,N stem,2,2,2,4.40567874635469
+29,neutral,histidine,interior,2,2,2,3.1755133490480594
+29,neutral,negative,C stem,1,1,1,2.7590949603085417
+29,neutral,negative,N stem,5,5,5,3.3458526154221575
+29,neutral,negative,interior,17,16,16,3.6216654323663446
+29,neutral,neutral,C stem,31,29,26,3.8080849732818494
+29,neutral,neutral,N stem,61,51,48,3.803058276592174
+29,neutral,neutral,interior,96,63,58,3.813878689360928
+29,neutral,positive,N stem,15,15,14,3.846758805252644
+29,neutral,positive,interior,27,27,26,3.7514330431421774
+29,positive,negative,N stem,1,1,1,3.8611011382764917
+29,positive,neutral,C stem,2,2,2,3.7808807061440364
+29,positive,neutral,N stem,1,1,1,4.203798770195833
+29,positive,positive,interior,1,1,1,3.6234130319354922
+3,neutral,histidine,C stem,2,2,1,3.410104517769042
+3,neutral,negative,C stem,2,2,2,3.5396192150225687
+3,neutral,negative,N stem,1,1,1,3.477573291822911
+3,neutral,neutral,C stem,51,51,46,3.8212983435332917
+3,neutral,neutral,N stem,1,1,1,4.132943140184727
+3,neutral,positive,N stem,3,3,3,2.836693359691589
+3,neutral,positive,interior,3,3,3,3.908474211998589
+3,positive,neutral,C stem,1,1,1,3.943329557620058
+3,positive,neutral,interior,1,1,1,4.210801467654348
+30,histidine,histidine,C stem,1,1,1,2.845826769148115
+30,histidine,neutral,N stem,2,1,1,3.7101419823447594
+30,histidine,neutral,interior,1,1,1,2.9162491320187303
+30,negative,neutral,interior,1,1,1,3.914973563129129
+30,neutral,histidine,interior,2,2,2,4.0871541798390405
+30,neutral,negative,C stem,2,2,2,3.2608398662223297
+30,neutral,negative,N stem,2,2,2,3.800639155811691
+30,neutral,negative,interior,22,21,21,3.601484222128397
+30,neutral,neutral,C stem,56,52,46,3.701675197002083
+30,neutral,neutral,N stem,105,97,82,3.857514382655897
+30,neutral,neutral,interior,154,100,93,3.616670832555369
+30,neutral,positive,C stem,2,2,2,4.111260107495547
+30,neutral,positive,N stem,8,8,8,3.8514118523125673
+30,neutral,positive,interior,38,33,30,3.528773965135718
+30,positive,negative,interior,2,2,2,3.2483862737216556
+30,positive,neutral,interior,14,5,5,3.326402851829304
+30,positive,positive,interior,2,2,2,3.210773453878777
+31,histidine,neutral,C stem,1,1,1,3.7707757822495824
+31,negative,neutral,C stem,1,1,1,3.0590183065813727
+31,neutral,negative,C stem,1,1,1,4.496156247285008
+31,neutral,neutral,C stem,1,1,1,3.6992468152314273
+31,neutral,neutral,N stem,4,4,4,4.208071581625632
+31,neutral,neutral,interior,7,6,5,3.9507700928454454
+31,neutral,positive,interior,1,1,1,2.8555256959096
+31,positive,positive,interior,1,1,1,3.3415090014393183
+32,neutral,neutral,interior,2,1,1,3.7436819712177725
+32A,neutral,negative,interior,2,1,1,3.6409293531662037
+32B,neutral,negative,interior,1,1,1,2.7938054692479892
+32C,neutral,negative,interior,1,1,1,4.210953573717004
+33,neutral,negative,interior,1,1,1,2.960634222594881
+33A,histidine,negative,interior,1,1,1,3.1200033653828
+33A,positive,negative,interior,1,1,1,3.4198211941562073
+33A,positive,neutral,interior,2,1,1,3.3865880129754
+34,neutral,negative,interior,1,1,1,3.242400499629865
+34,neutral,neutral,C stem,3,3,3,4.2082202102762345
+34,neutral,neutral,N stem,3,2,2,4.12688645444945
+34,neutral,neutral,interior,1,1,1,4.122135975437978
+35,histidine,neutral,interior,1,1,1,3.008695564526275
+35,histidine,positive,N stem,1,1,1,3.7386127106187477
+35,histidine,positive,interior,1,1,1,3.3073676844282045
+35,negative,negative,N stem,1,1,1,3.926455016933232
+35,negative,neutral,N stem,4,3,2,3.7270440610000812
+35,negative,neutral,interior,19,16,15,3.6183414103597493
+35,negative,positive,N stem,1,1,1,4.332075830361247
+35,negative,positive,interior,4,4,3,3.11822150418597
+35,neutral,histidine,N stem,1,1,1,4.378697979993597
+35,neutral,histidine,interior,3,3,3,3.6258722418843305
+35,neutral,negative,C stem,1,1,1,4.451841866014562
+35,neutral,negative,N stem,12,12,12,4.075708982320158
+35,neutral,negative,interior,15,14,14,3.268510081815629
+35,neutral,neutral,C stem,13,12,11,3.6041883316143677
+35,neutral,neutral,N stem,37,33,32,4.085646175927895
+35,neutral,neutral,interior,164,105,92,3.523690585045562
+35,neutral,positive,N stem,10,10,8,3.8292708902932575
+35,neutral,positive,interior,28,28,27,3.344495300450078
+35,positive,histidine,C stem,1,1,1,3.3253640402217566
+35,positive,histidine,interior,3,3,3,3.5484873614295283
+35,positive,negative,N stem,6,6,6,4.000987833563369
+35,positive,negative,interior,3,3,3,3.057840170193477
+35,positive,neutral,C stem,3,3,3,3.446773481119269
+35,positive,neutral,N stem,7,7,7,4.231780165860551
+35,positive,neutral,interior,27,14,14,3.468636762071958
+35,positive,positive,N stem,2,2,2,4.298182177635955
+35,positive,positive,interior,9,7,7,3.341355540138399
+36,histidine,negative,interior,2,2,2,3.0496701420174506
+36,histidine,neutral,N stem,3,3,2,4.295239793405416
+36,histidine,neutral,interior,9,7,6,3.1819372065380453
+36,histidine,positive,N stem,2,2,2,4.1260308240499155
+36,histidine,positive,interior,3,3,2,3.7019502515933476
+36,negative,histidine,interior,1,1,1,3.196198523246014
+36,negative,negative,N stem,5,5,5,4.006018617826426
+36,negative,negative,interior,4,4,4,3.9950145289960726
+36,negative,neutral,N stem,10,10,10,4.243010158658151
+36,negative,neutral,interior,54,29,28,3.5828271785326935
+36,negative,positive,N stem,4,4,4,3.9618335250009022
+36,negative,positive,interior,12,10,10,3.307519043183442
+36,neutral,histidine,C stem,2,2,1,3.507640311471306
+36,neutral,histidine,N stem,2,2,2,3.98199061206458
+36,neutral,histidine,interior,10,10,9,3.3984794592985947
+36,neutral,negative,C stem,3,3,3,3.500291983046172
+36,neutral,negative,N stem,53,53,49,3.8206506915801084
+36,neutral,negative,interior,40,38,34,3.644401049547112
+36,neutral,neutral,C stem,36,36,33,3.6264415359921864
+36,neutral,neutral,N stem,259,192,156,3.8450988229302965
+36,neutral,neutral,interior,465,298,227,3.6399946669410665
+36,neutral,positive,C stem,1,1,1,3.5500042253495976
+36,neutral,positive,N stem,60,60,54,3.875421442832044
+36,neutral,positive,interior,83,79,68,3.4864672587354852
+36,positive,histidine,interior,1,1,1,2.817885909684777
+36,positive,negative,C stem,1,1,1,3.066559309715042
+36,positive,negative,N stem,5,5,5,4.147951841596088
+36,positive,negative,interior,5,5,5,3.592130779607536
+36,positive,neutral,C stem,1,1,1,3.8441400858969685
+36,positive,neutral,N stem,7,6,6,3.7570522560363244
+36,positive,neutral,interior,49,30,28,3.549660369522748
+36,positive,positive,N stem,3,3,3,4.149541874020179
+36,positive,positive,interior,4,4,4,3.2888187295891615
+36,unknown,unknown,interior,1,1,1,4.1722842664420625
+37,histidine,negative,N stem,2,2,2,3.9063336716071255
+37,histidine,negative,interior,1,1,1,3.7205152868923936
+37,histidine,neutral,C stem,6,5,5,3.6697867663436363
+37,histidine,neutral,N stem,12,9,9,3.7709100116080934
+37,histidine,neutral,interior,20,12,12,3.6798174411570486
+37,histidine,positive,N stem,7,7,7,3.3932601216505547
+37,histidine,positive,interior,5,5,5,3.638908912448089
+37,negative,histidine,interior,2,2,2,3.8136473409275764
+37,negative,negative,N stem,5,5,5,3.076962944678984
+37,negative,negative,interior,6,6,6,3.7535730695699256
+37,negative,neutral,C stem,2,2,2,3.2886581956364553
+37,negative,neutral,N stem,21,19,17,3.382801421029837
+37,negative,neutral,interior,37,25,23,3.5903078033793325
+37,negative,positive,N stem,8,8,7,3.1104577782249847
+37,negative,positive,interior,7,5,4,3.3888946113856764
+37,neutral,histidine,C stem,3,3,3,3.7989857053972664
+37,neutral,histidine,N stem,11,11,11,3.3888612346642786
+37,neutral,histidine,interior,16,15,14,3.6728025581326533
+37,neutral,negative,C stem,37,37,34,3.898527642885516
+37,neutral,negative,N stem,128,127,114,3.3372201026540367
+37,neutral,negative,interior,77,74,65,3.7018068064724168
+37,neutral,neutral,C stem,178,167,142,3.7860955741804103
+37,neutral,neutral,N stem,602,462,341,3.6354071050335683
+37,neutral,neutral,interior,694,409,294,3.708172933703952
+37,neutral,positive,C stem,2,2,2,3.517559179088158
+37,neutral,positive,N stem,153,150,126,3.3432795067238925
+37,neutral,positive,interior,136,127,106,3.621245568351932
+37,positive,negative,N stem,4,4,4,2.876074499732795
+37,positive,negative,interior,4,4,4,3.8330083674934654
+37,positive,neutral,C stem,5,5,4,3.7491743234745973
+37,positive,neutral,N stem,17,12,11,3.417320901708405
+37,positive,neutral,interior,22,12,11,3.659425073152104
+37,positive,positive,N stem,2,2,2,3.397683673915866
+37,positive,positive,interior,5,5,4,3.807040279894255
+37,unknown,unknown,N stem,1,1,1,3.4784907646851715
+38,histidine,histidine,N stem,1,1,1,3.1783059953377535
+38,histidine,negative,N stem,1,1,1,2.8141302386350207
+38,histidine,negative,interior,1,1,1,3.0454800935156325
+38,histidine,neutral,C stem,8,8,6,3.8944118709467928
+38,histidine,neutral,N stem,26,10,8,3.618686193077287
+38,histidine,neutral,interior,19,7,6,3.4384169601282957
+38,histidine,positive,N stem,2,2,2,2.7662974896615324
+38,histidine,positive,interior,1,1,1,3.0297915769900756
+38,negative,histidine,N stem,2,2,2,3.829925314320391
+38,negative,negative,N stem,8,8,8,3.1106181347952906
+38,negative,negative,interior,2,2,2,4.407043219816111
+38,negative,neutral,C stem,9,9,9,3.755969103695782
+38,negative,neutral,N stem,72,32,32,3.548853099414318
+38,negative,neutral,interior,27,14,14,3.5573400338787633
+38,negative,positive,N stem,10,10,10,3.0548726467170098
+38,negative,positive,interior,7,5,5,3.3006475557503796
+38,neutral,histidine,C stem,1,1,1,3.0752341467602107
+38,neutral,histidine,N stem,28,28,25,3.6018362348067243
+38,neutral,histidine,interior,12,10,10,3.4437279500164775
+38,neutral,negative,C stem,1,1,1,2.2810661836299433
+38,neutral,negative,N stem,131,130,116,2.9279697349257563
+38,neutral,negative,interior,58,57,46,3.6475116059856147
+38,neutral,neutral,C stem,239,239,181,3.8737912895627478
+38,neutral,neutral,N stem,1401,600,414,3.5442481618430843
+38,neutral,neutral,interior,979,437,313,3.6790355129012373
+38,neutral,positive,N stem,176,167,137,3.2002381214223403
+38,neutral,positive,interior,64,61,58,3.7510485507603994
+38,positive,negative,N stem,10,10,10,2.977103580422756
+38,positive,negative,interior,3,3,3,3.7215929686276543
+38,positive,neutral,C stem,3,3,3,3.62776590020326
+38,positive,neutral,N stem,46,22,22,3.5874501540887347
+38,positive,neutral,interior,37,12,12,3.4766557952466774
+38,positive,positive,N stem,9,9,9,3.1804219026800093
+38,positive,positive,interior,4,4,4,3.320413052107623
+38,unknown,unknown,N stem,3,1,1,3.6522546666545637
+39,histidine,neutral,N stem,2,1,1,3.2418171952609036
+39,neutral,histidine,C stem,1,1,1,3.5677910355008278
+39,neutral,histidine,N stem,23,23,20,3.417883521927245
+39,neutral,negative,N stem,15,15,14,3.799691146081653
+39,neutral,neutral,C stem,210,208,167,4.0875603219167225
+39,neutral,neutral,N stem,1280,663,457,3.609347242536132
+39,neutral,neutral,interior,99,95,82,3.866784511023329
+39,neutral,positive,N stem,68,65,58,3.701042889314883
+39,neutral,positive,interior,1,1,1,4.232710833496657
+39,positive,negative,N stem,1,1,1,3.1353463923464537
+39,positive,neutral,N stem,2,1,1,3.6713556414922213
+39,unknown,unknown,N stem,1,1,1,3.431846441786113
+4,neutral,histidine,C stem,16,16,13,3.5327890397914743
+4,neutral,histidine,N stem,20,20,17,3.9709302864947396
+4,neutral,negative,C stem,23,23,23,3.7876601432285657
+4,neutral,negative,N stem,8,8,8,3.91368852344917
+4,neutral,neutral,C stem,595,583,414,3.592115058861437
+4,neutral,neutral,N stem,1116,633,433,3.862261389712652
+4,neutral,neutral,interior,6,6,5,3.928521337769428
+4,neutral,positive,C stem,4,4,4,3.6658582500963606
+4,neutral,positive,N stem,55,53,49,4.0337114077378216
+4,neutral,positive,interior,3,3,3,3.3543411457512575
+4,neutral,unknown,C stem,1,1,1,3.5583392193550063
+4,neutral,unknown,N stem,2,1,1,3.9542728630340633
+40,histidine,neutral,N stem,2,1,1,4.3715361404889475
+40,histidine,positive,N stem,1,1,1,2.90138466942941
+40,negative,histidine,N stem,2,2,2,2.712295343291751
+40,negative,neutral,N stem,1,1,1,2.8889335402532192
+40,neutral,histidine,C stem,2,2,2,2.914609616909698
+40,neutral,histidine,N stem,19,19,17,2.8922230532926427
+40,neutral,negative,C stem,1,1,1,2.726875423813858
+40,neutral,negative,N stem,13,13,13,3.491469625981443
+40,neutral,negative,interior,1,1,1,3.180906788951858
+40,neutral,neutral,C stem,335,334,242,3.6859618007266137
+40,neutral,neutral,N stem,707,620,436,2.970623346304347
+40,neutral,neutral,interior,172,135,116,3.7614283401805992
+40,neutral,positive,N stem,31,31,27,3.2313771915921063
+40,neutral,positive,interior,8,8,7,3.4986364378640404
+40,positive,histidine,N stem,2,2,2,2.872362437097228
+40,positive,negative,N stem,1,1,1,2.7932400541306865
+40,positive,negative,interior,1,1,1,3.8446431563930616
+40,positive,neutral,C stem,3,3,3,3.7153840065976897
+40,positive,neutral,N stem,13,9,8,3.0828725050497456
+40,positive,neutral,interior,13,4,4,3.3287377660702124
+40,positive,positive,N stem,2,2,2,3.440399349570379
+40,positive,positive,interior,2,1,1,3.5344142371251497
+40,unknown,unknown,N stem,1,1,1,2.8863773142124027
+41,neutral,histidine,N stem,3,3,3,3.9449175944104056
+41,neutral,neutral,C stem,4,4,4,3.9696100313258342
+41,neutral,neutral,N stem,24,24,24,4.132668668105011
+41,neutral,neutral,interior,39,39,37,4.011765015541488
+42,histidine,neutral,C stem,1,1,1,3.7696548913660535
+42,histidine,neutral,N stem,2,2,2,3.5566459274485847
+42,histidine,neutral,interior,1,1,1,3.8081060909591256
+42,negative,negative,N stem,1,1,1,2.487179527094896
+42,neutral,histidine,C stem,2,2,2,3.752996020866471
+42,neutral,histidine,N stem,23,23,21,3.593234311218578
+42,neutral,histidine,interior,10,10,10,3.737772880967973
+42,neutral,negative,C stem,5,5,5,3.937508078807228
+42,neutral,negative,N stem,14,14,14,3.617002062040843
+42,neutral,negative,interior,90,81,67,3.8071104264764757
+42,neutral,neutral,C stem,424,421,299,3.6546553611542
+42,neutral,neutral,N stem,598,534,384,3.8932915917643913
+42,neutral,neutral,interior,920,425,311,3.7792529593087862
+42,neutral,positive,C stem,4,4,4,3.4677123396396903
+42,neutral,positive,N stem,37,37,33,3.4772372250622117
+42,neutral,positive,interior,129,118,95,3.835397378950607
+43,histidine,neutral,interior,1,1,1,3.7411794931545326
+43,positive,neutral,C stem,1,1,1,3.7963359688784135
+44,neutral,negative,C stem,1,1,1,3.3643296509111593
+44,neutral,neutral,C stem,4,4,4,3.1894441374670923
+44,neutral,neutral,interior,4,3,3,3.9257077723819997
+44,neutral,positive,interior,1,1,1,4.208092919850986
+44,positive,neutral,C stem,1,1,1,4.086471583163158
+49,negative,histidine,interior,2,2,2,4.046367664621441
+49,negative,negative,interior,2,2,2,4.165538145868491
+49,negative,neutral,C stem,1,1,1,3.1549798731529184
+49,negative,neutral,interior,17,15,15,3.6430404374852627
+49,negative,positive,interior,14,14,14,3.5878667142430483
+49,neutral,neutral,interior,3,2,2,3.5175640542443602
+49,neutral,positive,interior,2,2,2,4.169103056348105
+5,neutral,neutral,C stem,2,2,2,3.710865665295284
+5,neutral,neutral,N stem,1,1,1,4.2472473438687235
+50,histidine,negative,interior,1,1,1,2.742495396532133
+50,neutral,histidine,interior,1,1,1,3.4927094067500137
+50,neutral,negative,interior,3,3,3,3.5443260289963736
+50,neutral,neutral,C stem,12,10,10,3.680100450315076
+50,neutral,neutral,interior,42,27,26,3.682133592178735
+50,neutral,positive,interior,5,5,5,3.6352130429630236
+50,positive,histidine,interior,8,8,8,3.7856745506739022
+50,positive,negative,C stem,1,1,1,2.969439341020457
+50,positive,negative,interior,52,51,49,3.1358340915282343
+50,positive,neutral,C stem,20,18,18,3.5150819579385506
+50,positive,neutral,N stem,4,4,4,3.635892584088064
+50,positive,neutral,interior,225,195,151,3.6589435199093723
+50,positive,positive,N stem,3,3,3,3.972238321777784
+50,positive,positive,interior,26,26,23,3.38015090447439
+51,negative,histidine,interior,1,1,1,4.014344653863193
+51,negative,negative,interior,4,4,4,3.8828039459869754
+51,negative,neutral,C stem,2,2,2,4.419901434500511
+51,negative,neutral,interior,40,38,34,4.040760870319706
+51,negative,positive,interior,2,2,2,3.992279956885568
+52,negative,negative,interior,1,1,1,3.564584828559982
+52,negative,neutral,interior,2,1,1,3.396411123441011
+52,negative,positive,N stem,1,1,1,3.328006418232996
+52,neutral,histidine,N stem,3,3,3,4.031207893782271
+52,neutral,histidine,interior,5,5,5,3.7416271788517115
+52,neutral,negative,interior,27,26,23,3.5875811285142416
+52,neutral,neutral,C stem,130,130,107,4.065669870875085
+52,neutral,neutral,N stem,21,21,20,3.923894077510853
+52,neutral,neutral,interior,626,389,288,3.6789212655021015
+52,neutral,positive,N stem,2,2,2,3.7670831508429297
+52,neutral,positive,interior,87,83,66,3.5696978572052416
+52,positive,negative,interior,1,1,1,2.8667068214241964
+52,positive,neutral,C stem,4,4,4,3.7213561074881896
+52,positive,neutral,interior,11,5,5,3.3749117504566883
+53,neutral,histidine,interior,1,1,1,4.022168817938899
+53,neutral,neutral,C stem,1,1,1,4.405198065921671
+53,neutral,neutral,interior,98,96,78,3.9090735967741908
+53,neutral,positive,interior,1,1,1,4.217669261570922
+54,neutral,histidine,interior,1,1,1,3.7631651571516267
+54,neutral,neutral,C stem,4,4,4,4.252105583081539
+54,neutral,neutral,N stem,2,2,2,4.27758099328933
+54,neutral,neutral,interior,123,118,94,3.737827519768759
+55,histidine,negative,interior,1,1,1,4.23624527146385
+55,histidine,neutral,C stem,2,2,2,3.1113189116913804
+55,histidine,neutral,N stem,2,2,2,3.6944347926336727
+55,histidine,neutral,interior,8,4,4,3.449756435480113
+55,histidine,positive,N stem,1,1,1,3.7644656991397873
+55,histidine,positive,interior,1,1,1,3.398251462149322
+55,negative,histidine,interior,1,1,1,2.966398658306061
+55,negative,neutral,C stem,3,3,3,3.0757784949752733
+55,negative,neutral,N stem,2,2,2,3.124954000587257
+55,negative,neutral,interior,10,4,4,3.384187957616036
+55,negative,positive,N stem,3,3,3,3.194106328576872
+55,neutral,histidine,C stem,1,1,1,4.499972558705221
+55,neutral,histidine,N stem,2,2,2,3.6887180802780177
+55,neutral,histidine,interior,6,6,6,3.567298682228076
+55,neutral,negative,N stem,7,7,7,3.9995290077798518
+55,neutral,negative,interior,9,9,8,3.473843344428927
+55,neutral,neutral,C stem,241,241,185,3.6106135200850855
+55,neutral,neutral,N stem,40,40,35,3.9189675324873186
+55,neutral,neutral,interior,645,377,275,3.5520839765209797
+55,neutral,positive,N stem,11,11,10,3.6134750323530826
+55,neutral,positive,interior,25,25,24,3.794367018918328
+55,positive,negative,N stem,7,7,6,3.0262189028671966
+55,positive,negative,interior,3,2,2,3.1341433111869352
+55,positive,neutral,C stem,13,13,11,3.532355956675592
+55,positive,neutral,N stem,13,12,12,3.72507617674634
+55,positive,neutral,interior,59,22,20,3.3897584671226766
+55,positive,positive,interior,5,5,4,3.849965194278128
+56,neutral,histidine,interior,2,2,2,4.189644358115398
+56,neutral,negative,interior,1,1,1,4.345881383563062
+56,neutral,neutral,C stem,1,1,1,4.478131083387354
+56,neutral,neutral,N stem,4,4,4,3.8262135361109846
+56,neutral,neutral,interior,251,240,188,3.8071888266266356
+56,neutral,positive,N stem,3,3,2,4.019898728718333
+56,neutral,positive,interior,3,3,2,3.2539588152828784
+57,histidine,neutral,interior,5,4,4,3.757745560712377
+57,histidine,positive,interior,1,1,1,3.6388367646818196
+57,negative,neutral,interior,46,23,18,3.5027509604693106
+57,negative,positive,interior,3,3,3,4.029450861595553
+57,neutral,histidine,interior,5,5,5,3.622447123007748
+57,neutral,negative,interior,37,36,32,3.5008337564298455
+57,neutral,neutral,C stem,3,3,3,4.114457216394634
+57,neutral,neutral,N stem,6,6,5,3.6010004551264223
+57,neutral,neutral,interior,523,279,217,3.6750255867135686
+57,neutral,positive,N stem,3,3,3,4.051550630850822
+57,neutral,positive,interior,18,18,17,3.7890575494321013
+57,positive,histidine,interior,1,1,1,3.0146305181564124
+57,positive,negative,interior,8,8,8,3.0234444673747247
+57,positive,neutral,interior,129,45,41,3.5976453982003096
+57,positive,positive,interior,9,9,7,3.03783304276582
+58,negative,neutral,interior,3,3,3,3.0811052388371785
+58,neutral,histidine,interior,4,4,4,3.1183575823359413
+58,neutral,negative,N stem,2,2,2,4.0324891798525035
+58,neutral,negative,interior,28,28,25,3.356842783124029
+58,neutral,neutral,N stem,4,4,4,4.280090251176334
+58,neutral,neutral,interior,232,154,121,3.524741710133513
+58,neutral,positive,N stem,1,1,1,3.730497419916025
+58,neutral,positive,interior,26,21,18,3.6030029395338445
+58,positive,negative,interior,7,6,5,3.461665729114823
+58,positive,neutral,interior,81,42,38,3.4041674046294315
+58,positive,positive,N stem,1,1,1,4.414355898656111
+58,positive,positive,interior,5,5,4,3.645078488881991
+59,negative,neutral,interior,4,4,4,3.453263814345271
+59,negative,positive,interior,3,3,3,2.847578735265289
+59,neutral,histidine,interior,3,3,3,3.0629597318470103
+59,neutral,negative,interior,12,11,10,3.2986081586811875
+59,neutral,neutral,interior,90,69,53,3.6425959838292044
+59,neutral,positive,interior,6,6,5,3.332734246965027
+59,positive,neutral,interior,14,10,10,3.6343661148411277
+6,negative,neutral,C stem,2,2,2,3.7317552240135887
+6,negative,neutral,N stem,1,1,1,3.7670621178844454
+60,neutral,neutral,interior,5,3,3,3.2826230696024226
+60,neutral,positive,interior,2,2,2,3.3369101480709698
+60A,neutral,neutral,interior,1,1,1,3.993330063994207
+60A,positive,neutral,interior,1,1,1,4.3168332142903125
+60C,neutral,neutral,interior,3,1,1,3.55846541494449
+61,neutral,neutral,interior,2,2,2,3.6716524005782247
+61A,neutral,neutral,interior,3,2,2,3.823929576583666
+61B,neutral,neutral,interior,2,1,1,3.8139985418951423
+61C,neutral,neutral,interior,2,1,1,3.9184573795349698
+61D,neutral,neutral,interior,1,1,1,3.732319520083993
+62,negative,neutral,interior,8,7,7,3.9444275864991205
+62,neutral,negative,interior,4,4,4,3.482047204171097
+62,neutral,neutral,interior,15,10,8,3.7822900251252465
+62,neutral,positive,interior,1,1,1,3.978683324920438
+62,positive,negative,interior,4,4,2,2.84209685452312
+62,positive,neutral,interior,11,5,3,3.5049424139410856
+63,negative,histidine,interior,1,1,1,3.9531411560934684
+63,negative,neutral,interior,10,9,9,3.484688930315815
+63,neutral,histidine,interior,1,1,1,2.988682318347003
+63,neutral,negative,interior,3,3,3,3.5362621505212624
+63,neutral,neutral,interior,16,15,13,4.003585919835123
+63,positive,negative,interior,2,2,1,3.3519396682212785
+63,positive,neutral,interior,1,1,1,3.317779679243336
+64,histidine,neutral,interior,13,5,5,3.5418424963368347
+64,negative,neutral,interior,13,10,8,3.4594875838803056
+64,negative,positive,interior,1,1,1,4.450644185755586
+64,neutral,histidine,interior,2,2,2,3.4202175641034063
+64,neutral,negative,interior,15,15,14,3.3612120531950196
+64,neutral,neutral,interior,218,161,136,3.666499555349355
+64,neutral,positive,interior,4,4,4,3.718003949368693
+64,positive,histidine,interior,2,2,2,3.5723030775509628
+64,positive,neutral,interior,38,23,20,3.684711254124218
+64,positive,positive,interior,5,5,5,3.3633378269753735
+65,negative,neutral,interior,1,1,1,4.383164684893781
+65,neutral,negative,interior,1,1,1,3.8342156955497435
+65,neutral,neutral,interior,131,125,108,3.857614007401601
+65,neutral,positive,interior,4,4,4,3.577455251814585
+65,positive,neutral,interior,2,2,2,4.144861671995962
+66,histidine,neutral,interior,36,15,14,3.686240561081345
+66,histidine,positive,interior,3,3,3,4.1498051725693
+66,negative,negative,interior,1,1,1,3.642738676888586
+66,negative,neutral,C stem,1,1,1,4.073782026569414
+66,negative,neutral,interior,37,24,23,3.7961697233046774
+66,negative,positive,interior,18,18,16,3.110260026732411
+66,neutral,histidine,interior,7,7,7,3.5373414575268747
+66,neutral,negative,interior,27,27,23,3.474479610821816
+66,neutral,neutral,C stem,3,3,3,3.7079160469544434
+66,neutral,neutral,N stem,2,2,2,3.5967126196134673
+66,neutral,neutral,interior,607,315,233,3.7154195941685133
+66,neutral,positive,interior,69,68,55,3.7023561441293213
+66,positive,histidine,interior,1,1,1,3.199748740135707
+66,positive,negative,interior,4,4,4,3.5891998360498993
+66,positive,neutral,interior,47,19,17,3.4750743289047055
+66,positive,positive,interior,2,2,1,3.555590316546252
+67,histidine,positive,interior,1,1,1,4.47462858793889
+67,negative,neutral,interior,1,1,1,3.9201535491738078
+67,neutral,histidine,interior,1,1,1,3.43060534016957
+67,neutral,negative,interior,2,2,2,3.781542906304734
+67,neutral,neutral,C stem,1,1,1,2.7517374511388244
+67,neutral,neutral,interior,132,108,89,3.786223300216649
+67,neutral,positive,interior,40,40,36,3.4081644351694265
+68,negative,neutral,interior,2,2,2,3.4649831755914846
+68,negative,positive,interior,1,1,1,3.9793781452634063
+68,neutral,histidine,interior,1,1,1,3.456459604855813
+68,neutral,negative,interior,2,2,2,3.4823459752595927
+68,neutral,neutral,interior,87,84,69,3.841208049785173
+68,neutral,positive,interior,28,28,26,3.9986633950544594
+68,positive,neutral,interior,3,3,3,3.91008476006859
+69,histidine,neutral,interior,1,1,1,3.612320860610269
+69,negative,negative,interior,1,1,1,4.209168817949691
+69,negative,neutral,interior,5,5,5,3.4644227547288815
+69,negative,positive,interior,12,12,11,4.03919644121943
+69,neutral,negative,interior,1,1,1,3.6889197605803474
+7,neutral,neutral,C stem,1,1,1,3.657479459955992
+72,positive,neutral,interior,4,4,4,4.0571422913623945
+72,positive,positive,interior,5,5,5,4.024500464844332
+80,positive,neutral,N stem,1,1,1,3.37658333230501
+82,neutral,positive,interior,1,1,1,4.154264381355652
+85,negative,neutral,N stem,1,1,1,3.426111644415565
+85,neutral,neutral,N stem,2,2,2,3.924235987007265
+85,neutral,neutral,interior,2,2,2,3.83878594158631
+85,neutral,positive,N stem,1,1,1,4.275390742376653
+85,neutral,positive,interior,1,1,1,2.838959140248411
+86,neutral,neutral,N stem,1,1,1,4.4443259331421725
+87,negative,neutral,N stem,1,1,1,4.229181835769186
+87,neutral,histidine,N stem,2,2,2,3.8341924479560245
+87,neutral,neutral,N stem,14,14,12,4.083440991896866

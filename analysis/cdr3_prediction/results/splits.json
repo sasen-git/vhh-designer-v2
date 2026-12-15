@@ -1,0 +1,34 @@
+{
+  "mapping": {
+    "Wang_Zhang": 0,
+    "Hanke": 1,
+    "PRJNA756264": 2,
+    "PRJEB7678": 3,
+    "https://doi.org/10.5281/zenodo.18679417": 4,
+    "PRJDB11899": 4,
+    "PRJNA321369": 3,
+    "PRJNA642677": 2,
+    "PRJNA1066481": 1,
+    "PRJEB25673": 2,
+    "PRJDB13473": 3,
+    "PRJNA830746": 4,
+    "PRJNA984324": 4
+  },
+  "sample_n": 353200,
+  "programmes": {
+    "PRJNA1066481": 13943,
+    "PRJEB7678": 30516,
+    "PRJNA321369": 27048,
+    "PRJDB11899": 29079,
+    "Hanke": 52386,
+    "PRJDB13473": 9286,
+    "PRJNA756264": 38757,
+    "Wang_Zhang": 87186,
+    "PRJEB25673": 11108,
+    "PRJNA642677": 16704,
+    "PRJNA984324": 2843,
+    "https://doi.org/10.5281/zenodo.18679417": 29942,
+    "PRJNA830746": 4402
+  },
+  "small_study_challenge_n": 293
+}

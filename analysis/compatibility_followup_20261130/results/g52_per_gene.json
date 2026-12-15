@@ -1,0 +1,1095 @@
+[
+  {
+    "gene": "IGHV3-1*01",
+    "reference52": "W",
+    "cohort_n": 5,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 2,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3-2*01",
+    "reference52": "S",
+    "cohort_n": 4,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 3,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3-3*01",
+    "reference52": "F",
+    "cohort_n": 916,
+    "n": 893,
+    "strata": 13,
+    "residual_df": 877,
+    "estimable": true,
+    "effect": 1.1735112887994414,
+    "clusters": 5,
+    "effective_clusters": 2.935812576459583,
+    "largest_cluster_weight": 0.4200012758710442,
+    "se_cr1": 0.7154230276134249,
+    "se_jackknife": 0.9352429758748153,
+    "p_jackknife": 0.2778763273319782,
+    "loo_min": 0.40255317565914206,
+    "loo_max": 1.8758542313289364,
+    "low": -1.4231394937388073,
+    "high": 3.7701620713376904,
+    "p_cr1": 0.17628562838699038,
+    "p_score": 0.125,
+    "p_ungated": 0.2778763273319782,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 0.13439980024036144,
+        "n": 231
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 0.8694450245159207,
+        "n": 130
+      },
+      {
+        "cluster": "PRJNA830746",
+        "effect": 0.655409656681712,
+        "n": 16
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 2.547774547693859,
+        "n": 512
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 1.8758542313289364
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 1.1543497196001729
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 1.2395720731717284
+      },
+      {
+        "cluster": "PRJNA830746",
+        "effect": 1.2047217847927347
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 0.40255317565914206
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.4200012758710442,
+      "PRJDB11899": 0.008285642473382619,
+      "PRJNA642677": 0.23032851403080543,
+      "PRJNA830746": 0.008167609423250677,
+      "Wang_Zhang": 0.33321695820151764
+    },
+    "positive_clusters": 4,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S1*01",
+    "reference52": "W",
+    "cohort_n": 46,
+    "n": 28,
+    "strata": 5,
+    "residual_df": 20,
+    "estimable": true,
+    "effect": 3.057127604404019,
+    "clusters": 2,
+    "effective_clusters": 1.2811187390777443,
+    "largest_cluster_weight": 0.8745449052738488,
+    "se_cr1": 0.6294021594252609,
+    "low": -4.940185094643811,
+    "high": 11.05444030345185,
+    "p_cr1": 0.129261308451431,
+    "p_score": 0.5,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "PRJDB11899",
+        "effect": 3.254076798442592,
+        "n": 22
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 3.254076798442592
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.12545509472615116,
+      "PRJDB11899": 0.8745449052738488
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S12*01",
+    "reference52": "S",
+    "cohort_n": 4,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 2,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3S25*01",
+    "reference52": "W",
+    "cohort_n": 46,
+    "n": 10,
+    "strata": 2,
+    "residual_df": 5,
+    "estimable": true,
+    "effect": 4.920461408382655,
+    "clusters": 2,
+    "effective_clusters": 1.1742298648257203,
+    "largest_cluster_weight": 0.9192982303632959,
+    "se_cr1": 0.9545423356419402,
+    "low": -7.20814893763022,
+    "high": 17.04907175439553,
+    "p_cr1": 0.12198551938106807,
+    "p_score": 0.5,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 0.45093457943925264,
+        "n": 7
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 0.45093457943925264
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.9192982303632959,
+      "Wang_Zhang": 0.08070176963670408
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S28*01",
+    "reference52": "W",
+    "cohort_n": 26,
+    "n": 13,
+    "strata": 1,
+    "residual_df": 9,
+    "estimable": true,
+    "effect": 3.9919030570090883,
+    "clusters": 1,
+    "effective_clusters": 1.0,
+    "largest_cluster_weight": 1.0,
+    "se_cr1": 1.0948865485622087e-16,
+    "low": null,
+    "high": null,
+    "p_cr1": 1.0,
+    "p_score": 1.0,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 3.9919030570090883,
+        "n": 13
+      }
+    ],
+    "leave_one_out": [],
+    "cluster_weights": {
+      "Hanke": 1.0
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S30*01",
+    "reference52": "W",
+    "cohort_n": 43,
+    "n": 17,
+    "strata": 4,
+    "residual_df": 10,
+    "estimable": true,
+    "effect": 3.847574182538253,
+    "clusters": 3,
+    "effective_clusters": 2.3525801501233845,
+    "largest_cluster_weight": 0.5806230019122592,
+    "se_cr1": 4.930045365700773,
+    "low": -17.36469896798286,
+    "high": 25.059847333059366,
+    "p_cr1": 0.5168381435025433,
+    "p_score": 0.5,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "PRJDB11899",
+        "effect": -1.185576208178439,
+        "n": 12
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "PRJDB13473",
+        "effect": 1.4070300941965208
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 2.353713699986357
+      }
+    ],
+    "cluster_weights": {
+      "PRJDB11899": 0.5806230019122592,
+      "PRJDB13473": 0.21103326277529116,
+      "PRJNA642677": 0.20834373531244954
+    },
+    "positive_clusters": 0,
+    "negative_clusters": 1,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S31*01",
+    "reference52": "W",
+    "cohort_n": 4,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 0,
+    "strata": 0,
+    "clusters": 0
+  },
+  {
+    "gene": "IGHV3S33*01",
+    "reference52": "W",
+    "cohort_n": 10,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 0,
+    "strata": 0,
+    "clusters": 0
+  },
+  {
+    "gene": "IGHV3S34*01",
+    "reference52": "W",
+    "cohort_n": 10,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 6,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3S37*01",
+    "reference52": "W",
+    "cohort_n": 32,
+    "n": 18,
+    "strata": 2,
+    "residual_df": 13,
+    "estimable": true,
+    "effect": 4.742322102424224,
+    "clusters": 2,
+    "effective_clusters": 1.7947617673568204,
+    "largest_cluster_weight": 0.6690813601131995,
+    "se_cr1": 1.1012015458361137,
+    "low": -9.2497701947615,
+    "high": 18.734414399609946,
+    "p_cr1": 0.1452535367150023,
+    "p_score": 0.5,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "PRJDB11899",
+        "effect": 5.551557919684941,
+        "n": 15
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 5.551557919684941
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.33091863988680037,
+      "PRJDB11899": 0.6690813601131995
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S39*01",
+    "reference52": "W",
+    "cohort_n": 93,
+    "n": 77,
+    "strata": 10,
+    "residual_df": 64,
+    "estimable": true,
+    "effect": 1.2838006529300559,
+    "clusters": 4,
+    "effective_clusters": 2.4274815409434063,
+    "largest_cluster_weight": 0.5790455991531017,
+    "se_cr1": 0.5954320453736014,
+    "se_jackknife": 0.6710943201362566,
+    "p_jackknife": 0.15167831052563127,
+    "loo_min": 0.9780238282389526,
+    "loo_max": 1.925458529479948,
+    "low": -0.8519209866844555,
+    "high": 3.419522292544567,
+    "p_cr1": 0.12001771046835129,
+    "p_score": 0.25,
+    "p_ungated": 0.25,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 0.8759272089858791,
+        "n": 48
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": -1.7260273972602744,
+        "n": 10
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 1.864391170460759,
+        "n": 16
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 1.925458529479948
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 1.550216446393803
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 1.0445527229070513
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 0.9780238282389526
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.5790455991531017,
+      "PRJDB11899": 0.15256530224536652,
+      "PRJNA642677": 0.22736978209749342,
+      "Wang_Zhang": 0.04101931650403833
+    },
+    "positive_clusters": 2,
+    "negative_clusters": 1,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S40*01",
+    "reference52": "W",
+    "cohort_n": 31,
+    "n": 14,
+    "strata": 2,
+    "residual_df": 9,
+    "estimable": true,
+    "effect": 5.778072736925935,
+    "clusters": 1,
+    "effective_clusters": 1.0000000000000004,
+    "largest_cluster_weight": 0.9999999999999998,
+    "se_cr1": 5.761104433061257e-16,
+    "low": null,
+    "high": null,
+    "p_cr1": 1.0,
+    "p_score": 1.0,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 5.778072736925935,
+        "n": 14
+      }
+    ],
+    "leave_one_out": [],
+    "cluster_weights": {
+      "Wang_Zhang": 0.9999999999999998
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S41*01",
+    "reference52": "W",
+    "cohort_n": 191,
+    "n": 91,
+    "strata": 8,
+    "residual_df": 80,
+    "estimable": true,
+    "effect": 1.412276899812943,
+    "clusters": 3,
+    "effective_clusters": 2.443217022405583,
+    "largest_cluster_weight": 0.5445976974471686,
+    "se_cr1": 1.0355677113092512,
+    "se_jackknife": 0.6919567494028911,
+    "p_jackknife": 0.17803789036867307,
+    "loo_min": 0.4102735608371438,
+    "loo_max": 1.6017834298865172,
+    "low": -3.0434113400922094,
+    "high": 5.867965139718095,
+    "p_cr1": 0.30584734864473667,
+    "p_score": 0.25,
+    "p_ungated": 0.30584734864473667,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 2.0515462443684513,
+        "n": 30
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 0.2750210567570178,
+        "n": 52
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": -0.29131652661064383,
+        "n": 9
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 0.4102735608371438
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 0.8940575356537721
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 1.6017834298865172
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.2948358938071928,
+      "PRJDB11899": 0.5445976974471686,
+      "PRJNA642677": 0.16056640874563868
+    },
+    "positive_clusters": 2,
+    "negative_clusters": 1,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S42*01",
+    "reference52": "W",
+    "cohort_n": 11,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 3,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3S53*01",
+    "reference52": "L",
+    "cohort_n": 20362,
+    "n": 19033,
+    "strata": 14,
+    "residual_df": 19016,
+    "estimable": true,
+    "effect": -0.4399423418091917,
+    "clusters": 5,
+    "effective_clusters": 3.7033980809613833,
+    "largest_cluster_weight": 0.367005557218793,
+    "se_cr1": 0.46545691054638527,
+    "se_jackknife": 0.48086476254704896,
+    "p_jackknife": 0.4120078976201226,
+    "loo_min": -0.889360266375917,
+    "loo_max": -0.2270080605161188,
+    "low": -1.775036958045045,
+    "high": 0.8951522744266616,
+    "p_cr1": 0.3980843788948418,
+    "p_score": 0.3125,
+    "p_ungated": 0.4120078976201226,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": -0.7276870796643514,
+        "n": 1915
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": -1.1955996986773956,
+        "n": 4099
+      },
+      {
+        "cluster": "PRJDB13473",
+        "effect": -3.2733892118433405,
+        "n": 1178
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": -0.10249936475819417,
+        "n": 1031
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 0.9520795184790626,
+        "n": 10810
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": -0.26704189677250423
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": -0.2270080605161188
+      },
+      {
+        "cluster": "PRJDB13473",
+        "effect": -0.3343902599644366
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": -0.46696198027867347
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": -0.889360266375917
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.367005557218793,
+      "PRJDB11899": 0.23149404616816416,
+      "PRJDB13473": 0.030760878011055755,
+      "PRJNA642677": 0.10768584090999894,
+      "Wang_Zhang": 0.2630536776919743
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 4,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S54*01",
+    "reference52": "L",
+    "cohort_n": 81,
+    "n": 29,
+    "strata": 2,
+    "residual_df": 24,
+    "estimable": true,
+    "effect": 3.2168605926524365,
+    "clusters": 2,
+    "effective_clusters": 1.9722580886606815,
+    "largest_cluster_weight": 0.559300222258904,
+    "se_cr1": 4.4663741869957665,
+    "se_jackknife": 5.0293252822197045,
+    "p_jackknife": 0.6377352960539523,
+    "loo_min": -0.08348821590891341,
+    "loo_max": 9.975162348530496,
+    "low": -60.6867761280507,
+    "high": 67.12049731335557,
+    "p_cr1": 0.6026340432369198,
+    "p_score": 1.0,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "PRJDB11899",
+        "effect": -0.08348821590891341,
+        "n": 20
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 9.975162348530496,
+        "n": 9
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "PRJDB11899",
+        "effect": 9.975162348530496
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": -0.08348821590891341
+      }
+    ],
+    "cluster_weights": {
+      "PRJDB11899": 0.559300222258904,
+      "PRJNA642677": 0.4406997777410959
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 1,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S55*01",
+    "reference52": "L",
+    "cohort_n": 56,
+    "n": 12,
+    "strata": 1,
+    "residual_df": 8,
+    "estimable": true,
+    "effect": -3.952138157894739,
+    "clusters": 1,
+    "effective_clusters": 1.0000000000000002,
+    "largest_cluster_weight": 0.9999999999999999,
+    "se_cr1": 7.329902574895192e-16,
+    "low": null,
+    "high": null,
+    "p_cr1": 1.0,
+    "p_score": 1.0,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Wang_Zhang",
+        "effect": -3.952138157894739,
+        "n": 12
+      }
+    ],
+    "leave_one_out": [],
+    "cluster_weights": {
+      "Wang_Zhang": 0.9999999999999999
+    },
+    "positive_clusters": 0,
+    "negative_clusters": 1,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S57*01",
+    "reference52": "L",
+    "cohort_n": 60,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 2,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3S58*01",
+    "reference52": "F",
+    "cohort_n": 11,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 5,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3S6*01",
+    "reference52": "W",
+    "cohort_n": 10,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 4,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV3S60*01",
+    "reference52": "F",
+    "cohort_n": 75,
+    "n": 30,
+    "strata": 4,
+    "residual_df": 23,
+    "estimable": true,
+    "effect": 7.931140749286263,
+    "clusters": 2,
+    "effective_clusters": 1.8795136343515162,
+    "largest_cluster_weight": 0.6265949018311462,
+    "se_cr1": 1.9871614376373397,
+    "low": -17.318139321165017,
+    "high": 33.18042081973754,
+    "p_cr1": 0.15628882909868055,
+    "p_score": 0.5,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "PRJDB11899",
+        "effect": 10.62102599953394,
+        "n": 23
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 10.62102599953394
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.3734050981688536,
+      "PRJDB11899": 0.6265949018311462
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S61*01",
+    "reference52": "G",
+    "cohort_n": 8862,
+    "n": 8224,
+    "strata": 20,
+    "residual_df": 8201,
+    "estimable": true,
+    "effect": 3.672811406791936,
+    "clusters": 5,
+    "effective_clusters": 3.309622371186757,
+    "largest_cluster_weight": 0.3668210910584769,
+    "se_cr1": 0.5943215263657091,
+    "se_jackknife": 0.659846246587538,
+    "p_jackknife": 0.005102848849036182,
+    "loo_min": 3.1374222812662644,
+    "loo_max": 4.1743863542616175,
+    "low": 1.84078452527083,
+    "high": 5.504838288313042,
+    "p_cr1": 0.0034833192416822982,
+    "p_score": 0.0625,
+    "p_ungated": 0.0625,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 2.3279928051509327,
+        "n": 3248
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 3.802072944993042,
+        "n": 3004
+      },
+      {
+        "cluster": "PRJDB13473",
+        "effect": 0.8950768130009131,
+        "n": 60
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 4.206186051829304,
+        "n": 313
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 5.005183495217609,
+        "n": 1599
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 4.1743863542616175
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 3.6345542155052204
+      },
+      {
+        "cluster": "PRJDB13473",
+        "effect": 3.7388691510971794
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 3.6551372161940696
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 3.1374222812662644
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.271660759907505,
+      "PRJDB11899": 0.3668210910584769,
+      "PRJDB13473": 0.02269875112633488,
+      "PRJNA642677": 0.03547413947489708,
+      "Wang_Zhang": 0.30334525843278903
+    },
+    "positive_clusters": 5,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S65*01",
+    "reference52": "G",
+    "cohort_n": 18565,
+    "n": 18202,
+    "strata": 22,
+    "residual_df": 18177,
+    "estimable": true,
+    "effect": 1.462446937467848,
+    "clusters": 6,
+    "effective_clusters": 2.7942090359185556,
+    "largest_cluster_weight": 0.5312160372876474,
+    "se_cr1": 0.5858213464511671,
+    "se_jackknife": 0.7689495106356982,
+    "p_jackknife": 0.11558465762373106,
+    "loo_min": 0.9085438790019477,
+    "loo_max": 2.0903010367882726,
+    "low": -0.5142007070937109,
+    "high": 3.4390945820294068,
+    "p_cr1": 0.054730336062397925,
+    "p_score": 0.03125,
+    "p_ungated": 0.11558465762373106,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Hanke",
+        "effect": 0.8563806690428711,
+        "n": 8272
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 0.76084964626186,
+        "n": 1188
+      },
+      {
+        "cluster": "PRJDB13473",
+        "effect": 2.34234695888683,
+        "n": 33
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 0.6493567170662069,
+        "n": 3441
+      },
+      {
+        "cluster": "PRJNA830746",
+        "effect": 3.36101308591655,
+        "n": 14
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 3.263465509079953,
+        "n": 5254
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "Hanke",
+        "effect": 2.0903010367882726
+      },
+      {
+        "cluster": "PRJDB11899",
+        "effect": 1.5437022605440616
+      },
+      {
+        "cluster": "PRJDB13473",
+        "effect": 1.4326123816750493
+      },
+      {
+        "cluster": "PRJNA642677",
+        "effect": 1.5510520128865046
+      },
+      {
+        "cluster": "PRJNA830746",
+        "effect": 1.4522009863822734
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 0.9085438790019477
+      }
+    ],
+    "cluster_weights": {
+      "Hanke": 0.5312160372876474,
+      "PRJDB11899": 0.09848760002925759,
+      "PRJDB13473": 0.01967748979293914,
+      "PRJNA642677": 0.11447008006786083,
+      "PRJNA830746": 0.007126172658252443,
+      "Wang_Zhang": 0.2290226201640424
+    },
+    "positive_clusters": 6,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S66*01",
+    "reference52": "G",
+    "cohort_n": 1111,
+    "n": 881,
+    "strata": 4,
+    "residual_df": 874,
+    "estimable": true,
+    "effect": 2.593059995848103,
+    "clusters": 3,
+    "effective_clusters": 1.2810317324010378,
+    "largest_cluster_weight": 0.8792617884216151,
+    "se_cr1": 0.33312091232358837,
+    "se_jackknife": 0.3953838568443382,
+    "p_jackknife": 0.022468838255909798,
+    "loo_min": 2.141838128930927,
+    "loo_max": 2.8255060523476976,
+    "low": 0.8918605648979407,
+    "high": 4.294259426798265,
+    "p_cr1": 0.016105968342695873,
+    "p_score": 0.5,
+    "p_ungated": 0.5,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "PRJNA830746",
+        "effect": -1.0240326657592842,
+        "n": 17
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 2.764807877840554,
+        "n": 860
+      }
+    ],
+    "leave_one_out": [
+      {
+        "cluster": "PRJDB7792",
+        "effect": 2.518132429258295
+      },
+      {
+        "cluster": "PRJNA830746",
+        "effect": 2.8255060523476976
+      },
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 2.141838128930927
+      }
+    ],
+    "cluster_weights": {
+      "PRJDB7792": 0.049630454992264775,
+      "PRJNA830746": 0.07110775658612055,
+      "Wang_Zhang": 0.8792617884216151
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 1,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV3S9*01",
+    "reference52": "W",
+    "cohort_n": 6,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 3,
+    "strata": 1,
+    "clusters": 1
+  },
+  {
+    "gene": "IGHV4S1*01",
+    "reference52": "W",
+    "cohort_n": 13,
+    "n": 9,
+    "strata": 1,
+    "residual_df": 5,
+    "estimable": true,
+    "effect": 3.5155101893075615,
+    "clusters": 1,
+    "effective_clusters": 1.0,
+    "largest_cluster_weight": 1.0,
+    "se_cr1": 2.218559043486881e-16,
+    "low": null,
+    "high": null,
+    "p_cr1": 1.0,
+    "p_score": 1.0,
+    "p_ungated": 1.0,
+    "p": 1.0,
+    "inferential": false,
+    "per_cluster": [
+      {
+        "cluster": "Wang_Zhang",
+        "effect": 3.5155101893075615,
+        "n": 9
+      }
+    ],
+    "leave_one_out": [],
+    "cluster_weights": {
+      "Wang_Zhang": 1.0
+    },
+    "positive_clusters": 1,
+    "negative_clusters": 0,
+    "reason": "Sparse/concentrated support: need 5 clusters, effective support 4, residual df 8 and estimable deletion fits"
+  },
+  {
+    "gene": "IGHV4S5*01",
+    "reference52": "W",
+    "cohort_n": 5,
+    "estimable": false,
+    "inferential": false,
+    "p": 1.0,
+    "p_ungated": null,
+    "reason": "No adequate within-stratum variation or residual degrees of freedom",
+    "n": 0,
+    "strata": 0,
+    "clusters": 0
+  }
+]

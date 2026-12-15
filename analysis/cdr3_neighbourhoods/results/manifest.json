@@ -1,0 +1,175 @@
+{
+  "completed_date": "2026-11-28",
+  "analysis": "fixed-length CDR3 neighbourhoods",
+  "source_inventory": "data_library/derived/crossdb-v1/sequences.parquet",
+  "source_annotations": "data_library/derived/hallmark-v1/annotations/*.parquet",
+  "source_studies": "data_library/derived/crossdb-v1/sequence_studies.parquet",
+  "panel_origin": "data_library/derived/cdr3-prediction-v1/",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "duckdb": "2.0.1",
+    "pyarrow": "26.0.1",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "antpack": "0.3.8.6.3"
+  },
+  "scripts": {
+    "PROTOCOL.md": "23805c467c7f5c562cad37ae2e2fa04889eeec9a8f36456a69ee48400d18bd16",
+    "README.md": "63974c80f518fce63875c54450facb6b8d4a5c353f75b9488aed34bd133de2b6",
+    "alignment_check.py": "79aa4d01f31457e2800ec887a0d654aa58023fdc29a449fc047996c0dacf485e",
+    "buckets.cpp": "5c49cf13ce7080cc10d78cd1073b167563bf3b31668e72feff4194127d27e5b7",
+    "build_report.py": "7a8839a01aa0e6b7cf556c631c632101892a3965c7c347ab9320fde7416c8f31",
+    "catalogue.py": "d7373015a613e2e990d444ed6f0063578206d9626f0d125dbc7c7d3ac68dd805",
+    "context_catalogue.py": "ebe0e5a30663ab485454bb6b4e209d4494885742ec7fffab367911089689a108",
+    "context_statistics.py": "1c8a57ebed66b520dd75aae940468215eea32add549450d1d86fd8b06910de01",
+    "examples.py": "54d13ea2f8aec1b6df551e42eff42ba18f04fea7cc9e131e0bfc4d4b59f2e493",
+    "export_nodes.py": "adabfb80ed8f4b9bfe3571e00045a70e8ff61f9704c2db78142ec1a73844d347",
+    "export_verify_full.py": "932ae7e649611842d02be696c5dba1f80793256e203ea49b78205b39756cd78c",
+    "figures.py": "8250f3e123581e6845f11c1bfdb54d96cb3a414a02f615705312ec10a4fe4b46",
+    "inspect_cdr3.py": "0fdd66122d8a04d681fba492b314ddcb79ef144594be690732a8d0f70b64478f",
+    "length_strata.py": "172ed1a9a4ad77915958cb3a3dea58c58595274aeacfee3ebf9bc48720d3dc70",
+    "neighbours.cpp": "32b637a2182544d5f943311381ddd4bacfef1f8f508c648f70e603bcfef1207e",
+    "pair_features.py": "2d6e4d844103952a466fcd5d315b21337e849dc85fac8d47d02aba61c279a28f",
+    "prepare.py": "0b8b02e14c4848e28473a9166e311203bbb86905d7e67b54ce008b90e9f783b4",
+    "prepare_search_inputs.py": "26a89087f60e2e84766d7f62b33083c22b84940cab8e6234778096a1d3a66fd0",
+    "report_template.html": "97bd38d6235ff9badb5182fb86b4e5a6e3f41ee13ba5e73926ee299deac1b23b",
+    "select_pairs.cpp": "5e067b68be7b2b9474b1f2e68f5590804964801bb74c7cb8cd321c5a54ddc856",
+    "severity.py": "1e5210a7f39cbc2fb787f5acc0e785b06b298aabd2c268a530a7705111b88e6a",
+    "site_associations.py": "d3051abe248997adfc1117eac9d9943cae773543aae7b03298ffb76608f661ed",
+    "source_coverage.py": "c6fb1f367a1596c8bc1a6f983026b740b3114bce4be0d0574b4e5484880967ec",
+    "substitutions.py": "2c7124e0fe25eedce24ec5220b18ac2893ef14ffba40d98f63beaae1eca0068c",
+    "validate_controls.py": "e32ca9f6b16216832f01f69b4a4a189227598852ad2417aec3dc0882af621adc",
+    "verify.py": "eb554bd8e5b47135732265d909bc31e9e428e259d24a62e2ebffa76b86275455",
+    "verify_report.py": "1e09f9c18a19559657044968b6cd9cb43e56d6692fd76fa7b0b4fa96349f611c"
+  },
+  "derived_files": [
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/blosum62.txt",
+      "bytes": 2689
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/bucket_assignments.parquet",
+      "bytes": 176500172
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/catalogue.duckdb",
+      "bytes": 274432
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/cdr3_alignment_flags.parquet",
+      "bytes": 3833432
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/cdr3_catalogue.parquet",
+      "bytes": 150866504
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/cdr3_study_coverage.parquet",
+      "bytes": 131727321
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/context_representative_rows.parquet",
+      "bytes": 2391870
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/context_representatives.tsv",
+      "bytes": 7354619
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/domains.parquet",
+      "bytes": 83751972
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/exact_context_diversity.parquet",
+      "bytes": 150518281
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/exact_residue_associations.parquet",
+      "bytes": 6525018
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/full_buckets_r1.bin",
+      "bytes": 92685684
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/full_buckets_r2.bin",
+      "bytes": 92685684
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/full_edges_r2.bin",
+      "bytes": 1254728607
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/full_edges_r2.bin.audit.tsv",
+      "bytes": 1760
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/full_edges_r2.parquet",
+      "bytes": 341080304
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/node_weights.txt",
+      "bytes": 26876297
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/nodes.parquet",
+      "bytes": 127670529
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/nodes.tsv",
+      "bytes": 340336666
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/pair_features.parquet",
+      "bytes": 36774142
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_components_r1.npy",
+      "bytes": 1417548
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_edges_r4.bin",
+      "bytes": 103980019
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_edges_r4.bin.audit.tsv",
+      "bytes": 1396
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_nodes.parquet",
+      "bytes": 6484176
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_nodes.tsv",
+      "bytes": 8575267
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_provider_observations.parquet",
+      "bytes": 22393847
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/programmes.json",
+      "bytes": 360
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/raw.npz",
+      "bytes": 51014827
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/selected_pairs.bin",
+      "bytes": 11481252
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/single_substitution_pairs.parquet",
+      "bytes": 1861614
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/substitution_features.parquet",
+      "bytes": 2899675
+    }
+  ],
+  "free_disk_GiB": 453.5,
+  "derived_total_bytes": 3236695964
+}

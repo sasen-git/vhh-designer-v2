@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-27",
+  "numbering_examples_passed": 12,
+  "mapped_residue_state_features": 20,
+  "features_inside_imgt_cdr3": 2,
+  "reference_evidence_rows": 17,
+  "report_words": 2422,
+  "existing_model_metric_checked": true,
+  "local_report_links_checked": true,
+  "new_predictive_models_fitted": false,
+  "sha256": {
+    "germline_evidence_17.csv": "b56dcf54ecad4609224d48e08e4a5dcb35b5c28f6f96ae4e65fa2d07eacf65b2",
+    "audit_numbering.py": "d2dff62c6c80e5fedb260ef7ad3336828d4d5179ea57611f8ec448f4064c8910",
+    "fetch_sources.py": "b0b2ce9036fe967787f5588f5c0a8321b9dd9b97a8ce80dbca86692ea5648e9c",
+    "nbframe_numbering_audit.json": "165807676013e2db296220af5f9aac9fa0975375a490c922042ab0ac5c2a6f42",
+    "nbframe_feature_numbering.csv": "42ee26980fa2c919b4ecf75bcc09e428060288f1a15943e4d8acd9812627c779",
+    "RESEARCH_REVIEW.md": "7272710ca0fff27fe7d1a38bded56627fec689013127bf2934392e79691ba02f"
+  }
+}

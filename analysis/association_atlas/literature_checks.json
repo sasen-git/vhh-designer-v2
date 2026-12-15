@@ -1,0 +1,447 @@
+{
+  "source": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2025.1647230/full",
+  "status": "Directional transfer checks on different populations. Repertoire overlap with the source paper is unresolved. Not independent replication or refutation; framework adjustment changes the estimand.",
+  "results": [
+    {
+      "study": "PRJNA642677",
+      "region": "fr1",
+      "n": 868886,
+      "raw_r": -0.004506596926826943,
+      "within_hallmark_r": 0.0026529316479100254,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA642677",
+      "region": "cdr1",
+      "n": 868877,
+      "raw_r": -0.12445717640865223,
+      "within_hallmark_r": -0.014076320134420856,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA642677",
+      "region": "fr2",
+      "n": 868886,
+      "raw_r": -0.051076635300186586,
+      "within_hallmark_r": -0.02192088241558929,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA642677",
+      "region": "cdr2",
+      "n": 868822,
+      "raw_r": -0.01796315564928052,
+      "within_hallmark_r": 0.00015122693790559107,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA642677",
+      "region": "fr3",
+      "n": 868886,
+      "raw_r": -0.025383587879813662,
+      "within_hallmark_r": -0.030361249718847,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA642677",
+      "region": "cdr3",
+      "n": 868886,
+      "raw_r": -0.17771108070060077,
+      "within_hallmark_r": -0.1592467937781994,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA642677",
+      "region": "fr4",
+      "n": 868886,
+      "raw_r": -0.0011096942456019624,
+      "within_hallmark_r": -0.005587256440779889,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "fr1",
+      "n": 1251059,
+      "raw_r": -0.027980805165991857,
+      "within_hallmark_r": -0.010481268633627135,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "cdr1",
+      "n": 1251026,
+      "raw_r": -0.04058113749849543,
+      "within_hallmark_r": -0.01100387570411639,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "fr2",
+      "n": 1251059,
+      "raw_r": -0.08768745324621605,
+      "within_hallmark_r": -0.006312829521636178,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "cdr2",
+      "n": 1250646,
+      "raw_r": -0.03387407909472324,
+      "within_hallmark_r": -0.0055417050100988,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "fr3",
+      "n": 1251059,
+      "raw_r": -0.07613296166850032,
+      "within_hallmark_r": -0.055032572915287584,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "cdr3",
+      "n": 1251059,
+      "raw_r": -0.2483832025625402,
+      "within_hallmark_r": -0.2422964818201794,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB7678",
+      "region": "fr4",
+      "n": 1251059,
+      "raw_r": 0.06957745849020108,
+      "within_hallmark_r": 0.07165157122250461,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "fr1",
+      "n": 607633,
+      "raw_r": -0.023195509740146215,
+      "within_hallmark_r": -0.004927092008471001,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "cdr1",
+      "n": 607600,
+      "raw_r": 0.027252580075303796,
+      "within_hallmark_r": 0.0031549784383362125,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "fr2",
+      "n": 607633,
+      "raw_r": -0.0019132293642927839,
+      "within_hallmark_r": -0.009951193816779858,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "cdr2",
+      "n": 607442,
+      "raw_r": -0.05229457055517273,
+      "within_hallmark_r": -0.011683385835844218,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "fr3",
+      "n": 607633,
+      "raw_r": -0.11515222741274596,
+      "within_hallmark_r": -0.08493635160696962,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "cdr3",
+      "n": 607633,
+      "raw_r": -0.006853474778158822,
+      "within_hallmark_r": -0.016552158552342235,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA321369",
+      "region": "fr4",
+      "n": 607633,
+      "raw_r": -0.04977518989109179,
+      "within_hallmark_r": -0.0513008518454917,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "fr1",
+      "n": 25957,
+      "raw_r": 0.010240816064880467,
+      "within_hallmark_r": 0.010812836988497235,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "cdr1",
+      "n": 25957,
+      "raw_r": -0.12708612093660854,
+      "within_hallmark_r": -0.022235419342639836,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "fr2",
+      "n": 25957,
+      "raw_r": -0.07058415719343375,
+      "within_hallmark_r": -0.0001248222828056967,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "cdr2",
+      "n": 25956,
+      "raw_r": -0.08837141824921292,
+      "within_hallmark_r": -0.042040614224017406,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "fr3",
+      "n": 25957,
+      "raw_r": -0.06375783290826458,
+      "within_hallmark_r": -0.049812808815851206,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "cdr3",
+      "n": 25957,
+      "raw_r": -0.1946241268255488,
+      "within_hallmark_r": -0.17064003548568815,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB7792",
+      "region": "fr4",
+      "n": 25957,
+      "raw_r": -0.008274724559206538,
+      "within_hallmark_r": -0.009525139443222261,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "fr1",
+      "n": 670166,
+      "raw_r": -0.06823974660102149,
+      "within_hallmark_r": -0.019009061853555456,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "cdr1",
+      "n": 670144,
+      "raw_r": -0.24883067854712096,
+      "within_hallmark_r": -0.1341070416895983,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "fr2",
+      "n": 670166,
+      "raw_r": -0.0010797154308486282,
+      "within_hallmark_r": -0.028074765206370454,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "cdr2",
+      "n": 670131,
+      "raw_r": 0.039521996729761755,
+      "within_hallmark_r": 0.06821948294369008,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "fr3",
+      "n": 670166,
+      "raw_r": -0.27454989695238025,
+      "within_hallmark_r": -0.16302148162277844,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "cdr3",
+      "n": 670166,
+      "raw_r": -0.11112758415812811,
+      "within_hallmark_r": -0.07201076521901012,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJNA638614",
+      "region": "fr4",
+      "n": 670166,
+      "raw_r": -0.015191354154870086,
+      "within_hallmark_r": 0.023319682488291728,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "fr1",
+      "n": 22187,
+      "raw_r": -0.009480194424783466,
+      "within_hallmark_r": -0.004382422268225564,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "cdr1",
+      "n": 22186,
+      "raw_r": -0.066200994355394,
+      "within_hallmark_r": -0.04550950376552465,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "fr2",
+      "n": 22187,
+      "raw_r": -0.02822058409817138,
+      "within_hallmark_r": -0.02338982291002222,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "cdr2",
+      "n": 22179,
+      "raw_r": -0.017048403853508063,
+      "within_hallmark_r": -0.0013519898968798558,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "fr3",
+      "n": 22187,
+      "raw_r": -0.009276296050995152,
+      "within_hallmark_r": -0.003445463186556163,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "cdr3",
+      "n": 22187,
+      "raw_r": -0.24336364697258217,
+      "within_hallmark_r": -0.21145426266732706,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJDB2382",
+      "region": "fr4",
+      "n": 22187,
+      "raw_r": -0.13334631674371508,
+      "within_hallmark_r": -0.09460924790160326,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "fr1",
+      "n": 120054,
+      "raw_r": -0.0076786969083282855,
+      "within_hallmark_r": -0.01705233415421768,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "cdr1",
+      "n": 120051,
+      "raw_r": -0.09877433465751435,
+      "within_hallmark_r": -0.031484995093987146,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "fr2",
+      "n": 120054,
+      "raw_r": 0.007020554786226864,
+      "within_hallmark_r": -0.0011751568756585892,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "cdr2",
+      "n": 120052,
+      "raw_r": 0.03465845721348345,
+      "within_hallmark_r": 0.005476424473302162,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "fr3",
+      "n": 120054,
+      "raw_r": -0.023571850127323688,
+      "within_hallmark_r": -0.0059742833036729726,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "cdr3",
+      "n": 120054,
+      "raw_r": -0.24613390858776552,
+      "within_hallmark_r": -0.26004385475094516,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    },
+    {
+      "study": "PRJEB25673",
+      "region": "fr4",
+      "n": 120054,
+      "raw_r": -0.004643985349473276,
+      "within_hallmark_r": 0.03708064399131568,
+      "expected_sign": "negative except FR4 in alpaca/llama; FR1 exception in Bactrian",
+      "charge": "K+R-D-E+0.1H"
+    }
+  ]
+}

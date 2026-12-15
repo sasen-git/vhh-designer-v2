@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-27",
+  "reference_rows": 17,
+  "positions": [
+    15,
+    35,
+    42,
+    49,
+    50,
+    52,
+    54,
+    55,
+    57,
+    62,
+    66,
+    80,
+    98,
+    99
+  ],
+  "reference_table_checks": 7,
+  "baseline_rows": 6,
+  "new_models_fitted": false,
+  "sources": {
+    "analysis/germline_relationships/results/vhh17/aligned_references.csv": "3626221b7b43d4d0d8cc885a7253a62ca26baff0ddd12890a4d54960675e9d1d",
+    "analysis/cdr3_prediction/results/model_comparison.csv": "09dba1e82c52f33b16d338a1726cfddb90d47bc17c6f1bb143fb0d5940ba89d2",
+    "analysis/germline_cdr3_review/COHESIVE_RESEARCH_PLAN.md": "6363b1614fab394c5837a33b04dd01cb5a10e97b43f811ce874b8b9b99cd9a33"
+  }
+}

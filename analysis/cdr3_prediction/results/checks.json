@@ -1,0 +1,15 @@
+{
+  "passed": 8,
+  "checks": [
+    "CDR3 positions erased; no CDR3 or total-length feature; amino acids categorical; 4/17/20 position sets exact",
+    "Every primary representative has a unique exact CDR3; insertion-preserving target equals stored string length",
+    "Each programme appears in exactly one evaluation fold; related study pairs remain together",
+    "Stricter representatives are unique by near-CDR3 component, with no retained cross-programme component",
+    "Pair estimator recovers a known interaction while its additive model correctly has no signal",
+    "All 33 complete out-of-fold prediction sets have correct coverage and independently recalculated programme MAE",
+    "Five nested searches retained valid distinct positions and evaluated 120 screened pairs each",
+    "Original protocol checksum unchanged since data preparation"
+  ],
+  "main_n": 353200,
+  "primary_n": 353493
+}

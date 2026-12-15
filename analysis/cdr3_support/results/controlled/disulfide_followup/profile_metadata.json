@@ -1,0 +1,32 @@
+{
+  "shared_publications_all": 25,
+  "eligible_lengths": [
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    26
+  ],
+  "seed": 2431,
+  "bootstrap_replicates": 6000,
+  "band_17_22": {
+    "C55": 48,
+    "canonical": 250,
+    "publications": 221,
+    "shared_publications": 17,
+    "valid_bootstrap_draws": 6000
+  },
+  "exact_length_standardized": {
+    "C55": 67,
+    "canonical": 381,
+    "publications": 327,
+    "shared_publications": 21,
+    "valid_bootstrap_draws": 4694
+  }
+}

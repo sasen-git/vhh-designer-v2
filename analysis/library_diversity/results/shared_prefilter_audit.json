@@ -1,0 +1,17 @@
+{
+  "software_version": "ab57c0b9cd8893f1063e391c94cc845a3179bab1",
+  "frameworks": 5000,
+  "comparisons": {
+    "0.95": {
+      "members": 5000,
+      "identical_partition": true,
+      "groups": 4825
+    },
+    "0.975": {
+      "members": 5000,
+      "identical_partition": true,
+      "groups": 4982
+    }
+  },
+  "source_evidence": "Pinned src/linclust/kmermatcher.cpp: seqIdThr occurs only in setKmerLengthAndAlphabet; all selected cutoffs use k=14 and alphabet=13."
+}

@@ -1,0 +1,44 @@
+{
+  "PRJNA642677": {
+    "n": 868886,
+    "recovered": 866719,
+    "usable_run": 866719,
+    "ambiguous": 0
+  },
+  "PRJEB7678": {
+    "n": 1251059,
+    "recovered": 1249419,
+    "usable_run": 1249419,
+    "ambiguous": 0
+  },
+  "PRJNA321369": {
+    "n": 607633,
+    "recovered": 605531,
+    "usable_run": 605531,
+    "ambiguous": 0
+  },
+  "PRJDB7792": {
+    "n": 25957,
+    "recovered": 25897,
+    "usable_run": 25897,
+    "ambiguous": 0
+  },
+  "PRJNA638614": {
+    "n": 670166,
+    "recovered": 668481,
+    "usable_run": 668481,
+    "ambiguous": 0
+  },
+  "PRJDB2382": {
+    "n": 22187,
+    "recovered": 22119,
+    "usable_run": 22119,
+    "ambiguous": 0
+  },
+  "PRJEB25673": {
+    "n": 120054,
+    "recovered": 119821,
+    "usable_run": 119821,
+    "ambiguous": 0
+  }
+}

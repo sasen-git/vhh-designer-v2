@@ -1,0 +1,421 @@
+{
+  "PRJNA642677": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA642677&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "SRR12104911",
+        "study_accession": "PRJNA642677",
+        "sample_accession": "SAMN15395819",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "Model organism or animal sample from Vicugna pacos",
+        "study_title": "VHH Repertoire in Alpaca"
+      }
+    ]
+  },
+  "PRJEB7678": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB7678&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "ERR668441",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110684",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668449",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110692",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668450",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110693",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668455",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110698",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668433",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110676",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668442",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110685",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668443",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110686",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668451",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110694",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668453",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110696",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668435",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110678",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668436",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110679",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668437",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110680",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668440",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110683",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668452",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110695",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668432",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110675",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668434",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110677",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668439",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110682",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668430",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110673",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668431",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110674",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668438",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110681",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668444",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110687",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668445",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110688",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668446",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110689",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668447",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110690",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668448",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110691",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      },
+      {
+        "run_accession": "ERR668454",
+        "study_accession": "PRJEB7678",
+        "sample_accession": "SAMEA3110697",
+        "scientific_name": "Lama glama",
+        "sample_title": "",
+        "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1"
+      }
+    ]
+  },
+  "PRJNA321369": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA321369&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "SRR3544218",
+        "study_accession": "PRJNA321369",
+        "sample_accession": "SAMN04992859",
+        "scientific_name": "Camelus bactrianus",
+        "sample_title": "Model organism or animal sample from Camelus bactrianus",
+        "study_title": "Camelus bactrianus"
+      },
+      {
+        "run_accession": "SRR3544221",
+        "study_accession": "PRJNA321369",
+        "sample_accession": "SAMN04992861",
+        "scientific_name": "Camelus bactrianus",
+        "sample_title": "Model organism or animal sample from Camelus bactrianus",
+        "study_title": "Camelus bactrianus"
+      },
+      {
+        "run_accession": "SRR3544222",
+        "study_accession": "PRJNA321369",
+        "sample_accession": "SAMN04992861",
+        "scientific_name": "Camelus bactrianus",
+        "sample_title": "Model organism or animal sample from Camelus bactrianus",
+        "study_title": "Camelus bactrianus"
+      },
+      {
+        "run_accession": "SRR3544217",
+        "study_accession": "PRJNA321369",
+        "sample_accession": "SAMN04992859",
+        "scientific_name": "Camelus bactrianus",
+        "sample_title": "Model organism or animal sample from Camelus bactrianus",
+        "study_title": "Camelus bactrianus"
+      },
+      {
+        "run_accession": "SRR3544219",
+        "study_accession": "PRJNA321369",
+        "sample_accession": "SAMN04992860",
+        "scientific_name": "Camelus bactrianus",
+        "sample_title": "Model organism or animal sample from Camelus bactrianus",
+        "study_title": "Camelus bactrianus"
+      },
+      {
+        "run_accession": "SRR3544220",
+        "study_accession": "PRJNA321369",
+        "sample_accession": "SAMN04992860",
+        "scientific_name": "Camelus bactrianus",
+        "sample_title": "Model organism or animal sample from Camelus bactrianus",
+        "study_title": "Camelus bactrianus"
+      }
+    ]
+  },
+  "PRJDB7792": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJDB7792&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "DRR163246",
+        "study_accession": "PRJDB7792",
+        "sample_accession": "SAMD00155279",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "VHH sample from immunized Alpaca 2",
+        "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification"
+      },
+      {
+        "run_accession": "DRR163245",
+        "study_accession": "PRJDB7792",
+        "sample_accession": "SAMD00155278",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "VHH sample from immunized Alpaca 1",
+        "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification"
+      },
+      {
+        "run_accession": "DRR163249",
+        "study_accession": "PRJDB7792",
+        "sample_accession": "SAMD00155282",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "VHH sample from immunized Alpaca 5",
+        "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification"
+      },
+      {
+        "run_accession": "DRR163248",
+        "study_accession": "PRJDB7792",
+        "sample_accession": "SAMD00155281",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "VHH sample from immunized Alpaca 4",
+        "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification"
+      },
+      {
+        "run_accession": "DRR163247",
+        "study_accession": "PRJDB7792",
+        "sample_accession": "SAMD00155280",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "VHH sample from immunized Alpaca 3",
+        "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification"
+      }
+    ]
+  },
+  "PRJNA638614": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA638614&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "SRR11974624",
+        "study_accession": "PRJNA638614",
+        "sample_accession": "SAMN15198415",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "Tyson, pre panning B",
+        "study_title": "Alpaca nanobodies against SARS-CoV-2: Tyson"
+      },
+      {
+        "run_accession": "SRR11974622",
+        "study_accession": "PRJNA638614",
+        "sample_accession": "SAMN15198417",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "Tyson, post RBD-flag pan 2",
+        "study_title": "Alpaca nanobodies against SARS-CoV-2: Tyson"
+      },
+      {
+        "run_accession": "SRR11974623",
+        "study_accession": "PRJNA638614",
+        "sample_accession": "SAMN15198416",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "Tyson, post RBD-flag pan 1",
+        "study_title": "Alpaca nanobodies against SARS-CoV-2: Tyson"
+      },
+      {
+        "run_accession": "SRR11974625",
+        "study_accession": "PRJNA638614",
+        "sample_accession": "SAMN15198414",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "Tyson, pre panning A",
+        "study_title": "Alpaca nanobodies against SARS-CoV-2: Tyson"
+      }
+    ]
+  },
+  "PRJDB2382": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJDB2382&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "DRR018582",
+        "study_accession": "PRJDB2382",
+        "sample_accession": "SAMD00010829",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "alpaca VHH phage library",
+        "study_title": "Isolation of antigen-specific alpaca (Lama pacos) VHH antibodies by biopanning"
+      },
+      {
+        "run_accession": "DRR018583",
+        "study_accession": "PRJDB2382",
+        "sample_accession": "SAMD00010829",
+        "scientific_name": "Vicugna pacos",
+        "sample_title": "alpaca VHH phage library",
+        "study_title": "Isolation of antigen-specific alpaca (Lama pacos) VHH antibodies by biopanning"
+      }
+    ]
+  },
+  "PRJEB25673": {
+    "url": "https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJEB25673&result=read_run&fields=run_accession%2Cstudy_accession%2Csample_accession%2Cscientific_name%2Csample_title%2Cstudy_title&format=json",
+    "data": [
+      {
+        "run_accession": "ERR2447058",
+        "study_accession": "PRJEB25673",
+        "sample_accession": "SAMEA104719786",
+        "scientific_name": "Escherichia coli MC1061",
+        "sample_title": "Application3_NI4idx6",
+        "study_title": "Engineered Peptide Barcodes for In-Depth Analyses of Binding Protein Ensembles"
+      },
+      {
+        "run_accession": "ERR2447056",
+        "study_accession": "PRJEB25673",
+        "sample_accession": "SAMEA104719784",
+        "scientific_name": "Escherichia coli MC1061",
+        "sample_title": "Application2_NI5idx4",
+        "study_title": "Engineered Peptide Barcodes for In-Depth Analyses of Binding Protein Ensembles"
+      },
+      {
+        "run_accession": "ERR2447057",
+        "study_accession": "PRJEB25673",
+        "sample_accession": "SAMEA104719785",
+        "scientific_name": "Escherichia coli MC1061",
+        "sample_title": "Application2_NI5idx5",
+        "study_title": "Engineered Peptide Barcodes for In-Depth Analyses of Binding Protein Ensembles"
+      },
+      {
+        "run_accession": "ERR2447055",
+        "study_accession": "PRJEB25673",
+        "sample_accession": "SAMEA104719783",
+        "scientific_name": "Escherichia coli MC1061",
+        "sample_title": "Application1_NL3idx6",
+        "study_title": "Engineered Peptide Barcodes for In-Depth Analyses of Binding Protein Ensembles"
+      }
+    ]
+  }
+}

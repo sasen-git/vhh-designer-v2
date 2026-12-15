@@ -1,0 +1,269 @@
+{
+  "original_six_E22_fits_reproduced": true,
+  "partition_sums_verified": true,
+  "no_9G13": true,
+  "coordinate_identity_verified": true,
+  "batched_vs_original_checks": [
+    {
+      "site": 57,
+      "stage": "primary",
+      "first_outcome": "neither charged|any",
+      "old_effect": 24.323869631312984,
+      "batch_effect": 24.323869631312984
+    },
+    {
+      "site": 57,
+      "stage": "baseline",
+      "first_outcome": "all|any",
+      "old_effect": 26.574218760109652,
+      "batch_effect": 26.574218760109616
+    },
+    {
+      "site": 57,
+      "stage": "atom",
+      "first_outcome": "site BB / loop BB|any",
+      "old_effect": 1.4342701624718637,
+      "batch_effect": 1.434270162471863
+    },
+    {
+      "site": 57,
+      "stage": "ionic_4",
+      "first_outcome": "ionic 4|any",
+      "old_effect": -0.42605043752996924,
+      "batch_effect": -0.426050437529969
+    },
+    {
+      "site": 57,
+      "stage": "ionic_3",
+      "first_outcome": "ionic 3|any",
+      "old_effect": -0.4260504375299694,
+      "batch_effect": -0.4260504375299694
+    },
+    {
+      "site": 57,
+      "stage": "ionic_3.5",
+      "first_outcome": "ionic 3.5|any",
+      "old_effect": -0.4260504375299694,
+      "batch_effect": -0.4260504375299694
+    },
+    {
+      "site": 57,
+      "stage": "opportunity",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.0852628267684358,
+      "batch_effect": 0.0852628267684358
+    },
+    {
+      "site": 57,
+      "stage": "opportunity",
+      "first_outcome": "one charged|count",
+      "old_effect": -0.0089969947631671,
+      "batch_effect": -0.0089969947631671
+    },
+    {
+      "site": 57,
+      "stage": "opportunity",
+      "first_outcome": "histidine involved|count",
+      "old_effect": -0.0072059678720197305,
+      "batch_effect": -0.0072059678720197305
+    },
+    {
+      "site": 57,
+      "stage": "opportunity",
+      "first_outcome": "opposite charge|count",
+      "old_effect": -0.015081782127217336,
+      "batch_effect": -0.015081782127217336
+    },
+    {
+      "site": 57,
+      "stage": "opportunity",
+      "first_outcome": "like charge|count",
+      "old_effect": 0.012854802095956207,
+      "batch_effect": 0.012854802095956207
+    },
+    {
+      "site": 57,
+      "stage": "identity_S",
+      "first_outcome": "all|count",
+      "old_effect": 0.7302695930791813,
+      "batch_effect": 0.7302695930791813
+    },
+    {
+      "site": 57,
+      "stage": "cutoff4",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.2686734098288193,
+      "batch_effect": 0.26867340982881943
+    },
+    {
+      "site": 57,
+      "stage": "cutoff5",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.43950140734252846,
+      "batch_effect": 0.4395014073425285
+    },
+    {
+      "site": 57,
+      "stage": "no_extra",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.319606664564781,
+      "batch_effect": 0.3196066645647809
+    },
+    {
+      "site": 57,
+      "stage": "complete_heavy",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.46308707854239695,
+      "batch_effect": 0.4630870785423968
+    },
+    {
+      "site": 57,
+      "stage": "strict_ancestry",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.414040742877394,
+      "batch_effect": 0.4140407428773938
+    },
+    {
+      "site": 66,
+      "stage": "primary",
+      "first_outcome": "neither charged|any",
+      "old_effect": 14.74595658456276,
+      "batch_effect": 14.745956584562766
+    },
+    {
+      "site": 66,
+      "stage": "baseline",
+      "first_outcome": "all|any",
+      "old_effect": 20.562138200112734,
+      "batch_effect": 20.562138200112734
+    },
+    {
+      "site": 66,
+      "stage": "atom",
+      "first_outcome": "site BB / loop BB|any",
+      "old_effect": 0.0,
+      "batch_effect": 0.0
+    },
+    {
+      "site": 66,
+      "stage": "ionic_4",
+      "first_outcome": "ionic 4|any",
+      "old_effect": 3.926731553573094,
+      "batch_effect": 3.926731553573093
+    },
+    {
+      "site": 66,
+      "stage": "ionic_3",
+      "first_outcome": "ionic 3|any",
+      "old_effect": 2.3628411928767727,
+      "batch_effect": 2.3628411928767736
+    },
+    {
+      "site": 66,
+      "stage": "ionic_3.5",
+      "first_outcome": "ionic 3.5|any",
+      "old_effect": 3.926731553573094,
+      "batch_effect": 3.926731553573093
+    },
+    {
+      "site": 66,
+      "stage": "opportunity",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.15607254288294817,
+      "batch_effect": 0.15607254288294817
+    },
+    {
+      "site": 66,
+      "stage": "opportunity",
+      "first_outcome": "one charged|count",
+      "old_effect": -0.11629878090745213,
+      "batch_effect": -0.11629878090745213
+    },
+    {
+      "site": 66,
+      "stage": "opportunity",
+      "first_outcome": "histidine involved|count",
+      "old_effect": -0.0042189894277745305,
+      "batch_effect": -0.0042189894277745305
+    },
+    {
+      "site": 66,
+      "stage": "opportunity",
+      "first_outcome": "opposite charge|count",
+      "old_effect": 0.041143582104101226,
+      "batch_effect": 0.041143582104101226
+    },
+    {
+      "site": 66,
+      "stage": "opportunity",
+      "first_outcome": "like charge|count",
+      "old_effect": 0.0,
+      "batch_effect": 0.0
+    },
+    {
+      "site": 66,
+      "stage": "identity_Y",
+      "first_outcome": "all|count",
+      "old_effect": 0.9385345614065801,
+      "batch_effect": 0.9385345614065796
+    },
+    {
+      "site": 66,
+      "stage": "identity_N",
+      "first_outcome": "all|count",
+      "old_effect": 1.2130201895344046,
+      "batch_effect": 1.2130201895344048
+    },
+    {
+      "site": 66,
+      "stage": "cutoff4",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.28407902418396747,
+      "batch_effect": 0.28407902418396735
+    },
+    {
+      "site": 66,
+      "stage": "cutoff5",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.5282024247489276,
+      "batch_effect": 0.5282024247489278
+    },
+    {
+      "site": 66,
+      "stage": "no_extra",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.5402889824708549,
+      "batch_effect": 0.5402889824708549
+    },
+    {
+      "site": 66,
+      "stage": "complete_heavy",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.5441242523543843,
+      "batch_effect": 0.544124252354384
+    },
+    {
+      "site": 66,
+      "stage": "strict_ancestry",
+      "first_outcome": "neither charged|count",
+      "old_effect": 0.5642055624154927,
+      "batch_effect": 0.5642055624154925
+    }
+  ],
+  "test_families": {
+    "atom_24": 24,
+    "baseline": 6,
+    "identity_12": 12,
+    "ionic_6": 6,
+    "ionic_threshold_sensitivity_12": 12,
+    "opportunity_10": 10,
+    "primary_36": 36,
+    "sensitivity_50": 50
+  },
+  "inputs": {
+    "data_library/derived/compatibility-followup-20261130/structures.parquet": "6924892a07fe7be9b174b86546d598ea67039343b753782b5bf16af4f190f217",
+    "data_library/derived/compatibility-followup-20261130/contact_observations.parquet": "0dc3d5d4535fadf41044d076afa4b69bc0fc579c70ea110422365550af2ef649",
+    "data_library/derived/cdr3-support-v1/experimental_structures.jsonl": "e6efb8324ee16422a67bb384017deeada06766e395d5edf63af85e509c011278",
+    "analysis/contact_mechanisms_20261202/PROTOCOL.md": "c5f26620de244f48218aff6d46bb5fc09805dd49c583a8ae9278947f0a95e404"
+  }
+}

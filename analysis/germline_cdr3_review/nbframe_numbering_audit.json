@@ -1,0 +1,669 @@
+{
+  "date": "2026-11-27",
+  "antpack_version": "0.3.8.6.3",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119344/",
+  "paper_table": 7,
+  "inputs": [
+    {
+      "file": "analysis/germline_relationships/results/visual_examples.json",
+      "sha256": "0591d72de6e5ef06cddc9ca411b8a46cfd52b1c3be305f6ab7fc2efd2370b8e3"
+    },
+    {
+      "file": "analysis/germline_tab_handoff/germline_tab_data.json",
+      "sha256": "4a40b044677c5b1cc904082d96f391fc64131d34b309e7833b6d5efdfae7644a"
+    }
+  ],
+  "unique_examples": 12,
+  "feature_states": 20,
+  "unique_feature_sites": 10,
+  "imgt_outside_cdr3_states": 18,
+  "imgt_outside_cdr3_sites": 9,
+  "conclusion": "In every checked example, AHo107 maps to IMGT105, the first IMGT CDR3 residue. This is a boundary-definition difference, not a claim that the published conformation predictor is invalid.",
+  "scope": "Portable real project examples only; not a full-repertoire mapping audit or model-performance benchmark.",
+  "records": [
+    {
+      "sequence_sha256": "0000045e5882e2f32fb8b8090ce4e9221f13da54abf99dfc2053204ca540e616",
+      "length": 125,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.variants[0]"
+        },
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.species_examples[0]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "Q"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "R"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "00016212e885027fdfdbabf325a5062dc85d24d84bb60ed1e4672515fa1dc551",
+      "length": 122,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.variants[1]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "E"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "A"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "V"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "I"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "00006c2a610dcaabf64307c892ba083f1e885483bcdb3aad7cdb35e798b489a6",
+      "length": 125,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.variants[2]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "G"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "S"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "I"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "00007eca25cfed88abb08281e6c353a402f68a9d15cb59f3690c51a00c1d8151",
+      "length": 127,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.variants[3]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "A"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "00bfc156df0753234fcb7eec513b3568027dafe2733f4e415f8c1147ce6523ce",
+      "length": 118,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[0]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "N"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "0067c3a8a32a6f729c35253119553e1a1b1a29b53eee1f65b15f0a1c4f36f960",
+      "length": 119,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[1]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "N"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "004eba597498931c2160c68c1a159a8f61968bc0d9ae6d891d6033c0a30b906c",
+      "length": 122,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[2]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "N"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "0223fbd82ee5fa01e8f9deba7af350ee9bf0b07b407a35f97745c0c1e61043e4",
+      "length": 123,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[3]"
+        },
+        {
+          "file": "analysis/germline_tab_handoff/germline_tab_data.json",
+          "pointer": "root.worked_example"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "012df3a28b4d1544b9a38bcb55feb93ca504267bab90cf2b6bff2fa5b4c40b29",
+      "length": 125,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[4]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "000fa52d2c97a48449f186e013ab783cdb08aeb9392da7b16a474bf5ad95ab6a",
+      "length": 126,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[5]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "006982a28fc25b79f3217f9f4252e9f196917d5a805f523d8706f746b070efb9",
+      "length": 128,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.loops[6]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "G"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "A"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "A"
+        }
+      },
+      "all_expected_mappings_match": true
+    },
+    {
+      "sequence_sha256": "000250fb50f7ba1ddde5d4e0fa422f72c03c222b16a76cf466bb2838739352eb",
+      "length": 128,
+      "sources": [
+        {
+          "file": "analysis/germline_relationships/results/visual_examples.json",
+          "pointer": "root.species_examples[1]"
+        }
+      ],
+      "mapping": {
+        "12": {
+          "imgt": "12",
+          "aa": "L"
+        },
+        "15": {
+          "imgt": "15",
+          "aa": "P"
+        },
+        "17": {
+          "imgt": "17",
+          "aa": "A"
+        },
+        "44": {
+          "imgt": "42",
+          "aa": "F"
+        },
+        "51": {
+          "imgt": "49",
+          "aa": "E"
+        },
+        "54": {
+          "imgt": "52",
+          "aa": "G"
+        },
+        "56": {
+          "imgt": "54",
+          "aa": "S"
+        },
+        "85": {
+          "imgt": "83",
+          "aa": "D"
+        },
+        "103": {
+          "imgt": "101",
+          "aa": "V"
+        },
+        "107": {
+          "imgt": "105",
+          "aa": "V"
+        }
+      },
+      "all_expected_mappings_match": true
+    }
+  ]
+}

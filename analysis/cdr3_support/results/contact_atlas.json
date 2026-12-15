@@ -1,0 +1,616 @@
+{
+  "n": 674,
+  "summary": [
+    {
+      "group": "all",
+      "n": 674,
+      "supporting_sites": {
+        "mean": 16.876854599406528,
+        "median": 17.0,
+        "p10": 12.0,
+        "p90": 22.0
+      },
+      "contacted_cdr3_residues": {
+        "mean": 11.09792284866469,
+        "median": 11.0,
+        "p10": 6.0,
+        "p90": 15.0
+      },
+      "contact_edges": {
+        "mean": 36.91839762611276,
+        "median": 38.0,
+        "p10": 23.0,
+        "p90": 51.0
+      },
+      "cdr3_contact_fraction": {
+        "mean": 0.6688524700540722,
+        "median": 0.6666666666666666,
+        "p10": 0.5,
+        "p90": 0.8235294117647058
+      },
+      "CDR1_sites": {
+        "mean": 4.019287833827893,
+        "median": 4.0,
+        "p10": 3.0,
+        "p90": 6.0
+      },
+      "CDR2_sites": {
+        "mean": 2.0118694362017804,
+        "median": 1.5,
+        "p10": 0.0,
+        "p90": 5.0
+      },
+      "framework_sites": {
+        "mean": 10.845697329376854,
+        "median": 11.0,
+        "p10": 7.0,
+        "p90": 15.0
+      },
+      "opposite_charge_edges": {
+        "mean": 0.40059347181008903,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "ionic_edges": {
+        "mean": 0.19881305637982197,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "has_ionic_contact_fraction": 0.17062314540059348,
+      "chemistry_edge_counts": {
+        "neither charged": 19429,
+        "one charged": 4425,
+        "histidine involved": 592,
+        "opposite charge": 270,
+        "like charge": 167
+      },
+      "atom_type_counts": {
+        "backbone\u2013sidechain": 10151,
+        "sidechain\u2013sidechain": 9128,
+        "backbone\u2013backbone": 5604
+      },
+      "ionic_contact_edge_fraction": 0.005385202748864687
+    },
+    {
+      "group": "13\u201316",
+      "n": 196,
+      "supporting_sites": {
+        "mean": 15.08673469387755,
+        "median": 15.0,
+        "p10": 11.0,
+        "p90": 19.0
+      },
+      "contacted_cdr3_residues": {
+        "mean": 9.372448979591837,
+        "median": 10.0,
+        "p10": 6.0,
+        "p90": 12.0
+      },
+      "contact_edges": {
+        "mean": 31.632653061224488,
+        "median": 32.0,
+        "p10": 22.0,
+        "p90": 41.0
+      },
+      "cdr3_contact_fraction": {
+        "mean": 0.6376618916797488,
+        "median": 0.6428571428571429,
+        "p10": 0.46153846153846156,
+        "p90": 0.8125
+      },
+      "CDR1_sites": {
+        "mean": 4.168367346938775,
+        "median": 4.0,
+        "p10": 2.0,
+        "p90": 6.0
+      },
+      "CDR2_sites": {
+        "mean": 1.1683673469387754,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 4.0
+      },
+      "framework_sites": {
+        "mean": 9.75,
+        "median": 9.0,
+        "p10": 7.0,
+        "p90": 13.0
+      },
+      "opposite_charge_edges": {
+        "mean": 0.336734693877551,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "ionic_edges": {
+        "mean": 0.20918367346938777,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "has_ionic_contact_fraction": 0.17857142857142858,
+      "chemistry_edge_counts": {
+        "neither charged": 4785,
+        "one charged": 1100,
+        "histidine involved": 209,
+        "opposite charge": 66,
+        "like charge": 40
+      },
+      "atom_type_counts": {
+        "sidechain\u2013sidechain": 2378,
+        "backbone\u2013sidechain": 2251,
+        "backbone\u2013backbone": 1571
+      },
+      "ionic_contact_edge_fraction": 0.0066129032258064515
+    },
+    {
+      "group": "17\u201320",
+      "n": 272,
+      "supporting_sites": {
+        "mean": 18.830882352941178,
+        "median": 19.0,
+        "p10": 15.0,
+        "p90": 23.0
+      },
+      "contacted_cdr3_residues": {
+        "mean": 12.915441176470589,
+        "median": 13.0,
+        "p10": 10.0,
+        "p90": 16.0
+      },
+      "contact_edges": {
+        "mean": 42.68014705882353,
+        "median": 43.0,
+        "p10": 33.0,
+        "p90": 53.0
+      },
+      "cdr3_contact_fraction": {
+        "mean": 0.7029927760577915,
+        "median": 0.7140522875816994,
+        "p10": 0.5294117647058824,
+        "p90": 0.8333333333333334
+      },
+      "CDR1_sites": {
+        "mean": 3.9044117647058822,
+        "median": 4.0,
+        "p10": 3.0,
+        "p90": 5.0
+      },
+      "CDR2_sites": {
+        "mean": 2.9080882352941178,
+        "median": 3.0,
+        "p10": 0.0,
+        "p90": 5.0
+      },
+      "framework_sites": {
+        "mean": 12.018382352941176,
+        "median": 12.0,
+        "p10": 10.0,
+        "p90": 15.0
+      },
+      "opposite_charge_edges": {
+        "mean": 0.5073529411764706,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 2.0
+      },
+      "ionic_edges": {
+        "mean": 0.22426470588235295,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "has_ionic_contact_fraction": 0.1948529411764706,
+      "chemistry_edge_counts": {
+        "neither charged": 9125,
+        "one charged": 2059,
+        "histidine involved": 208,
+        "opposite charge": 138,
+        "like charge": 79
+      },
+      "atom_type_counts": {
+        "backbone\u2013sidechain": 5041,
+        "sidechain\u2013sidechain": 4129,
+        "backbone\u2013backbone": 2439
+      },
+      "ionic_contact_edge_fraction": 0.005254543888362478
+    },
+    {
+      "group": "9\u201312",
+      "n": 118,
+      "supporting_sites": {
+        "mean": 12.533898305084746,
+        "median": 13.0,
+        "p10": 10.0,
+        "p90": 16.0
+      },
+      "contacted_cdr3_residues": {
+        "mean": 6.8559322033898304,
+        "median": 7.0,
+        "p10": 5.0,
+        "p90": 8.0
+      },
+      "contact_edges": {
+        "mean": 24.38135593220339,
+        "median": 24.0,
+        "p10": 18.700000000000003,
+        "p90": 30.299999999999997
+      },
+      "cdr3_contact_fraction": {
+        "mean": 0.6410160931347373,
+        "median": 0.6363636363636364,
+        "p10": 0.5,
+        "p90": 0.7844444444444444
+      },
+      "CDR1_sites": {
+        "mean": 3.9491525423728815,
+        "median": 4.0,
+        "p10": 2.0,
+        "p90": 6.0
+      },
+      "CDR2_sites": {
+        "mean": 0.23728813559322035,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "framework_sites": {
+        "mean": 8.347457627118644,
+        "median": 8.0,
+        "p10": 7.0,
+        "p90": 10.299999999999997
+      },
+      "opposite_charge_edges": {
+        "mean": 0.1440677966101695,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "ionic_edges": {
+        "mean": 0.1016949152542373,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "has_ionic_contact_fraction": 0.09322033898305085,
+      "chemistry_edge_counts": {
+        "neither charged": 2159,
+        "one charged": 587,
+        "histidine involved": 90,
+        "like charge": 24,
+        "opposite charge": 17
+      },
+      "atom_type_counts": {
+        "sidechain\u2013sidechain": 1138,
+        "backbone\u2013sidechain": 936,
+        "backbone\u2013backbone": 803
+      },
+      "ionic_contact_edge_fraction": 0.004171011470281543
+    },
+    {
+      "group": "21\u201326",
+      "n": 88,
+      "supporting_sites": {
+        "mean": 20.647727272727273,
+        "median": 21.0,
+        "p10": 17.0,
+        "p90": 24.0
+      },
+      "contacted_cdr3_residues": {
+        "mean": 15.011363636363637,
+        "median": 15.0,
+        "p10": 12.0,
+        "p90": 18.0
+      },
+      "contact_edges": {
+        "mean": 47.69318181818182,
+        "median": 48.0,
+        "p10": 39.0,
+        "p90": 56.3
+      },
+      "cdr3_contact_fraction": {
+        "mean": 0.6701238632908594,
+        "median": 0.6666666666666666,
+        "p10": 0.5592885375494071,
+        "p90": 0.7727272727272727
+      },
+      "CDR1_sites": {
+        "mean": 4.136363636363637,
+        "median": 4.0,
+        "p10": 3.0,
+        "p90": 5.0
+      },
+      "CDR2_sites": {
+        "mean": 3.5,
+        "median": 3.0,
+        "p10": 1.0,
+        "p90": 6.0
+      },
+      "framework_sites": {
+        "mean": 13.011363636363637,
+        "median": 13.0,
+        "p10": 10.0,
+        "p90": 16.0
+      },
+      "opposite_charge_edges": {
+        "mean": 0.5568181818181818,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 2.0
+      },
+      "ionic_edges": {
+        "mean": 0.22727272727272727,
+        "median": 0.0,
+        "p10": 0.0,
+        "p90": 1.0
+      },
+      "has_ionic_contact_fraction": 0.18181818181818182,
+      "chemistry_edge_counts": {
+        "neither charged": 3360,
+        "one charged": 679,
+        "histidine involved": 85,
+        "opposite charge": 49,
+        "like charge": 24
+      },
+      "atom_type_counts": {
+        "backbone\u2013sidechain": 1923,
+        "sidechain\u2013sidechain": 1483,
+        "backbone\u2013backbone": 791
+      },
+      "ionic_contact_edge_fraction": 0.004765308553728854
+    }
+  ],
+  "conditional_curve": {
+    "length": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "p10": [
+      11.655188904830226,
+      10.73792443806791,
+      10.213773314203731,
+      10.082735533237686,
+      10.344811095169776,
+      11.0,
+      12.017694882831181,
+      13.0,
+      13.824485891917742,
+      14.491152558584409,
+      15.0,
+      15.351028216164515,
+      15.562091503267974,
+      15.691216323927947,
+      15.742866252191934,
+      15.71704128805994,
+      15.613741431531963,
+      15.432966682608003
+    ],
+    "median": [
+      13.768184248549016,
+      13.0,
+      12.639089450870589,
+      12.685452601160787,
+      13.13908945087059,
+      14.0,
+      15.23803498689828,
+      16.461254010105876,
+      17.549060023019845,
+      18.50145302564019,
+      19.318433017966907,
+      20.0,
+      20.53164004146837,
+      20.866182868990965,
+      21.0,
+      20.93309143449548,
+      20.66545717247741,
+      20.19709721394578
+    ],
+    "p90": [
+      18.23447255997371,
+      16.93103023332238,
+      16.186206046664477,
+      16.0,
+      16.37241209332895,
+      17.303442326651332,
+      18.74967137693066,
+      20.14664804469274,
+      21.320695037791655,
+      22.271812356227407,
+      23.0,
+      23.505257969109433,
+      23.812068682221494,
+      24.0,
+      24.075172527111402,
+      24.037586263555703,
+      23.887241209332895,
+      23.624137364442987
+    ]
+  },
+  "validation": {
+    "n": 674,
+    "publication_cdr3_groups": 437,
+    "median_predictor_mae": 2.22320087361843,
+    "no_length_baseline_mae": 3.2930275292975515,
+    "quantile_crossing": false,
+    "held_out_interval_coverage": 0.8103344659408733,
+    "held_out_mean_interval_width": 7.344228306722248
+  },
+  "top_ionic_pairs": [
+    {
+      "other_position": "50",
+      "other_aa": "R",
+      "cdr3_aa": "E",
+      "domains": 20,
+      "edges": 20
+    },
+    {
+      "other_position": "50",
+      "other_aa": "R",
+      "cdr3_aa": "D",
+      "domains": 19,
+      "edges": 19
+    },
+    {
+      "other_position": "66",
+      "other_aa": "D",
+      "cdr3_aa": "R",
+      "domains": 13,
+      "edges": 13
+    },
+    {
+      "other_position": "49",
+      "other_aa": "E",
+      "cdr3_aa": "R",
+      "domains": 6,
+      "edges": 6
+    },
+    {
+      "other_position": "55",
+      "other_aa": "R",
+      "cdr3_aa": "D",
+      "domains": 5,
+      "edges": 5
+    },
+    {
+      "other_position": "57",
+      "other_aa": "R",
+      "cdr3_aa": "D",
+      "domains": 4,
+      "edges": 4
+    },
+    {
+      "other_position": "38",
+      "other_aa": "R",
+      "cdr3_aa": "D",
+      "domains": 4,
+      "edges": 4
+    },
+    {
+      "other_position": "38",
+      "other_aa": "D",
+      "cdr3_aa": "R",
+      "domains": 4,
+      "edges": 5
+    },
+    {
+      "other_position": "49",
+      "other_aa": "E",
+      "cdr3_aa": "K",
+      "domains": 3,
+      "edges": 3
+    },
+    {
+      "other_position": "55",
+      "other_aa": "R",
+      "cdr3_aa": "E",
+      "domains": 3,
+      "edges": 3
+    },
+    {
+      "other_position": "38",
+      "other_aa": "R",
+      "cdr3_aa": "E",
+      "domains": 3,
+      "edges": 3
+    },
+    {
+      "other_position": "37",
+      "other_aa": "D",
+      "cdr3_aa": "R",
+      "domains": 3,
+      "edges": 3
+    },
+    {
+      "other_position": "36",
+      "other_aa": "D",
+      "cdr3_aa": "R",
+      "domains": 3,
+      "edges": 3
+    },
+    {
+      "other_position": "28",
+      "other_aa": "R",
+      "cdr3_aa": "D",
+      "domains": 2,
+      "edges": 2
+    },
+    {
+      "other_position": "59",
+      "other_aa": "D",
+      "cdr3_aa": "R",
+      "domains": 2,
+      "edges": 2
+    },
+    {
+      "other_position": "69",
+      "other_aa": "D",
+      "cdr3_aa": "K",
+      "domains": 2,
+      "edges": 2
+    },
+    {
+      "other_position": "57",
+      "other_aa": "R",
+      "cdr3_aa": "E",
+      "domains": 2,
+      "edges": 2
+    },
+    {
+      "other_position": "35",
+      "other_aa": "D",
+      "cdr3_aa": "R",
+      "domains": 2,
+      "edges": 2
+    },
+    {
+      "other_position": "36",
+      "other_aa": "R",
+      "cdr3_aa": "D",
+      "domains": 2,
+      "edges": 2
+    },
+    {
+      "other_position": "28",
+      "other_aa": "R",
+      "cdr3_aa": "E",
+      "domains": 2,
+      "edges": 2
+    }
+  ],
+  "cutoff_sensitivity": [
+    {
+      "cutoff": 4.0,
+      "median_sites": 14.0,
+      "mean_sites": 14.461424332344214
+    },
+    {
+      "cutoff": 4.5,
+      "median_sites": 17.0,
+      "mean_sites": 16.876854599406528
+    },
+    {
+      "cutoff": 5.0,
+      "median_sites": 19.0,
+      "mean_sites": 19.090504451038576
+    }
+  ],
+  "qualification": "Observed, nonlocal residue contacts in selected solved structures. Not a required minimum, folding score, energy calculation or bond-strength estimate. Opposite residue charges alone do not establish ionic contact."
+}

@@ -1,0 +1,2 @@
+instance,assembly_status,source,primary_publication,issue,same_length_pair_result_affected
+pdb_00009g13-A,known VHH-swapped dimer,https://www.rcsb.org/structure/9G13,https://www.nature.com/articles/s41467-025-58383-4,Single-chain contacts omit support from the partner VHH; not an ordinary isolated extended loop.,False

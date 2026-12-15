@@ -1,0 +1,5960 @@
+{
+  "note": "Real observed sequences. No structure coordinates, bond assignment, or folded-state prediction is supplied. No experimental example found in the searched 2026-11-22 SAbDab2 snapshot for these exact family/state combinations.",
+  "sequences": [
+    {
+      "id": "sequence_LERG55A",
+      "sequence_id": "0002002f72fdf727ba9579c4d4994a02984cc7d421e598745eff53d2107860ea",
+      "tetrad": "LERG",
+      "site55": "A",
+      "programme": "Wang_Zhang",
+      "study": "PRJNA1148326",
+      "cdr1": "GLTWFDCYA",
+      "cdr2": "INGRLVKV",
+      "cdr3": "AAGPNPSMVAGAQFGTVMQY",
+      "cdr3_length": 20,
+      "experimental_structure_available": false,
+      "predicted_structure_available": false,
+      "selection": "Smallest sequence ID among existing selected-state model representatives; illustrative, not a consensus or a population representative.",
+      "sequence": "EVRLVESGGGLVQAGGSLRLSCVVAGLTWFDCYAVGWLRQAPGKEREGVSAINGRLVKVWYADSVNGRFTISRDNAMRTVHLQMDSLEPDDTAVYFCAAGPNPSMVAGAQFGTVMQYWGKGIQVTVSQ",
+      "source_mask": 1,
+      "source_observation_count": 1,
+      "annotation_conflict": false,
+      "residues": [
+        {
+          "uid": "sequence_LERG55A:1",
+          "seq_index": 0,
+          "imgt": "1",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:2",
+          "seq_index": 1,
+          "imgt": "2",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:3",
+          "seq_index": 2,
+          "imgt": "3",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:4",
+          "seq_index": 3,
+          "imgt": "4",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:5",
+          "seq_index": 4,
+          "imgt": "5",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:6",
+          "seq_index": 5,
+          "imgt": "6",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:7",
+          "seq_index": 6,
+          "imgt": "7",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:8",
+          "seq_index": 7,
+          "imgt": "8",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:9",
+          "seq_index": 8,
+          "imgt": "9",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:10",
+          "seq_index": 9,
+          "imgt": "11",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:11",
+          "seq_index": 10,
+          "imgt": "12",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:12",
+          "seq_index": 11,
+          "imgt": "13",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:13",
+          "seq_index": 12,
+          "imgt": "14",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:14",
+          "seq_index": 13,
+          "imgt": "15",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:15",
+          "seq_index": 14,
+          "imgt": "16",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:16",
+          "seq_index": 15,
+          "imgt": "17",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:17",
+          "seq_index": 16,
+          "imgt": "18",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:18",
+          "seq_index": 17,
+          "imgt": "19",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:19",
+          "seq_index": 18,
+          "imgt": "20",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:20",
+          "seq_index": 19,
+          "imgt": "21",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:21",
+          "seq_index": 20,
+          "imgt": "22",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:22",
+          "seq_index": 21,
+          "imgt": "23",
+          "aa": "C",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:23",
+          "seq_index": 22,
+          "imgt": "24",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:24",
+          "seq_index": 23,
+          "imgt": "25",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:25",
+          "seq_index": 24,
+          "imgt": "26",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:26",
+          "seq_index": 25,
+          "imgt": "27",
+          "aa": "G",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:27",
+          "seq_index": 26,
+          "imgt": "28",
+          "aa": "L",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:28",
+          "seq_index": 27,
+          "imgt": "29",
+          "aa": "T",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:29",
+          "seq_index": 28,
+          "imgt": "30",
+          "aa": "W",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:30",
+          "seq_index": 29,
+          "imgt": "31",
+          "aa": "F",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:31",
+          "seq_index": 30,
+          "imgt": "35",
+          "aa": "D",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:32",
+          "seq_index": 31,
+          "imgt": "36",
+          "aa": "C",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:33",
+          "seq_index": 32,
+          "imgt": "37",
+          "aa": "Y",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:34",
+          "seq_index": 33,
+          "imgt": "38",
+          "aa": "A",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:35",
+          "seq_index": 34,
+          "imgt": "39",
+          "aa": "V",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:36",
+          "seq_index": 35,
+          "imgt": "40",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:37",
+          "seq_index": 36,
+          "imgt": "41",
+          "aa": "W",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:38",
+          "seq_index": 37,
+          "imgt": "42",
+          "aa": "L",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55A:39",
+          "seq_index": 38,
+          "imgt": "43",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:40",
+          "seq_index": 39,
+          "imgt": "44",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:41",
+          "seq_index": 40,
+          "imgt": "45",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:42",
+          "seq_index": 41,
+          "imgt": "46",
+          "aa": "P",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:43",
+          "seq_index": 42,
+          "imgt": "47",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:44",
+          "seq_index": 43,
+          "imgt": "48",
+          "aa": "K",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:45",
+          "seq_index": 44,
+          "imgt": "49",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55A:46",
+          "seq_index": 45,
+          "imgt": "50",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55A:47",
+          "seq_index": 46,
+          "imgt": "51",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:48",
+          "seq_index": 47,
+          "imgt": "52",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55A:49",
+          "seq_index": 48,
+          "imgt": "53",
+          "aa": "V",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:50",
+          "seq_index": 49,
+          "imgt": "54",
+          "aa": "S",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:51",
+          "seq_index": 50,
+          "imgt": "55",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:52",
+          "seq_index": 51,
+          "imgt": "56",
+          "aa": "I",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:53",
+          "seq_index": 52,
+          "imgt": "57",
+          "aa": "N",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:54",
+          "seq_index": 53,
+          "imgt": "58",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:55",
+          "seq_index": 54,
+          "imgt": "59",
+          "aa": "R",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:56",
+          "seq_index": 55,
+          "imgt": "62",
+          "aa": "L",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:57",
+          "seq_index": 56,
+          "imgt": "63",
+          "aa": "V",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:58",
+          "seq_index": 57,
+          "imgt": "64",
+          "aa": "K",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:59",
+          "seq_index": 58,
+          "imgt": "65",
+          "aa": "V",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:60",
+          "seq_index": 59,
+          "imgt": "66",
+          "aa": "W",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:61",
+          "seq_index": 60,
+          "imgt": "67",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:62",
+          "seq_index": 61,
+          "imgt": "68",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:63",
+          "seq_index": 62,
+          "imgt": "69",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:64",
+          "seq_index": 63,
+          "imgt": "70",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:65",
+          "seq_index": 64,
+          "imgt": "71",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:66",
+          "seq_index": 65,
+          "imgt": "72",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:67",
+          "seq_index": 66,
+          "imgt": "74",
+          "aa": "G",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:68",
+          "seq_index": 67,
+          "imgt": "75",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:69",
+          "seq_index": 68,
+          "imgt": "76",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:70",
+          "seq_index": 69,
+          "imgt": "77",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:71",
+          "seq_index": 70,
+          "imgt": "78",
+          "aa": "I",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:72",
+          "seq_index": 71,
+          "imgt": "79",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:73",
+          "seq_index": 72,
+          "imgt": "80",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:74",
+          "seq_index": 73,
+          "imgt": "81",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:75",
+          "seq_index": 74,
+          "imgt": "82",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:76",
+          "seq_index": 75,
+          "imgt": "83",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:77",
+          "seq_index": 76,
+          "imgt": "84",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:78",
+          "seq_index": 77,
+          "imgt": "85",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:79",
+          "seq_index": 78,
+          "imgt": "86",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:80",
+          "seq_index": 79,
+          "imgt": "87",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:81",
+          "seq_index": 80,
+          "imgt": "88",
+          "aa": "H",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:82",
+          "seq_index": 81,
+          "imgt": "89",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:83",
+          "seq_index": 82,
+          "imgt": "90",
+          "aa": "Q",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:84",
+          "seq_index": 83,
+          "imgt": "91",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:85",
+          "seq_index": 84,
+          "imgt": "92",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:86",
+          "seq_index": 85,
+          "imgt": "93",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:87",
+          "seq_index": 86,
+          "imgt": "94",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:88",
+          "seq_index": 87,
+          "imgt": "95",
+          "aa": "E",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:89",
+          "seq_index": 88,
+          "imgt": "96",
+          "aa": "P",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:90",
+          "seq_index": 89,
+          "imgt": "97",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:91",
+          "seq_index": 90,
+          "imgt": "98",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:92",
+          "seq_index": 91,
+          "imgt": "99",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:93",
+          "seq_index": 92,
+          "imgt": "100",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:94",
+          "seq_index": 93,
+          "imgt": "101",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:95",
+          "seq_index": 94,
+          "imgt": "102",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:96",
+          "seq_index": 95,
+          "imgt": "103",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:97",
+          "seq_index": 96,
+          "imgt": "104",
+          "aa": "C",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:98",
+          "seq_index": 97,
+          "imgt": "105",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:99",
+          "seq_index": 98,
+          "imgt": "106",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:100",
+          "seq_index": 99,
+          "imgt": "107",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:101",
+          "seq_index": 100,
+          "imgt": "108",
+          "aa": "P",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:102",
+          "seq_index": 101,
+          "imgt": "109",
+          "aa": "N",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:103",
+          "seq_index": 102,
+          "imgt": "110",
+          "aa": "P",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:104",
+          "seq_index": 103,
+          "imgt": "111",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:105",
+          "seq_index": 104,
+          "imgt": "111A",
+          "aa": "M",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:106",
+          "seq_index": 105,
+          "imgt": "111B",
+          "aa": "V",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:107",
+          "seq_index": 106,
+          "imgt": "111C",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:108",
+          "seq_index": 107,
+          "imgt": "112D",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:109",
+          "seq_index": 108,
+          "imgt": "112C",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:110",
+          "seq_index": 109,
+          "imgt": "112B",
+          "aa": "Q",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:111",
+          "seq_index": 110,
+          "imgt": "112A",
+          "aa": "F",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:112",
+          "seq_index": 111,
+          "imgt": "112",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:113",
+          "seq_index": 112,
+          "imgt": "113",
+          "aa": "T",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:114",
+          "seq_index": 113,
+          "imgt": "114",
+          "aa": "V",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:115",
+          "seq_index": 114,
+          "imgt": "115",
+          "aa": "M",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:116",
+          "seq_index": 115,
+          "imgt": "116",
+          "aa": "Q",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:117",
+          "seq_index": 116,
+          "imgt": "117",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:118",
+          "seq_index": 117,
+          "imgt": "118",
+          "aa": "W",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:119",
+          "seq_index": 118,
+          "imgt": "119",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:120",
+          "seq_index": 119,
+          "imgt": "120",
+          "aa": "K",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:121",
+          "seq_index": 120,
+          "imgt": "121",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:122",
+          "seq_index": 121,
+          "imgt": "122",
+          "aa": "I",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:123",
+          "seq_index": 122,
+          "imgt": "123",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:124",
+          "seq_index": 123,
+          "imgt": "124",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:125",
+          "seq_index": 124,
+          "imgt": "125",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:126",
+          "seq_index": 125,
+          "imgt": "126",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:127",
+          "seq_index": 126,
+          "imgt": "127",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55A:128",
+          "seq_index": 127,
+          "imgt": "128",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        }
+      ]
+    },
+    {
+      "id": "sequence_LERG55C",
+      "sequence_id": "0000184490bc2a52db5c7d78f3bbb6a01aa504b8123d888cc07ef0f49133befe",
+      "tetrad": "LERG",
+      "site55": "C",
+      "programme": "Wang_Zhang",
+      "study": "PRJNA1148326",
+      "cdr1": "GFTLENHA",
+      "cdr2": "ITRSEVGSEGST",
+      "cdr3": "AAAPKCHRFFLDGLDDSVLDA",
+      "cdr3_length": 21,
+      "experimental_structure_available": false,
+      "predicted_structure_available": false,
+      "selection": "Smallest sequence ID among existing selected-state model representatives; illustrative, not a consensus or a population representative.",
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCQASGFTLENHAIGWLRQIPGKEREGISCITRSEVGSEGSTFYAYSVKGRCTISRGIPKNTVYLQMSCLKFEDTAVDSRAAAPKCHRFFLDGLDDSVLDARGQGTQVTVSS",
+      "source_mask": 1,
+      "source_observation_count": 1,
+      "annotation_conflict": false,
+      "residues": [
+        {
+          "uid": "sequence_LERG55C:1",
+          "seq_index": 0,
+          "imgt": "1",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:2",
+          "seq_index": 1,
+          "imgt": "2",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:3",
+          "seq_index": 2,
+          "imgt": "3",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:4",
+          "seq_index": 3,
+          "imgt": "4",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:5",
+          "seq_index": 4,
+          "imgt": "5",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:6",
+          "seq_index": 5,
+          "imgt": "6",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:7",
+          "seq_index": 6,
+          "imgt": "7",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:8",
+          "seq_index": 7,
+          "imgt": "8",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:9",
+          "seq_index": 8,
+          "imgt": "9",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:10",
+          "seq_index": 9,
+          "imgt": "11",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:11",
+          "seq_index": 10,
+          "imgt": "12",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:12",
+          "seq_index": 11,
+          "imgt": "13",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:13",
+          "seq_index": 12,
+          "imgt": "14",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:14",
+          "seq_index": 13,
+          "imgt": "15",
+          "aa": "P",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:15",
+          "seq_index": 14,
+          "imgt": "16",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:16",
+          "seq_index": 15,
+          "imgt": "17",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:17",
+          "seq_index": 16,
+          "imgt": "18",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:18",
+          "seq_index": 17,
+          "imgt": "19",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:19",
+          "seq_index": 18,
+          "imgt": "20",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:20",
+          "seq_index": 19,
+          "imgt": "21",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:21",
+          "seq_index": 20,
+          "imgt": "22",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:22",
+          "seq_index": 21,
+          "imgt": "23",
+          "aa": "C",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:23",
+          "seq_index": 22,
+          "imgt": "24",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:24",
+          "seq_index": 23,
+          "imgt": "25",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:25",
+          "seq_index": 24,
+          "imgt": "26",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:26",
+          "seq_index": 25,
+          "imgt": "27",
+          "aa": "G",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:27",
+          "seq_index": 26,
+          "imgt": "28",
+          "aa": "F",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:28",
+          "seq_index": 27,
+          "imgt": "29",
+          "aa": "T",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:29",
+          "seq_index": 28,
+          "imgt": "30",
+          "aa": "L",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:30",
+          "seq_index": 29,
+          "imgt": "35",
+          "aa": "E",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:31",
+          "seq_index": 30,
+          "imgt": "36",
+          "aa": "N",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:32",
+          "seq_index": 31,
+          "imgt": "37",
+          "aa": "H",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:33",
+          "seq_index": 32,
+          "imgt": "38",
+          "aa": "A",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:34",
+          "seq_index": 33,
+          "imgt": "39",
+          "aa": "I",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:35",
+          "seq_index": 34,
+          "imgt": "40",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:36",
+          "seq_index": 35,
+          "imgt": "41",
+          "aa": "W",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:37",
+          "seq_index": 36,
+          "imgt": "42",
+          "aa": "L",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55C:38",
+          "seq_index": 37,
+          "imgt": "43",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:39",
+          "seq_index": 38,
+          "imgt": "44",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:40",
+          "seq_index": 39,
+          "imgt": "45",
+          "aa": "I",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:41",
+          "seq_index": 40,
+          "imgt": "46",
+          "aa": "P",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:42",
+          "seq_index": 41,
+          "imgt": "47",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:43",
+          "seq_index": 42,
+          "imgt": "48",
+          "aa": "K",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:44",
+          "seq_index": 43,
+          "imgt": "49",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55C:45",
+          "seq_index": 44,
+          "imgt": "50",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55C:46",
+          "seq_index": 45,
+          "imgt": "51",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:47",
+          "seq_index": 46,
+          "imgt": "52",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_LERG55C:48",
+          "seq_index": 47,
+          "imgt": "53",
+          "aa": "I",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:49",
+          "seq_index": 48,
+          "imgt": "54",
+          "aa": "S",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:50",
+          "seq_index": 49,
+          "imgt": "55",
+          "aa": "C",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:51",
+          "seq_index": 50,
+          "imgt": "56",
+          "aa": "I",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:52",
+          "seq_index": 51,
+          "imgt": "57",
+          "aa": "T",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:53",
+          "seq_index": 52,
+          "imgt": "58",
+          "aa": "R",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:54",
+          "seq_index": 53,
+          "imgt": "59",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:55",
+          "seq_index": 54,
+          "imgt": "60",
+          "aa": "E",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:56",
+          "seq_index": 55,
+          "imgt": "60A",
+          "aa": "V",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:57",
+          "seq_index": 56,
+          "imgt": "61A",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:58",
+          "seq_index": 57,
+          "imgt": "61",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:59",
+          "seq_index": 58,
+          "imgt": "62",
+          "aa": "E",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:60",
+          "seq_index": 59,
+          "imgt": "63",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:61",
+          "seq_index": 60,
+          "imgt": "64",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:62",
+          "seq_index": 61,
+          "imgt": "65",
+          "aa": "T",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:63",
+          "seq_index": 62,
+          "imgt": "66",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:64",
+          "seq_index": 63,
+          "imgt": "67",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:65",
+          "seq_index": 64,
+          "imgt": "68",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:66",
+          "seq_index": 65,
+          "imgt": "69",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:67",
+          "seq_index": 66,
+          "imgt": "70",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:68",
+          "seq_index": 67,
+          "imgt": "71",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:69",
+          "seq_index": 68,
+          "imgt": "72",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:70",
+          "seq_index": 69,
+          "imgt": "74",
+          "aa": "G",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:71",
+          "seq_index": 70,
+          "imgt": "75",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:72",
+          "seq_index": 71,
+          "imgt": "76",
+          "aa": "C",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:73",
+          "seq_index": 72,
+          "imgt": "77",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:74",
+          "seq_index": 73,
+          "imgt": "78",
+          "aa": "I",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:75",
+          "seq_index": 74,
+          "imgt": "79",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:76",
+          "seq_index": 75,
+          "imgt": "80",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:77",
+          "seq_index": 76,
+          "imgt": "81",
+          "aa": "G",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:78",
+          "seq_index": 77,
+          "imgt": "82",
+          "aa": "I",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:79",
+          "seq_index": 78,
+          "imgt": "83",
+          "aa": "P",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:80",
+          "seq_index": 79,
+          "imgt": "84",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:81",
+          "seq_index": 80,
+          "imgt": "85",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:82",
+          "seq_index": 81,
+          "imgt": "86",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:83",
+          "seq_index": 82,
+          "imgt": "87",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:84",
+          "seq_index": 83,
+          "imgt": "88",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:85",
+          "seq_index": 84,
+          "imgt": "89",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:86",
+          "seq_index": 85,
+          "imgt": "90",
+          "aa": "Q",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:87",
+          "seq_index": 86,
+          "imgt": "91",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:88",
+          "seq_index": 87,
+          "imgt": "92",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:89",
+          "seq_index": 88,
+          "imgt": "93",
+          "aa": "C",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:90",
+          "seq_index": 89,
+          "imgt": "94",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:91",
+          "seq_index": 90,
+          "imgt": "95",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:92",
+          "seq_index": 91,
+          "imgt": "96",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:93",
+          "seq_index": 92,
+          "imgt": "97",
+          "aa": "E",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:94",
+          "seq_index": 93,
+          "imgt": "98",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:95",
+          "seq_index": 94,
+          "imgt": "99",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:96",
+          "seq_index": 95,
+          "imgt": "100",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:97",
+          "seq_index": 96,
+          "imgt": "101",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:98",
+          "seq_index": 97,
+          "imgt": "102",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:99",
+          "seq_index": 98,
+          "imgt": "103",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:100",
+          "seq_index": 99,
+          "imgt": "104",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:101",
+          "seq_index": 100,
+          "imgt": "105",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:102",
+          "seq_index": 101,
+          "imgt": "106",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:103",
+          "seq_index": 102,
+          "imgt": "107",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:104",
+          "seq_index": 103,
+          "imgt": "108",
+          "aa": "P",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:105",
+          "seq_index": 104,
+          "imgt": "109",
+          "aa": "K",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:106",
+          "seq_index": 105,
+          "imgt": "110",
+          "aa": "C",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:107",
+          "seq_index": 106,
+          "imgt": "111",
+          "aa": "H",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:108",
+          "seq_index": 107,
+          "imgt": "111A",
+          "aa": "R",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:109",
+          "seq_index": 108,
+          "imgt": "111B",
+          "aa": "F",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:110",
+          "seq_index": 109,
+          "imgt": "111C",
+          "aa": "F",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:111",
+          "seq_index": 110,
+          "imgt": "111D",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:112",
+          "seq_index": 111,
+          "imgt": "112D",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:113",
+          "seq_index": 112,
+          "imgt": "112C",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:114",
+          "seq_index": 113,
+          "imgt": "112B",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:115",
+          "seq_index": 114,
+          "imgt": "112A",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:116",
+          "seq_index": 115,
+          "imgt": "112",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:117",
+          "seq_index": 116,
+          "imgt": "113",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:118",
+          "seq_index": 117,
+          "imgt": "114",
+          "aa": "V",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:119",
+          "seq_index": 118,
+          "imgt": "115",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:120",
+          "seq_index": 119,
+          "imgt": "116",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:121",
+          "seq_index": 120,
+          "imgt": "117",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:122",
+          "seq_index": 121,
+          "imgt": "118",
+          "aa": "R",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:123",
+          "seq_index": 122,
+          "imgt": "119",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:124",
+          "seq_index": 123,
+          "imgt": "120",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:125",
+          "seq_index": 124,
+          "imgt": "121",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:126",
+          "seq_index": 125,
+          "imgt": "122",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:127",
+          "seq_index": 126,
+          "imgt": "123",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:128",
+          "seq_index": 127,
+          "imgt": "124",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:129",
+          "seq_index": 128,
+          "imgt": "125",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:130",
+          "seq_index": 129,
+          "imgt": "126",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:131",
+          "seq_index": 130,
+          "imgt": "127",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_LERG55C:132",
+          "seq_index": 131,
+          "imgt": "128",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        }
+      ]
+    },
+    {
+      "id": "sequence_FQRG55A",
+      "sequence_id": "00007463b2b5798f062bf68b33855f5de8b419885ae44709b8de2e69556846b6",
+      "tetrad": "FQRG",
+      "site55": "A",
+      "programme": "PRJDB11899",
+      "study": "PRJDB11899",
+      "cdr1": "TSTFDDYA",
+      "cdr2": "VGSSDGP",
+      "cdr3": "ATEKIKFTSHTYYSRSYLLTMKYDD",
+      "cdr3_length": 25,
+      "experimental_structure_available": false,
+      "predicted_structure_available": false,
+      "selection": "Smallest sequence ID among existing selected-state model representatives; illustrative, not a consensus or a population representative.",
+      "sequence": "QVQLVESGGALVQAGESLTLSCVVSTSTFDDYAIAWFRQAPGKQRVGVSAVGSSDGPAYEDSVKGRFTMSSDNAKNTVYLRMNNLKPEDTATYYCATEKIKFTSHTYYSRSYLLTMKYDDWGQGTQVTVSS",
+      "source_mask": 2,
+      "source_observation_count": 1,
+      "annotation_conflict": false,
+      "residues": [
+        {
+          "uid": "sequence_FQRG55A:1",
+          "seq_index": 0,
+          "imgt": "1",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:2",
+          "seq_index": 1,
+          "imgt": "2",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:3",
+          "seq_index": 2,
+          "imgt": "3",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:4",
+          "seq_index": 3,
+          "imgt": "4",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:5",
+          "seq_index": 4,
+          "imgt": "5",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:6",
+          "seq_index": 5,
+          "imgt": "6",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:7",
+          "seq_index": 6,
+          "imgt": "7",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:8",
+          "seq_index": 7,
+          "imgt": "8",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:9",
+          "seq_index": 8,
+          "imgt": "9",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:10",
+          "seq_index": 9,
+          "imgt": "11",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:11",
+          "seq_index": 10,
+          "imgt": "12",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:12",
+          "seq_index": 11,
+          "imgt": "13",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:13",
+          "seq_index": 12,
+          "imgt": "14",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:14",
+          "seq_index": 13,
+          "imgt": "15",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:15",
+          "seq_index": 14,
+          "imgt": "16",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:16",
+          "seq_index": 15,
+          "imgt": "17",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:17",
+          "seq_index": 16,
+          "imgt": "18",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:18",
+          "seq_index": 17,
+          "imgt": "19",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:19",
+          "seq_index": 18,
+          "imgt": "20",
+          "aa": "T",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:20",
+          "seq_index": 19,
+          "imgt": "21",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:21",
+          "seq_index": 20,
+          "imgt": "22",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:22",
+          "seq_index": 21,
+          "imgt": "23",
+          "aa": "C",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:23",
+          "seq_index": 22,
+          "imgt": "24",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:24",
+          "seq_index": 23,
+          "imgt": "25",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:25",
+          "seq_index": 24,
+          "imgt": "26",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:26",
+          "seq_index": 25,
+          "imgt": "27",
+          "aa": "T",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:27",
+          "seq_index": 26,
+          "imgt": "28",
+          "aa": "S",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:28",
+          "seq_index": 27,
+          "imgt": "29",
+          "aa": "T",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:29",
+          "seq_index": 28,
+          "imgt": "30",
+          "aa": "F",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:30",
+          "seq_index": 29,
+          "imgt": "35",
+          "aa": "D",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:31",
+          "seq_index": 30,
+          "imgt": "36",
+          "aa": "D",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:32",
+          "seq_index": 31,
+          "imgt": "37",
+          "aa": "Y",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:33",
+          "seq_index": 32,
+          "imgt": "38",
+          "aa": "A",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:34",
+          "seq_index": 33,
+          "imgt": "39",
+          "aa": "I",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:35",
+          "seq_index": 34,
+          "imgt": "40",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:36",
+          "seq_index": 35,
+          "imgt": "41",
+          "aa": "W",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:37",
+          "seq_index": 36,
+          "imgt": "42",
+          "aa": "F",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55A:38",
+          "seq_index": 37,
+          "imgt": "43",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:39",
+          "seq_index": 38,
+          "imgt": "44",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:40",
+          "seq_index": 39,
+          "imgt": "45",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:41",
+          "seq_index": 40,
+          "imgt": "46",
+          "aa": "P",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:42",
+          "seq_index": 41,
+          "imgt": "47",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:43",
+          "seq_index": 42,
+          "imgt": "48",
+          "aa": "K",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:44",
+          "seq_index": 43,
+          "imgt": "49",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55A:45",
+          "seq_index": 44,
+          "imgt": "50",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55A:46",
+          "seq_index": 45,
+          "imgt": "51",
+          "aa": "V",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:47",
+          "seq_index": 46,
+          "imgt": "52",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55A:48",
+          "seq_index": 47,
+          "imgt": "53",
+          "aa": "V",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:49",
+          "seq_index": 48,
+          "imgt": "54",
+          "aa": "S",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:50",
+          "seq_index": 49,
+          "imgt": "55",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:51",
+          "seq_index": 50,
+          "imgt": "56",
+          "aa": "V",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:52",
+          "seq_index": 51,
+          "imgt": "57",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:53",
+          "seq_index": 52,
+          "imgt": "58",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:54",
+          "seq_index": 53,
+          "imgt": "59",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:55",
+          "seq_index": 54,
+          "imgt": "63",
+          "aa": "D",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:56",
+          "seq_index": 55,
+          "imgt": "64",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:57",
+          "seq_index": 56,
+          "imgt": "65",
+          "aa": "P",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:58",
+          "seq_index": 57,
+          "imgt": "66",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:59",
+          "seq_index": 58,
+          "imgt": "67",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:60",
+          "seq_index": 59,
+          "imgt": "68",
+          "aa": "E",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:61",
+          "seq_index": 60,
+          "imgt": "69",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:62",
+          "seq_index": 61,
+          "imgt": "70",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:63",
+          "seq_index": 62,
+          "imgt": "71",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:64",
+          "seq_index": 63,
+          "imgt": "72",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:65",
+          "seq_index": 64,
+          "imgt": "74",
+          "aa": "G",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:66",
+          "seq_index": 65,
+          "imgt": "75",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:67",
+          "seq_index": 66,
+          "imgt": "76",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:68",
+          "seq_index": 67,
+          "imgt": "77",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:69",
+          "seq_index": 68,
+          "imgt": "78",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:70",
+          "seq_index": 69,
+          "imgt": "79",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:71",
+          "seq_index": 70,
+          "imgt": "80",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:72",
+          "seq_index": 71,
+          "imgt": "81",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:73",
+          "seq_index": 72,
+          "imgt": "82",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:74",
+          "seq_index": 73,
+          "imgt": "83",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:75",
+          "seq_index": 74,
+          "imgt": "84",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:76",
+          "seq_index": 75,
+          "imgt": "85",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:77",
+          "seq_index": 76,
+          "imgt": "86",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:78",
+          "seq_index": 77,
+          "imgt": "87",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:79",
+          "seq_index": 78,
+          "imgt": "88",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:80",
+          "seq_index": 79,
+          "imgt": "89",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:81",
+          "seq_index": 80,
+          "imgt": "90",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:82",
+          "seq_index": 81,
+          "imgt": "91",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:83",
+          "seq_index": 82,
+          "imgt": "92",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:84",
+          "seq_index": 83,
+          "imgt": "93",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:85",
+          "seq_index": 84,
+          "imgt": "94",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:86",
+          "seq_index": 85,
+          "imgt": "95",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:87",
+          "seq_index": 86,
+          "imgt": "96",
+          "aa": "P",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:88",
+          "seq_index": 87,
+          "imgt": "97",
+          "aa": "E",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:89",
+          "seq_index": 88,
+          "imgt": "98",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:90",
+          "seq_index": 89,
+          "imgt": "99",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:91",
+          "seq_index": 90,
+          "imgt": "100",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:92",
+          "seq_index": 91,
+          "imgt": "101",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:93",
+          "seq_index": 92,
+          "imgt": "102",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:94",
+          "seq_index": 93,
+          "imgt": "103",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:95",
+          "seq_index": 94,
+          "imgt": "104",
+          "aa": "C",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:96",
+          "seq_index": 95,
+          "imgt": "105",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:97",
+          "seq_index": 96,
+          "imgt": "106",
+          "aa": "T",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:98",
+          "seq_index": 97,
+          "imgt": "107",
+          "aa": "E",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:99",
+          "seq_index": 98,
+          "imgt": "108",
+          "aa": "K",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:100",
+          "seq_index": 99,
+          "imgt": "109",
+          "aa": "I",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:101",
+          "seq_index": 100,
+          "imgt": "110",
+          "aa": "K",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:102",
+          "seq_index": 101,
+          "imgt": "111",
+          "aa": "F",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:103",
+          "seq_index": 102,
+          "imgt": "111A",
+          "aa": "T",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:104",
+          "seq_index": 103,
+          "imgt": "111B",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:105",
+          "seq_index": 104,
+          "imgt": "111C",
+          "aa": "H",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:106",
+          "seq_index": 105,
+          "imgt": "111D",
+          "aa": "T",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:107",
+          "seq_index": 106,
+          "imgt": "111E",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:108",
+          "seq_index": 107,
+          "imgt": "111F",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:109",
+          "seq_index": 108,
+          "imgt": "112F",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:110",
+          "seq_index": 109,
+          "imgt": "112E",
+          "aa": "R",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:111",
+          "seq_index": 110,
+          "imgt": "112D",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:112",
+          "seq_index": 111,
+          "imgt": "112C",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:113",
+          "seq_index": 112,
+          "imgt": "112B",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:114",
+          "seq_index": 113,
+          "imgt": "112A",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:115",
+          "seq_index": 114,
+          "imgt": "112",
+          "aa": "T",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:116",
+          "seq_index": 115,
+          "imgt": "113",
+          "aa": "M",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:117",
+          "seq_index": 116,
+          "imgt": "114",
+          "aa": "K",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:118",
+          "seq_index": 117,
+          "imgt": "115",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:119",
+          "seq_index": 118,
+          "imgt": "116",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:120",
+          "seq_index": 119,
+          "imgt": "117",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:121",
+          "seq_index": 120,
+          "imgt": "118",
+          "aa": "W",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:122",
+          "seq_index": 121,
+          "imgt": "119",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:123",
+          "seq_index": 122,
+          "imgt": "120",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:124",
+          "seq_index": 123,
+          "imgt": "121",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:125",
+          "seq_index": 124,
+          "imgt": "122",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:126",
+          "seq_index": 125,
+          "imgt": "123",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:127",
+          "seq_index": 126,
+          "imgt": "124",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:128",
+          "seq_index": 127,
+          "imgt": "125",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:129",
+          "seq_index": 128,
+          "imgt": "126",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:130",
+          "seq_index": 129,
+          "imgt": "127",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55A:131",
+          "seq_index": 130,
+          "imgt": "128",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        }
+      ]
+    },
+    {
+      "id": "sequence_FQRG55C",
+      "sequence_id": "00017043ae0236ca6cd29f02382041b6b9f78bf115e009a372fce5ed7c593205",
+      "tetrad": "FQRG",
+      "site55": "C",
+      "programme": "Wang_Zhang",
+      "study": "PRJNA1148326",
+      "cdr1": "GEPLRNYA",
+      "cdr2": "INSRGGSP",
+      "cdr3": "AADLHPCGLRAGYYDGVDF",
+      "cdr3_length": 19,
+      "experimental_structure_available": false,
+      "predicted_structure_available": false,
+      "selection": "Smallest sequence ID among existing selected-state model representatives; illustrative, not a consensus or a population representative.",
+      "sequence": "QLRLVESGGGYVQPGGSLRLSCTASGEPLRNYAIAWFRQVPGKQREGISCINSRGGSPNYAPSVKGRFTITRDNAANTVWLQMDSLTPEDTAVYYWAADLHPCGLRAGYYDGVDFWGKGTLVTVSS",
+      "source_mask": 1,
+      "source_observation_count": 1,
+      "annotation_conflict": false,
+      "residues": [
+        {
+          "uid": "sequence_FQRG55C:1",
+          "seq_index": 0,
+          "imgt": "1",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:2",
+          "seq_index": 1,
+          "imgt": "2",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:3",
+          "seq_index": 2,
+          "imgt": "3",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:4",
+          "seq_index": 3,
+          "imgt": "4",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:5",
+          "seq_index": 4,
+          "imgt": "5",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:6",
+          "seq_index": 5,
+          "imgt": "6",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:7",
+          "seq_index": 6,
+          "imgt": "7",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:8",
+          "seq_index": 7,
+          "imgt": "8",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:9",
+          "seq_index": 8,
+          "imgt": "9",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:10",
+          "seq_index": 9,
+          "imgt": "11",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:11",
+          "seq_index": 10,
+          "imgt": "12",
+          "aa": "Y",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:12",
+          "seq_index": 11,
+          "imgt": "13",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:13",
+          "seq_index": 12,
+          "imgt": "14",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:14",
+          "seq_index": 13,
+          "imgt": "15",
+          "aa": "P",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:15",
+          "seq_index": 14,
+          "imgt": "16",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:16",
+          "seq_index": 15,
+          "imgt": "17",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:17",
+          "seq_index": 16,
+          "imgt": "18",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:18",
+          "seq_index": 17,
+          "imgt": "19",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:19",
+          "seq_index": 18,
+          "imgt": "20",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:20",
+          "seq_index": 19,
+          "imgt": "21",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:21",
+          "seq_index": 20,
+          "imgt": "22",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:22",
+          "seq_index": 21,
+          "imgt": "23",
+          "aa": "C",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:23",
+          "seq_index": 22,
+          "imgt": "24",
+          "aa": "T",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:24",
+          "seq_index": 23,
+          "imgt": "25",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:25",
+          "seq_index": 24,
+          "imgt": "26",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:26",
+          "seq_index": 25,
+          "imgt": "27",
+          "aa": "G",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:27",
+          "seq_index": 26,
+          "imgt": "28",
+          "aa": "E",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:28",
+          "seq_index": 27,
+          "imgt": "29",
+          "aa": "P",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:29",
+          "seq_index": 28,
+          "imgt": "30",
+          "aa": "L",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:30",
+          "seq_index": 29,
+          "imgt": "35",
+          "aa": "R",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:31",
+          "seq_index": 30,
+          "imgt": "36",
+          "aa": "N",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:32",
+          "seq_index": 31,
+          "imgt": "37",
+          "aa": "Y",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:33",
+          "seq_index": 32,
+          "imgt": "38",
+          "aa": "A",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:34",
+          "seq_index": 33,
+          "imgt": "39",
+          "aa": "I",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:35",
+          "seq_index": 34,
+          "imgt": "40",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:36",
+          "seq_index": 35,
+          "imgt": "41",
+          "aa": "W",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:37",
+          "seq_index": 36,
+          "imgt": "42",
+          "aa": "F",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55C:38",
+          "seq_index": 37,
+          "imgt": "43",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:39",
+          "seq_index": 38,
+          "imgt": "44",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:40",
+          "seq_index": 39,
+          "imgt": "45",
+          "aa": "V",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:41",
+          "seq_index": 40,
+          "imgt": "46",
+          "aa": "P",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:42",
+          "seq_index": 41,
+          "imgt": "47",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:43",
+          "seq_index": 42,
+          "imgt": "48",
+          "aa": "K",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:44",
+          "seq_index": 43,
+          "imgt": "49",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55C:45",
+          "seq_index": 44,
+          "imgt": "50",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55C:46",
+          "seq_index": 45,
+          "imgt": "51",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:47",
+          "seq_index": 46,
+          "imgt": "52",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55C:48",
+          "seq_index": 47,
+          "imgt": "53",
+          "aa": "I",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:49",
+          "seq_index": 48,
+          "imgt": "54",
+          "aa": "S",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:50",
+          "seq_index": 49,
+          "imgt": "55",
+          "aa": "C",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:51",
+          "seq_index": 50,
+          "imgt": "56",
+          "aa": "I",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:52",
+          "seq_index": 51,
+          "imgt": "57",
+          "aa": "N",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:53",
+          "seq_index": 52,
+          "imgt": "58",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:54",
+          "seq_index": 53,
+          "imgt": "59",
+          "aa": "R",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:55",
+          "seq_index": 54,
+          "imgt": "62",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:56",
+          "seq_index": 55,
+          "imgt": "63",
+          "aa": "G",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:57",
+          "seq_index": 56,
+          "imgt": "64",
+          "aa": "S",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:58",
+          "seq_index": 57,
+          "imgt": "65",
+          "aa": "P",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:59",
+          "seq_index": 58,
+          "imgt": "66",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:60",
+          "seq_index": 59,
+          "imgt": "67",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:61",
+          "seq_index": 60,
+          "imgt": "68",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:62",
+          "seq_index": 61,
+          "imgt": "69",
+          "aa": "P",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:63",
+          "seq_index": 62,
+          "imgt": "70",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:64",
+          "seq_index": 63,
+          "imgt": "71",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:65",
+          "seq_index": 64,
+          "imgt": "72",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:66",
+          "seq_index": 65,
+          "imgt": "74",
+          "aa": "G",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:67",
+          "seq_index": 66,
+          "imgt": "75",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:68",
+          "seq_index": 67,
+          "imgt": "76",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:69",
+          "seq_index": 68,
+          "imgt": "77",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:70",
+          "seq_index": 69,
+          "imgt": "78",
+          "aa": "I",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:71",
+          "seq_index": 70,
+          "imgt": "79",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:72",
+          "seq_index": 71,
+          "imgt": "80",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:73",
+          "seq_index": 72,
+          "imgt": "81",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:74",
+          "seq_index": 73,
+          "imgt": "82",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:75",
+          "seq_index": 74,
+          "imgt": "83",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:76",
+          "seq_index": 75,
+          "imgt": "84",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:77",
+          "seq_index": 76,
+          "imgt": "85",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:78",
+          "seq_index": 77,
+          "imgt": "86",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:79",
+          "seq_index": 78,
+          "imgt": "87",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:80",
+          "seq_index": 79,
+          "imgt": "88",
+          "aa": "W",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:81",
+          "seq_index": 80,
+          "imgt": "89",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:82",
+          "seq_index": 81,
+          "imgt": "90",
+          "aa": "Q",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:83",
+          "seq_index": 82,
+          "imgt": "91",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:84",
+          "seq_index": 83,
+          "imgt": "92",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:85",
+          "seq_index": 84,
+          "imgt": "93",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:86",
+          "seq_index": 85,
+          "imgt": "94",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:87",
+          "seq_index": 86,
+          "imgt": "95",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:88",
+          "seq_index": 87,
+          "imgt": "96",
+          "aa": "P",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:89",
+          "seq_index": 88,
+          "imgt": "97",
+          "aa": "E",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:90",
+          "seq_index": 89,
+          "imgt": "98",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:91",
+          "seq_index": 90,
+          "imgt": "99",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:92",
+          "seq_index": 91,
+          "imgt": "100",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:93",
+          "seq_index": 92,
+          "imgt": "101",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:94",
+          "seq_index": 93,
+          "imgt": "102",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:95",
+          "seq_index": 94,
+          "imgt": "103",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:96",
+          "seq_index": 95,
+          "imgt": "104",
+          "aa": "W",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:97",
+          "seq_index": 96,
+          "imgt": "105",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:98",
+          "seq_index": 97,
+          "imgt": "106",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:99",
+          "seq_index": 98,
+          "imgt": "107",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:100",
+          "seq_index": 99,
+          "imgt": "108",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:101",
+          "seq_index": 100,
+          "imgt": "109",
+          "aa": "H",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:102",
+          "seq_index": 101,
+          "imgt": "110",
+          "aa": "P",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:103",
+          "seq_index": 102,
+          "imgt": "111",
+          "aa": "C",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:104",
+          "seq_index": 103,
+          "imgt": "111A",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:105",
+          "seq_index": 104,
+          "imgt": "111B",
+          "aa": "L",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:106",
+          "seq_index": 105,
+          "imgt": "111C",
+          "aa": "R",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:107",
+          "seq_index": 106,
+          "imgt": "112C",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:108",
+          "seq_index": 107,
+          "imgt": "112B",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:109",
+          "seq_index": 108,
+          "imgt": "112A",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:110",
+          "seq_index": 109,
+          "imgt": "112",
+          "aa": "Y",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:111",
+          "seq_index": 110,
+          "imgt": "113",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:112",
+          "seq_index": 111,
+          "imgt": "114",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:113",
+          "seq_index": 112,
+          "imgt": "115",
+          "aa": "V",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:114",
+          "seq_index": 113,
+          "imgt": "116",
+          "aa": "D",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:115",
+          "seq_index": 114,
+          "imgt": "117",
+          "aa": "F",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:116",
+          "seq_index": 115,
+          "imgt": "118",
+          "aa": "W",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:117",
+          "seq_index": 116,
+          "imgt": "119",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:118",
+          "seq_index": 117,
+          "imgt": "120",
+          "aa": "K",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:119",
+          "seq_index": 118,
+          "imgt": "121",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:120",
+          "seq_index": 119,
+          "imgt": "122",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:121",
+          "seq_index": 120,
+          "imgt": "123",
+          "aa": "L",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:122",
+          "seq_index": 121,
+          "imgt": "124",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:123",
+          "seq_index": 122,
+          "imgt": "125",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:124",
+          "seq_index": 123,
+          "imgt": "126",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:125",
+          "seq_index": 124,
+          "imgt": "127",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55C:126",
+          "seq_index": 125,
+          "imgt": "128",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        }
+      ]
+    },
+    {
+      "id": "sequence_FQRG55T",
+      "sequence_id": "001de112fbcf38bd5a1aa573789d80d498c7928ff35ba4376e658b0d093d395e",
+      "tetrad": "FQRG",
+      "site55": "T",
+      "programme": "Wang_Zhang",
+      "study": "PRJNA1291406",
+      "cdr1": "PSTFSVSSYL",
+      "cdr2": "LDKDDTT",
+      "cdr3": "AASAMIAGTSKRWNGIFPSGNSIV",
+      "cdr3_length": 24,
+      "experimental_structure_available": false,
+      "predicted_structure_available": false,
+      "selection": "Smallest sequence ID among existing selected-state model representatives; illustrative, not a consensus or a population representative.",
+      "sequence": "QVRLVESGGGSVQAGGSLRLSCVISPSTFSVSSYLMAWFRQAPGEQREGVATLDKDDTTTYADFVKGRFTISKDNTKNTLYLQMNDLKPENTAMYYCAASAMIAGTSKRWNGIFPSGNSIVYGDRGTQVTVSS",
+      "source_mask": 1,
+      "source_observation_count": 1,
+      "annotation_conflict": false,
+      "residues": [
+        {
+          "uid": "sequence_FQRG55T:1",
+          "seq_index": 0,
+          "imgt": "1",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:2",
+          "seq_index": 1,
+          "imgt": "2",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:3",
+          "seq_index": 2,
+          "imgt": "3",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:4",
+          "seq_index": 3,
+          "imgt": "4",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:5",
+          "seq_index": 4,
+          "imgt": "5",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:6",
+          "seq_index": 5,
+          "imgt": "6",
+          "aa": "E",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:7",
+          "seq_index": 6,
+          "imgt": "7",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:8",
+          "seq_index": 7,
+          "imgt": "8",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:9",
+          "seq_index": 8,
+          "imgt": "9",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:10",
+          "seq_index": 9,
+          "imgt": "11",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:11",
+          "seq_index": 10,
+          "imgt": "12",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:12",
+          "seq_index": 11,
+          "imgt": "13",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:13",
+          "seq_index": 12,
+          "imgt": "14",
+          "aa": "Q",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:14",
+          "seq_index": 13,
+          "imgt": "15",
+          "aa": "A",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:15",
+          "seq_index": 14,
+          "imgt": "16",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:16",
+          "seq_index": 15,
+          "imgt": "17",
+          "aa": "G",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:17",
+          "seq_index": 16,
+          "imgt": "18",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:18",
+          "seq_index": 17,
+          "imgt": "19",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:19",
+          "seq_index": 18,
+          "imgt": "20",
+          "aa": "R",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:20",
+          "seq_index": 19,
+          "imgt": "21",
+          "aa": "L",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:21",
+          "seq_index": 20,
+          "imgt": "22",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:22",
+          "seq_index": 21,
+          "imgt": "23",
+          "aa": "C",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:23",
+          "seq_index": 22,
+          "imgt": "24",
+          "aa": "V",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:24",
+          "seq_index": 23,
+          "imgt": "25",
+          "aa": "I",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:25",
+          "seq_index": 24,
+          "imgt": "26",
+          "aa": "S",
+          "region": "FR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:26",
+          "seq_index": 25,
+          "imgt": "27",
+          "aa": "P",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:27",
+          "seq_index": 26,
+          "imgt": "28",
+          "aa": "S",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:28",
+          "seq_index": 27,
+          "imgt": "29",
+          "aa": "T",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:29",
+          "seq_index": 28,
+          "imgt": "30",
+          "aa": "F",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:30",
+          "seq_index": 29,
+          "imgt": "31",
+          "aa": "S",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:31",
+          "seq_index": 30,
+          "imgt": "34",
+          "aa": "V",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:32",
+          "seq_index": 31,
+          "imgt": "35",
+          "aa": "S",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:33",
+          "seq_index": 32,
+          "imgt": "36",
+          "aa": "S",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:34",
+          "seq_index": 33,
+          "imgt": "37",
+          "aa": "Y",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:35",
+          "seq_index": 34,
+          "imgt": "38",
+          "aa": "L",
+          "region": "CDR1",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:36",
+          "seq_index": 35,
+          "imgt": "39",
+          "aa": "M",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:37",
+          "seq_index": 36,
+          "imgt": "40",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:38",
+          "seq_index": 37,
+          "imgt": "41",
+          "aa": "W",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:39",
+          "seq_index": 38,
+          "imgt": "42",
+          "aa": "F",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55T:40",
+          "seq_index": 39,
+          "imgt": "43",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:41",
+          "seq_index": 40,
+          "imgt": "44",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:42",
+          "seq_index": 41,
+          "imgt": "45",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:43",
+          "seq_index": 42,
+          "imgt": "46",
+          "aa": "P",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:44",
+          "seq_index": 43,
+          "imgt": "47",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:45",
+          "seq_index": 44,
+          "imgt": "48",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:46",
+          "seq_index": 45,
+          "imgt": "49",
+          "aa": "Q",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55T:47",
+          "seq_index": 46,
+          "imgt": "50",
+          "aa": "R",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55T:48",
+          "seq_index": 47,
+          "imgt": "51",
+          "aa": "E",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:49",
+          "seq_index": 48,
+          "imgt": "52",
+          "aa": "G",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": true
+        },
+        {
+          "uid": "sequence_FQRG55T:50",
+          "seq_index": 49,
+          "imgt": "53",
+          "aa": "V",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:51",
+          "seq_index": 50,
+          "imgt": "54",
+          "aa": "A",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:52",
+          "seq_index": 51,
+          "imgt": "55",
+          "aa": "T",
+          "region": "FR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:53",
+          "seq_index": 52,
+          "imgt": "56",
+          "aa": "L",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:54",
+          "seq_index": 53,
+          "imgt": "57",
+          "aa": "D",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:55",
+          "seq_index": 54,
+          "imgt": "58",
+          "aa": "K",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:56",
+          "seq_index": 55,
+          "imgt": "59",
+          "aa": "D",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:57",
+          "seq_index": 56,
+          "imgt": "63",
+          "aa": "D",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:58",
+          "seq_index": 57,
+          "imgt": "64",
+          "aa": "T",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:59",
+          "seq_index": 58,
+          "imgt": "65",
+          "aa": "T",
+          "region": "CDR2",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:60",
+          "seq_index": 59,
+          "imgt": "66",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:61",
+          "seq_index": 60,
+          "imgt": "67",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:62",
+          "seq_index": 61,
+          "imgt": "68",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:63",
+          "seq_index": 62,
+          "imgt": "69",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:64",
+          "seq_index": 63,
+          "imgt": "70",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:65",
+          "seq_index": 64,
+          "imgt": "71",
+          "aa": "V",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:66",
+          "seq_index": 65,
+          "imgt": "72",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:67",
+          "seq_index": 66,
+          "imgt": "74",
+          "aa": "G",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:68",
+          "seq_index": 67,
+          "imgt": "75",
+          "aa": "R",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:69",
+          "seq_index": 68,
+          "imgt": "76",
+          "aa": "F",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:70",
+          "seq_index": 69,
+          "imgt": "77",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:71",
+          "seq_index": 70,
+          "imgt": "78",
+          "aa": "I",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:72",
+          "seq_index": 71,
+          "imgt": "79",
+          "aa": "S",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:73",
+          "seq_index": 72,
+          "imgt": "80",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:74",
+          "seq_index": 73,
+          "imgt": "81",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:75",
+          "seq_index": 74,
+          "imgt": "82",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:76",
+          "seq_index": 75,
+          "imgt": "83",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:77",
+          "seq_index": 76,
+          "imgt": "84",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:78",
+          "seq_index": 77,
+          "imgt": "85",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:79",
+          "seq_index": 78,
+          "imgt": "86",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:80",
+          "seq_index": 79,
+          "imgt": "87",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:81",
+          "seq_index": 80,
+          "imgt": "88",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:82",
+          "seq_index": 81,
+          "imgt": "89",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:83",
+          "seq_index": 82,
+          "imgt": "90",
+          "aa": "Q",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:84",
+          "seq_index": 83,
+          "imgt": "91",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:85",
+          "seq_index": 84,
+          "imgt": "92",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:86",
+          "seq_index": 85,
+          "imgt": "93",
+          "aa": "D",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:87",
+          "seq_index": 86,
+          "imgt": "94",
+          "aa": "L",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:88",
+          "seq_index": 87,
+          "imgt": "95",
+          "aa": "K",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:89",
+          "seq_index": 88,
+          "imgt": "96",
+          "aa": "P",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:90",
+          "seq_index": 89,
+          "imgt": "97",
+          "aa": "E",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:91",
+          "seq_index": 90,
+          "imgt": "98",
+          "aa": "N",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:92",
+          "seq_index": 91,
+          "imgt": "99",
+          "aa": "T",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:93",
+          "seq_index": 92,
+          "imgt": "100",
+          "aa": "A",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:94",
+          "seq_index": 93,
+          "imgt": "101",
+          "aa": "M",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:95",
+          "seq_index": 94,
+          "imgt": "102",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:96",
+          "seq_index": 95,
+          "imgt": "103",
+          "aa": "Y",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:97",
+          "seq_index": 96,
+          "imgt": "104",
+          "aa": "C",
+          "region": "FR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:98",
+          "seq_index": 97,
+          "imgt": "105",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:99",
+          "seq_index": 98,
+          "imgt": "106",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:100",
+          "seq_index": 99,
+          "imgt": "107",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:101",
+          "seq_index": 100,
+          "imgt": "108",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:102",
+          "seq_index": 101,
+          "imgt": "109",
+          "aa": "M",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:103",
+          "seq_index": 102,
+          "imgt": "110",
+          "aa": "I",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:104",
+          "seq_index": 103,
+          "imgt": "111",
+          "aa": "A",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:105",
+          "seq_index": 104,
+          "imgt": "111A",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:106",
+          "seq_index": 105,
+          "imgt": "111B",
+          "aa": "T",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:107",
+          "seq_index": 106,
+          "imgt": "111C",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:108",
+          "seq_index": 107,
+          "imgt": "111D",
+          "aa": "K",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:109",
+          "seq_index": 108,
+          "imgt": "111E",
+          "aa": "R",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:110",
+          "seq_index": 109,
+          "imgt": "112F",
+          "aa": "W",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:111",
+          "seq_index": 110,
+          "imgt": "112E",
+          "aa": "N",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:112",
+          "seq_index": 111,
+          "imgt": "112D",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:113",
+          "seq_index": 112,
+          "imgt": "112C",
+          "aa": "I",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:114",
+          "seq_index": 113,
+          "imgt": "112B",
+          "aa": "F",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:115",
+          "seq_index": 114,
+          "imgt": "112A",
+          "aa": "P",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:116",
+          "seq_index": 115,
+          "imgt": "112",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:117",
+          "seq_index": 116,
+          "imgt": "113",
+          "aa": "G",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:118",
+          "seq_index": 117,
+          "imgt": "114",
+          "aa": "N",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:119",
+          "seq_index": 118,
+          "imgt": "115",
+          "aa": "S",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:120",
+          "seq_index": 119,
+          "imgt": "116",
+          "aa": "I",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:121",
+          "seq_index": 120,
+          "imgt": "117",
+          "aa": "V",
+          "region": "CDR3",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:122",
+          "seq_index": 121,
+          "imgt": "118",
+          "aa": "Y",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:123",
+          "seq_index": 122,
+          "imgt": "119",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:124",
+          "seq_index": 123,
+          "imgt": "120",
+          "aa": "D",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:125",
+          "seq_index": 124,
+          "imgt": "120A",
+          "aa": "R",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:126",
+          "seq_index": 125,
+          "imgt": "121",
+          "aa": "G",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:127",
+          "seq_index": 126,
+          "imgt": "122",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:128",
+          "seq_index": 127,
+          "imgt": "123",
+          "aa": "Q",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:129",
+          "seq_index": 128,
+          "imgt": "124",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:130",
+          "seq_index": 129,
+          "imgt": "125",
+          "aa": "T",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:131",
+          "seq_index": 130,
+          "imgt": "126",
+          "aa": "V",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:132",
+          "seq_index": 131,
+          "imgt": "127",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        },
+        {
+          "uid": "sequence_FQRG55T:133",
+          "seq_index": 132,
+          "imgt": "128",
+          "aa": "S",
+          "region": "FR4",
+          "observed": false,
+          "tetrad_position": false
+        }
+      ]
+    }
+  ]
+}

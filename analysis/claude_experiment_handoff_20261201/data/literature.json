@@ -1,0 +1,149 @@
+[
+  {
+    "id": "zhang2025",
+    "title": "VHH length, germline, residue and contact associations",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12394203/",
+    "scope": "Broad length/contact and IMGT52/C55 patterns precede this project.",
+    "access": "Primary full-text review in prior analysis"
+  },
+  {
+    "id": "dizicheh2023",
+    "title": "Germline-associated CDR3 conformation and base geometry",
+    "url": "https://www.nature.com/articles/s42003-023-05241-y.pdf",
+    "scope": "Base geometry and broader loop trajectory can disagree; map numbering.",
+    "access": "Primary paper reviewed previously"
+  },
+  {
+    "id": "kunz2017",
+    "title": "Species/background-dependent VHH stability and contacts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5548252/",
+    "scope": "Stability effects depend on background; sequence signatures are not universal design rules.",
+    "access": "Primary full text"
+  },
+  {
+    "id": "mendoza2020",
+    "title": "R303 extra-disulfide removal",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7096713/",
+    "scope": "An intervention can reduce thermal stability/refolding while preserving a similar crystal fold.",
+    "access": "Primary full text"
+  },
+  {
+    "id": "akazawa2026",
+    "title": "Replacing an FR2–CDR3 cysteine pair with aliphatic residues",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42448421/",
+    "scope": "One VHH system; accessible abstract supports context-dependent alternatives to the bond, not universal rescue.",
+    "access": "Abstract assessed; complete assay tables not audited"
+  },
+  {
+    "id": "fanning2014",
+    "title": "Metal-dependent conformational switching",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25143596/",
+    "scope": "4POY/4PPT have ligand/state differences; their contrast does not isolate one substitution.",
+    "access": "Primary study and deposit review"
+  },
+  {
+    "id": "vatt2020",
+    "title": "VHH local backbone states using Protein Blocks",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061911/",
+    "scope": "Methodological starting point; Protein Block analysis has not been executed in the new batch.",
+    "access": "Primary full text"
+  },
+  {
+    "id": "kuroda",
+    "title": "CDR3 structural classes and subclasses",
+    "url": "https://link.springer.com/protocol/10.1007/978-1-0716-2609-2_2",
+    "scope": "Three broad classes/eight subclasses; boundaries differ from IMGT.",
+    "access": "Primary chapter reviewed in literature synthesis"
+  },
+  {
+    "id": "vdk2019",
+    "title": "Framework–loop information analysis",
+    "url": "https://academic.oup.com/peds/article/32/3/109/5571587",
+    "scope": "Light-chain method inspiration, not directly validated VHH rules.",
+    "access": "Primary paper reviewed in synthesis"
+  },
+  {
+    "id": "ali2026",
+    "title": "NbFrame / NbForge preprint",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13119344/",
+    "scope": "Conformation/disulfide priors and structural prediction; not independent validation of learned biological rules.",
+    "access": "Preprint, not peer reviewed in project review"
+  },
+  {
+    "id": "evolvex",
+    "title": "EvolveX engineered VHH study",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0969212625004915",
+    "scope": "9EZU is engineered and related to Nb119, not independent natural convergence.",
+    "access": "Publication/deposition provenance reviewed"
+  },
+  {
+    "id": "nb119",
+    "title": "Nb119 complexes with VSIG4/Vsig4",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27889311/",
+    "scope": "5IMK/L/M/O are one parent sequence/publication under human/mouse antigen contexts.",
+    "access": "Primary paper and archived coordinates"
+  },
+  {
+    "id": "igdiscover",
+    "title": "Individualized germline inference",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5187446/",
+    "scope": "Requires suitable donor repertoires and validation; not run in this batch.",
+    "access": "Primary paper"
+  },
+  {
+    "id": "partis",
+    "title": "Germline inference with partis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6675132/",
+    "scope": "Alternative inference framework; compare with donor truth rather than choose the strongest association.",
+    "access": "Primary paper"
+  },
+  {
+    "id": "cycle",
+    "title": "Experimental double-mutant cycle example",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0021624",
+    "scope": "A free-energy interaction requires appropriate thermodynamic measurements; Tm interaction is different.",
+    "access": "Primary experimental study"
+  },
+  {
+    "id": "its",
+    "title": "ITsFlexible",
+    "url": "https://www.nature.com/articles/s42256-025-01131-6",
+    "scope": "Flexibility classification, not coordinate generation or a calibrated VHH probability.",
+    "access": "Primary paper and official implementation"
+  },
+  {
+    "id": "h3opt",
+    "title": "H3-OPT",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208048/",
+    "scope": "131-target reported evaluation included 12 nanobodies; prospective examples did not establish rescue of distinct difficult VHH loops.",
+    "access": "Primary paper and code reviewed; not run"
+  },
+  {
+    "id": "igfold",
+    "title": "IgFold",
+    "url": "https://www.nature.com/articles/s41467-023-38063-x",
+    "scope": "Structure prediction and published supervision; pretraining exposure remains incomplete.",
+    "access": "Primary paper and training archives"
+  },
+  {
+    "id": "nbb2",
+    "title": "ImmuneBuilder / NanoBodyBuilder2",
+    "url": "https://www.nature.com/articles/s42003-023-04927-7",
+    "scope": "Structure predictor and split manifest; recovered sequences are not a certified original chain-level dump.",
+    "access": "Primary paper and author data"
+  },
+  {
+    "id": "boltz",
+    "title": "Boltz-2 implementation",
+    "url": "https://github.com/jwohlwend/boltz",
+    "scope": "Template/restraint support does not guarantee a frozen scaffold; current benchmark was sequence-only.",
+    "access": "Official implementation reviewed"
+  },
+  {
+    "id": "protenix",
+    "title": "Protenix implementation and checkpoints",
+    "url": "https://github.com/bytedance/Protenix",
+    "scope": "Checkpoint-specific cutoffs and provenance matter; retain exact stored run metadata.",
+    "access": "Official implementation reviewed"
+  }
+]

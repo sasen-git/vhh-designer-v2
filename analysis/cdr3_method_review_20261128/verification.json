@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "date": "2026-11-28",
+  "checks": [
+    "9 unique pilot cases",
+    "5 exact framework groups",
+    "27 model/case date-screen rows",
+    "counts 9/8/6 reproduced",
+    "all internal anchors resolve",
+    "all local file links exist",
+    "unique HTML IDs",
+    "no scripts or external assets required"
+  ],
+  "date_screen_after_cutoff_counts": {
+    "protenix_default_v1_or_listed_v2": 9,
+    "boltz2": 8,
+    "protenix_applied_v1": 6
+  },
+  "rendering_note": "Static HTML checks only; browser rendering not tested.",
+  "source_sha256": "3c51296c75d504a714a6ccbf34cb39181156926b0452d6b0fcf6ae9a8e0ff126",
+  "report_sha256": "9fcb98788816a2cfe3cc3e83fe11112cdd5e4b0a769e0aee816aa4dbb2f38f20"
+}

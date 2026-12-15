@@ -1,0 +1,128 @@
+[
+  {
+    "kind": "cdr_framework",
+    "p": 66,
+    "feature": "cdr2_gly_frac",
+    "a": 5,
+    "b": 1,
+    "conditioning": "study_and_hallmark",
+    "discovery": {
+      "n": 147644,
+      "strata": 101,
+      "odds_ratio": 2.7767402350517214,
+      "z_proxy_units": 32.9046107123661,
+      "p_proxy_units": 1.8882271011140728e-237,
+      "cells_sum": [
+        1504,
+        4014,
+        14870,
+        127256
+      ]
+    }
+  },
+  {
+    "kind": "cdr_framework",
+    "p": 66,
+    "feature": "cdr2_len",
+    "a": 20,
+    "b": 1,
+    "conditioning": "study_and_hallmark",
+    "discovery": {
+      "n": 149314,
+      "strata": 105,
+      "odds_ratio": 0.23420175522755649,
+      "z_proxy_units": -73.89053882248739,
+      "p_proxy_units": 0.0,
+      "cells_sum": [
+        5125,
+        40727,
+        32479,
+        70983
+      ]
+    }
+  },
+  {
+    "kind": "cdr_framework",
+    "p": 55,
+    "feature": "cdr2_gly_frac",
+    "a": 19,
+    "b": 1,
+    "conditioning": "study_and_hallmark",
+    "discovery": {
+      "n": 126274,
+      "strata": 68,
+      "odds_ratio": 9.731522557965057,
+      "z_proxy_units": 52.54240756957868,
+      "p_proxy_units": 0.0,
+      "cells_sum": [
+        1049,
+        625,
+        13841,
+        110759
+      ]
+    }
+  },
+  {
+    "kind": "cdr_framework",
+    "p": 24,
+    "feature": "cdr1_gly_frac",
+    "a": 4,
+    "b": 1,
+    "conditioning": "study_and_hallmark",
+    "discovery": {
+      "n": 149149,
+      "strata": 105,
+      "odds_ratio": 3.1510512892112787,
+      "z_proxy_units": 38.252854227523635,
+      "p_proxy_units": 0.0,
+      "cells_sum": [
+        1961,
+        4062,
+        14955,
+        128171
+      ]
+    }
+  },
+  {
+    "kind": "cdr_framework",
+    "p": 80,
+    "feature": "cdr2_gly_frac",
+    "a": 10,
+    "b": 3,
+    "conditioning": "study_and_hallmark",
+    "discovery": {
+      "n": 128132,
+      "strata": 72,
+      "odds_ratio": 0.10040661096344355,
+      "z_proxy_units": -80.19839976698266,
+      "p_proxy_units": 0.0,
+      "cells_sum": [
+        886,
+        8844,
+        48250,
+        70152
+      ]
+    }
+  },
+  {
+    "kind": "cdr_framework",
+    "p": 55,
+    "feature": "cdr2_hydrophobic_frac",
+    "a": 2,
+    "b": 1,
+    "conditioning": "study_and_hallmark",
+    "discovery": {
+      "n": 146818,
+      "strata": 96,
+      "odds_ratio": 2.1265572375198794,
+      "z_proxy_units": 42.40202254409678,
+      "p_proxy_units": 0.0,
+      "cells_sum": [
+        20682,
+        38913,
+        29571,
+        57652
+      ]
+    }
+  }
+]

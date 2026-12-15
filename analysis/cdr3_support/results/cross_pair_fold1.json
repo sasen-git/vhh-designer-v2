@@ -1,0 +1,732 @@
+{
+  "selected": {
+    "cdr1_position": 36,
+    "cdr2_position": 57,
+    "inner_mse": 19.206341560000958,
+    "additive_mse": 19.314482354455226
+  },
+  "candidate_count": 120,
+  "ranking": [
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 57,
+      "inner_mse": 19.206341560000958,
+      "additive_mse": 19.314482354455226
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 57,
+      "inner_mse": 19.283730856261023,
+      "additive_mse": 19.134501583978164
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 62,
+      "inner_mse": 19.496035128642195,
+      "additive_mse": 19.582188922835325
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 62,
+      "inner_mse": 19.526329690658454,
+      "additive_mse": 19.629208493578155
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 62,
+      "inner_mse": 19.62226910911489,
+      "additive_mse": 19.8365804896493
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 62,
+      "inner_mse": 19.741386831178513,
+      "additive_mse": 19.800255888575116
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 59,
+      "inner_mse": 19.74694933287573,
+      "additive_mse": 19.696919948468967
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 58,
+      "inner_mse": 19.750949465429414,
+      "additive_mse": 19.845616722447875
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 60,
+      "inner_mse": 19.76966382068796,
+      "additive_mse": 19.743184618469982
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 61,
+      "inner_mse": 19.775492678580168,
+      "additive_mse": 19.772462102015602
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 61,
+      "inner_mse": 19.778936408095344,
+      "additive_mse": 19.751877392763248
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 59,
+      "inner_mse": 19.785512388429574,
+      "additive_mse": 19.627332693719808
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 60,
+      "inner_mse": 19.7914293724265,
+      "additive_mse": 19.774232181223002
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 63,
+      "inner_mse": 19.84154541086917,
+      "additive_mse": 19.84484986168998
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 56,
+      "inner_mse": 19.911405963575202,
+      "additive_mse": 19.789086533637164
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 56,
+      "inner_mse": 19.9141083040295,
+      "additive_mse": 19.82897861207566
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 62,
+      "inner_mse": 19.93666161108456,
+      "additive_mse": 20.19041608569995
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 57,
+      "inner_mse": 19.948642156496017,
+      "additive_mse": 20.00827567102603
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 57,
+      "inner_mse": 19.95586608178508,
+      "additive_mse": 20.140470766591516
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 62,
+      "inner_mse": 19.963203145522975,
+      "additive_mse": 20.30174521464804
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 64,
+      "inner_mse": 19.967220474168872,
+      "additive_mse": 19.827071959815072
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 65,
+      "inner_mse": 19.973092276949018,
+      "additive_mse": 19.804290065781498
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 65,
+      "inner_mse": 19.97579405650513,
+      "additive_mse": 19.825100481362533
+    },
+    {
+      "cdr1_position": 35,
+      "cdr2_position": 63,
+      "inner_mse": 19.98208794196069,
+      "additive_mse": 19.908701321940026
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 58,
+      "inner_mse": 20.004758427014046,
+      "additive_mse": 19.894813357641265
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 62,
+      "inner_mse": 20.026203438167514,
+      "additive_mse": 20.01947606348132
+    },
+    {
+      "cdr1_position": 36,
+      "cdr2_position": 64,
+      "inner_mse": 20.135831499857762,
+      "additive_mse": 19.907722957565305
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 57,
+      "inner_mse": 20.16218862236755,
+      "additive_mse": 20.242548650208292
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 62,
+      "inner_mse": 20.28984117139894,
+      "additive_mse": 20.310592130799943
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 59,
+      "inner_mse": 20.319393311899713,
+      "additive_mse": 20.247109595988817
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 62,
+      "inner_mse": 20.321221654024306,
+      "additive_mse": 20.336137089696972
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 62,
+      "inner_mse": 20.329117367390033,
+      "additive_mse": 20.307685231530353
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 57,
+      "inner_mse": 20.354737995471545,
+      "additive_mse": 20.22251185768314
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 62,
+      "inner_mse": 20.361387789297353,
+      "additive_mse": 20.335560945596743
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 62,
+      "inner_mse": 20.366261198195232,
+      "additive_mse": 20.342846867205502
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 59,
+      "inner_mse": 20.41226025689547,
+      "additive_mse": 20.521505140611865
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 59,
+      "inner_mse": 20.54823496148362,
+      "additive_mse": 20.53146247789577
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 60,
+      "inner_mse": 20.57922000115498,
+      "additive_mse": 20.528558574384263
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 61,
+      "inner_mse": 20.591267939308388,
+      "additive_mse": 20.559344926105705
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 57,
+      "inner_mse": 20.60015270641243,
+      "additive_mse": 20.595390517903503
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 57,
+      "inner_mse": 20.615121013724835,
+      "additive_mse": 20.6048065011746
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 57,
+      "inner_mse": 20.620348832094578,
+      "additive_mse": 20.618433484463868
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 57,
+      "inner_mse": 20.632889585113098,
+      "additive_mse": 20.622315720750624
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 57,
+      "inner_mse": 20.63984617850637,
+      "additive_mse": 20.6333745696563
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 57,
+      "inner_mse": 20.64442114343672,
+      "additive_mse": 20.36742851629554
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 63,
+      "inner_mse": 20.679031142719126,
+      "additive_mse": 20.59241713338166
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 56,
+      "inner_mse": 20.696662190063336,
+      "additive_mse": 20.602927449889783
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 65,
+      "inner_mse": 20.702569486467613,
+      "additive_mse": 20.616346656162914
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 64,
+      "inner_mse": 20.794555349359772,
+      "additive_mse": 20.59885676528645
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 59,
+      "inner_mse": 20.8009471118886,
+      "additive_mse": 20.7432497022344
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 59,
+      "inner_mse": 20.849659987820186,
+      "additive_mse": 20.87194618218272
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 60,
+      "inner_mse": 20.89872435054936,
+      "additive_mse": 20.89147438790831
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 60,
+      "inner_mse": 20.915389696045843,
+      "additive_mse": 20.899317444055637
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 56,
+      "inner_mse": 20.93005525174942,
+      "additive_mse": 20.934376210367862
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 61,
+      "inner_mse": 20.93329601401623,
+      "additive_mse": 20.90886859939215
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 61,
+      "inner_mse": 20.94722457304077,
+      "additive_mse": 20.921058002639416
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 65,
+      "inner_mse": 20.99095486850869,
+      "additive_mse": 20.957275797480783
+    },
+    {
+      "cdr1_position": 29,
+      "cdr2_position": 58,
+      "inner_mse": 21.025341097564482,
+      "additive_mse": 20.745199543390957
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 63,
+      "inner_mse": 21.03838841059183,
+      "additive_mse": 20.942919310212982
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 65,
+      "inner_mse": 21.048399241539904,
+      "additive_mse": 21.001866697439567
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 56,
+      "inner_mse": 21.073381010830094,
+      "additive_mse": 20.990462662183113
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 63,
+      "inner_mse": 21.08895519051521,
+      "additive_mse": 20.985133435798744
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 58,
+      "inner_mse": 21.093656050822588,
+      "additive_mse": 21.037007315169767
+    },
+    {
+      "cdr1_position": 28,
+      "cdr2_position": 64,
+      "inner_mse": 21.165487803819516,
+      "additive_mse": 21.025475999642786
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 58,
+      "inner_mse": 21.206825064646804,
+      "additive_mse": 21.09671296470318
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 60,
+      "inner_mse": 21.212268060377284,
+      "additive_mse": 21.188392381376325
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 59,
+      "inner_mse": 21.215935176132195,
+      "additive_mse": 21.208028130436517
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 61,
+      "inner_mse": 21.216419507485703,
+      "additive_mse": 21.21639396558802
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 59,
+      "inner_mse": 21.218682818074637,
+      "additive_mse": 21.205657150111826
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 59,
+      "inner_mse": 21.228843633424052,
+      "additive_mse": 21.19343150009662
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 59,
+      "inner_mse": 21.232736339897457,
+      "additive_mse": 21.220843875050242
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 59,
+      "inner_mse": 21.244167591630646,
+      "additive_mse": 21.234088433372992
+    },
+    {
+      "cdr1_position": 37,
+      "cdr2_position": 64,
+      "inner_mse": 21.28985847901693,
+      "additive_mse": 21.041682632112064
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 60,
+      "inner_mse": 21.32056137952864,
+      "additive_mse": 21.306895547484793
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 61,
+      "inner_mse": 21.35379571330887,
+      "additive_mse": 21.331589904223154
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 58,
+      "inner_mse": 21.35784284615832,
+      "additive_mse": 21.36698094430562
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 56,
+      "inner_mse": 21.36120792193921,
+      "additive_mse": 21.270024765523345
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 65,
+      "inner_mse": 21.399196800050298,
+      "additive_mse": 21.29795118576234
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 64,
+      "inner_mse": 21.415410285370058,
+      "additive_mse": 21.24703185839764
+    },
+    {
+      "cdr1_position": 30,
+      "cdr2_position": 63,
+      "inner_mse": 21.45092835923947,
+      "additive_mse": 21.33354554557556
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 65,
+      "inner_mse": 21.524137456803825,
+      "additive_mse": 21.39584870757882
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 56,
+      "inner_mse": 21.53026836679336,
+      "additive_mse": 21.38364758667536
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 63,
+      "inner_mse": 21.64185149590664,
+      "additive_mse": 21.518661218411314
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 58,
+      "inner_mse": 21.69379848814466,
+      "additive_mse": 21.621432008580868
+    },
+    {
+      "cdr1_position": 38,
+      "cdr2_position": 64,
+      "inner_mse": 21.7081589547053,
+      "additive_mse": 21.529202619321524
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 60,
+      "inner_mse": 21.71211432159015,
+      "additive_mse": 21.703571103236243
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 61,
+      "inner_mse": 21.7327054771647,
+      "additive_mse": 21.731605698144893
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 60,
+      "inner_mse": 21.755276864641125,
+      "additive_mse": 21.746044147294292
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 60,
+      "inner_mse": 21.766284866003506,
+      "additive_mse": 21.76029839101267
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 61,
+      "inner_mse": 21.776893453581028,
+      "additive_mse": 21.77454355897422
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 60,
+      "inner_mse": 21.77908404329014,
+      "additive_mse": 21.77283833847854
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 60,
+      "inner_mse": 21.782076098507414,
+      "additive_mse": 21.75683409796983
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 61,
+      "inner_mse": 21.789114318126487,
+      "additive_mse": 21.788591701554065
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 61,
+      "inner_mse": 21.79507484370124,
+      "additive_mse": 21.781610206150813
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 56,
+      "inner_mse": 21.804260097404853,
+      "additive_mse": 21.789351824647934
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 61,
+      "inner_mse": 21.805911335547254,
+      "additive_mse": 21.802415118076937
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 56,
+      "inner_mse": 21.847907119699602,
+      "additive_mse": 21.836284571758114
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 56,
+      "inner_mse": 21.855933745064473,
+      "additive_mse": 21.85073323287894
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 65,
+      "inner_mse": 21.859033544730305,
+      "additive_mse": 21.826909855791246
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 56,
+      "inner_mse": 21.864120186647302,
+      "additive_mse": 21.839295466811137
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 56,
+      "inner_mse": 21.869545357259426,
+      "additive_mse": 21.86505389060699
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 65,
+      "inner_mse": 21.875911012486597,
+      "additive_mse": 21.872863693115836
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 65,
+      "inner_mse": 21.893525783401486,
+      "additive_mse": 21.872712860846846
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 65,
+      "inner_mse": 21.894568252419923,
+      "additive_mse": 21.887501214775018
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 65,
+      "inner_mse": 21.908092833789198,
+      "additive_mse": 21.90097244901871
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 63,
+      "inner_mse": 21.9959654038475,
+      "additive_mse": 21.994768975253166
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 64,
+      "inner_mse": 22.02543548949479,
+      "additive_mse": 21.997144626241177
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 64,
+      "inner_mse": 22.028254369150904,
+      "additive_mse": 21.95149688623983
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 64,
+      "inner_mse": 22.030348869759177,
+      "additive_mse": 21.9991272740195
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 64,
+      "inner_mse": 22.03271913657226,
+      "additive_mse": 22.011869307957717
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 64,
+      "inner_mse": 22.04622597026255,
+      "additive_mse": 22.02632792049902
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 63,
+      "inner_mse": 22.054093217658018,
+      "additive_mse": 22.04579286964533
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 63,
+      "inner_mse": 22.06893669952147,
+      "additive_mse": 22.059881189133623
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 63,
+      "inner_mse": 22.08020750443787,
+      "additive_mse": 22.072039037750034
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 58,
+      "inner_mse": 22.08674726549627,
+      "additive_mse": 22.07292726024379
+    },
+    {
+      "cdr1_position": 31,
+      "cdr2_position": 63,
+      "inner_mse": 22.113175861757835,
+      "additive_mse": 22.06125166052115
+    },
+    {
+      "cdr1_position": 34,
+      "cdr2_position": 58,
+      "inner_mse": 22.12385318927687,
+      "additive_mse": 22.091754331029993
+    },
+    {
+      "cdr1_position": 32,
+      "cdr2_position": 58,
+      "inner_mse": 22.139320724362097,
+      "additive_mse": 22.109474700611916
+    },
+    {
+      "cdr1_position": 33,
+      "cdr2_position": 58,
+      "inner_mse": 22.16072789943804,
+      "additive_mse": 22.12411664870666
+    },
+    {
+      "cdr1_position": 27,
+      "cdr2_position": 58,
+      "inner_mse": 22.3453212738316,
+      "additive_mse": 22.05772269033983
+    }
+  ],
+  "seconds": 33.47852182388306
+}

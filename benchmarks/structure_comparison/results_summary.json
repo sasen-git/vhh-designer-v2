@@ -1,0 +1,437 @@
+{
+  "n": 33,
+  "input_manifests": {
+    "nbb2": [
+      {
+        "path": "runs/2026-11-21-nbb2/results.json",
+        "sha256": "5a3ccd6831dfff8fab127f7fefed9dbc20c1daab7802874fd8999cf020a7d35a"
+      },
+      {
+        "path": "runs/2026-11-21-nbb2-fusions/results.json",
+        "sha256": "fc2cc843e5f54f51fe2b9aac6182a7d0273e92aaba07ee6831d32df0d5cbc75b"
+      }
+    ],
+    "igfold": [
+      {
+        "path": "runs/2026-11-21-igfold/results.json",
+        "sha256": "1f250d64be004344c256a12fbc45af7f9bcd70bf8a5f12ae0fc2b2398b93f043"
+      },
+      {
+        "path": "runs/2026-11-21-igfold-fusions/results.json",
+        "sha256": "091e42104d72361508d5a5dfeab8f148bfe558181f32de0fd78804e796da08f1"
+      }
+    ]
+  },
+  "independent_validation_max_absolute_difference_A": 9.219652641334619e-07,
+  "all_cdr3_coordinates_observed": true,
+  "models": {
+    "nbb2": {
+      "unrefined": {
+        "cdr3_median_A": 2.5890852516386516,
+        "cdr3_mean_A": 3.089138649892357,
+        "cdr3_at_most_2A": 14,
+        "cdr3_at_most_4A": 24,
+        "framework_median_A": 0.6042589521952328,
+        "cdr3_loop_fit_median_A": 1.7015367613327075
+      },
+      "refined": {
+        "cdr3_median_A": 2.505809258297873,
+        "cdr3_mean_A": 3.088162047196886,
+        "cdr3_at_most_2A": 14,
+        "cdr3_at_most_4A": 24,
+        "framework_median_A": 0.6335714222776938,
+        "cdr3_loop_fit_median_A": 1.830447144556297
+      },
+      "inference_median_s": 0.5473366670194082,
+      "refinement_median_s": 1.0352298329817131,
+      "peak_rss_mib": 1568.953125,
+      "status_counts": {
+        "ok": 32,
+        "geometry_warning": 1
+      },
+      "error_estimate_spearman_rho_descriptive": 0.7549093366375278
+    },
+    "igfold": {
+      "unrefined": {
+        "cdr3_median_A": 3.5122571785370136,
+        "cdr3_mean_A": 3.867489848454755,
+        "cdr3_at_most_2A": 5,
+        "cdr3_at_most_4A": 21,
+        "framework_median_A": 0.5770987282857422,
+        "cdr3_loop_fit_median_A": 2.001225269953145
+      },
+      "refined": {
+        "cdr3_median_A": 3.493597449708452,
+        "cdr3_mean_A": 3.891664925987442,
+        "cdr3_at_most_2A": 5,
+        "cdr3_at_most_4A": 21,
+        "framework_median_A": 0.6247703432895058,
+        "cdr3_loop_fit_median_A": 2.043555433710878
+      },
+      "inference_median_s": 1.9298857909743674,
+      "refinement_median_s": 3.6634139589732513,
+      "peak_rss_mib": 1035.28125,
+      "status_counts": {
+        "ok": 33
+      },
+      "error_estimate_spearman_rho_descriptive": 0.29698337197363006
+    }
+  },
+  "paired": {
+    "unrefined": {
+      "definition": "NBB2 minus IgFold; negative favors NBB2",
+      "median_difference_A": -0.41191123184697864,
+      "mean_difference_A": -0.7783511985623978,
+      "nbb2_lower_cases": 24,
+      "igfold_lower_cases": 9,
+      "cluster_sensitivity": {
+        "0.8": {
+          "clusters": 27,
+          "equal_cluster_weight_mean_difference_A": -0.8753288531623051,
+          "bootstrap_95_percent_interval_A": [
+            -1.5405447260462681,
+            -0.28648754215118954
+          ]
+        },
+        "0.9": {
+          "clusters": 32,
+          "equal_cluster_weight_mean_difference_A": -0.7952031004064732,
+          "bootstrap_95_percent_interval_A": [
+            -1.3665266997521206,
+            -0.27461889997752903
+          ]
+        },
+        "1.0": {
+          "clusters": 32,
+          "equal_cluster_weight_mean_difference_A": -0.7952031004064732,
+          "bootstrap_95_percent_interval_A": [
+            -1.3665266997521206,
+            -0.27461889997752903
+          ]
+        }
+      }
+    },
+    "refined": {
+      "definition": "NBB2 minus IgFold; negative favors NBB2",
+      "median_difference_A": -0.43084838043242346,
+      "mean_difference_A": -0.8035028787905559,
+      "nbb2_lower_cases": 26,
+      "igfold_lower_cases": 7,
+      "cluster_sensitivity": {
+        "0.8": {
+          "clusters": 27,
+          "equal_cluster_weight_mean_difference_A": -0.8995910916648209,
+          "bootstrap_95_percent_interval_A": [
+            -1.586687734033337,
+            -0.28508771819837136
+          ]
+        },
+        "0.9": {
+          "clusters": 32,
+          "equal_cluster_weight_mean_difference_A": -0.8137509801826275,
+          "bootstrap_95_percent_interval_A": [
+            -1.4010740880721433,
+            -0.27899602292429965
+          ]
+        },
+        "1.0": {
+          "clusters": 32,
+          "equal_cluster_weight_mean_difference_A": -0.8137509801826275,
+          "bootstrap_95_percent_interval_A": [
+            -1.4010740880721433,
+            -0.27899602292429965
+          ]
+        }
+      }
+    }
+  },
+  "clusters": {
+    "0.8": [
+      [
+        "7ANQ"
+      ],
+      [
+        "7APJ"
+      ],
+      [
+        "7AR0",
+        "7DJX",
+        "7OLZ",
+        "7OM5",
+        "7S7R"
+      ],
+      [
+        "7E53"
+      ],
+      [
+        "7F07"
+      ],
+      [
+        "7F1G",
+        "7N4N"
+      ],
+      [
+        "7FAU"
+      ],
+      [
+        "7NDF"
+      ],
+      [
+        "7NFQ",
+        "7NFR"
+      ],
+      [
+        "7NP9"
+      ],
+      [
+        "7O06"
+      ],
+      [
+        "7O0S"
+      ],
+      [
+        "7OMN"
+      ],
+      [
+        "7OMT"
+      ],
+      [
+        "7ON5"
+      ],
+      [
+        "7Q6C"
+      ],
+      [
+        "7R20"
+      ],
+      [
+        "7R63"
+      ],
+      [
+        "7R73"
+      ],
+      [
+        "7RG7"
+      ],
+      [
+        "7VFA"
+      ],
+      [
+        "7VFB"
+      ],
+      [
+        "7VNB"
+      ],
+      [
+        "7W1S"
+      ],
+      [
+        "7ZMV"
+      ],
+      [
+        "7ZXU"
+      ],
+      [
+        "8CWU"
+      ]
+    ],
+    "0.9": [
+      [
+        "7ANQ"
+      ],
+      [
+        "7APJ"
+      ],
+      [
+        "7AR0"
+      ],
+      [
+        "7DJX"
+      ],
+      [
+        "7E53"
+      ],
+      [
+        "7F07"
+      ],
+      [
+        "7F1G",
+        "7N4N"
+      ],
+      [
+        "7FAU"
+      ],
+      [
+        "7NDF"
+      ],
+      [
+        "7NFQ"
+      ],
+      [
+        "7NFR"
+      ],
+      [
+        "7NP9"
+      ],
+      [
+        "7O06"
+      ],
+      [
+        "7O0S"
+      ],
+      [
+        "7OLZ"
+      ],
+      [
+        "7OM5"
+      ],
+      [
+        "7OMN"
+      ],
+      [
+        "7OMT"
+      ],
+      [
+        "7ON5"
+      ],
+      [
+        "7Q6C"
+      ],
+      [
+        "7R20"
+      ],
+      [
+        "7R63"
+      ],
+      [
+        "7R73"
+      ],
+      [
+        "7RG7"
+      ],
+      [
+        "7S7R"
+      ],
+      [
+        "7VFA"
+      ],
+      [
+        "7VFB"
+      ],
+      [
+        "7VNB"
+      ],
+      [
+        "7W1S"
+      ],
+      [
+        "7ZMV"
+      ],
+      [
+        "7ZXU"
+      ],
+      [
+        "8CWU"
+      ]
+    ],
+    "1.0": [
+      [
+        "7ANQ"
+      ],
+      [
+        "7APJ"
+      ],
+      [
+        "7AR0"
+      ],
+      [
+        "7DJX"
+      ],
+      [
+        "7E53"
+      ],
+      [
+        "7F07"
+      ],
+      [
+        "7F1G",
+        "7N4N"
+      ],
+      [
+        "7FAU"
+      ],
+      [
+        "7NDF"
+      ],
+      [
+        "7NFQ"
+      ],
+      [
+        "7NFR"
+      ],
+      [
+        "7NP9"
+      ],
+      [
+        "7O06"
+      ],
+      [
+        "7O0S"
+      ],
+      [
+        "7OLZ"
+      ],
+      [
+        "7OM5"
+      ],
+      [
+        "7OMN"
+      ],
+      [
+        "7OMT"
+      ],
+      [
+        "7ON5"
+      ],
+      [
+        "7Q6C"
+      ],
+      [
+        "7R20"
+      ],
+      [
+        "7R63"
+      ],
+      [
+        "7R73"
+      ],
+      [
+        "7RG7"
+      ],
+      [
+        "7S7R"
+      ],
+      [
+        "7VFA"
+      ],
+      [
+        "7VFB"
+      ],
+      [
+        "7VNB"
+      ],
+      [
+        "7W1S"
+      ],
+      [
+        "7ZMV"
+      ],
+      [
+        "7ZXU"
+      ],
+      [
+        "8CWU"
+      ]
+    ]
+  }
+}

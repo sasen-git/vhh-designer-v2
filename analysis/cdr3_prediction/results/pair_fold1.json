@@ -1,0 +1,974 @@
+{
+  "selected": {
+    "positions": [
+      52,
+      55
+    ],
+    "inner_mse": 16.964755034299483,
+    "inner_additive_mse": 17.114307964159384
+  },
+  "candidates": [
+    {
+      "positions": [
+        52,
+        55
+      ],
+      "inner_mse": 16.964755034299483,
+      "inner_additive_mse": 17.114307964159384
+    },
+    {
+      "positions": [
+        52,
+        42
+      ],
+      "inner_mse": 17.07219647756347,
+      "inner_additive_mse": 17.050267607427415
+    },
+    {
+      "positions": [
+        52,
+        28
+      ],
+      "inner_mse": 17.178154479037676,
+      "inner_additive_mse": 17.348947098965215
+    },
+    {
+      "positions": [
+        52,
+        29
+      ],
+      "inner_mse": 17.17907941721444,
+      "inner_additive_mse": 17.392680125925693
+    },
+    {
+      "positions": [
+        52,
+        36
+      ],
+      "inner_mse": 17.27681084893988,
+      "inner_additive_mse": 17.46042154768956
+    },
+    {
+      "positions": [
+        52,
+        37
+      ],
+      "inner_mse": 17.2899292865183,
+      "inner_additive_mse": 17.396891656399664
+    },
+    {
+      "positions": [
+        52,
+        66
+      ],
+      "inner_mse": 17.309303966256365,
+      "inner_additive_mse": 17.26250235522556
+    },
+    {
+      "positions": [
+        55,
+        42
+      ],
+      "inner_mse": 17.419690715125075,
+      "inner_additive_mse": 17.310787407004696
+    },
+    {
+      "positions": [
+        52,
+        54
+      ],
+      "inner_mse": 17.476288442692162,
+      "inner_additive_mse": 17.448516777432342
+    },
+    {
+      "positions": [
+        52,
+        59
+      ],
+      "inner_mse": 17.480043979132976,
+      "inner_additive_mse": 17.65671680809169
+    },
+    {
+      "positions": [
+        52,
+        39
+      ],
+      "inner_mse": 17.496026836643825,
+      "inner_additive_mse": 17.447723069432445
+    },
+    {
+      "positions": [
+        55,
+        66
+      ],
+      "inner_mse": 17.52782737664837,
+      "inner_additive_mse": 17.49156359118522
+    },
+    {
+      "positions": [
+        55,
+        57
+      ],
+      "inner_mse": 17.544901436394316,
+      "inner_additive_mse": 17.582597686513676
+    },
+    {
+      "positions": [
+        52,
+        57
+      ],
+      "inner_mse": 17.564795718801374,
+      "inner_additive_mse": 17.742683938697663
+    },
+    {
+      "positions": [
+        52,
+        35
+      ],
+      "inner_mse": 17.56515672061944,
+      "inner_additive_mse": 17.862322337216586
+    },
+    {
+      "positions": [
+        52,
+        62
+      ],
+      "inner_mse": 17.606309802959867,
+      "inner_additive_mse": 17.66317661822826
+    },
+    {
+      "positions": [
+        55,
+        39
+      ],
+      "inner_mse": 17.640320551895346,
+      "inner_additive_mse": 17.642556225317463
+    },
+    {
+      "positions": [
+        42,
+        39
+      ],
+      "inner_mse": 17.672471571720973,
+      "inner_additive_mse": 17.704092764036872
+    },
+    {
+      "positions": [
+        55,
+        29
+      ],
+      "inner_mse": 17.676740057435534,
+      "inner_additive_mse": 17.70675161751129
+    },
+    {
+      "positions": [
+        52,
+        49
+      ],
+      "inner_mse": 17.69061630421328,
+      "inner_additive_mse": 17.64677972669132
+    },
+    {
+      "positions": [
+        52,
+        30
+      ],
+      "inner_mse": 17.758730605556686,
+      "inner_additive_mse": 17.76933611620718
+    },
+    {
+      "positions": [
+        55,
+        28
+      ],
+      "inner_mse": 17.872274972149427,
+      "inner_additive_mse": 17.784436824235172
+    },
+    {
+      "positions": [
+        42,
+        54
+      ],
+      "inner_mse": 17.89952459424374,
+      "inner_additive_mse": 17.94619085700695
+    },
+    {
+      "positions": [
+        55,
+        36
+      ],
+      "inner_mse": 17.91701360277288,
+      "inner_additive_mse": 17.794206958177067
+    },
+    {
+      "positions": [
+        42,
+        36
+      ],
+      "inner_mse": 17.98255300586342,
+      "inner_additive_mse": 17.955895707717826
+    },
+    {
+      "positions": [
+        42,
+        66
+      ],
+      "inner_mse": 18.018614848042812,
+      "inner_additive_mse": 17.990880822424366
+    },
+    {
+      "positions": [
+        55,
+        49
+      ],
+      "inner_mse": 18.042115568088658,
+      "inner_additive_mse": 17.99766110483718
+    },
+    {
+      "positions": [
+        55,
+        62
+      ],
+      "inner_mse": 18.049401817530917,
+      "inner_additive_mse": 18.073971352650872
+    },
+    {
+      "positions": [
+        55,
+        54
+      ],
+      "inner_mse": 18.054365049427645,
+      "inner_additive_mse": 18.036857226725427
+    },
+    {
+      "positions": [
+        42,
+        35
+      ],
+      "inner_mse": 18.06246342306274,
+      "inner_additive_mse": 18.212711349129595
+    },
+    {
+      "positions": [
+        55,
+        59
+      ],
+      "inner_mse": 18.104304656455295,
+      "inner_additive_mse": 18.06733742731527
+    },
+    {
+      "positions": [
+        55,
+        37
+      ],
+      "inner_mse": 18.114749046883645,
+      "inner_additive_mse": 17.92785599868635
+    },
+    {
+      "positions": [
+        55,
+        35
+      ],
+      "inner_mse": 18.12362161410378,
+      "inner_additive_mse": 18.146078887292067
+    },
+    {
+      "positions": [
+        39,
+        57
+      ],
+      "inner_mse": 18.166840674380975,
+      "inner_additive_mse": 18.24577899803268
+    },
+    {
+      "positions": [
+        42,
+        28
+      ],
+      "inner_mse": 18.22360633293538,
+      "inner_additive_mse": 18.30754120354988
+    },
+    {
+      "positions": [
+        39,
+        66
+      ],
+      "inner_mse": 18.26503771023458,
+      "inner_additive_mse": 18.245677766789793
+    },
+    {
+      "positions": [
+        42,
+        57
+      ],
+      "inner_mse": 18.271494479799156,
+      "inner_additive_mse": 18.391208808357195
+    },
+    {
+      "positions": [
+        39,
+        29
+      ],
+      "inner_mse": 18.27919530812944,
+      "inner_additive_mse": 18.293812311047365
+    },
+    {
+      "positions": [
+        55,
+        30
+      ],
+      "inner_mse": 18.288675724306692,
+      "inner_additive_mse": 18.21952816684423
+    },
+    {
+      "positions": [
+        42,
+        37
+      ],
+      "inner_mse": 18.339933826770935,
+      "inner_additive_mse": 18.482312768762473
+    },
+    {
+      "positions": [
+        42,
+        49
+      ],
+      "inner_mse": 18.413212244914355,
+      "inner_additive_mse": 18.439920792388588
+    },
+    {
+      "positions": [
+        39,
+        49
+      ],
+      "inner_mse": 18.424167318083025,
+      "inner_additive_mse": 18.479352815940107
+    },
+    {
+      "positions": [
+        39,
+        28
+      ],
+      "inner_mse": 18.45358377231346,
+      "inner_additive_mse": 18.429777148276667
+    },
+    {
+      "positions": [
+        42,
+        62
+      ],
+      "inner_mse": 18.458053131764483,
+      "inner_additive_mse": 18.339095895791502
+    },
+    {
+      "positions": [
+        42,
+        30
+      ],
+      "inner_mse": 18.49683262821334,
+      "inner_additive_mse": 18.552717695532465
+    },
+    {
+      "positions": [
+        39,
+        36
+      ],
+      "inner_mse": 18.52739473938983,
+      "inner_additive_mse": 18.446156206853974
+    },
+    {
+      "positions": [
+        39,
+        37
+      ],
+      "inner_mse": 18.547097720673943,
+      "inner_additive_mse": 18.522221836625615
+    },
+    {
+      "positions": [
+        39,
+        62
+      ],
+      "inner_mse": 18.572753931662216,
+      "inner_additive_mse": 18.652435295429513
+    },
+    {
+      "positions": [
+        42,
+        29
+      ],
+      "inner_mse": 18.600205443298105,
+      "inner_additive_mse": 18.45310196315306
+    },
+    {
+      "positions": [
+        42,
+        59
+      ],
+      "inner_mse": 18.633675881330063,
+      "inner_additive_mse": 18.567908614925447
+    },
+    {
+      "positions": [
+        39,
+        59
+      ],
+      "inner_mse": 18.660075852691463,
+      "inner_additive_mse": 18.709883964520472
+    },
+    {
+      "positions": [
+        39,
+        35
+      ],
+      "inner_mse": 18.671788053623786,
+      "inner_additive_mse": 18.726531423423776
+    },
+    {
+      "positions": [
+        39,
+        54
+      ],
+      "inner_mse": 18.808883831840514,
+      "inner_additive_mse": 18.651721992230623
+    },
+    {
+      "positions": [
+        49,
+        54
+      ],
+      "inner_mse": 19.023333937492243,
+      "inner_additive_mse": 19.228164670638638
+    },
+    {
+      "positions": [
+        39,
+        30
+      ],
+      "inner_mse": 19.04951096704011,
+      "inner_additive_mse": 18.925369174438174
+    },
+    {
+      "positions": [
+        35,
+        29
+      ],
+      "inner_mse": 19.053445149362556,
+      "inner_additive_mse": 19.058110485156366
+    },
+    {
+      "positions": [
+        35,
+        66
+      ],
+      "inner_mse": 19.077840168977104,
+      "inner_additive_mse": 19.042302695869203
+    },
+    {
+      "positions": [
+        36,
+        49
+      ],
+      "inner_mse": 19.107480280244864,
+      "inner_additive_mse": 19.13377442084227
+    },
+    {
+      "positions": [
+        35,
+        49
+      ],
+      "inner_mse": 19.18462273353759,
+      "inner_additive_mse": 19.186763260372796
+    },
+    {
+      "positions": [
+        36,
+        57
+      ],
+      "inner_mse": 19.20634156000096,
+      "inner_additive_mse": 19.31448235445523
+    },
+    {
+      "positions": [
+        36,
+        35
+      ],
+      "inner_mse": 19.245007469590263,
+      "inner_additive_mse": 19.21634264739802
+    },
+    {
+      "positions": [
+        35,
+        57
+      ],
+      "inner_mse": 19.283730856261027,
+      "inner_additive_mse": 19.13450158397816
+    },
+    {
+      "positions": [
+        35,
+        28
+      ],
+      "inner_mse": 19.334196341891708,
+      "inner_additive_mse": 19.437618879818263
+    },
+    {
+      "positions": [
+        36,
+        29
+      ],
+      "inner_mse": 19.345770047899702,
+      "inner_additive_mse": 19.400210254277265
+    },
+    {
+      "positions": [
+        36,
+        66
+      ],
+      "inner_mse": 19.387006093614378,
+      "inner_additive_mse": 19.2796766039684
+    },
+    {
+      "positions": [
+        36,
+        62
+      ],
+      "inner_mse": 19.496035128642195,
+      "inner_additive_mse": 19.58218892283533
+    },
+    {
+      "positions": [
+        35,
+        62
+      ],
+      "inner_mse": 19.526329690658457,
+      "inner_additive_mse": 19.629208493578158
+    },
+    {
+      "positions": [
+        36,
+        30
+      ],
+      "inner_mse": 19.534438662388148,
+      "inner_additive_mse": 19.510183207103797
+    },
+    {
+      "positions": [
+        49,
+        66
+      ],
+      "inner_mse": 19.536675097295156,
+      "inner_additive_mse": 19.34421030782481
+    },
+    {
+      "positions": [
+        35,
+        37
+      ],
+      "inner_mse": 19.53908371305594,
+      "inner_additive_mse": 19.440414514119336
+    },
+    {
+      "positions": [
+        35,
+        54
+      ],
+      "inner_mse": 19.541890937770674,
+      "inner_additive_mse": 19.605145499123065
+    },
+    {
+      "positions": [
+        36,
+        54
+      ],
+      "inner_mse": 19.564469844042122,
+      "inner_additive_mse": 19.78362031653475
+    },
+    {
+      "positions": [
+        49,
+        37
+      ],
+      "inner_mse": 19.57039957014477,
+      "inner_additive_mse": 19.714402338600554
+    },
+    {
+      "positions": [
+        62,
+        57
+      ],
+      "inner_mse": 19.58893931443694,
+      "inner_additive_mse": 19.73584940085236
+    },
+    {
+      "positions": [
+        49,
+        28
+      ],
+      "inner_mse": 19.58920741626078,
+      "inner_additive_mse": 19.73049606330297
+    },
+    {
+      "positions": [
+        49,
+        57
+      ],
+      "inner_mse": 19.58965471248723,
+      "inner_additive_mse": 19.77397275875759
+    },
+    {
+      "positions": [
+        49,
+        29
+      ],
+      "inner_mse": 19.658851339391394,
+      "inner_additive_mse": 19.668279789423263
+    },
+    {
+      "positions": [
+        36,
+        28
+      ],
+      "inner_mse": 19.739476316992764,
+      "inner_additive_mse": 19.795880815556078
+    },
+    {
+      "positions": [
+        62,
+        29
+      ],
+      "inner_mse": 19.741386831178442,
+      "inner_additive_mse": 19.80025588857504
+    },
+    {
+      "positions": [
+        35,
+        59
+      ],
+      "inner_mse": 19.74694933287573,
+      "inner_additive_mse": 19.696919948468967
+    },
+    {
+      "positions": [
+        49,
+        62
+      ],
+      "inner_mse": 19.752871386771822,
+      "inner_additive_mse": 19.675847064834155
+    },
+    {
+      "positions": [
+        57,
+        54
+      ],
+      "inner_mse": 19.76165231481249,
+      "inner_additive_mse": 20.0821648753043
+    },
+    {
+      "positions": [
+        36,
+        59
+      ],
+      "inner_mse": 19.785512388429577,
+      "inner_additive_mse": 19.627332693719808
+    },
+    {
+      "positions": [
+        62,
+        59
+      ],
+      "inner_mse": 19.84524797844906,
+      "inner_additive_mse": 20.2077130938348
+    },
+    {
+      "positions": [
+        36,
+        37
+      ],
+      "inner_mse": 19.861552918464206,
+      "inner_additive_mse": 19.678496529364075
+    },
+    {
+      "positions": [
+        35,
+        30
+      ],
+      "inner_mse": 19.878862234989416,
+      "inner_additive_mse": 19.79635051997644
+    },
+    {
+      "positions": [
+        29,
+        54
+      ],
+      "inner_mse": 19.895561981297515,
+      "inner_additive_mse": 20.179841404668398
+    },
+    {
+      "positions": [
+        66,
+        54
+      ],
+      "inner_mse": 19.900558497050895,
+      "inner_additive_mse": 20.409790286955808
+    },
+    {
+      "positions": [
+        62,
+        30
+      ],
+      "inner_mse": 19.936661611084627,
+      "inner_additive_mse": 20.190416085700026
+    },
+    {
+      "positions": [
+        29,
+        57
+      ],
+      "inner_mse": 19.948642156496017,
+      "inner_additive_mse": 20.00827567102603
+    },
+    {
+      "positions": [
+        57,
+        37
+      ],
+      "inner_mse": 19.95586608178509,
+      "inner_additive_mse": 20.14047076659153
+    },
+    {
+      "positions": [
+        62,
+        28
+      ],
+      "inner_mse": 19.963203145522936,
+      "inner_additive_mse": 20.301745214647994
+    },
+    {
+      "positions": [
+        66,
+        30
+      ],
+      "inner_mse": 19.98085081500737,
+      "inner_additive_mse": 19.97548556362822
+    },
+    {
+      "positions": [
+        62,
+        37
+      ],
+      "inner_mse": 20.026203438167446,
+      "inner_additive_mse": 20.019476063481253
+    },
+    {
+      "positions": [
+        62,
+        66
+      ],
+      "inner_mse": 20.05831470409984,
+      "inner_additive_mse": 19.994139045279976
+    },
+    {
+      "positions": [
+        49,
+        30
+      ],
+      "inner_mse": 20.114516947825134,
+      "inner_additive_mse": 20.083223251239605
+    },
+    {
+      "positions": [
+        49,
+        59
+      ],
+      "inner_mse": 20.1148738796637,
+      "inner_additive_mse": 20.081019064517996
+    },
+    {
+      "positions": [
+        29,
+        30
+      ],
+      "inner_mse": 20.143596826522796,
+      "inner_additive_mse": 20.047358545268924
+    },
+    {
+      "positions": [
+        54,
+        59
+      ],
+      "inner_mse": 20.15368783988372,
+      "inner_additive_mse": 20.34438262351688
+    },
+    {
+      "positions": [
+        29,
+        66
+      ],
+      "inner_mse": 20.15947668675092,
+      "inner_additive_mse": 20.11103284142472
+    },
+    {
+      "positions": [
+        57,
+        28
+      ],
+      "inner_mse": 20.162188622367555,
+      "inner_additive_mse": 20.24254865020829
+    },
+    {
+      "positions": [
+        57,
+        66
+      ],
+      "inner_mse": 20.17343000657959,
+      "inner_additive_mse": 20.003281835305007
+    },
+    {
+      "positions": [
+        62,
+        54
+      ],
+      "inner_mse": 20.18318951352578,
+      "inner_additive_mse": 20.334868843665703
+    },
+    {
+      "positions": [
+        54,
+        30
+      ],
+      "inner_mse": 20.200581560834184,
+      "inner_additive_mse": 20.219173377269858
+    },
+    {
+      "positions": [
+        54,
+        28
+      ],
+      "inner_mse": 20.2299536982339,
+      "inner_additive_mse": 20.403730371932948
+    },
+    {
+      "positions": [
+        28,
+        30
+      ],
+      "inner_mse": 20.243404766650162,
+      "inner_additive_mse": 20.309686270266496
+    },
+    {
+      "positions": [
+        29,
+        59
+      ],
+      "inner_mse": 20.319393311899713,
+      "inner_additive_mse": 20.247109595988817
+    },
+    {
+      "positions": [
+        29,
+        37
+      ],
+      "inner_mse": 20.33144885627637,
+      "inner_additive_mse": 20.267812541280602
+    },
+    {
+      "positions": [
+        57,
+        30
+      ],
+      "inner_mse": 20.35473799547154,
+      "inner_additive_mse": 20.222511857683138
+    },
+    {
+      "positions": [
+        28,
+        59
+      ],
+      "inner_mse": 20.41226025689547,
+      "inner_additive_mse": 20.521505140611865
+    },
+    {
+      "positions": [
+        29,
+        28
+      ],
+      "inner_mse": 20.4195234031077,
+      "inner_additive_mse": 20.439055298782986
+    },
+    {
+      "positions": [
+        54,
+        37
+      ],
+      "inner_mse": 20.4241574042379,
+      "inner_additive_mse": 20.33310688515714
+    },
+    {
+      "positions": [
+        57,
+        59
+      ],
+      "inner_mse": 20.430549878361518,
+      "inner_additive_mse": 20.365378849365346
+    },
+    {
+      "positions": [
+        37,
+        30
+      ],
+      "inner_mse": 20.443979198939783,
+      "inner_additive_mse": 20.287535860686493
+    },
+    {
+      "positions": [
+        66,
+        28
+      ],
+      "inner_mse": 20.46864100452169,
+      "inner_additive_mse": 20.4332128217555
+    },
+    {
+      "positions": [
+        37,
+        59
+      ],
+      "inner_mse": 20.54823496148362,
+      "inner_additive_mse": 20.53146247789577
+    },
+    {
+      "positions": [
+        66,
+        37
+      ],
+      "inner_mse": 20.55686557720023,
+      "inner_additive_mse": 20.365037807321897
+    },
+    {
+      "positions": [
+        66,
+        59
+      ],
+      "inner_mse": 20.57193245696404,
+      "inner_additive_mse": 20.30527695310582
+    },
+    {
+      "positions": [
+        37,
+        28
+      ],
+      "inner_mse": 20.73944928984085,
+      "inner_additive_mse": 20.53935842980353
+    },
+    {
+      "positions": [
+        30,
+        59
+      ],
+      "inner_mse": 20.849659987820186,
+      "inner_additive_mse": 20.87194618218272
+    }
+  ],
+  "candidate_count": 120,
+  "seconds": 34.85882091522217
+}

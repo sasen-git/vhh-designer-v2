@@ -1,0 +1,13 @@
+{
+  "input_structures": 674,
+  "excluded_unresolved_publication": 111,
+  "unique_full_sequence_structures": 563,
+  "publications": 361,
+  "near_cdr3_blocks": 518,
+  "cdr3_cdr1_residue_pairs": 7075,
+  "cdr3_cdr2_residue_pairs": 1765,
+  "structures_contacting_cdr1": 563,
+  "structures_contacting_cdr2": 353,
+  "contact_definition": "minimum nonhydrogen atom distance <=4.5 A; sequence separation >=4; complete loops; best-resolution representative per exact full sequence",
+  "note": "known-publication subset, publication and near-loop balanced; antigen binding and crystallographic sampling remain possible influences"
+}

@@ -1,0 +1,57 @@
+case,quality,n,groups,counts,state_groups,eligible
+FGRG_55,consistent_calls,1886,11,"{""A"": 272, ""C"": 1459, ""S"": 155}","{""A"": 9, ""C"": 11, ""S"": 8}",True
+YQRS_57,consistent_calls,190,7,"{""S"": 47, ""T"": 143}","{""S"": 5, ""T"": 7}",True
+VERG_55,consistent_calls,700,10,"{""A"": 131, ""C"": 569}","{""A"": 5, ""C"": 9}",True
+FGLW_57,consistent_calls,358,10,"{""D"": 83, ""N"": 190, ""S"": 85}","{""D"": 10, ""N"": 8, ""S"": 9}",True
+FGRA_55,species_match,127,5,"{""A"": 4, ""C"": 123}","{""A"": 3, ""C"": 5}",False
+YQRV_57,consistent_calls,311,8,"{""S"": 66, ""T"": 245}","{""S"": 7, ""T"": 7}",True
+FERY_55,consistent_calls,134,10,"{""A"": 109, ""S"": 25}","{""A"": 8, ""S"": 6}",False
+FVRG_55,species_match,105,6,"{""A"": 0, ""C"": 105}","{""A"": 0, ""C"": 6}",False
+YERG_55,species_match,326,5,"{""A"": 4, ""C"": 322}","{""A"": 1, ""C"": 5}",False
+FERY_55,species_match,79,5,"{""A"": 64, ""S"": 15}","{""A"": 5, ""S"": 2}",False
+FERK_55,species_match,112,6,"{""C"": 110, ""T"": 2}","{""C"": 6, ""T"": 1}",False
+FERG_55,consistent_calls,22707,11,"{""A"": 3793, ""C"": 18914}","{""A"": 10, ""C"": 11}",True
+FQRL_57,consistent_calls,680,9,"{""S"": 152, ""T"": 528}","{""S"": 9, ""T"": 9}",True
+FERA_55,consistent_calls,3966,11,"{""A"": 544, ""C"": 3422}","{""A"": 8, ""C"": 11}",True
+FEPG_55,species_match,231,6,"{""A"": 1, ""C"": 230}","{""A"": 1, ""C"": 6}",False
+FKRG_55,consistent_calls,741,10,"{""A"": 192, ""C"": 549}","{""A"": 7, ""C"": 10}",True
+FQRG_55,species_match,235,5,"{""A"": 9, ""C"": 225, ""T"": 1}","{""A"": 3, ""C"": 5, ""T"": 1}",False
+YRRL_57,species_match,150,6,"{""S"": 34, ""T"": 116}","{""S"": 5, ""T"": 6}",True
+IERG_55,species_match,116,5,"{""A"": 4, ""C"": 112}","{""A"": 1, ""C"": 5}",False
+FKRG_55,species_match,323,5,"{""A"": 4, ""C"": 319}","{""A"": 3, ""C"": 5}",False
+FVRG_55,consistent_calls,224,11,"{""A"": 39, ""C"": 185}","{""A"": 4, ""C"": 9}",True
+FGRA_55,consistent_calls,245,10,"{""A"": 37, ""C"": 208}","{""A"": 5, ""C"": 10}",True
+LERG_55,species_match,267,5,"{""A"": 1, ""C"": 266}","{""A"": 1, ""C"": 5}",False
+FARG_55,species_match,789,5,"{""A"": 8, ""C"": 781}","{""A"": 3, ""C"": 5}",False
+FQRL_57,species_match,496,6,"{""S"": 109, ""T"": 387}","{""S"": 6, ""T"": 6}",True
+FGLW_57,species_match,92,6,"{""D"": 18, ""N"": 54, ""S"": 20}","{""D"": 5, ""N"": 4, ""S"": 5}",False
+FDRG_55,consistent_calls,951,10,"{""A"": 145, ""C"": 700, ""V"": 106}","{""A"": 5, ""C"": 9, ""V"": 7}",True
+LERG_55,consistent_calls,580,10,"{""A"": 141, ""C"": 439}","{""A"": 5, ""C"": 10}",True
+FGRG_55,species_match,921,6,"{""A"": 7, ""C"": 887, ""S"": 27}","{""A"": 4, ""C"": 6, ""S"": 3}",False
+FERA_55,species_match,2299,6,"{""A"": 47, ""C"": 2252}","{""A"": 4, ""C"": 6}",True
+FERS_55,species_match,138,6,"{""A"": 40, ""C"": 98}","{""A"": 5, ""C"": 6}",False
+IERG_55,consistent_calls,238,9,"{""A"": 43, ""C"": 195}","{""A"": 4, ""C"": 8}",True
+YQRS_57,species_match,134,5,"{""S"": 30, ""T"": 104}","{""S"": 4, ""T"": 5}",False
+AGLW_55,species_match,288,6,"{""A"": 16, ""G"": 236, ""S"": 36}","{""A"": 5, ""G"": 5, ""S"": 5}",False
+LERF_55,species_match,87,5,"{""A"": 59, ""G"": 16, ""S"": 12}","{""A"": 4, ""G"": 1, ""S"": 4}",False
+VERG_55,species_match,391,6,"{""A"": 4, ""C"": 387}","{""A"": 2, ""C"": 6}",False
+FEHG_55,consistent_calls,334,11,"{""C"": 285, ""T"": 49}","{""C"": 10, ""T"": 3}",True
+FDRG_55,species_match,459,5,"{""A"": 6, ""C"": 445, ""V"": 8}","{""A"": 2, ""C"": 5, ""V"": 2}",False
+LERF_55,consistent_calls,186,9,"{""A"": 124, ""G"": 33, ""S"": 29}","{""A"": 8, ""G"": 3, ""S"": 5}",True
+FEHG_55,species_match,203,6,"{""C"": 202, ""T"": 1}","{""C"": 6, ""T"": 1}",False
+FERP_55,species_match,248,6,"{""A"": 3, ""C"": 240, ""S"": 5}","{""A"": 2, ""C"": 6, ""S"": 2}",False
+YRRL_57,consistent_calls,234,8,"{""S"": 50, ""T"": 184}","{""S"": 6, ""T"": 8}",True
+YERG_55,consistent_calls,759,10,"{""A"": 134, ""C"": 625}","{""A"": 5, ""C"": 9}",True
+SERG_55,species_match,89,5,"{""A"": 0, ""C"": 89}","{""A"": 0, ""C"": 5}",False
+AGLW_55,consistent_calls,370,10,"{""A"": 34, ""G"": 264, ""S"": 72}","{""A"": 8, ""G"": 8, ""S"": 9}",True
+FERS_55,consistent_calls,247,12,"{""A"": 98, ""C"": 149}","{""A"": 10, ""C"": 10}",True
+YECL_57,species_match,87,4,"{""S"": 28, ""T"": 59}","{""S"": 3, ""T"": 4}",False
+YQRV_57,species_match,228,5,"{""S"": 46, ""T"": 182}","{""S"": 5, ""T"": 5}",True
+FERK_55,consistent_calls,237,11,"{""C"": 187, ""T"": 50}","{""C"": 9, ""T"": 4}",True
+FERP_55,consistent_calls,409,11,"{""A"": 50, ""C"": 319, ""S"": 40}","{""A"": 5, ""C"": 10, ""S"": 6}",True
+FQRG_55,consistent_calls,693,10,"{""A"": 223, ""C"": 393, ""T"": 77}","{""A"": 6, ""C"": 10, ""T"": 6}",True
+FERG_55,species_match,11209,6,"{""A"": 107, ""C"": 11102}","{""A"": 5, ""C"": 6}",True
+YECL_57,consistent_calls,496,7,"{""S"": 339, ""T"": 157}","{""S"": 6, ""T"": 7}",True
+FEPG_55,consistent_calls,346,10,"{""A"": 31, ""C"": 315}","{""A"": 4, ""C"": 9}",True
+FARG_55,consistent_calls,1289,10,"{""A"": 179, ""C"": 1110}","{""A"": 7, ""C"": 9}",True
+SERG_55,consistent_calls,200,10,"{""A"": 39, ""C"": 161}","{""A"": 4, ""C"": 8}",True

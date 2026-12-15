@@ -44,7 +44,7 @@ But what if your best binder came from a conventional IgG campaign — a mouse h
 
 ## What VHH Designer Does
 
-VHH Designer takes a data-driven approach: it learns which framework mutations naturally accompany specific CDR features across **12 million real camelid sequences**, then applies **hallmark-specific vernier consensus patterns** to convert a conventional VH into a stable nanobody scaffold—while leaving the CDRs, and thus binding specificity, untouched. This makes VH→VHH conversion **systematic, reproducible, and accessible** to any lab.
+VHH Designer takes a data-driven approach: it learns which framework mutations naturally accompany specific CDR features across **large VHH-enriched repertoires (about 12 million archived records)**, then applies **hallmark-specific vernier consensus patterns** to propose conventional VH conversions while preserving CDR amino-acid sequences. Framework changes can still alter loop conformation, affinity, and specificity; soluble folding and retained binding require experimental validation. This makes VH→VHH conversion **systematic, reproducible, and accessible** to any lab.
 
 ![Anatomy of a VHH domain in IMGT coordinates, with FR2 expanded to show the four hallmark substitutions](docs/figures/schematic_anatomy.png)
 
@@ -60,17 +60,31 @@ The sections below walk a real three-round campaign against one target domain, e
 
 ![Predicted structures for a lead design: monomer fold, co-folded complex with the target domain, and the CDR-driven contact map](docs/figures/fig1_structures.png)
 
-**A** — the design folds as a stable single domain. The three CDR loops (aqua) sit at one end; the former light-chain interface (orange) is on the opposite face, which is where camelization needs it to be.
+**A** — the model predicts a single-domain structure; experimental stability has not been established. The three CDR loops (aqua) sit at one end; the former light-chain interface (orange) is on the opposite face, which is where camelization needs it to be.
 **B** — the same design co-folded with its target domain (blue).
 **C** — every contact the design makes with the target, coloured by where on the binder it originates. Contacts cluster in the CDR loops, not on the engineered framework face. **That is the result that matters**, and the next section explains why.
 
 ## The failure mode this pipeline exists to catch
 
-Camelization works by mutating the framework face where the light chain used to pack — principally the four hallmark positions. Doing that necessarily creates a **novel, exposed, partly hydrophobic surface** on the side of the domain.
+Camelization changes the framework around the former light-chain interface. Predicted complexes can place antigen on this surface, which warrants inspection against the intended epitope, parent pose, steric clashes, and accessibility.
 
-A structure predictor asked to dock the antigen will happily place it **on that new surface**, because it resembles the light-chain interface it replaced. The output is a predicted complex with an excellent interface score and a strong predicted binding energy — for a molecule that does not bind through its CDRs at all, and in the lab would more likely aggregate than work.
+Framework contacts also occur in authentic VHH binding interfaces. FR2 contact fraction alone cannot identify a docking artifact, and CDR contact percentage is a descriptive feature rather than a validated binding-quality score. The historical campaign below used this heuristic; its numerical tables are retained unchanged. See the [scientific review](docs/reviews/2026-11-20-review.md) for the evidence and limitations.
 
-So a pipeline that ranks candidates on predicted affinity alone does not merely fail to help. **It actively selects the worst molecules**, because the strongest artifact interfaces produce the best scores. Guarding against that drives every evaluation decision below.
+## Local verification and structure pilot
+
+**Local data library:** [storage, access and analysis guide](analysis/data_library/README.md).
+The noncommercial acquisition queue includes the annotated releases and original
+sequencing reads. Compressed originals, checksums, source licenses and study
+provenance are retained outside Git, with compact query tables and a separate
+held-out study pool. Live transfer progress is in the local `data_library/STATUS.md`.
+
+The November 2026 correctness pass fixes numbering, resume accounting, family rules, missing-score handling, stable score scaling, reproducibility, selection, and output provenance. See [verification notes](docs/reviews/2026-11-20-fixes.md) and the [small local NanoBodyBuilder2 benchmark](benchmarks/nanobodybuilder2/README.md).
+
+The [expanded 33-case NanoBodyBuilder2–IgFold comparison](benchmarks/structure_comparison/README.md) is complete. The [interactive walkthrough](docs/walkthrough/vhh-walkthrough.html) and [new pattern evidence explorer](analysis/pattern_discovery/explorer.html) are local, editable artifacts. The [pattern analysis](analysis/pattern_discovery/README.md) re-numbers all 12.05 million recovered archive rows and tests framework/CDR associations across seven source studies; the [research review](analysis/pattern_discovery/RESEARCH.md) evaluates recent methods.
+
+**Corrected rule review:** [review-only bundles and comparisons](analysis/rule_regeneration/README.md) have now been regenerated from insertion-aware annotations and checked across 3.57 million sequence-group representatives in seven studies. The [visual report](analysis/rule_regeneration/report.html) shows annotation effects, source consistency and a new three-way association; the [general-mathematics review](analysis/rule_regeneration/MATH_RESEARCH.md) covers methods beyond sequence research. The designer still uses its historical bundles pending review. Neither repertoire frequencies nor the retrospective validation establish folding probabilities. No new prediction scores were added.
+
+Work in this local checkout for analysis and tests. Commit useful milestones and push when you want to back them up or share them; no push is needed for each local analysis. Environments, model weights, and run directories are ignored by Git.
 
 ## Pipeline
 
@@ -78,7 +92,7 @@ So a pipeline that ranks candidates on predicted affinity alone does not merely 
 
 Two lanes — design, then evaluation — and a feedback arc. The arc is the part that matters: evaluation does not merely rank a panel, it decides which framework class the **next** round is generated from.
 
-Structure prediction runs on an internal GPU job service. Binding evaluation runs entirely locally, so no proprietary sequence or structure leaves the machine.
+The historical structure-prediction runs used an internal GPU job service. Local PRODIGY analysis does not transmit structures; remote folding explicitly transmits submitted sequences to the configured service.
 
 ## Round 1 — five strategies, two engines, two target constructs
 
@@ -120,10 +134,10 @@ Rather than accept ΔG, every intermolecular contact is traced to its binder-sid
 | design | ΔG (kcal/mol) | K_d | CDR contacts | FR2-face contacts | verdict |
 |---|---|---|---|---|---|
 | R2-04 | **−13.05** | **0.3 nM** | 46% | 16% | strongest affinity, but under half the paratope is CDR |
-| R2-07 | −9.77 | 67.7 nM | 32% | 22% | largely a framework artifact |
+| R2-07 | −9.77 | 67.7 nM | 32% | 22% | substantial framework contact |
 | R2-01 | −10.62 | 16.3 nM | **57%** | 16% | genuine CDR-driven binding |
 
-On affinity alone `R2-04` wins by 50-fold and you advance it. Its interface is substantially the engineered framework face — exactly the artifact this check was built to detect.
+On affinity alone `R2-04` wins by 50-fold and you advance it. Its interface is substantially the engineered framework face — a pose requiring independent epitope and geometry checks.
 
 ## Round 3 — focused redesign against a measured baseline
 
@@ -137,7 +151,7 @@ Two things made this round decisive.
 
 **A baseline.** The parent VH was co-folded and scored through the *identical* pipeline. Predicted ΔG is a ranking signal, not a calibrated measurement, so a candidate's number means nothing until you know what the molecule you are trying to beat scores. Parent: **ΔG −11.34, K_d 4.8 nM, 61% CDR, 11% FR2-face**.
 
-**Ranking on paratope quality first, affinity second** — a direct consequence of the Round 2 finding.
+**Historical ranking used CDR-contact fraction first and estimated affinity second.** That exploratory ordering is not a validated measure of paratope quality; new screens retain input order by default.
 
 ### Closing the loop
 
@@ -152,7 +166,7 @@ framework motif classes, and the result was lopsided:
 
 `M1` took the top three places outright. `M4` was half the panel and never passed
 38% — those designs were binding substantially through the engineered framework
-face, which is the artifact the whole pipeline exists to detect.
+face, which was treated as an artifact hypothesis in that exploratory campaign.
 
 So the winning class was fed back to the top of the pipeline and **500 fresh
 candidates were generated on that framework alone**. Every Round 3 design is
@@ -176,7 +190,7 @@ Round 2 had none.
 
 - Best affinity among designs is **ΔG −13.05 / K_d 0.3 nM** — a 16-fold apparent gain — but at **46% CDR**, well below the parent's 61%. Much of that gain is framework interface.
 - Best paratope quality is **67% CDR**, modestly above parent — but at **K_d 28 nM**, roughly 6× weaker.
-- Ten designs reach single-digit-nanomolar predicted affinity **and** ≥52% CDR-driven contact, at monomer pLDDT 84–88, with a *cleaner* predicted hydrophobic face than the parent (patch score 0.037–0.040 vs. parent 0.071).
+- Five designs reach single-digit-nanomolar predicted affinity **and** ≥52% CDR-driven contact, at monomer pLDDT 84–88, with a *cleaner* predicted hydrophobic face than the parent (patch score 0.037–0.040 vs. parent 0.071).
 
 That is a useful negative result, and it is only visible because both the paratope decomposition and the parent baseline exist. Ranking on ΔG alone would have declared victory in Round 2.
 
@@ -266,7 +280,7 @@ Tracks R and R\* exist because camelization creates the aggregation-prone face d
 3. **Position 50 L→R predicts CDR3 charge characteristics**
 4. **YQRL paradox** solved with track-based experimental design
 5. **Cysteine classification** requires position-based (not count-based) logic
-6. **Predicted affinity alone is an unsafe ranking signal** for camelized designs — the paratope must be decomposed to separate real CDR binding from the framework docking artifact
+6. **Predicted affinity alone is an unsafe ranking signal** for camelized designs — contact location should be examined alongside epitope evidence, pose geometry, and replicate predictions
 
 ## Project Structure
 
@@ -347,7 +361,7 @@ python vhh_designer/designer.py \
 - **Co-folding engines disagree.** Round 1 measured this directly. A single engine's confidence score is not evidence; agreement across engines and constructs is the usable signal.
 - **The aggregation metric is a proxy.** Exposed hydrophobic patch area predicts aggregation risk; it does not measure it.
 - **Motif class `M2` is the un-camelized wild-type framework** carried by the parent, not a camelization strategy.
-- The paratope decomposition measures where contacts fall in a *predicted* complex. It detects the docking artifact; it cannot confirm the epitope.
+- The paratope decomposition measures where contacts fall in a *predicted* complex. It can flag poses for review; it does not establish whether a pose is an artifact or confirm the epitope.
 
 ## Toolchain
 
@@ -369,6 +383,7 @@ See [archive/DEVELOPMENT_LOG.md](archive/DEVELOPMENT_LOG.md) for the full journe
 
 ## Documentation
 
+- [Cross-database inventory and framework diversity](analysis/library_diversity/results/README.md) — exact sequence deduplication, retained provenance and assays, source contributions, and conditional repertoire-coverage estimates
 - [docs/VHH_DESIGNER_ULTIMATE_GUIDE.md](docs/VHH_DESIGNER_ULTIMATE_GUIDE.md) — complete technical reference
 - [docs/VERSION_HISTORY.md](docs/VERSION_HISTORY.md) — changelog, including the post-v9.1 scoring and correctness work
 - [docs/vhh-pipeline.html](docs/vhh-pipeline.html) — interactive pipeline schematic; every stage and hard gate

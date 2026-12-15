@@ -1,0 +1,416 @@
+{
+  "analysis": "Identical-framework CDR1/CDR2 hierarchy and CDR3 consistency",
+  "date": "2026-11-28",
+  "root": "/Users/sasenefrem/Documents/ChatGPT/VHH Designer",
+  "derived_folder": "/Users/sasenefrem/Documents/ChatGPT/VHH Designer/data_library/derived/identical-framework-cdr3-v1",
+  "code": {
+    "PROTOCOL.md": {
+      "bytes": 4427,
+      "sha256": "8e03a5973deed859323630629b5f09838a73692b1608bb27e62dc1196c5b30f7"
+    },
+    "README.md": {
+      "bytes": 4177,
+      "sha256": "344be21c9b2c6424c7acc844c988006e4ddb4a89ad1933ded129925581e03e85"
+    },
+    "assembly_audit.py": {
+      "bytes": 1434,
+      "sha256": "abc996525c3f0c82a9d922a2f7b16293d484bc648961629841f1293f3c2220cf"
+    },
+    "biochemistry.py": {
+      "bytes": 3083,
+      "sha256": "e4b7d38cf8c20a5fdceda11f59343fad7c2d2d2b803708f79aba4be2b57c00bf"
+    },
+    "build_explorer.py": {
+      "bytes": 2524,
+      "sha256": "0268039d267d438087692ee4101681815483fca0400931e4856778ee7a150257"
+    },
+    "build_report.py": {
+      "bytes": 43002,
+      "sha256": "0934b0e252188f2f54e5e3a3a03f9c74b76aae28e964a2178d41ea9bec23b27c"
+    },
+    "catalogue.py": {
+      "bytes": 4321,
+      "sha256": "5ec36b3200e6754a4b4aaa106cc0ea792fb6965a7dc72d3379d989402472b20d"
+    },
+    "catalogue_links.py": {
+      "bytes": 1888,
+      "sha256": "733beb23b12061fb626c2015ce9abbd6cee88958d73a06f667a89bba297a4d4e"
+    },
+    "categorical_followup.py": {
+      "bytes": 3436,
+      "sha256": "13d3d0e3c5a2ff6f25af68a1fc2da770e99d4ef95c52f7910b3bfb1932069587"
+    },
+    "common.py": {
+      "bytes": 1744,
+      "sha256": "17ede547bf6d072e6fb84b9f80de9484bb5ebbe8e5ad5e27ed44bb1e0ad77fa1"
+    },
+    "context_neighbours.cpp": {
+      "bytes": 3342,
+      "sha256": "88603d098cf518aeffabece19c43c36fb449400195be621b90ef71f1cd86ceef"
+    },
+    "experimental.py": {
+      "bytes": 6253,
+      "sha256": "39e5af201ed57a6bdf0b4b125a5889328df835a36038db1b76be05d406862eea"
+    },
+    "figures.py": {
+      "bytes": 7532,
+      "sha256": "08a05465dd922b4355384d276243376b46c3483d75c2d39281915a8f2bbbda62"
+    },
+    "full_biochemistry.py": {
+      "bytes": 5203,
+      "sha256": "26eb9ad98d594c6ea1dd07f36746f537e811f234172c3299af570a38f28e6678"
+    },
+    "inspect_context.py": {
+      "bytes": 2304,
+      "sha256": "614f4e02058d9bdfd1e84cdf895f88b6b55dbe92d5d5b1a5b92668337467aad4"
+    },
+    "package.py": {
+      "bytes": 4914,
+      "sha256": "1a9da05d5786cf72a2dbfdfd219bed0aa2dab9654f7c2b56783145dcae980518"
+    },
+    "panel.py": {
+      "bytes": 3894,
+      "sha256": "9f2b4447e3db8a1ba97d9c61cf1c2e316d88652c9def6397c47f10f6d966667b"
+    },
+    "predict.py": {
+      "bytes": 2571,
+      "sha256": "0145686604c680816c212771a25e36e467f19d11e1a63c994f9677d1a9681b51"
+    },
+    "predicted_geometry.py": {
+      "bytes": 9069,
+      "sha256": "b436deffe9a9c0247751fbc0d5685315e542323746ae58446651d7b5001e4ee8"
+    },
+    "select_prediction_panel.py": {
+      "bytes": 3690,
+      "sha256": "c881b4b3bd4987ee77c43732bfabab6044fa4afc27aeebbbe587a837b2f6679a"
+    },
+    "statistics.py": {
+      "bytes": 4711,
+      "sha256": "e7cb9dd5d67b93632550eb86739924adf21cec19307ecc07d52ea081c32d00c2"
+    },
+    "summarize_shapes.py": {
+      "bytes": 6457,
+      "sha256": "4a3d822370a58c2e6e71bee6774ff5ba605ef606f9f2a591df7ed5ad16438826"
+    },
+    "verify.py": {
+      "bytes": 7161,
+      "sha256": "e1f4966692923b9c750b1a372a55e9fe2a1da58974a0fd4e87ce0e958ebd242a"
+    }
+  },
+  "results": {
+    "assembly_audit.json": {
+      "bytes": 533,
+      "sha256": "fbc05aefb8f4809b015ab10a6724471b24581fa967c90e6e1f0f25bf71090ac7"
+    },
+    "associations_by_programme.csv": {
+      "bytes": 184817,
+      "sha256": "a65516fc4bb1971b6e16a76bfcafc0d3771ca6877213f820513bc16ca74d752b"
+    },
+    "biochemical_associations.csv": {
+      "bytes": 4250,
+      "sha256": "e6dbd6ad70b705a6c0630c0258797966b46c1d694b0f3bf6db992d7a157ec772"
+    },
+    "biochemistry_by_programme.csv": {
+      "bytes": 14493,
+      "sha256": "c446aee9873d2424576d39eba2454fe804959edb4cc99620f6ad2f2d9fa8437f"
+    },
+    "biochemistry_support.csv": {
+      "bytes": 17217,
+      "sha256": "64798ededf9179f8605dc440e53c86ef0692a30bbba314ea3ea458cd8e9d6028"
+    },
+    "catalogue_summary.json": {
+      "bytes": 892,
+      "sha256": "6e0b21233816c69c6d1991abd86058cebdf5585a17b2dffd6e89a28b88e94df7"
+    },
+    "categorical_associations.csv": {
+      "bytes": 44369,
+      "sha256": "637b082e40ab706a019c140fdbf86709ad90f6fca44384370d2cc8f1ad996225"
+    },
+    "categorical_by_programme.csv": {
+      "bytes": 148558,
+      "sha256": "07b8c628ddc6ff7daaeacfa6ef076455c1c7a9e87075716c7e1fb86661242b9c"
+    },
+    "cdr3_similarity_by_other_loop_shell.csv": {
+      "bytes": 19799,
+      "sha256": "9e74111f5861afb13ee01323b7f0340a6e3624d6ceca1ccbb56663e325710785"
+    },
+    "clone_overlap_by_shell.csv": {
+      "bytes": 522,
+      "sha256": "2eafe6fa207c18d0e1994c1771874c3c4850bee3dbe68cc23516286ceb1b90b8"
+    },
+    "controlled_associations.csv": {
+      "bytes": 38152,
+      "sha256": "f755d70d7c3a30b3c5cd16521412c09d7c26a70e00c4025fafaecb1c1f73fa6a"
+    },
+    "experimental_audit.json": {
+      "bytes": 329,
+      "sha256": "de96817711f7d34d0f2f464103e1cd531001dd9d484be8494d80465db5cb54a7"
+    },
+    "experimental_contact_conservation.csv": {
+      "bytes": 156228,
+      "sha256": "0f43fbfda81484a1e613e4f2238d2daf56a968c0dadbf5ab006b222ed18b2a66"
+    },
+    "experimental_contact_sites.csv": {
+      "bytes": 646,
+      "sha256": "9ecf2d5b658d650a998fbc9ffe5fc1bc23cf2fc7753090b21c16a990183999b4"
+    },
+    "experimental_exact_framework_pairs.csv": {
+      "bytes": 15025,
+      "sha256": "e7950ccfa48bb7b4fff84d102c722138e9ff27e9e9fe9dd091c5d15dfb493273"
+    },
+    "experimental_pair_examples.json": {
+      "bytes": 2266084,
+      "sha256": "19faf529dfa9fccd9278dc3986e749e558aa6b0dde3718ec91f8e07920a1a69b"
+    },
+    "experimental_shape_buckets.csv": {
+      "bytes": 12679,
+      "sha256": "d7bdcc105b5fe81b67f07122e52b9859f9d27f7d7df3de259903107fe1aa5259"
+    },
+    "experimental_structure_flags.csv": {
+      "bytes": 320,
+      "sha256": "79799228d62953465a3fc2dbc7cdbcae69517b08b945bd069fe53d76890799c4"
+    },
+    "figures/catalogue.png": {
+      "bytes": 105479,
+      "sha256": "7b1c5b866b7a842dd6bd8c286e9c4b3630c3b26f1dcc8d1b7f8b338232a55dfe"
+    },
+    "figures/catalogue.svg": {
+      "bytes": 72018,
+      "sha256": "41ec83a3aaf43c0b798bfc56913fbcfc941b20fc13a494d505832e34d7390d73"
+    },
+    "figures/experimental_shapes.png": {
+      "bytes": 127243,
+      "sha256": "cbc3bb36917d2d3ede3a1331ae4501edb03384ecc8145111c3c923c45eff5a47"
+    },
+    "figures/experimental_shapes.svg": {
+      "bytes": 84697,
+      "sha256": "05166660b05e14d831ca93e4b01621d7e53e16abca5775d2528d63b028f7e8b4"
+    },
+    "figures/model_pilot.png": {
+      "bytes": 115436,
+      "sha256": "30156b25099085f6686b6d45f6382ed7f7017022d5c45db43b435ec2dc20feb9"
+    },
+    "figures/model_pilot.svg": {
+      "bytes": 69726,
+      "sha256": "0e6aff0155768d8035b9132d656551529418a7825253e3c28b73344724e4644b"
+    },
+    "figures/sequence_controls.png": {
+      "bytes": 136889,
+      "sha256": "b55255bb14a94c5e129e8b7378c73d57c93fdfb0f146da8885d3fc7c40053941"
+    },
+    "figures/sequence_controls.svg": {
+      "bytes": 82076,
+      "sha256": "a9b3c1840d26f7e7ef4ad04e78f67b3b971ea3ad39c8fa1ef5ece849a5fa9e21"
+    },
+    "findings_summary.json": {
+      "bytes": 1615,
+      "sha256": "3fc62e50168a0aa460f472f1b808350f24f803bffbf17f1d7caa2a6c05f59b81"
+    },
+    "full_biochemical_associations.csv": {
+      "bytes": 2791,
+      "sha256": "ea209257aaf3b506d740c397131a12840b66a4bbae35e1ec74f51a4098986f26"
+    },
+    "full_biochemistry_by_programme.csv": {
+      "bytes": 11024,
+      "sha256": "91c0777a22ee8ee14207b7a5b5cb83c7bf8b9896933ef81be252aa2b97176355"
+    },
+    "full_biochemistry_support.csv": {
+      "bytes": 22639,
+      "sha256": "6a02d3e48a525af2cc88dff16ea120cac7d62248611698f6552b040efd196807"
+    },
+    "full_inference_audit.json": {
+      "bytes": 603,
+      "sha256": "a7c8365e922eb01b049490c4fe9dcc2cc47532b4721527ca5b526b6272e56036"
+    },
+    "hierarchy_examples.json": {
+      "bytes": 71811,
+      "sha256": "98384d65340548d2f63d757ac88636127e89ae78ce66f035c21c01aa02b1b89d"
+    },
+    "identical_outside_cdr3_groups.csv": {
+      "bytes": 1374157,
+      "sha256": "3c668235045a6ae4f5c9d8dda713509a0d74c015c30851b19b2a102e6ae8019b"
+    },
+    "inference_support.csv": {
+      "bytes": 4918,
+      "sha256": "3cf5160a805bb603c32b467f23af8cf6bbffee84acf7e64a977388aac5afd183"
+    },
+    "largest_both_bins.csv": {
+      "bytes": 19889,
+      "sha256": "6d4bcb9e2ab539452a57043571104695e2164a44b4bb5d00fcccac920a43189b"
+    },
+    "largest_cdr1_bins.csv": {
+      "bytes": 19300,
+      "sha256": "d6dd9c178caf7ad6ba18e373ff5c477787d4a433f10c382fea2260866b19e862"
+    },
+    "largest_cdr2_bins.csv": {
+      "bytes": 19246,
+      "sha256": "adc5cb59d2abaeb3882de565f9b178240e93c50150d639bec4468c350e6f9c1b"
+    },
+    "largest_framework_bins.csv": {
+      "bytes": 18785,
+      "sha256": "c17c2a753b617bfe2aadd426e63e15be72ed737deedb586e044cf0b40b46b1f0"
+    },
+    "length_diversity_by_observation_depth.csv": {
+      "bytes": 661,
+      "sha256": "94cb31516a98aba831b21d17523c50418b56f9f2a50c5b971706474650a7b63e"
+    },
+    "panel_audit.json": {
+      "bytes": 136,
+      "sha256": "bfcbdc221be0eeb1cc9b860cf7b154ff8a94fa30e40c1aa15f6d8880c12d065a"
+    },
+    "predicted_contacts.csv": {
+      "bytes": 1164973,
+      "sha256": "68600237a20975b30ab14b15518f36c80f76a8b07ba7c50305e5a899d19d226f"
+    },
+    "predicted_domain_summary.csv": {
+      "bytes": 92940,
+      "sha256": "85ef7fa1884a707be2b1c80c0edc2bbe9e978a917e9358fc35db9e2c4286408b"
+    },
+    "predicted_ensemble_geometry.csv": {
+      "bytes": 166445,
+      "sha256": "b4afbe9425a6226f127cb0fbfc1125641ed2b1cf957508bb05e383fd7a83c580"
+    },
+    "predicted_exact_framework_pairs.csv": {
+      "bytes": 116646,
+      "sha256": "eb6ecb6d1ef3a4914278b6b47ee3ebc2633091c51748993d20115e9c27e1154d"
+    },
+    "predicted_shape_buckets.csv": {
+      "bytes": 78434,
+      "sha256": "f46470960471c9d48de981698935ca15c8e03b383e1d26aa34e618fbeea7c4fc"
+    },
+    "prediction_geometry_audit.json": {
+      "bytes": 621,
+      "sha256": "a01f865a7f6520f7d0cb392a8a519d1864135944b603798ebd59165e25531c34"
+    },
+    "prediction_inputs.json": {
+      "bytes": 387039,
+      "sha256": "8aeeadfe86db4c44e55a23f515e0136e83ea2dc093932e11cc15fdc9e9b41e0a"
+    },
+    "prediction_run.json": {
+      "bytes": 334786,
+      "sha256": "efba8ef6c9106cf75ef4fc135e122bbedf3eb335dfd4b29d1f5e4c5fcae3102c"
+    },
+    "prediction_selection.csv": {
+      "bytes": 20315,
+      "sha256": "7266f45398b75e483d01d9791661fe7289eee536b202a43cc8a6418542baf191"
+    },
+    "report.html": {
+      "bytes": 385890,
+      "sha256": "5e19ea605b8cd0da66fb543613c9121ddd0364969acaef7a199abf9a605482d2"
+    },
+    "report.md": {
+      "bytes": 12748,
+      "sha256": "750ccd2539b7edd2860ea153224ce5f5fae20a712dfb6f25030065d0e19cdb4d"
+    },
+    "report_checks.json": {
+      "bytes": 471,
+      "sha256": "b422e464bff92eca440640836c3099a5abb307b448802b3ec8f016aa413f37fd"
+    },
+    "report_data.json": {
+      "bytes": 347003,
+      "sha256": "d3163d514d2b5a833ead3f1c2d77ff802e29008b4c4e4c1aef1bc01c162edb3a"
+    },
+    "segmentation_audit.json": {
+      "bytes": 93,
+      "sha256": "41ff98756e4bd4fbf5bd1683a75f6b6922833966945eae8fe04af191bff36add"
+    },
+    "shape_bucket_properties.csv": {
+      "bytes": 35083,
+      "sha256": "6e1d015fa405048a1fac8df3f1b1b27df5f640c19c2dfab45b836cd58513c1ca"
+    },
+    "structure_calibration.csv": {
+      "bytes": 12966,
+      "sha256": "60aa7833131cc2b3cac1098bbe1264752fd0a3bb9253486ccb923b453a63acde"
+    },
+    "verification.json": {
+      "bytes": 1423,
+      "sha256": "c67b9826f86f92ebaaf9926ddde51ff3901c4f392c3039b1ad2deff3b566bb17"
+    }
+  },
+  "large_derived_files": [
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/bins_both.parquet",
+      "bytes": 233951787,
+      "rows": 5445571
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/bins_cdr1.parquet",
+      "bytes": 167425655,
+      "rows": 4143768
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/bins_cdr2.parquet",
+      "bytes": 158769441,
+      "rows": 3901863
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/concatenated_shared_domains.parquet",
+      "bytes": 1133045083,
+      "rows": 8900857
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/context_edges_cdr1.parquet",
+      "bytes": 27761623,
+      "rows": 9829323
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/context_edges_cdr2.parquet",
+      "bytes": 33721790,
+      "rows": 12309518
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/contexts.parquet",
+      "bytes": 134096654,
+      "rows": 5445571
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/experimental_domains.parquet",
+      "bytes": 195002,
+      "rows": 674
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/framework_catalogue.parquet",
+      "bytes": 105170120,
+      "rows": 1949036
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/full_study_links.parquet",
+      "bytes": 290159385,
+      "rows": 8811359
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/pairs.parquet",
+      "bytes": 28054154,
+      "rows": 3558921
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/panel.parquet",
+      "bytes": 14862435,
+      "rows": 101481
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/predicted_domains.parquet",
+      "bytes": 39291,
+      "rows": 158
+    },
+    {
+      "path": "data_library/derived/identical-framework-cdr3-v1/shared_domains.parquet",
+      "bytes": 1521231385,
+      "rows": 8900796
+    }
+  ],
+  "upstream_inputs": [
+    "data_library/derived/crossdb-v1/sequences.parquet",
+    "data_library/derived/crossdb-v1/frameworks.parquet",
+    "data_library/derived/crossdb-v1/sequence_studies.parquet",
+    "data_library/derived/hallmark-v1/annotations/*.parquet",
+    "data_library/derived/cdr3-neighbourhoods-v1/domains.parquet",
+    "data_library/derived/cdr3-neighbourhoods-v1/raw.npz",
+    "data_library/derived/cdr3-neighbourhoods-v1/panel_components_r1.npy",
+    "data_library/derived/cdr3-support-v1/controlled/domains.parquet",
+    "data_library/derived/cdr3-support-v1/experimental_structures.jsonl"
+  ],
+  "large_file_integrity": "Parquet row counts and sizes recorded; large input/derived files not rehashed. Model input/weight hashes are in prediction_run.json.",
+  "browser_verification": "Static checks and figure inspection only; local browser navigation denied by policy and alternate routes prohibited.",
+  "model_members_retained": 632
+}

@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "batchName": "vhh-20261128-protenix-screened5",
+  "type": "protenix",
+  "count": 5,
+  "jobNames": [
+    "vhh-20261128-protenix-screened5-protenix-9vwq-A",
+    "vhh-20261128-protenix-screened5-protenix-9y7f-A",
+    "vhh-20261128-protenix-screened5-protenix-9yz8-B",
+    "vhh-20261128-protenix-screened5-protenix-9qto-F",
+    "vhh-20261128-protenix-screened5-protenix-9qjr-F"
+  ],
+  "backendStatus": 200,
+  "backendResponse": "vhh-20261128-protenix-screened5 batch submitted to queue.",
+  "endpoint": "/submit-batch",
+  "note": "Submitted 5 protenix jobs as ONE batch."
+}

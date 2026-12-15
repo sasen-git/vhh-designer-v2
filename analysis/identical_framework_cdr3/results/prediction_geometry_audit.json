@@ -1,0 +1,14 @@
+{
+  "predicted_domains": 158,
+  "repertoire_domains": 114,
+  "repertoire_frameworks": 18,
+  "unanimous_architecture_domains": 95,
+  "experimental_calibration": 44,
+  "experimental_frameworks": 17,
+  "class_accuracy": 0.8409090909090909,
+  "class_accuracy_unanimous": 0.9230769230769231,
+  "calibration_cdr3_rmsd_median": 0.581409487597472,
+  "calibration_contact_site_jaccard_mean": 0.8076282829318995,
+  "experimental_training_overlap_audited": false,
+  "interpretation": "Calibration set is selected and may overlap model training. Predictions are exploratory; four-model agreement is not probability of correctness."
+}

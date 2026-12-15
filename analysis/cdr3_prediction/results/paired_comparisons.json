@@ -1,0 +1,112 @@
+[
+  {
+    "from": "median",
+    "to": "all_features__boost",
+    "mae_gain": 0.8260409495600124,
+    "programme_bootstrap_interval": [
+      0.5515657020868098,
+      1.0960576527151533
+    ],
+    "programmes_improved": 12,
+    "programmes": 13
+  },
+  {
+    "from": "tetrad__boost",
+    "to": "tetrad_vernier__boost",
+    "mae_gain": 0.006437376908018224,
+    "programme_bootstrap_interval": [
+      -0.05057231183260103,
+      0.05234879658747678
+    ],
+    "programmes_improved": 9,
+    "programmes": 13
+  },
+  {
+    "from": "tetrad_vernier__boost",
+    "to": "framework__boost",
+    "mae_gain": 0.1449165600412254,
+    "programme_bootstrap_interval": [
+      0.07794599045709419,
+      0.23134241045024787
+    ],
+    "programmes_improved": 12,
+    "programmes": 13
+  },
+  {
+    "from": "framework__boost",
+    "to": "all_features__boost",
+    "mae_gain": 0.04380022120327183,
+    "programme_bootstrap_interval": [
+      0.015929880946725334,
+      0.07411943121827451
+    ],
+    "programmes_improved": 10,
+    "programmes": 13
+  },
+  {
+    "from": "all_residues__boost",
+    "to": "all_features__boost",
+    "mae_gain": 0.0051489698847988485,
+    "programme_bootstrap_interval": [
+      -0.003003737270311137,
+      0.014372640650157722
+    ],
+    "programmes_improved": 9,
+    "programmes": 13
+  },
+  {
+    "from": "all_no_fr4__boost",
+    "to": "all_features__boost",
+    "mae_gain": 0.07850724520262056,
+    "programme_bootstrap_interval": [
+      0.024920645094285203,
+      0.15030777554109248
+    ],
+    "programmes_improved": 11,
+    "programmes": 13
+  },
+  {
+    "from": "ancestry__boost",
+    "to": "ancestry_all__boost",
+    "mae_gain": 0.28361715106842095,
+    "programme_bootstrap_interval": [
+      0.16985964499532163,
+      0.42162570452330095
+    ],
+    "programmes_improved": 13,
+    "programmes": 13
+  },
+  {
+    "from": "all_features__linear",
+    "to": "all_features__boost",
+    "mae_gain": 0.09056547740048891,
+    "programme_bootstrap_interval": [
+      0.028585064920009864,
+      0.15017917355938823
+    ],
+    "programmes_improved": 11,
+    "programmes": 13
+  },
+  {
+    "from": "pair_additive",
+    "to": "pair_joint",
+    "mae_gain": 0.01912441620396996,
+    "programme_bootstrap_interval": [
+      -0.024844617474052574,
+      0.05569421532511201
+    ],
+    "programmes_improved": 10,
+    "programmes": 13
+  },
+  {
+    "from": "sparse8__boost",
+    "to": "all_features__boost",
+    "mae_gain": 0.17823922299268263,
+    "programme_bootstrap_interval": [
+      0.12305864107405684,
+      0.2343474704106314
+    ],
+    "programmes_improved": 13,
+    "programmes": 13
+  }
+]

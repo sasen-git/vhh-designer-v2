@@ -1,0 +1,310 @@
+[
+  {
+    "pdb": "5IVN",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/5IVN.cif",
+    "path": "structures/original/5IVN.cif"
+  },
+  {
+    "pdb": "5IVN",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/5IVN",
+    "path": "source_metadata/rcsb/5IVN.json"
+  },
+  {
+    "pdb": "1XFP",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/1XFP.cif",
+    "path": "structures/original/1XFP.cif"
+  },
+  {
+    "pdb": "1XFP",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/1XFP",
+    "path": "source_metadata/rcsb/1XFP.json"
+  },
+  {
+    "pdb": "2P45",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/2P45.cif",
+    "path": "structures/original/2P45.cif"
+  },
+  {
+    "pdb": "2P45",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/2P45",
+    "path": "source_metadata/rcsb/2P45.json"
+  },
+  {
+    "pdb": "4QGY",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/4QGY.cif",
+    "path": "structures/original/4QGY.cif"
+  },
+  {
+    "pdb": "4QGY",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/4QGY",
+    "path": "source_metadata/rcsb/4QGY.json"
+  },
+  {
+    "pdb": "8HR2",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/8HR2.cif",
+    "path": "structures/original/8HR2.cif"
+  },
+  {
+    "pdb": "8HR2",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/8HR2",
+    "path": "source_metadata/rcsb/8HR2.json"
+  },
+  {
+    "pdb": "6JB2",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/6JB2.cif",
+    "path": "structures/original/6JB2.cif"
+  },
+  {
+    "pdb": "6JB2",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/6JB2",
+    "path": "source_metadata/rcsb/6JB2.json"
+  },
+  {
+    "pdb": "8TNG",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/8TNG.cif",
+    "path": "structures/original/8TNG.cif"
+  },
+  {
+    "pdb": "8TNG",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/8TNG",
+    "path": "source_metadata/rcsb/8TNG.json"
+  },
+  {
+    "pdb": "7F5G",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/7F5G.cif",
+    "path": "structures/original/7F5G.cif"
+  },
+  {
+    "pdb": "7F5G",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/7F5G",
+    "path": "source_metadata/rcsb/7F5G.json"
+  },
+  {
+    "pdb": "8V62",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/8V62.cif",
+    "path": "structures/original/8V62.cif"
+  },
+  {
+    "pdb": "8V62",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/8V62",
+    "path": "source_metadata/rcsb/8V62.json"
+  },
+  {
+    "pdb": "9YC3",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/9YC3.cif",
+    "path": "structures/original/9YC3.cif"
+  },
+  {
+    "pdb": "9YC3",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9YC3",
+    "path": "source_metadata/rcsb/9YC3.json"
+  },
+  {
+    "pdb": "8EW6",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/8EW6.cif",
+    "path": "structures/original/8EW6.cif"
+  },
+  {
+    "pdb": "8EW6",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/8EW6",
+    "path": "source_metadata/rcsb/8EW6.json"
+  },
+  {
+    "pdb": "5U65",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/5U65.cif",
+    "path": "structures/original/5U65.cif"
+  },
+  {
+    "pdb": "5U65",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/5U65",
+    "path": "source_metadata/rcsb/5U65.json"
+  },
+  {
+    "pdb": "5FOJ",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/5FOJ.cif",
+    "path": "structures/original/5FOJ.cif"
+  },
+  {
+    "pdb": "5FOJ",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/5FOJ",
+    "path": "source_metadata/rcsb/5FOJ.json"
+  },
+  {
+    "pdb": "5TP3",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/5TP3.cif",
+    "path": "structures/original/5TP3.cif"
+  },
+  {
+    "pdb": "5TP3",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/5TP3",
+    "path": "source_metadata/rcsb/5TP3.json"
+  },
+  {
+    "pdb": "1ZMY",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/1ZMY.cif",
+    "path": "structures/original/1ZMY.cif"
+  },
+  {
+    "pdb": "1ZMY",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/1ZMY",
+    "path": "source_metadata/rcsb/1ZMY.json"
+  },
+  {
+    "pdb": "3DWT",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/3DWT.cif",
+    "path": "structures/original/3DWT.cif"
+  },
+  {
+    "pdb": "3DWT",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/3DWT",
+    "path": "source_metadata/rcsb/3DWT.json"
+  },
+  {
+    "pdb": "9ATO",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/9ATO.cif",
+    "path": "structures/original/9ATO.cif"
+  },
+  {
+    "pdb": "9ATO",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9ATO",
+    "path": "source_metadata/rcsb/9ATO.json"
+  },
+  {
+    "pdb": "7R20",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/7R20.cif",
+    "path": "structures/original/7R20.cif"
+  },
+  {
+    "pdb": "7R20",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/7R20",
+    "path": "source_metadata/rcsb/7R20.json"
+  },
+  {
+    "pdb": "9R09",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/9R09.cif",
+    "path": "structures/original/9R09.cif"
+  },
+  {
+    "pdb": "9R09",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/9R09",
+    "path": "source_metadata/rcsb/9R09.json"
+  },
+  {
+    "pdb": "4B50",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/4B50.cif",
+    "path": "structures/original/4B50.cif"
+  },
+  {
+    "pdb": "4B50",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/4B50",
+    "path": "source_metadata/rcsb/4B50.json"
+  },
+  {
+    "pdb": "6U55",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/6U55.cif",
+    "path": "structures/original/6U55.cif"
+  },
+  {
+    "pdb": "6U55",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/6U55",
+    "path": "source_metadata/rcsb/6U55.json"
+  },
+  {
+    "pdb": "5U4L",
+    "kind": "cif",
+    "ok": true,
+    "url": "https://files.rcsb.org/download/5U4L.cif",
+    "path": "structures/original/5U4L.cif"
+  },
+  {
+    "pdb": "5U4L",
+    "kind": "metadata",
+    "ok": true,
+    "url": "https://data.rcsb.org/rest/v1/core/entry/5U4L",
+    "path": "source_metadata/rcsb/5U4L.json"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "n": 674,
+  "midpoint_classes": {
+    "contacting": 325,
+    "mixed": 175,
+    "detached": 174
+  },
+  "internal_FR2_classes": {
+    "contacting": 457,
+    "detached": 182,
+    "mixed": 35
+  },
+  "V_proxy_groups": 57,
+  "J_proxy_groups": 7,
+  "V_unique_fraction": 0.814540059347181,
+  "V_mismatch_quantiles": {
+    "0.0": 0.0,
+    "0.5": 8.0,
+    "0.9": 13.0,
+    "1.0": 25.0
+  },
+  "unknown_base_residue_count": 73,
+  "missingness": "Observed atom positions retained separately from sequence residues. Unknown amino acids are omitted from ancestry mismatch calculations. CDR3 is not used for ancestry assignment.",
+  "known_publication_domains": 563,
+  "unknown_publication_domains": 111,
+  "publication_or_PDB_groups": 464,
+  "known_publication_groups": 361
+}

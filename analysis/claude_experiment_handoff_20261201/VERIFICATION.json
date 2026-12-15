@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "date": "2026-12-01",
+  "checks": [
+    {
+      "check": "Unique experiment, graph, molecular and literature IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every node opens an experiment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every graph edge resolves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every experiment has valid molecular asset IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every experiment source file exists",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Every literature reference resolves",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Future decisions remain pending",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Superseded results link to current cards",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Evidence graph is acyclic, with no isolated nodes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 46 PDBs match sequence maps and have finite observed coordinates",
+      "passed": true,
+      "detail": {
+        "atoms_checked": 41287
+      }
+    },
+    {
+      "check": "5IMM displayed numbering maps to the correct raw indices",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "57\u2013110 sidechain contact reproduced from supplied coordinates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "C55\u2013C110 sulfur contact reproduced from supplied coordinates",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "9EZU alternative backbone contact reproduced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Pair overlay matches reported CDR3 geometry",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Antigen coordinates provided for all four audited forms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "13 designated tests, six BH and four BY contact hits",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Latest G52 estimate is positive but not inferential",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Cysteine frequencies reconstruct from counts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Benchmark keeps 5 cases, 255 predictions and 40 flexibility scores separate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All three benchmark summaries independently reproduce from top-ranked rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "20 candidates and four-variant first panel kept distinct",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "First-panel variants have exactly the stated substitutions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No fabricated wet-lab results in the pilot",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "No synthetic9G13 molecular asset included",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "9EZU is explicitly labeled engineered",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Copied source files are byte-identical to originals",
+      "passed": true,
+      "detail": {
+        "indexed_source_files": 319
+      }
+    },
+    {
+      "check": "All required implementation documents exist",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "n_checks": 28,
+  "counts": {
+    "experiments": 39,
+    "graph_nodes": 39,
+    "graph_edges": 45,
+    "molecular_assets": 46,
+    "literature_records": 21
+  },
+  "scope": "Static package integrity, residue/coordinate checks and independent recomputation of selected stored summaries. Not browser rendering, new biological analysis, new prediction or wet-lab validation."
+}

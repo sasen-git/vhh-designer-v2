@@ -1,0 +1,50 @@
+[
+  {
+    "productive": "T",
+    "complete_vdj": "T",
+    "v_frameshift": "F",
+    "accepted_complete_observations": 38000890
+  },
+  {
+    "productive": "T",
+    "complete_vdj": "F",
+    "v_frameshift": "F",
+    "accepted_complete_observations": 10476624
+  },
+  {
+    "productive": "",
+    "complete_vdj": "T",
+    "v_frameshift": "",
+    "accepted_complete_observations": 4311691
+  },
+  {
+    "productive": "",
+    "complete_vdj": "F",
+    "v_frameshift": "",
+    "accepted_complete_observations": 1425081
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "F",
+    "v_frameshift": "T",
+    "accepted_complete_observations": 382866
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "T",
+    "v_frameshift": "F",
+    "accepted_complete_observations": 36468
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "F",
+    "v_frameshift": "F",
+    "accepted_complete_observations": 26116
+  },
+  {
+    "productive": "F",
+    "complete_vdj": "T",
+    "v_frameshift": "T",
+    "accepted_complete_observations": 1684
+  }
+]

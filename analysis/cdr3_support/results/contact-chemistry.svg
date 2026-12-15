@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="826.56pt" height="365.707687pt" viewBox="0 0 826.56 365.707687" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-23T15:58:47.807577</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 365.707687 
+L 826.56 365.707687 
+L 826.56 -0 
+L 0 -0 
+z
+" style="fill: #fbfcfc"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 180 266.141344 
+L 421.267925 266.141344 
+L 421.267925 104.573344 
+L 180 104.573344 
+z
+" style="fill: #fbfcfc"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 180 111.917344 
+L 389.317138 111.917344 
+L 389.317138 131.075605 
+L 180 131.075605 
+z
+" clip-path="url(#pebd35ab9a7)" style="fill: #64717a"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 180 143.847779 
+L 227.672466 143.847779 
+L 227.672466 163.006039 
+L 180 163.006039 
+z
+" clip-path="url(#pebd35ab9a7)" style="fill: #dde2e5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 180 175.778213 
+L 186.377876 175.778213 
+L 186.377876 194.936474 
+L 180 194.936474 
+z
+" clip-path="url(#pebd35ab9a7)" style="fill: #ae7e08"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 180 207.708648 
+L 182.908828 207.708648 
+L 182.908828 226.866909 
+L 180 226.866909 
+z
+" clip-path="url(#pebd35ab9a7)" style="fill: #1664c0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 180 239.639083 
+L 181.799164 239.639083 
+L 181.799164 258.797344 
+L 180 258.797344 
+z
+" clip-path="url(#pebd35ab9a7)" style="fill: #cc3c8d"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mf62081cff1" d="M 0 0 
+L 0 3.5 
+" style="stroke: #172b36; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf62081cff1" x="180" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="180" y="281.498766" transform="rotate(-0 180 281.498766)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mf62081cff1" x="233.615094" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="233.615094" y="281.498766" transform="rotate(-0 233.615094 281.498766)">20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mf62081cff1" x="287.230189" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="287.230189" y="281.498766" transform="rotate(-0 287.230189 281.498766)">40</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mf62081cff1" x="340.845283" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="340.845283" y="281.498766" transform="rotate(-0 340.845283 281.498766)">60</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mf62081cff1" x="394.460377" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="394.460377" y="281.498766" transform="rotate(-0 394.460377 281.498766)">80</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="300.633962" y="296.499625" transform="rotate(-0 300.633962 296.499625)">Share of residue-pair contacts (%)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="m7defbd1300" d="M 0 0 
+L -3.5 0 
+" style="stroke: #172b36; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7defbd1300" x="180" y="121.496474" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="173" y="125.675615" transform="rotate(-0 173 125.675615)">Neither residue charged</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m7defbd1300" x="180" y="153.426909" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="173" y="157.60605" transform="rotate(-0 173 157.60605)">One residue charged</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m7defbd1300" x="180" y="185.357344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="173" y="189.536484" transform="rotate(-0 173 189.536484)">Histidine involved</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m7defbd1300" x="180" y="217.287779" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="173" y="221.466919" transform="rotate(-0 173 221.466919)">Opposite-charge residues</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m7defbd1300" x="180" y="249.218213" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="173" y="253.397354" transform="rotate(-0 173 253.397354)">Same-sign charged residues</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 180 266.141344 
+L 180 104.573344 
+" style="fill: none; stroke: #dde2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 180 266.141344 
+L 421.267925 266.141344 
+" style="fill: none; stroke: #dde2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b36" x="391.997893" y="124.09413" transform="rotate(-0 391.997893 124.09413)">78.1%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b36" x="230.35322" y="156.024565" transform="rotate(-0 230.35322 156.024565)">17.8%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b36" x="189.05863" y="187.955" transform="rotate(-0 189.05863 187.955)">2.4%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b36" x="185.589583" y="219.885435" transform="rotate(-0 185.589583 219.885435)">1.1%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b36" x="184.479919" y="251.81587" transform="rotate(-0 184.479919 251.81587)">0.7%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 578.092075 266.141344 
+L 819.36 266.141344 
+L 819.36 104.573344 
+L 578.092075 104.573344 
+z
+" style="fill: #fbfcfc"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 589.058799 266.141344 
+L 669.573987 266.141344 
+L 669.573987 238.574103 
+L 589.058799 238.574103 
+z
+" clip-path="url(#p78fa067b00)" style="fill: #1664c0"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 727.878088 266.141344 
+L 808.393276 266.141344 
+L 808.393276 132.140584 
+L 727.878088 132.140584 
+z
+" clip-path="url(#p78fa067b00)" style="fill: #dde2e5"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mf62081cff1" x="629.316393" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #172b36" transform="translate(596.632643 282.600699)">≥1 putative</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #172b36" transform="translate(594.055378 295.803707)">ionic contact</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mf62081cff1" x="768.135682" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #172b36" transform="translate(723.717167 282.600699)">No such contact</text>
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #172b36" transform="translate(742.637167 295.803707)">observed</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m7defbd1300" x="578.092075" y="266.141344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="571.092075" y="270.320055" transform="rotate(-0 571.092075 270.320055)">0</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m7defbd1300" x="578.092075" y="233.827744" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="571.092075" y="238.006455" transform="rotate(-0 571.092075 238.006455)">20</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m7defbd1300" x="578.092075" y="201.514144" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="571.092075" y="205.692855" transform="rotate(-0 571.092075 205.692855)">40</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m7defbd1300" x="578.092075" y="169.200544" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="571.092075" y="173.379255" transform="rotate(-0 571.092075 173.379255)">60</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m7defbd1300" x="578.092075" y="136.886944" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="571.092075" y="141.065655" transform="rotate(-0 571.092075 141.065655)">80</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m7defbd1300" x="578.092075" y="104.573344" style="fill: #172b36; stroke: #172b36; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172b36" x="571.092075" y="108.752055" transform="rotate(-0 571.092075 108.752055)">100</text>
+     </g>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="543.453247" y="185.357344" transform="rotate(-90 543.453247 185.357344)">Experimental VHH domains (%)</text>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 578.092075 266.141344 
+L 578.092075 104.573344 
+" style="fill: none; stroke: #dde2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 578.092075 266.141344 
+L 819.36 266.141344 
+" style="fill: none; stroke: #dde2e5; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="629.316393" y="235.342743" transform="rotate(-0 629.316393 235.342743)">17.1%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b36" x="768.135682" y="128.909224" transform="rotate(-0 768.135682 128.909224)">82.9%</text>
+   </g>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b36" x="7.2" y="20.117344" transform="rotate(-0 7.2 20.117344)">Contact chemistry is more than charge matching</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64717a" x="7.2" y="42.149344" transform="rotate(-0 7.2 42.149344)">24,883 nonlocal CDR3-to-rest residue-pair contacts · 674 experimental domains</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64717a" x="7.2" y="323.057344" transform="rotate(-0 7.2 323.057344)">Putative ionic contact: K/R versus D/E, with the charged side-chain atoms within 4.0 Å. Histidine is treated separately.</text>
+  </g>
+  <g id="text_31">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64717a" x="7.2" y="339.581344" transform="rotate(-0 7.2 339.581344)">“Neither charged” includes polar, aromatic and hydrophobic residues. Opposite charges do not automatically form a salt bridge.</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #64717a" x="7.2" y="356.105344" transform="rotate(-0 7.2 356.105344)">Counts do not measure energetic importance: a rare contact can still matter strongly in a particular VHH.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pebd35ab9a7">
+   <rect x="180" y="104.573344" width="241.267925" height="161.568"/>
+  </clipPath>
+  <clipPath id="p78fa067b00">
+   <rect x="578.092075" y="104.573344" width="241.267925" height="161.568"/>
+  </clipPath>
+ </defs>
+</svg>

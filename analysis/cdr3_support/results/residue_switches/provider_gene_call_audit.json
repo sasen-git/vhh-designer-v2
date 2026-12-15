@@ -1,0 +1,12 @@
+{
+  "observations_after_matching_programme": 95703,
+  "canonical_sequences_with_provider_metadata": 74433,
+  "sequences_with_calls": 74433,
+  "consistent_primary_VJ": 74376,
+  "unique_VJ_and_matching_V_reference_species": 31720,
+  "limitations": [
+    "Provider calls are inferred, not experimentally verified germline genotypes.",
+    "Many records use a reference species different from the source organism; those are separated in strict sensitivity.",
+    "Calls were derived from nucleotide sequences that include the outcome position; compare with the target-masked ancestry analysis."
+  ]
+}

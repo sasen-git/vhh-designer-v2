@@ -1,0 +1,474 @@
+{
+  "analysis_date": "2026-11-28",
+  "scope": "Exploratory fixed-length CDR3\u2013CDR1/2 associations; no designer changes",
+  "inputs": [
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/domains.parquet",
+      "bytes": 83751972,
+      "sha256": "f3c237af1d7a933618c7d448e94b0604abc4b8963fd07a6b95a129d8c3f8a9f9"
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/raw.npz",
+      "bytes": 51014827,
+      "sha256": "4a3cc66a637435bfa20e03b6b3ba3eac98fddfc748b9459addb6edcce0f6700d"
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/pair_features.parquet",
+      "bytes": 36774142,
+      "sha256": "bad9521fdcbd52ea6750824120610fb54b8f1ff08cc062b1ea6821ae81ababd4"
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/substitution_features.parquet",
+      "bytes": 2899675,
+      "sha256": "8ea288b5d6b8b8a8c58f2beec7598c36546f6b4fc3dc209905ad2f04c55264ad"
+    },
+    {
+      "path": "data_library/derived/cdr3-neighbourhoods-v1/panel_components_r1.npy",
+      "bytes": 1417548,
+      "sha256": "8cdcd4dbf644232665ac48bf35cc31937560ec226f19b9badad4ad28035ac56c"
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/controlled/domains.parquet",
+      "bytes": 168053,
+      "sha256": "816a03c6df97eca1c17ff780cace6a1a2d8e3db151a973892330ad723bafc302"
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/controlled/partner_edges.parquet",
+      "bytes": 460813,
+      "sha256": "22fc3166bb1a49ac6ea5755fefe9c6ac31670378a8c7415510efe5ca185b44db"
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/controlled/site_observations.parquet",
+      "bytes": 175073,
+      "sha256": "d80f95a38cb5439aab85f8a8a5e3bdb9ef18c880f1ce04dda7a630e3fa5d35c7"
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/experimental_structures.jsonl",
+      "bytes": 91491113,
+      "sha256": "e6efb8324ee16422a67bb384017deeada06766e395d5edf63af85e509c011278"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "analysis/cdr3_coupling_drivers/drivers.py",
+      "bytes": 4804,
+      "sha256": "0e6297058a51bc5025e00c9cc090efd8743a17cde3d4bf47e8353b9718be151e"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/REPORT.md",
+      "bytes": 12653,
+      "sha256": "f0031c4ad39108ad5f60aea29a4b4f4a90d535383f4e65b9f74bb72fcb238eaf"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/framework_controls.py",
+      "bytes": 4322,
+      "sha256": "fd5012f732a0337887238b6bbad0b913485c32459d22682871075e50ccf720d9"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/build_report.py",
+      "bytes": 45505,
+      "sha256": "b52c5df3679fe96d98f2a77769890a97a0870f2f64095a057dfac4fc552dca15"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/package_report.py",
+      "bytes": 3944,
+      "sha256": "51ffa6947d79c07080afcc896c57c67168436735e6c05692f7226b50a1383a1d"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/followups.py",
+      "bytes": 1684,
+      "sha256": "3608437e9bff60927ad00e0bead5dc2be358685c49d7de1983016ab99f806307"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/prediction.py",
+      "bytes": 4015,
+      "sha256": "8cc760cb9f0d12e8e9982b425ce8955f232753a43068d648738e212c9922f7a6"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/README.md",
+      "bytes": 4593,
+      "sha256": "94dae090bc6800e512e59ff39111b01adae0210dd742db2f2d1aae6c419dc27c"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/common.py",
+      "bytes": 1545,
+      "sha256": "bd9e2736dce3162b0af2b933181f02f28ea59acf446609284196ffcbcac9d6f7"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/sites.py",
+      "bytes": 3740,
+      "sha256": "7b56e8906111f53e7afb30f2e0f7be09d3be754e7a812ec125275091250dc54c"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/figures.py",
+      "bytes": 12429,
+      "sha256": "f77f949ceb1b80afb6d0e54910ebd1803df6c80b5384aaf61ff47e6d8c9d15fb"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/cysteine_states.py",
+      "bytes": 2261,
+      "sha256": "dcebc6dd0662c2247746dc09353c06999b8cbf35837bc364c4a0485bb20c6f48"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/exact_bucket_sites.py",
+      "bytes": 1590,
+      "sha256": "a09eb3c1d2cc2548faaeb48f974fa9f1e5d927234e54201030d190b4f8727fa6"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/structure_examples.py",
+      "bytes": 4490,
+      "sha256": "f52aeda7ec3eb1cdf424c411c4f6faaa096c6eb55e723fefefe83f4e895d2ec5"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/structures.py",
+      "bytes": 8032,
+      "sha256": "20588659a653b0edd6b27b2d14cf2745126e8e3e05a2b95f4f4657ab7596ae8b"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/site_drivers.py",
+      "bytes": 1841,
+      "sha256": "c736e8d5170c33849e7416c548aea34303b866971f6f4328436e149d508ef8cc"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/verify.py",
+      "bytes": 7395,
+      "sha256": "1f6d2a72f365bfed1a683d027c7ad98767280e13345097aa2de79f26dbfbd443"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/prepare.py",
+      "bytes": 2126,
+      "sha256": "9e0d617666e8c3d224dd72b9de2f9e18e417a9d07acd0183f2b1ec0a99826cf0"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/PROTOCOL.md",
+      "bytes": 3029,
+      "sha256": "9a103cc1b990f9dd56ac05e74c9f08783643bc6f6a1fd7bfb66993f2b7c33f66"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/length_balance.py",
+      "bytes": 5146,
+      "sha256": "0198b06283b0cdae427da3777d217743ec5c1f6dc5644688f422740baa47ec1f"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/mutation_position_by_length_programme.csv",
+      "bytes": 172054,
+      "sha256": "9f79a4956f7de83473b48fa018a507f1515cca31087c6649368060c88407dfa1"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_exact_partner_positions.csv",
+      "bytes": 108020,
+      "sha256": "55f9defaf27c69b94e70647c005ae568135309bc467aa66674ba1e076c6f1ced"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/site_driver_associations.csv",
+      "bytes": 56551,
+      "sha256": "3c8734dcb0a7cd0b0294e6d554de663d1122da0f990fa9068cb89c1d42530e19"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/structure_audit.json",
+      "bytes": 621,
+      "sha256": "b6186c5df144d8466412a595fcce80a1c36f0d954b3f6bed3b38c4ca061f206e"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_partner_amino_acids.csv",
+      "bytes": 113724,
+      "sha256": "0fd22af873e66f64823dc5ad38b54004f10c01f6702bd9bf61c63e8b13acd154"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/cysteine_states_by_programme.csv",
+      "bytes": 14683,
+      "sha256": "ac8dad14989d0cf4a9fc9408bd43f787ba7594a1bed58d1764e7a9e16282df51"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/contact_predictor_by_programme.csv",
+      "bytes": 8919,
+      "sha256": "f4ae90186bb84fed9bc732acad3cff53f2a2cafb393c39ee5b8bb32c90ea5397"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/framework_control_support.csv",
+      "bytes": 356,
+      "sha256": "f3843ec83d1fe23b9602500041f35edd98066e30bf3daf181a8d26c831933191"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_zone_site_contacts.csv",
+      "bytes": 7522,
+      "sha256": "df080bd2bb8dbdd68f9eac69b40fc5fab95c38f9fc9cc80fe072243a851d8d97"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/total_lengths_by_cdr3_length.csv",
+      "bytes": 2180,
+      "sha256": "8bcb29ad09e57fc883e8a7dd8b9e52ae32465646726b1f65aa06a888aa9eab11"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/within_exact_cdr3_fixed_sites.csv",
+      "bytes": 25476,
+      "sha256": "a3511e77a5f86004d5f1eab9d4035cd47cbdffe3040434393722730b6dbf7725"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_contact_types.csv",
+      "bytes": 263,
+      "sha256": "3795f3916551248ce2a64564e6ef64dac1f4a3c793d1ea145a91d143c7200479"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/length_slopes_by_programme.csv",
+      "bytes": 2492,
+      "sha256": "6bbfd3cfbdfb87544cc7f1e42f524a9652576d8bb611978afeeab17fe4877478"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/metal_switch_case.json",
+      "bytes": 23049,
+      "sha256": "b5f01c4daa572a711db07faff523a6202d2f48d26c4362060099cbd2d9e2949c"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/prediction_by_programme.csv",
+      "bytes": 8686,
+      "sha256": "6e32a00cefb0641756606d53b44ab4ff5028834032f904b1c1f494d73be9a9d6"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/mutation_position_by_length.csv",
+      "bytes": 21172,
+      "sha256": "e30c3d67f1f6a95efcd9d9633720d4b49c28c0fce164b6255f0b9dbb17962eba"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/prediction_summary.csv",
+      "bytes": 522,
+      "sha256": "742d4766a74fab1986c09f2c0ca431cfe300f3577fafd4dcb436259930570fac"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/framework_attenuation_tests.csv",
+      "bytes": 1192,
+      "sha256": "bca2967542d52d3e2834dc35cd89a21094f7363556da95d344fb3b503bfeca10"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_zone_contact_fractions.csv",
+      "bytes": 1174,
+      "sha256": "60aaeb4b361a95e9b6c5b2796c50a65d9a7f4b88bcd3ccde4a00b6e7f3b10a3c"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/prediction_improvements.csv",
+      "bytes": 1268,
+      "sha256": "6e0645ab3f49a78832f336ae25c8c67228b4222c9488398b0e7ec4f73d634926"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/structure_examples.json",
+      "bytes": 44961,
+      "sha256": "fb0994fb108f3a8e59fc6f5dda740b69752aae54af17f1dc441544beee5800e7"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_site_contacts_by_length.csv",
+      "bytes": 7773,
+      "sha256": "e4b6aed9a94496d3138acafea8c38e40160e410c01fbb6383c3b6a0ef4e9ed8b"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_site_contacts.csv",
+      "bytes": 2464,
+      "sha256": "7063a964c93712456737b09fe174f7f57c0c98fa49e9deab22527d23356244c9"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/fixed_length_site_excess.csv",
+      "bytes": 197778,
+      "sha256": "78af5daab56f6bb74067bc8d0f8781667b8e62e68cd2eb52231145775abac18a"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/framework_control_audit.json",
+      "bytes": 454,
+      "sha256": "790c8aff1ba2b4b111be846a2b83ffe9b403f3b9f440ad6b89b106dd1e7b4d1c"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/driver_associations.csv",
+      "bytes": 35573,
+      "sha256": "270a8f3d08cc72be62b735e0c99c87ce818e4782a772a404eb14ea2f6dbec2ff"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/paired_length_change_heatmap.csv",
+      "bytes": 23697,
+      "sha256": "17c72160f6acc11f953ddbbb9ef8dbe8ea0a6831378cb44657673c0abc22a62b"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/matched_experimental_structure_pairs.csv",
+      "bytes": 11077,
+      "sha256": "8fb1f79b338f1128d33592e081c1f54825a84005695a33c8626e878e0363c978"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/framework_attenuation_by_programme.csv",
+      "bytes": 5930,
+      "sha256": "677822f00b5bbfe293a6015e104bb9b96c14faff248fbf5c59ef7ef21fa51924"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/paired_length_summary.csv",
+      "bytes": 20796,
+      "sha256": "7770c3893fbbdad38bd868503f645db6d1d57e53cda8195164c39c7812d0cdd4"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/fixed_length_site_conservation.csv",
+      "bytes": 78715,
+      "sha256": "75e2590bd2e3054ab1fdea5f1b15f353c71a3f88ac20bffd70460675f0e5481e"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/site_conservation_by_programme.csv",
+      "bytes": 381047,
+      "sha256": "73234a7d563e5478530f1f881bd0cff016f3e8c300bc009da6815ddf04166195"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/length_compensation_tests.csv",
+      "bytes": 1287,
+      "sha256": "e493d4430859ce28bac8be20f24a1810ed3ec946c8b3e82deeb0989ef06945e3"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/verification.json",
+      "bytes": 44281,
+      "sha256": "1cf20966cfbd643582e729beb90d5ebf412fb43384e8fa6c0bacbca61d01800e"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/cysteine_state_associations.csv",
+      "bytes": 3841,
+      "sha256": "e108bc9d5718f19a61ffd112227902a7294e9faf0697754d87c28e1c2dbcd4f7"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/report.html",
+      "bytes": 1089650,
+      "sha256": "17e81ffdc9459ea72cacf9e8e79dc78f8fbfeb72557e8751ce818d9f24576286"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/exchange_coefficients_by_programme.csv",
+      "bytes": 195348,
+      "sha256": "7c27f50e9e92ecb8f2a5b6c4a98a1679d4ade7cb2ac6ba16b01a1738e460a6ac"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/site_driver_by_programme.csv",
+      "bytes": 201043,
+      "sha256": "d0cad2d6c3c735e500ce2b0d7fd7966cbc46e2233f863f348a100ae1fbe09332"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_loop_disulfides.csv",
+      "bytes": 218,
+      "sha256": "c4ee5929b0e59bd1eeb3dd35680b6a4fbd08fb0f78baa12b5ee42c84efcd42d1"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_site_atom_types.csv",
+      "bytes": 2144,
+      "sha256": "056817d40487e39f87a771dd3be82f4301f7100949988c35a782edef5ffbd748"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/exact_exchange_associations.csv",
+      "bytes": 69897,
+      "sha256": "4b5bfdbbeac12cb94be99eb1a1175b59131f0fb68329796b2b3f09ddf63b123d"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/experimental_cdr3_contact_positions.csv",
+      "bytes": 19726,
+      "sha256": "a415c8a24f2ab7a5d1ce8559dce5a7808fe1b2c26b3eed7345c395ddd438810d"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/paired_length_by_programme.csv",
+      "bytes": 20068,
+      "sha256": "f52827bf6fecd4c5bfc8c3e7a734625647cf2c6b71dd3e48c4ea68ef3adc013a"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/driver_coefficients_by_programme.csv",
+      "bytes": 164219,
+      "sha256": "de17a2654c2733ca3cd2a2d52b4c29461fa8560e60cb557b40f290bfee6577ba"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/contact_predictor_tests.csv",
+      "bytes": 1930,
+      "sha256": "8753d26dd542affbaa2b986b41391c84e9b02f52d4e5c7c56b059494a0415138"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/framework_matched_context.csv",
+      "bytes": 8661,
+      "sha256": "fe36eddb325dbcfaca46b332ce51b3c48668df94a1103907f327ac1ebfea3f85"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/conservation.svg",
+      "bytes": 167795,
+      "sha256": "212358b9abcc7f790e8efb7a5f267ae96547c8eedf12e34eb75822e93e3f301a"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/metal_switch.svg",
+      "bytes": 59332,
+      "sha256": "9c4c552af5d8572bfae70c6276d549e6589d63bbe8175230e21ae7f9cdbcd5f8"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/structural_contacts.svg",
+      "bytes": 29089,
+      "sha256": "4707a4353139826ef1a38661b34924f4eadc8b08775c2bf3a8531b3575a9e5e4"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/structural_contacts.png",
+      "bytes": 152568,
+      "sha256": "0962016c954bbbb95359edd059a47035be932c8a18a9cea85118da93feac6cb1"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/metal_switch.png",
+      "bytes": 198041,
+      "sha256": "3c369c26408105db8182b7d6eef042f33bfd35d0ec7d8b8125528cfb49a239cb"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/conservation.png",
+      "bytes": 365603,
+      "sha256": "fbc64165e7d7fdd41dedbbf1ea0db88dbfbf106230aad15b5af7321fd62a50dd"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/length_tradeoff.svg",
+      "bytes": 23213,
+      "sha256": "ad87cdb13b13d0b56f3dc37b33fcf3c881bd2a12c960e43fa4aa0916a861d3a4"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/drivers_summary.png",
+      "bytes": 154386,
+      "sha256": "6af3fa1c443f350fa08090393fbc01bf634f7739ae1b2704558e0b35509fc0f9"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/mutation_effects.svg",
+      "bytes": 39880,
+      "sha256": "1e846bd6a7c988d693cc3bc97fa7015044f29864f218f0596ef7b0d5a9301eed"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/mutation_effects.png",
+      "bytes": 179205,
+      "sha256": "066c0e0128458f44a4449526af4abe5cd094ccbfcb575340d58c0dabd7373839"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/drivers_summary.svg",
+      "bytes": 21575,
+      "sha256": "50c064e7a17f938a0b5758acb31628593e313031fa183e9fed211711460d57cd"
+    },
+    {
+      "path": "analysis/cdr3_coupling_drivers/results/figures/length_tradeoff.png",
+      "bytes": 157332,
+      "sha256": "73a8f3d4625b77b1ee60edc0537534c280df0b57010915d93de8353879bfbef5"
+    }
+  ],
+  "derived": [
+    {
+      "path": "data_library/derived/cdr3-coupling-drivers-v1/substitutions.parquet",
+      "bytes": 3310843,
+      "sha256": "451dce6959db00361ce61e803192debf9d7a397752b08bd4b63f32895846597e"
+    },
+    {
+      "path": "data_library/derived/cdr3-coupling-drivers-v1/framework_matched_pairs.parquet",
+      "bytes": 8513167,
+      "sha256": "3495be2592f9a0e5b6318d4e7405f05d210cc307f866b22dfda4e8fae25b5b0b"
+    },
+    {
+      "path": "data_library/derived/cdr3-coupling-drivers-v1/held_out_predictions.parquet",
+      "bytes": 5868985,
+      "sha256": "b32cf976d9ed38badfb7c4f0a6d8d306c8a132c8a7787a6b6c1755f410a4cc88"
+    }
+  ],
+  "science_checks_passed": 323,
+  "report_checks": [
+    "All local report links/images and section anchors resolve",
+    "Embedded JSON parses, with expected site/coordinate data",
+    "Browser script passes Node syntax check",
+    "Every direct DOM-id selector has a matching HTML element",
+    "Six standalone PNG/SVG figure pairs present"
+  ],
+  "browser_interaction_tested": false,
+  "browser_note": "Live browser verification unavailable; no alternative browser surface used",
+  "environment": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  }
+}

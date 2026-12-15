@@ -1,0 +1,277 @@
+{
+  "initial": {
+    "threshold": "95%",
+    "view": "sequences",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "18,530,230",
+    "supported": "361,288",
+    "coverage": "\u22486%"
+  },
+  "exact_counts_initial": "OAS-nano\t34,256,682\t29,019,070\t5,237,612\t33,108,901",
+  "inline_width": {
+    "threshold": "95%",
+    "view": "sequences",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "18,530,230",
+    "supported": "361,288",
+    "coverage": "\u22486%"
+  },
+  "all_frameworks": {
+    "threshold": "95%",
+    "view": "families",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "18,530,230",
+    "supported": "361,288",
+    "coverage": "\u22486%"
+  },
+  "changed": {
+    "threshold": "100%",
+    "view": "supported_families",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "31,556,945",
+    "supported": "116,550",
+    "coverage": "\u22487.1%"
+  },
+  "mobile": {
+    "threshold": "100%",
+    "view": "supported_families",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "31,556,945",
+    "supported": "116,550",
+    "coverage": "\u22487.1%"
+  },
+  "narrow_mobile": {
+    "threshold": "100%",
+    "view": "supported_families",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "31,556,945",
+    "supported": "116,550",
+    "coverage": "\u22487.1%"
+  },
+  "mobile_exact_counts": "OAS-nano\t105,713\t71,524\t34,189\t96,030",
+  "dark": {
+    "threshold": "100%",
+    "view": "supported_families",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "31,556,945",
+    "supported": "116,550",
+    "coverage": "\u22487.1%"
+  },
+  "restored": {
+    "threshold": "90%",
+    "view": "sequences",
+    "rows": 19,
+    "y": "label",
+    "overflow": false,
+    "groups": "9,992,264",
+    "supported": "429,135",
+    "coverage": "\u22487.9%"
+  },
+  "all_control_states": [
+    {
+      "threshold": "90%",
+      "view": "sequences",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "9,992,264",
+      "supported": "429,135",
+      "coverage": "\u22487.9%"
+    },
+    {
+      "threshold": "90%",
+      "view": "families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "9,992,264",
+      "supported": "429,135",
+      "coverage": "\u22487.9%"
+    },
+    {
+      "threshold": "90%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "9,992,264",
+      "supported": "429,135",
+      "coverage": "\u22487.9%"
+    },
+    {
+      "minimum_sequences": "1",
+      "threshold": "90%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "9,992,264",
+      "supported": "429,135",
+      "coverage": "\u22487.9%"
+    },
+    {
+      "minimum_sequences": "3",
+      "threshold": "90%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "9,992,264",
+      "supported": "429,135",
+      "coverage": "\u224811.6%"
+    },
+    {
+      "minimum_sequences": "10",
+      "threshold": "90%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "9,992,264",
+      "supported": "429,135",
+      "coverage": "\u224810%"
+    },
+    {
+      "threshold": "95%",
+      "view": "sequences",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "18,530,230",
+      "supported": "361,288",
+      "coverage": "\u22485.1%"
+    },
+    {
+      "threshold": "95%",
+      "view": "families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "18,530,230",
+      "supported": "361,288",
+      "coverage": "\u22485.1%"
+    },
+    {
+      "threshold": "95%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "18,530,230",
+      "supported": "361,288",
+      "coverage": "\u22485.1%"
+    },
+    {
+      "minimum_sequences": "1",
+      "threshold": "95%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "18,530,230",
+      "supported": "361,288",
+      "coverage": "\u22483.3%"
+    },
+    {
+      "minimum_sequences": "3",
+      "threshold": "95%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "18,530,230",
+      "supported": "361,288",
+      "coverage": "\u22486%"
+    },
+    {
+      "minimum_sequences": "10",
+      "threshold": "95%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "18,530,230",
+      "supported": "361,288",
+      "coverage": "\u22485.1%"
+    },
+    {
+      "threshold": "100%",
+      "view": "sequences",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "31,556,945",
+      "supported": "116,550",
+      "coverage": "\u22487.1%"
+    },
+    {
+      "threshold": "100%",
+      "view": "families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "31,556,945",
+      "supported": "116,550",
+      "coverage": "\u22487.1%"
+    },
+    {
+      "threshold": "100%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "31,556,945",
+      "supported": "116,550",
+      "coverage": "\u22487.1%"
+    },
+    {
+      "minimum_sequences": "1",
+      "threshold": "100%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "31,556,945",
+      "supported": "116,550",
+      "coverage": "\u22480.9%"
+    },
+    {
+      "minimum_sequences": "3",
+      "threshold": "100%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "31,556,945",
+      "supported": "116,550",
+      "coverage": "\u22485.2%"
+    },
+    {
+      "minimum_sequences": "10",
+      "threshold": "100%",
+      "view": "supported_families",
+      "rows": 19,
+      "y": "label",
+      "overflow": false,
+      "groups": "31,556,945",
+      "supported": "116,550",
+      "coverage": "\u22487.1%"
+    }
+  ],
+  "rendered_chart_paths_checked": true,
+  "page_errors": []
+}

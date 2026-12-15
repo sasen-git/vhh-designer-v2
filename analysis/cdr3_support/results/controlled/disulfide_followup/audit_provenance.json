@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-24",
+  "retrospective_audit": true,
+  "files": [
+    {
+      "path": "data_library/derived/cdr3-support-v1/controlled/domains.parquet",
+      "sha256": "816a03c6df97eca1c17ff780cace6a1a2d8e3db151a973892330ad723bafc302",
+      "bytes": 168053
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/controlled/positions.npz",
+      "sha256": "2b8953caaaf3eb8aef1993835d7790708fc2b29c38f1127cd216399ac56a3ac2",
+      "bytes": 61747
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/controlled/site_observations.parquet",
+      "sha256": "d80f95a38cb5439aab85f8a8a5e3bdb9ef18c880f1ce04dda7a630e3fa5d35c7",
+      "bytes": 175073
+    },
+    {
+      "path": "analysis/cdr3_support/disulfide_followup.py",
+      "sha256": "06c254726bfd685ea5022ae04182255c7a0201030291604aa8b7f063ca385857",
+      "bytes": 13841
+    },
+    {
+      "path": "analysis/cdr3_support/publish_disulfide_followup.py",
+      "sha256": "de1073562b3e0360cb2607446fa9060fd7c68a95d6b00352d8e8f5922d6a3340",
+      "bytes": 22587
+    }
+  ]
+}

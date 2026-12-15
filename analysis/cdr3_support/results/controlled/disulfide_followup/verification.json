@@ -1,0 +1,710 @@
+{
+  "checks": [
+    {
+      "check": "Original search contains 107 positions and 321 outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 56",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 57",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 58",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 59",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 62",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 63",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 64",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 65",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 66",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 67",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 68",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 69",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 70",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 71",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 72",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 75",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 76",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 77",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 78",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 79",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 80",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 81",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 82",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 83",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 84",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 85",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 86",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 87",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 88",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 89",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 90",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 91",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 92",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 93",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 94",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 95",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 96",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 97",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 98",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 101",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 102",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 104",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 118",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 119",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 120",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 121",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 122",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 126",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 127",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Site/domain alignment 128",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Independent full-design replication: effect",
+      "passed": true,
+      "detail": 6.5503158452884236e-15
+    },
+    {
+      "check": "Independent full-design replication: low",
+      "passed": true,
+      "detail": 3.9968028886505635e-15
+    },
+    {
+      "check": "Independent full-design replication: high",
+      "passed": true,
+      "detail": 9.103828801926284e-15
+    },
+    {
+      "check": "Independent full-design replication: p",
+      "passed": true,
+      "detail": 2.3314683517128287e-14
+    },
+    {
+      "check": "All 45 submitted targeted estimates reproduced",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Profile IDs unique and complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "All 20,220 profile cells reproduce from residue distances",
+      "passed": true,
+      "detail": 0
+    },
+    {
+      "check": "Finite selected profiles band_17_22 17 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles band_17_22 17 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "At least 4000 valid joint cluster bootstrap draws band_17_22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 14 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 14 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 16 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 16 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 17 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 17 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 18 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 18 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 19 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 19 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 20 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 20 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 21 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 21 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 22 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 22 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 23 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 23 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 24 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 24 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 26 C55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "Finite selected profiles exact_length_standardized 26 canonical",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "At least 4000 valid joint cluster bootstrap draws exact_length_standardized",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 141
+}

@@ -1,0 +1,869 @@
+{
+  "models": {
+    "id": "cdr3-models",
+    "title": "More framework information helps; vernier adds little to the tetrad",
+    "height": 430,
+    "description": "Equal programme weighting \u00b7 lower error is better",
+    "spec": {
+      "type": "horizontalBar",
+      "x": "error",
+      "y": "predictors",
+      "xLabel": "Mean absolute error (amino acids)",
+      "xDomain": [
+        0,
+        4.5
+      ],
+      "showValues": true,
+      "sortOrder": "original",
+      "valueFormat": {
+        "style": "decimal",
+        "maximumFractionDigits": 2
+      },
+      "uncertainty": {
+        "lower": "lower",
+        "upper": "upper",
+        "style": "bars",
+        "label": "95% programme-bootstrap interval"
+      },
+      "tooltipFields": [
+        {
+          "field": "representatives",
+          "label": "Evaluated representatives"
+        },
+        {
+          "field": "programmes",
+          "label": "Research programmes"
+        },
+        {
+          "field": "within2",
+          "label": "Fraction within \u00b12 AA after rounding"
+        }
+      ],
+      "colors": {
+        "Baseline": "var(--secondary)",
+        "Position 52": "var(--chart-1)",
+        "Tetrad": "var(--chart-1)",
+        "Vernier": "var(--chart-1)",
+        "Tetrad + vernier": "var(--chart-1)",
+        "Selected 8 positions": "var(--chart-1)",
+        "All frameworks": "var(--chart-1)",
+        "Frameworks + CDR1/2": "var(--chart-1)"
+      }
+    },
+    "rows": [
+      {
+        "predictors": "Baseline",
+        "error": 3.8478207508355635,
+        "lower": 3.589609800469408,
+        "upper": 4.099258617025281,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.3897535800437051
+      },
+      {
+        "predictors": "Position 52",
+        "error": 3.318996187361122,
+        "lower": 3.1540027300836386,
+        "upper": 3.498090970123932,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.48417631271725126
+      },
+      {
+        "predictors": "Tetrad",
+        "error": 3.2169339594280664,
+        "lower": 3.0406272581923184,
+        "upper": 3.4117873877281037,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.4757110743175899
+      },
+      {
+        "predictors": "Vernier",
+        "error": 3.2820711093995603,
+        "lower": 3.1114259826740027,
+        "upper": 3.4691258530292353,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.4815035944851387
+      },
+      {
+        "predictors": "Tetrad + vernier",
+        "error": 3.210496582520048,
+        "lower": 3.0279380543548826,
+        "upper": 3.405641586178871,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.4873061741589519
+      },
+      {
+        "predictors": "Selected 8 positions",
+        "error": 3.2000190242682334,
+        "lower": 3.036040977615675,
+        "upper": 3.3616619634748632,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.49235163854660213
+      },
+      {
+        "predictors": "All frameworks",
+        "error": 3.0655800224788226,
+        "lower": 2.9244153209100556,
+        "upper": 3.2158756204585717,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.5004425747484077
+      },
+      {
+        "predictors": "Frameworks + CDR1/2",
+        "error": 3.0217798012755512,
+        "lower": 2.8738156264542827,
+        "upper": 3.1798123632842743,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.5057339071470068
+      }
+    ]
+  },
+  "subsets": {
+    "id": "cdr3-subsets",
+    "title": "Position 52 is the strongest single-position predictor",
+    "height": 430,
+    "description": "Equal programme weighting \u00b7 lower error is better",
+    "spec": {
+      "type": "horizontalBar",
+      "x": "error",
+      "y": "predictors",
+      "xLabel": "Mean absolute error (amino acids)",
+      "xDomain": [
+        0,
+        4.5
+      ],
+      "showValues": true,
+      "sortOrder": "original",
+      "valueFormat": {
+        "style": "decimal",
+        "maximumFractionDigits": 2
+      },
+      "uncertainty": {
+        "lower": "lower",
+        "upper": "upper",
+        "style": "bars",
+        "label": "95% programme-bootstrap interval"
+      },
+      "tooltipFields": [
+        {
+          "field": "representatives",
+          "label": "Evaluated representatives"
+        },
+        {
+          "field": "programmes",
+          "label": "Research programmes"
+        },
+        {
+          "field": "within2",
+          "label": "Fraction within \u00b12 AA after rounding"
+        }
+      ],
+      "colors": {
+        "Baseline": "var(--secondary)",
+        "Position 52": "var(--chart-1)",
+        "Selected 2 positions": "var(--chart-1)",
+        "Selected 4 positions": "var(--chart-1)",
+        "Selected 8 positions": "var(--chart-1)",
+        "Frameworks + CDR1/2": "var(--chart-1)"
+      }
+    },
+    "rows": [
+      {
+        "predictors": "Baseline",
+        "error": 3.8478207508355635,
+        "lower": 3.589609800469408,
+        "upper": 4.099258617025281,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.3897535800437051
+      },
+      {
+        "predictors": "Position 52",
+        "error": 3.318996187361122,
+        "lower": 3.1540027300836386,
+        "upper": 3.498090970123932,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.48417631271725126
+      },
+      {
+        "predictors": "Selected 2 positions",
+        "error": 3.2906159324293376,
+        "lower": 3.0955431274956244,
+        "upper": 3.493732507341485,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.47306624333337965
+      },
+      {
+        "predictors": "Selected 4 positions",
+        "error": 3.2709789163401073,
+        "lower": 3.073113277451164,
+        "upper": 3.4825772692640546,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.4816069112700445
+      },
+      {
+        "predictors": "Selected 8 positions",
+        "error": 3.2000190242682334,
+        "lower": 3.036040977615675,
+        "upper": 3.3616619634748632,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.49235163854660213
+      },
+      {
+        "predictors": "Frameworks + CDR1/2",
+        "error": 3.0217798012755512,
+        "lower": 2.8738156264542827,
+        "upper": 3.1798123632842743,
+        "representatives": 353200,
+        "programmes": 13,
+        "within2": 0.5057339071470068
+      }
+    ]
+  },
+  "studies": {
+    "id": "cdr3-studies",
+    "title": "Prediction quality varies across research programmes",
+    "height": 580,
+    "description": "Mean absolute error (AA) \u00b7 lower is better",
+    "spec": {
+      "type": "heatmap",
+      "x": "predictors",
+      "y": "programme",
+      "value": "error",
+      "xOrder": [
+        "Baseline",
+        "Tetrad",
+        "Tetrad + V",
+        "Framework",
+        "+ CDR1/2"
+      ],
+      "yOrder": [
+        "Kropivsek",
+        "Wang / Zhang",
+        "Dizicheh",
+        "Khilji",
+        "CeVICA (synthetic)",
+        "Tu",
+        "Li",
+        "Ma",
+        "McCoy",
+        "PRJEB25673",
+        "Rafique",
+        "Matsuda",
+        "Hanke 2020 / 2022"
+      ],
+      "colorDomain": [
+        2.6668176051814436,
+        4.720581553839164
+      ],
+      "showValues": true,
+      "valueFormat": {
+        "style": "decimal",
+        "maximumFractionDigits": 2
+      },
+      "tooltipFields": [
+        {
+          "field": "n",
+          "label": "Evaluated representatives"
+        },
+        {
+          "field": "r2",
+          "label": "Within-programme R\u00b2"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "programme": "Hanke 2020 / 2022",
+        "predictors": "Baseline",
+        "error": 4.031726033673118,
+        "n": 52386,
+        "r2": -0.19692617154210357
+      },
+      {
+        "programme": "Hanke 2020 / 2022",
+        "predictors": "Tetrad",
+        "error": 2.818459260779112,
+        "n": 52386,
+        "r2": 0.28103795843457624
+      },
+      {
+        "programme": "Hanke 2020 / 2022",
+        "predictors": "Tetrad + V",
+        "error": 2.7839404359259055,
+        "n": 52386,
+        "r2": 0.2975126551494629
+      },
+      {
+        "programme": "Hanke 2020 / 2022",
+        "predictors": "Framework",
+        "error": 2.7926483918259435,
+        "n": 52386,
+        "r2": 0.33567090518851495
+      },
+      {
+        "programme": "Hanke 2020 / 2022",
+        "predictors": "+ CDR1/2",
+        "error": 2.8123085441555857,
+        "n": 52386,
+        "r2": 0.3373675462236124
+      },
+      {
+        "programme": "Matsuda",
+        "predictors": "Baseline",
+        "error": 4.265105402524158,
+        "n": 29079,
+        "r2": -0.002843586717239832
+      },
+      {
+        "programme": "Matsuda",
+        "predictors": "Tetrad",
+        "error": 3.1383231006030545,
+        "n": 29079,
+        "r2": 0.40363015239187083
+      },
+      {
+        "programme": "Matsuda",
+        "predictors": "Tetrad + V",
+        "error": 3.1617424327777273,
+        "n": 29079,
+        "r2": 0.39809634093673185
+      },
+      {
+        "programme": "Matsuda",
+        "predictors": "Framework",
+        "error": 2.970758287232443,
+        "n": 29079,
+        "r2": 0.4610540178170831
+      },
+      {
+        "programme": "Matsuda",
+        "predictors": "+ CDR1/2",
+        "error": 2.92353803791146,
+        "n": 29079,
+        "r2": 0.47499299240933646
+      },
+      {
+        "programme": "Rafique",
+        "predictors": "Baseline",
+        "error": 3.8629119104027567,
+        "n": 9286,
+        "r2": -0.1326299488348166
+      },
+      {
+        "programme": "Rafique",
+        "predictors": "Tetrad",
+        "error": 2.9236430871237618,
+        "n": 9286,
+        "r2": 0.38657960990640317
+      },
+      {
+        "programme": "Rafique",
+        "predictors": "Tetrad + V",
+        "error": 3.0020867755847993,
+        "n": 9286,
+        "r2": 0.37628605595989806
+      },
+      {
+        "programme": "Rafique",
+        "predictors": "Framework",
+        "error": 2.9210169429335386,
+        "n": 9286,
+        "r2": 0.39982620645925104
+      },
+      {
+        "programme": "Rafique",
+        "predictors": "+ CDR1/2",
+        "error": 2.7447205028887223,
+        "n": 9286,
+        "r2": 0.4532579789721365
+      },
+      {
+        "programme": "PRJEB25673",
+        "predictors": "Baseline",
+        "error": 3.0685091825711197,
+        "n": 11108,
+        "r2": -0.010130057019920091
+      },
+      {
+        "programme": "PRJEB25673",
+        "predictors": "Tetrad",
+        "error": 3.248531355289491,
+        "n": 11108,
+        "r2": -0.1643140362945299
+      },
+      {
+        "programme": "PRJEB25673",
+        "predictors": "Tetrad + V",
+        "error": 3.1924097270127634,
+        "n": 11108,
+        "r2": -0.12759349334704284
+      },
+      {
+        "programme": "PRJEB25673",
+        "predictors": "Framework",
+        "error": 3.1206303698406144,
+        "n": 11108,
+        "r2": -0.05505124782281623
+      },
+      {
+        "programme": "PRJEB25673",
+        "predictors": "+ CDR1/2",
+        "error": 3.1480557214110543,
+        "n": 11108,
+        "r2": -0.07900462802815467
+      },
+      {
+        "programme": "McCoy",
+        "predictors": "Baseline",
+        "error": 3.4067374492069735,
+        "n": 30516,
+        "r2": -0.10488902000592804
+      },
+      {
+        "programme": "McCoy",
+        "predictors": "Tetrad",
+        "error": 3.4924399479295873,
+        "n": 30516,
+        "r2": -0.16751557143845597
+      },
+      {
+        "programme": "McCoy",
+        "predictors": "Tetrad + V",
+        "error": 3.48243967357665,
+        "n": 30516,
+        "r2": -0.17249710940172625
+      },
+      {
+        "programme": "McCoy",
+        "predictors": "Framework",
+        "error": 3.427543030886463,
+        "n": 30516,
+        "r2": -0.12972657823636613
+      },
+      {
+        "programme": "McCoy",
+        "predictors": "+ CDR1/2",
+        "error": 3.359248772050625,
+        "n": 30516,
+        "r2": -0.0934955509944031
+      },
+      {
+        "programme": "Ma",
+        "predictors": "Baseline",
+        "error": 4.495374022807144,
+        "n": 13943,
+        "r2": -0.6179863693398624
+      },
+      {
+        "programme": "Ma",
+        "predictors": "Tetrad",
+        "error": 3.0970244796496846,
+        "n": 13943,
+        "r2": 0.07217376376110607
+      },
+      {
+        "programme": "Ma",
+        "predictors": "Tetrad + V",
+        "error": 3.3656724532963955,
+        "n": 13943,
+        "r2": -0.045860092252922424
+      },
+      {
+        "programme": "Ma",
+        "predictors": "Framework",
+        "error": 3.055651773657816,
+        "n": 13943,
+        "r2": 0.11694183518038348
+      },
+      {
+        "programme": "Ma",
+        "predictors": "+ CDR1/2",
+        "error": 2.964530341997812,
+        "n": 13943,
+        "r2": 0.16149656265252588
+      },
+      {
+        "programme": "Li",
+        "predictors": "Baseline",
+        "error": 4.0019594794439515,
+        "n": 27048,
+        "r2": -0.0009931720941962485
+      },
+      {
+        "programme": "Li",
+        "predictors": "Tetrad",
+        "error": 3.9506386457481035,
+        "n": 27048,
+        "r2": -0.055697516056823826
+      },
+      {
+        "programme": "Li",
+        "predictors": "Tetrad + V",
+        "error": 3.962177138150849,
+        "n": 27048,
+        "r2": -0.0594519263017701
+      },
+      {
+        "programme": "Li",
+        "predictors": "Framework",
+        "error": 3.411578539638821,
+        "n": 27048,
+        "r2": 0.2417326104577645
+      },
+      {
+        "programme": "Li",
+        "predictors": "+ CDR1/2",
+        "error": 3.3987400233657428,
+        "n": 27048,
+        "r2": 0.24598610497080942
+      },
+      {
+        "programme": "Tu",
+        "predictors": "Baseline",
+        "error": 3.0960847701149423,
+        "n": 16704,
+        "r2": -0.03154146805989866
+      },
+      {
+        "programme": "Tu",
+        "predictors": "Tetrad",
+        "error": 2.7464160150152512,
+        "n": 16704,
+        "r2": 0.12697843850228563
+      },
+      {
+        "programme": "Tu",
+        "predictors": "Tetrad + V",
+        "error": 2.743444968343238,
+        "n": 16704,
+        "r2": 0.13306681473507864
+      },
+      {
+        "programme": "Tu",
+        "predictors": "Framework",
+        "error": 2.6814737931978656,
+        "n": 16704,
+        "r2": 0.18274294407008507
+      },
+      {
+        "programme": "Tu",
+        "predictors": "+ CDR1/2",
+        "error": 2.6668176051814436,
+        "n": 16704,
+        "r2": 0.19337532105088695
+      },
+      {
+        "programme": "CeVICA (synthetic)",
+        "predictors": "Baseline",
+        "error": 4.0067084655675105,
+        "n": 38757,
+        "r2": -1.8428143727989617
+      },
+      {
+        "programme": "CeVICA (synthetic)",
+        "predictors": "Tetrad",
+        "error": 3.6935736211081895,
+        "n": 38757,
+        "r2": -1.4920794975004936
+      },
+      {
+        "programme": "CeVICA (synthetic)",
+        "predictors": "Tetrad + V",
+        "error": 3.6323981496834192,
+        "n": 38757,
+        "r2": -1.3809316317490516
+      },
+      {
+        "programme": "CeVICA (synthetic)",
+        "predictors": "Framework",
+        "error": 3.5562512698728277,
+        "n": 38757,
+        "r2": -1.2744275864277541
+      },
+      {
+        "programme": "CeVICA (synthetic)",
+        "predictors": "+ CDR1/2",
+        "error": 3.5828552540387553,
+        "n": 38757,
+        "r2": -1.3029055356828385
+      },
+      {
+        "programme": "Khilji",
+        "predictors": "Baseline",
+        "error": 4.720581553839164,
+        "n": 4402,
+        "r2": -0.7079413526609117
+      },
+      {
+        "programme": "Khilji",
+        "predictors": "Tetrad",
+        "error": 3.5080007256729284,
+        "n": 4402,
+        "r2": 0.016320401815338892
+      },
+      {
+        "programme": "Khilji",
+        "predictors": "Tetrad + V",
+        "error": 3.4797543051675035,
+        "n": 4402,
+        "r2": 0.021076763717455482
+      },
+      {
+        "programme": "Khilji",
+        "predictors": "Framework",
+        "error": 3.2642703404051776,
+        "n": 4402,
+        "r2": 0.14903408886071456
+      },
+      {
+        "programme": "Khilji",
+        "predictors": "+ CDR1/2",
+        "error": 3.182209460857726,
+        "n": 4402,
+        "r2": 0.19265700976939715
+      },
+      {
+        "programme": "Dizicheh",
+        "predictors": "Baseline",
+        "error": 3.5276116778051354,
+        "n": 2843,
+        "r2": -0.04213745343255293
+      },
+      {
+        "programme": "Dizicheh",
+        "predictors": "Tetrad",
+        "error": 3.1114682493770034,
+        "n": 2843,
+        "r2": 0.26918948288781885
+      },
+      {
+        "programme": "Dizicheh",
+        "predictors": "Tetrad + V",
+        "error": 2.95251242241472,
+        "n": 2843,
+        "r2": 0.31048640345049394
+      },
+      {
+        "programme": "Dizicheh",
+        "predictors": "Framework",
+        "error": 2.8487200669910218,
+        "n": 2843,
+        "r2": 0.3491902104347393
+      },
+      {
+        "programme": "Dizicheh",
+        "predictors": "+ CDR1/2",
+        "error": 2.793971753564889,
+        "n": 2843,
+        "r2": 0.367760483330416
+      },
+      {
+        "programme": "Wang / Zhang",
+        "predictors": "Baseline",
+        "error": 3.7214805129263873,
+        "n": 87186,
+        "r2": -0.00917581961804359
+      },
+      {
+        "programme": "Wang / Zhang",
+        "predictors": "Tetrad",
+        "error": 2.967193779973704,
+        "n": 87186,
+        "r2": 0.34930195370903094
+      },
+      {
+        "programme": "Wang / Zhang",
+        "predictors": "Tetrad + V",
+        "error": 2.8971364198809435,
+        "n": 87186,
+        "r2": 0.3683184514457256
+      },
+      {
+        "programme": "Wang / Zhang",
+        "predictors": "Framework",
+        "error": 2.7800283258414615,
+        "n": 87186,
+        "r2": 0.41993853200044706
+      },
+      {
+        "programme": "Wang / Zhang",
+        "predictors": "+ CDR1/2",
+        "error": 2.720631947485783,
+        "n": 87186,
+        "r2": 0.4375421904687332
+      },
+      {
+        "programme": "Kropivsek",
+        "predictors": "Baseline",
+        "error": 3.8168792999799614,
+        "n": 29942,
+        "r2": -0.0018357143820735278
+      },
+      {
+        "programme": "Kropivsek",
+        "predictors": "Tetrad",
+        "error": 3.124429204294991,
+        "n": 29942,
+        "r2": 0.3033544988410767
+      },
+      {
+        "programme": "Kropivsek",
+        "predictors": "Tetrad + V",
+        "error": 3.080740670945711,
+        "n": 29942,
+        "r2": 0.32185651219977984
+      },
+      {
+        "programme": "Kropivsek",
+        "predictors": "Framework",
+        "error": 3.0219691599007,
+        "n": 29942,
+        "r2": 0.3553797559932891
+      },
+      {
+        "programme": "Kropivsek",
+        "predictors": "+ CDR1/2",
+        "error": 2.985509451672561,
+        "n": 29942,
+        "r2": 0.36873878831573215
+      }
+    ]
+  },
+  "signals": {
+    "id": "cdr3-signals",
+    "title": "Residual associations after stricter controls",
+    "description": "Compared with other residues at that position; different covered subsets",
+    "height": 420,
+    "spec": {
+      "type": "horizontalBar",
+      "x": "difference",
+      "y": "residue",
+      "xLabel": "Adjusted CDR3-length difference (AA)",
+      "xDomain": [
+        -1.5,
+        1.1
+      ],
+      "showValues": true,
+      "valueFormat": {
+        "style": "decimal",
+        "maximumFractionDigits": 2
+      },
+      "uncertainty": {
+        "lower": "lower",
+        "upper": "upper",
+        "style": "bars",
+        "label": "95% programme-bootstrap interval; exploratory"
+      },
+      "colors": {
+        "F42": "var(--chart-1)",
+        "Y42": "var(--chart-1)",
+        "G52": "var(--chart-1)",
+        "L52": "var(--chart-1)",
+        "W52": "var(--chart-1)",
+        "A55": "var(--chart-3)",
+        "C55": "var(--chart-1)",
+        "V124": "var(--chart-1)"
+      },
+      "tooltipFields": [
+        {
+          "field": "programmes",
+          "label": "Eligible programmes"
+        },
+        {
+          "field": "same_direction",
+          "label": "Programmes in majority direction"
+        },
+        {
+          "field": "covered_n",
+          "label": "Representatives in eligible matched strata"
+        }
+      ]
+    },
+    "rows": [
+      {
+        "residue": "F42",
+        "difference": 0.5439161007080362,
+        "lower": 0.2671811494039487,
+        "upper": 0.8682374810413624,
+        "programmes": 9,
+        "same_direction": 8,
+        "covered_n": 99071
+      },
+      {
+        "residue": "Y42",
+        "difference": -0.6500562612204697,
+        "lower": -1.0657579899510938,
+        "upper": -0.22944430443563954,
+        "programmes": 9,
+        "same_direction": 7,
+        "covered_n": 81520
+      },
+      {
+        "residue": "G52",
+        "difference": 0.5683068826415325,
+        "lower": 0.19538972695582232,
+        "upper": 0.9355587178387402,
+        "programmes": 9,
+        "same_direction": 8,
+        "covered_n": 71375
+      },
+      {
+        "residue": "L52",
+        "difference": -0.16859182478293372,
+        "lower": -0.5095342183074806,
+        "upper": 0.23936033097300918,
+        "programmes": 5,
+        "same_direction": 3,
+        "covered_n": 48391
+      },
+      {
+        "residue": "W52",
+        "difference": -0.7045617484273994,
+        "lower": -1.161438789396279,
+        "upper": -0.22385821243510148,
+        "programmes": 5,
+        "same_direction": 4,
+        "covered_n": 29572
+      },
+      {
+        "residue": "A55",
+        "difference": 0.6224929762039731,
+        "lower": 0.36278870503736066,
+        "upper": 0.9098667130237417,
+        "programmes": 11,
+        "same_direction": 11,
+        "covered_n": 127703
+      },
+      {
+        "residue": "C55",
+        "difference": -0.19731248120664305,
+        "lower": -0.5926983594424985,
+        "upper": 0.1755420410104135,
+        "programmes": 8,
+        "same_direction": 5,
+        "covered_n": 49004
+      },
+      {
+        "residue": "V124",
+        "difference": 0.22161418862394727,
+        "lower": -0.4426664534559117,
+        "upper": 0.8538994563016427,
+        "programmes": 4,
+        "same_direction": 3,
+        "covered_n": 37420
+      }
+    ]
+  }
+}

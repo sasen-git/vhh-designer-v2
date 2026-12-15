@@ -1,0 +1,297 @@
+{
+  "purpose": "runtime and integration pilot; not folding probability or broad accuracy validation",
+  "cases": [
+    {
+      "pdb_id": "7R20",
+      "auth_chain": "B",
+      "upstream_split": "test",
+      "inference_seconds": 0.5596152499783784,
+      "ensemble_rank_model_ids": [
+        3,
+        2,
+        1,
+        4
+      ],
+      "unrefined": {
+        "framework": {
+          "ca_rmsd_angstrom_after_framework_fit": 1.3064542577887295,
+          "observed": 91,
+          "expected": 91,
+          "missing_reference_imgt": []
+        },
+        "whole_domain": {
+          "ca_rmsd_angstrom_after_framework_fit": 2.6997350099153343,
+          "observed": 118,
+          "expected": 118,
+          "missing_reference_imgt": [],
+          "ca_rmsd_angstrom_after_whole_domain_fit": 2.5005598124606685
+        },
+        "cdr1": {
+          "ca_rmsd_angstrom_after_framework_fit": 2.3789309374664858,
+          "observed": 8,
+          "expected": 8,
+          "missing_reference_imgt": []
+        },
+        "cdr2": {
+          "ca_rmsd_angstrom_after_framework_fit": 0.7991909525972579,
+          "observed": 7,
+          "expected": 7,
+          "missing_reference_imgt": []
+        },
+        "cdr3": {
+          "ca_rmsd_angstrom_after_framework_fit": 7.387967954106897,
+          "observed": 12,
+          "expected": 12,
+          "missing_reference_imgt": []
+        },
+        "geometry": {
+          "finite_coordinates": true,
+          "missing_heavy_atoms": [],
+          "canonical_cysteine_sg_distance_angstrom": 1.787890911102295
+        }
+      },
+      "dispersion_mean_angstrom": 0.4818083345890045,
+      "cdr3_dispersion_mean_angstrom": 1.6286190748214722,
+      "refinement_reported_success": true,
+      "geometry_checks": {
+        "peptide_bonds": true,
+        "nonproline_trans_peptides": true,
+        "stereochemistry": true,
+        "clash_check": true,
+        "no_strained_sidechain_bonds": true
+      },
+      "refined": {
+        "framework": {
+          "ca_rmsd_angstrom_after_framework_fit": 1.3123084525657878,
+          "observed": 91,
+          "expected": 91,
+          "missing_reference_imgt": []
+        },
+        "whole_domain": {
+          "ca_rmsd_angstrom_after_framework_fit": 2.772714593927661,
+          "observed": 118,
+          "expected": 118,
+          "missing_reference_imgt": [],
+          "ca_rmsd_angstrom_after_whole_domain_fit": 2.5655352599171186
+        },
+        "cdr1": {
+          "ca_rmsd_angstrom_after_framework_fit": 2.3003824761027203,
+          "observed": 8,
+          "expected": 8,
+          "missing_reference_imgt": []
+        },
+        "cdr2": {
+          "ca_rmsd_angstrom_after_framework_fit": 0.8317469076363743,
+          "observed": 7,
+          "expected": 7,
+          "missing_reference_imgt": []
+        },
+        "cdr3": {
+          "ca_rmsd_angstrom_after_framework_fit": 7.655526277205845,
+          "observed": 12,
+          "expected": 12,
+          "missing_reference_imgt": []
+        },
+        "geometry": {
+          "finite_coordinates": true,
+          "missing_heavy_atoms": [],
+          "canonical_cysteine_sg_distance_angstrom": 2.0202603340148926
+        }
+      },
+      "status": "ok",
+      "refinement_seconds": 1.008606042014435,
+      "process_peak_rss_mib": 1283.8125
+    },
+    {
+      "pdb_id": "7R63",
+      "auth_chain": "A",
+      "upstream_split": "test",
+      "inference_seconds": 0.6052987499861047,
+      "ensemble_rank_model_ids": [
+        1,
+        3,
+        4,
+        2
+      ],
+      "unrefined": {
+        "framework": {
+          "ca_rmsd_angstrom_after_framework_fit": 0.5244033140371418,
+          "observed": 91,
+          "expected": 91,
+          "missing_reference_imgt": []
+        },
+        "whole_domain": {
+          "ca_rmsd_angstrom_after_framework_fit": 1.692064233602503,
+          "observed": 124,
+          "expected": 124,
+          "missing_reference_imgt": [],
+          "ca_rmsd_angstrom_after_whole_domain_fit": 1.6416937872491297
+        },
+        "cdr1": {
+          "ca_rmsd_angstrom_after_framework_fit": 1.1871715332210173,
+          "observed": 8,
+          "expected": 8,
+          "missing_reference_imgt": []
+        },
+        "cdr2": {
+          "ca_rmsd_angstrom_after_framework_fit": 2.3256706352654404,
+          "observed": 8,
+          "expected": 8,
+          "missing_reference_imgt": []
+        },
+        "cdr3": {
+          "ca_rmsd_angstrom_after_framework_fit": 4.025304041709151,
+          "observed": 17,
+          "expected": 17,
+          "missing_reference_imgt": []
+        },
+        "geometry": {
+          "finite_coordinates": true,
+          "missing_heavy_atoms": [],
+          "canonical_cysteine_sg_distance_angstrom": 2.764660358428955
+        }
+      },
+      "dispersion_mean_angstrom": 0.5190644264221191,
+      "cdr3_dispersion_mean_angstrom": 1.333287239074707,
+      "refinement_reported_success": true,
+      "geometry_checks": {
+        "peptide_bonds": true,
+        "nonproline_trans_peptides": true,
+        "stereochemistry": true,
+        "clash_check": true,
+        "no_strained_sidechain_bonds": true
+      },
+      "refined": {
+        "framework": {
+          "ca_rmsd_angstrom_after_framework_fit": 0.5007464176888061,
+          "observed": 91,
+          "expected": 91,
+          "missing_reference_imgt": []
+        },
+        "whole_domain": {
+          "ca_rmsd_angstrom_after_framework_fit": 1.6997018338493954,
+          "observed": 124,
+          "expected": 124,
+          "missing_reference_imgt": [],
+          "ca_rmsd_angstrom_after_whole_domain_fit": 1.6499724773253688
+        },
+        "cdr1": {
+          "ca_rmsd_angstrom_after_framework_fit": 1.1246498185024547,
+          "observed": 8,
+          "expected": 8,
+          "missing_reference_imgt": []
+        },
+        "cdr2": {
+          "ca_rmsd_angstrom_after_framework_fit": 2.1675211122208045,
+          "observed": 8,
+          "expected": 8,
+          "missing_reference_imgt": []
+        },
+        "cdr3": {
+          "ca_rmsd_angstrom_after_framework_fit": 4.1139107598207785,
+          "observed": 17,
+          "expected": 17,
+          "missing_reference_imgt": []
+        },
+        "geometry": {
+          "finite_coordinates": true,
+          "missing_heavy_atoms": [],
+          "canonical_cysteine_sg_distance_angstrom": 2.0320382118225098
+        }
+      },
+      "status": "ok",
+      "refinement_seconds": 0.9666619169875048,
+      "process_peak_rss_mib": 1426.28125
+    }
+  ],
+  "versions": {
+    "ImmuneBuilder": "1.2",
+    "torch": "2.12.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "openmm": "8.6.1",
+    "pdbfixer": "1.12.0",
+    "biopython": "1.88"
+  },
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "threads": 4,
+  "seed": 42,
+  "model_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "numbering_scheme": "imgt",
+  "reference_manifest": [
+    {
+      "path": "benchmarks/nanobodybuilder2/references/7R20.cif",
+      "url": "https://files.rcsb.org/download/7R20.cif",
+      "bytes": 375285,
+      "sha256": "7671adc296997bbe22cde2d25e208cb153f3bd4c1a54944c57253cb2c7f96256"
+    },
+    {
+      "path": "benchmarks/nanobodybuilder2/references/7R63.cif",
+      "url": "https://files.rcsb.org/download/7R63.cif",
+      "bytes": 509474,
+      "sha256": "dc37a6e12e6cafc96773665c08c349c0642ed0240dc1b6d39deae6bf70c9e61d"
+    },
+    {
+      "path": "benchmarks/nanobodybuilder2/references/upstream_nanobody_data.csv",
+      "url": "https://raw.githubusercontent.com/oxpig/ImmuneBuilder/main/data/nanobody_data.csv",
+      "bytes": 15578,
+      "sha256": "a2e002e22ba38ddd24e8b1bbad924bdf1e19007aeec29b92fad0ab4b9aad548e"
+    },
+    {
+      "path": ".cache/nanobodybuilder2/weights/nanobody_model_1",
+      "url": "https://zenodo.org/records/7258553/files/nanobody_model_1?download=1",
+      "bytes": 61050011,
+      "sha256": "2f8f398a95e2fd3fe38527415471a60346cb131864a1a4ef081e11816d74e995"
+    },
+    {
+      "path": ".cache/nanobodybuilder2/weights/nanobody_model_2",
+      "url": "https://zenodo.org/records/7258553/files/nanobody_model_2?download=1",
+      "bytes": 214267291,
+      "sha256": "41c163511ad20d1aa67fbd50f64ced9a25381d0618847b16a19d5e14df73297e"
+    },
+    {
+      "path": ".cache/nanobodybuilder2/weights/nanobody_model_3",
+      "url": "https://zenodo.org/records/7258553/files/nanobody_model_3?download=1",
+      "bytes": 214267291,
+      "sha256": "8de57b3f0b6b89acb0e87fc7b647522666dd90e86ed3138417cbcd785c982c4d"
+    },
+    {
+      "path": ".cache/nanobodybuilder2/weights/nanobody_model_4",
+      "url": "https://zenodo.org/records/7258553/files/nanobody_model_4?download=1",
+      "bytes": 214267291,
+      "sha256": "96f3cfba8de00e4c833bc73efa821f6022ed65e951a4289c7e3b5409527964e0"
+    }
+  ],
+  "confidence_metric": {
+    "name": "ensemble coordinate dispersion",
+    "unit": "angstrom",
+    "direction": "lower",
+    "is_plddt": false
+  },
+  "refinement_policy": "top ensemble-ranked model, upstream refine with strain checks, explicit CPU platform",
+  "model_load_seconds": 0.29317929199896753,
+  "inference_device": "cpu",
+  "observed_openmm_platforms": [
+    "CPU"
+  ],
+  "independent_metric_verification": [
+    {
+      "pdb_id": "7R20",
+      "framework_rmsd": 1.3123084130894815,
+      "cdr3_rmsd": 7.655526427132293,
+      "independent_method": "Bio.PDB MMCIFParser + Superimposer; AntPack region labels; sequence-index mapping"
+    },
+    {
+      "pdb_id": "7R63",
+      "framework_rmsd": 0.5007464650891559,
+      "cdr3_rmsd": 4.113910680120431,
+      "independent_method": "Bio.PDB MMCIFParser + Superimposer; AntPack region labels; sequence-index mapping"
+    }
+  ]
+}

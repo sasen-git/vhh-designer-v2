@@ -1,0 +1,119 @@
+{
+  "complete_domain_source_observations_by_original_provider_screen": [
+    {
+      "source": "ANDD",
+      "provider_screen": true,
+      "observations": 24609
+    },
+    {
+      "source": "ASD",
+      "provider_screen": true,
+      "observations": 103059
+    },
+    {
+      "source": "AVIDbase",
+      "provider_screen": true,
+      "observations": 2238
+    },
+    {
+      "source": "CoV-AbDab",
+      "provider_screen": true,
+      "observations": 532
+    },
+    {
+      "source": "INDI2",
+      "provider_screen": false,
+      "observations": 611996
+    },
+    {
+      "source": "INDI2",
+      "provider_screen": true,
+      "observations": 21945226
+    },
+    {
+      "source": "Legacy library",
+      "provider_screen": false,
+      "observations": 1494
+    },
+    {
+      "source": "Legacy library",
+      "provider_screen": true,
+      "observations": 3319678
+    },
+    {
+      "source": "Legacy library",
+      "provider_screen": null,
+      "observations": 1858
+    },
+    {
+      "source": "NAStructuralDB",
+      "provider_screen": true,
+      "observations": 1467
+    },
+    {
+      "source": "NCBI Nucleotide",
+      "provider_screen": true,
+      "observations": 394
+    },
+    {
+      "source": "NCBI Protein",
+      "provider_screen": true,
+      "observations": 2820
+    },
+    {
+      "source": "NanoLAS2",
+      "provider_screen": true,
+      "observations": 26656
+    },
+    {
+      "source": "NanoMelt",
+      "provider_screen": true,
+      "observations": 723
+    },
+    {
+      "source": "NanoSaurus",
+      "provider_screen": true,
+      "observations": 691
+    },
+    {
+      "source": "NbThermo",
+      "provider_screen": true,
+      "observations": 518
+    },
+    {
+      "source": "OAS-nano",
+      "provider_screen": false,
+      "observations": 16698286
+    },
+    {
+      "source": "OAS-nano",
+      "provider_screen": true,
+      "observations": 37963134
+    },
+    {
+      "source": "PLAbDab-nano",
+      "provider_screen": true,
+      "observations": 3670
+    },
+    {
+      "source": "SAbDab2",
+      "provider_screen": true,
+      "observations": 4109
+    },
+    {
+      "source": "TNP",
+      "provider_screen": true,
+      "observations": 4202
+    },
+    {
+      "source": "Thera-SAbDab",
+      "provider_screen": true,
+      "observations": 35
+    },
+    {
+      "source": "UniProt",
+      "provider_screen": true,
+      "observations": 90
+    }
+  ]
+}

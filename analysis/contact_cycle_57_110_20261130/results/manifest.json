@@ -1,0 +1,130 @@
+{
+  "local_links_verified": true,
+  "sequence_validation": {
+    "panel_sequences": 4,
+    "untested_mutants": 3,
+    "identical_length": 125,
+    "identical_CDR3_length": 18,
+    "canonical_cysteines": 2,
+    "sequence_positions": {
+      "IMGT57": 52,
+      "IMGT110": 102
+    },
+    "crystal_forms": 4,
+    "independent_parent_sequences": 1,
+    "independent_publications": 1,
+    "R57_D110_range_A": [
+      2.6406459437039267,
+      2.9474628072292965
+    ],
+    "local_validation_passed": true,
+    "tamarind_validation_passed": null
+  },
+  "files": [
+    {
+      "path": "EXPERIMENT_PLAN.md",
+      "bytes": 10180,
+      "sha256": "73510200973f6aa46365978f4643e32241d9fbb843dd78fc06593d39ef231596"
+    },
+    {
+      "path": "assay_catalog_snapshot.json",
+      "bytes": 15233,
+      "sha256": "7d53ac00f7244f82da6c0f5a8120f43b9a6a1eae7715178140e92dfcd0f551dd"
+    },
+    {
+      "path": "prepare.py",
+      "bytes": 11437,
+      "sha256": "703b8f5b9f751bcd143fd9e4bb0a579aaa4d4a03407842061f42e3b57fe4643f"
+    },
+    {
+      "path": "report.py",
+      "bytes": 7878,
+      "sha256": "9cd5bec81c55adc0e137028b19d4745a5cf7cc8604803c1efb879b09bcf16f39"
+    },
+    {
+      "path": "results/antigen_contact_audit.csv",
+      "bytes": 575,
+      "sha256": "8cc7ec8cf15d354914ae3c1514f78019fd0bb3db819562dfaacd132b722b3303"
+    },
+    {
+      "path": "results/experiment_overview.png",
+      "bytes": 149568,
+      "sha256": "f1ebf0a5269bf325fc5f5ef61273d153b3fbff9b2b83fbf07a58822e25bd615e"
+    },
+    {
+      "path": "results/experiment_overview.svg",
+      "bytes": 17751,
+      "sha256": "e371ab9fa81c96cc4fab2efa583c93902dd5d428555e7185fc3083d9b08617de"
+    },
+    {
+      "path": "results/four_variant_panel.csv",
+      "bytes": 1606,
+      "sha256": "dfe7331817c0d9f5c88eedc5eba0e845dbe18ced134a70784859ce3f9942de43"
+    },
+    {
+      "path": "results/four_variant_panel.fasta",
+      "bytes": 620,
+      "sha256": "07bc4875eebf38d7ba28ca4a63a3f35fb9ff363b602abe66e876f606100a5bb5"
+    },
+    {
+      "path": "results/internal_contact_audit.csv",
+      "bytes": 1412,
+      "sha256": "eadf2b09938f75662bf7c49f58936cc0044ee8dcf38aff94e58df8537bbc91cb"
+    },
+    {
+      "path": "results/local_validation.json",
+      "bytes": 447,
+      "sha256": "ca617227ba0c7c743f50d9464f90724260d9c5b18f71d90ea71659592a1377e3"
+    },
+    {
+      "path": "results/parent_numbering.csv",
+      "bytes": 2912,
+      "sha256": "bcafc8c024c259f9532e89d645951374bc2cf26bd981be84985ed30af71b29f7"
+    },
+    {
+      "path": "results/pdb_00005imk.cif.gz",
+      "bytes": 87249,
+      "sha256": "476b762f369bb53d84a6ca25ef21f8ca9a82af21251fb6d31bb43f2d52cfd411"
+    },
+    {
+      "path": "results/pdb_00005iml.cif.gz",
+      "bytes": 84503,
+      "sha256": "1bb53655280cb1d8f8030f20d632d16c61e3fbcda0430e94c6eaab05847322b8"
+    },
+    {
+      "path": "results/pdb_00005imm.cif.gz",
+      "bytes": 90010,
+      "sha256": "4e3235f8db61c75a639c1fbbe604ca16ab26345f8459b28716f10b073ca62972"
+    },
+    {
+      "path": "results/pdb_00005imo.cif.gz",
+      "bytes": 82968,
+      "sha256": "f30abcd2e37806c742c6ab4f1bf858d5d39b37f3290c0b587357ddf54a11f30e"
+    },
+    {
+      "path": "results/pilot_result_template.csv",
+      "bytes": 1413,
+      "sha256": "c3fe843fc9d89da54105f02afa5b06bbc71d61cd4e4c0f246aa79f9ffe751997"
+    },
+    {
+      "path": "results/report.html",
+      "bytes": 24996,
+      "sha256": "6dfb749c0998439b7c6f36e82d4efe62ed316c69c17aaf2ac9a8e943f71ead40"
+    },
+    {
+      "path": "results/sequence_validation.csv",
+      "bytes": 290,
+      "sha256": "6403e3dde72f7e89a950c80f17eeef168c5213f329a12037cb7c14c157205bd7"
+    },
+    {
+      "path": "results/status.json",
+      "bytes": 619,
+      "sha256": "c62e1656f6455a0f12f80c236962b9e7483a2f1f42745e7cc80355150ce1f6c5"
+    },
+    {
+      "path": "results/tamarind_validation_request_DRAFT.json",
+      "bytes": 1759,
+      "sha256": "be0b94edd403dcea7489a80d62856dabca1ef90be78e564109f94b48b89f8d91"
+    }
+  ]
+}

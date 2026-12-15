@@ -1,0 +1,449 @@
+{
+  "root_example": "/Users/sasenefrem/Documents/ChatGPT/VHH Designer",
+  "note": "Local paths do not grant a hosted artifact filesystem access. Only metadata is included here. Use local read-only adapters with explicit source/study/assay joins if later requested. Never stream the entire sequence lake into a browser.",
+  "datasets": [
+    {
+      "path": "data_library/derived/crossdb-v1/sequences.parquet",
+      "exists": true,
+      "bytes": 4575576776,
+      "role": "Deduplicated domain sequences, source bitmask and stable sequence IDs",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "sequence_aa",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sequence_id",
+          "type": "BLOB"
+        },
+        {
+          "name": "source_mask",
+          "type": "UINTEGER"
+        },
+        {
+          "name": "observation_count",
+          "type": "BIGINT"
+        },
+        {
+          "name": "annotation_conflict",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "framework_aa",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "framework_id",
+          "type": "BLOB"
+        },
+        {
+          "name": "cdr3_length",
+          "type": "SMALLINT"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/crossdb-v1/observation_links.parquet",
+      "exists": true,
+      "bytes": 3227214248,
+      "role": "Source observation links: preserve provenance as one-to-many, not an arbitrary single study",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_index",
+          "type": "SMALLINT"
+        },
+        {
+          "name": "input_id",
+          "type": "BLOB"
+        },
+        {
+          "name": "file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "record_row",
+          "type": "BIGINT"
+        },
+        {
+          "name": "member",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "study",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "run",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "provider_screen",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "normalization",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "scope",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "native_pointer_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "domain_start",
+          "type": "INTEGER"
+        },
+        {
+          "name": "domain_end",
+          "type": "INTEGER"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/crossdb-v1/input_domain_map.parquet",
+      "exists": true,
+      "bytes": 6683524635,
+      "role": "Mapping from normalized input IDs to complete domain sequence IDs; required for observation-to-domain joins",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "input_id",
+          "type": "BLOB"
+        },
+        {
+          "name": "input_sequence",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sequence_id",
+          "type": "BLOB"
+        },
+        {
+          "name": "complete",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "near_complete",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "quality_identity",
+          "type": "FLOAT"
+        },
+        {
+          "name": "warning",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "first_position",
+          "type": "SMALLINT"
+        },
+        {
+          "name": "last_position",
+          "type": "SMALLINT"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/crossdb-v1/sequence_studies.parquet",
+      "exists": true,
+      "bytes": 1249800956,
+      "role": "Sequence-to-study provenance; shared source copies are not independent studies",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "sequence_id",
+          "type": "BLOB"
+        },
+        {
+          "name": "study",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/crossdb-v1/sequence_assays.parquet",
+      "exists": true,
+      "bytes": 80954,
+      "role": "Sequence-to-assay links; distinguish measured from merely annotated assays",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "assay_observation_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sequence_id",
+          "type": "BLOB"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/crossdb-v1/measured_assay_observations.parquet",
+      "exists": true,
+      "bytes": 188580,
+      "role": "Measured assay observations with source metadata",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_file_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_record_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "sequence_aa",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "endpoint",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "method",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "unit",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "value_original",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "reference",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "context_json",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "aa_sha256",
+          "type": "BLOB"
+        },
+        {
+          "name": "value_numeric",
+          "type": "DOUBLE"
+        },
+        {
+          "name": "assay_observation_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "native_assay_row",
+          "type": "BIGINT"
+        },
+        {
+          "name": "source_name",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "candidate_sequence_ids",
+          "type": "BLOB[]"
+        },
+        {
+          "name": "attribution",
+          "type": "VARCHAR"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/residue_switches/cohort.parquet",
+      "exists": true,
+      "bytes": 15308119,
+      "role": "Frozen selected-state analysis cohort and programme assignments",
+      "embedded": false,
+      "schema": [
+        {
+          "name": "sequence_id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "study",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "programme",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cdr1",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cdr2",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "cdr3",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "y",
+          "type": "SMALLINT"
+        },
+        {
+          "name": "eligible",
+          "type": "BOOLEAN"
+        },
+        {
+          "name": "tetrad",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "group",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "L",
+          "type": "SMALLINT"
+        },
+        {
+          "name": "species",
+          "type": "VARCHAR"
+        },
+        {
+          "name": "source_index",
+          "type": "BIGINT"
+        },
+        {
+          "name": "fold",
+          "type": "BIGINT"
+        },
+        {
+          "name": "model_sample",
+          "type": "BOOLEAN"
+        }
+      ]
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/residue_switches/raw.npz",
+      "exists": true,
+      "bytes": 2687731,
+      "role": "Numbered residue features; do not treat missing features as amino-acid zeros",
+      "embedded": false
+    }
+  ],
+  "source_mask_bits": [
+    {
+      "bit_index": 0,
+      "bit_value": 1,
+      "source": "OAS-nano"
+    },
+    {
+      "bit_index": 1,
+      "bit_value": 2,
+      "source": "INDI2"
+    },
+    {
+      "bit_index": 2,
+      "bit_value": 4,
+      "source": "Legacy library"
+    },
+    {
+      "bit_index": 3,
+      "bit_value": 8,
+      "source": "ASD"
+    },
+    {
+      "bit_index": 4,
+      "bit_value": 16,
+      "source": "ANDD"
+    },
+    {
+      "bit_index": 5,
+      "bit_value": 32,
+      "source": "NanoLAS2"
+    },
+    {
+      "bit_index": 6,
+      "bit_value": 64,
+      "source": "PLAbDab-nano"
+    },
+    {
+      "bit_index": 7,
+      "bit_value": 128,
+      "source": "TNP"
+    },
+    {
+      "bit_index": 8,
+      "bit_value": 256,
+      "source": "SAbDab2"
+    },
+    {
+      "bit_index": 9,
+      "bit_value": 512,
+      "source": "AVIDbase"
+    },
+    {
+      "bit_index": 10,
+      "bit_value": 1024,
+      "source": "NAStructuralDB"
+    },
+    {
+      "bit_index": 11,
+      "bit_value": 2048,
+      "source": "CoV-AbDab"
+    },
+    {
+      "bit_index": 12,
+      "bit_value": 4096,
+      "source": "NanoSaurus"
+    },
+    {
+      "bit_index": 13,
+      "bit_value": 8192,
+      "source": "NanoMelt"
+    },
+    {
+      "bit_index": 14,
+      "bit_value": 16384,
+      "source": "NbThermo"
+    },
+    {
+      "bit_index": 15,
+      "bit_value": 32768,
+      "source": "Thera-SAbDab"
+    },
+    {
+      "bit_index": 16,
+      "bit_value": 65536,
+      "source": "NCBI Protein"
+    },
+    {
+      "bit_index": 17,
+      "bit_value": 131072,
+      "source": "NCBI Nucleotide"
+    },
+    {
+      "bit_index": 18,
+      "bit_value": 262144,
+      "source": "UniProt"
+    }
+  ],
+  "source_mask_provenance": "analysis/library_diversity/inventory.py ORDER",
+  "source_catalog_directory": "data_library/catalog",
+  "remaining_raw_downloads": "data_library",
+  "study_semantics": "programme labels are not necessarily independent donors; exact clone identities are often unavailable."
+}

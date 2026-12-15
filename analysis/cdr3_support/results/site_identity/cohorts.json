@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-24",
+  "primary_sites": [
+    42,
+    52,
+    55,
+    57,
+    66
+  ],
+  "bins": [
+    "9\u201311",
+    "12\u201314",
+    "15\u201317",
+    "18\u201320",
+    "21\u201323",
+    "24\u201326"
+  ],
+  "structure_domains": 674,
+  "structure_bins": {
+    "0": 87,
+    "1": 128,
+    "2": 193,
+    "3": 178,
+    "4": 69,
+    "5": 19
+  },
+  "structure_groups": 436,
+  "repertoire_frequency_n": 330836,
+  "removed_structural_cdr3_matches": 5,
+  "repertoire_prediction_n": 25978,
+  "repertoire_near_candidates": 255934,
+  "repertoire_prediction_programmes": {
+    "Hanke": 2000,
+    "PRJDB11899": 2000,
+    "PRJDB13473": 2000,
+    "PRJEB25673": 2000,
+    "PRJEB7678": 2000,
+    "PRJNA1066481": 2000,
+    "PRJNA321369": 2000,
+    "PRJNA642677": 2000,
+    "PRJNA756264": 2000,
+    "PRJNA830746": 2000,
+    "PRJNA984324": 1978,
+    "Wang_Zhang": 2000,
+    "https://doi.org/10.5281/zenodo.18679417": 2000
+  },
+  "small_programmes_not_in_benchmark": {
+    "PRJEB88774": 189,
+    "PRJDB7792": 77,
+    "PRJDB2382": 17,
+    "PRJEB85614": 10
+  },
+  "protocol_sha256": "d33d04aa6e59123ca760d66c2893673949305924be3cad3f217532a4d62dd38c",
+  "sampling": "up to 2000 minimum-SHA256 near-CDR3 representatives per programme",
+  "known_synthetic_programme": "PRJNA756264 (CeVICA), retained and reported separately"
+}

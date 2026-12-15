@@ -1,0 +1,26 @@
+{
+  "unit_tests_passed": 24,
+  "test_scope": [
+    "analysis/library_diversity/test_diversity.py",
+    "analysis/data_library"
+  ],
+  "numbering_audit": "See audit_numbering outputs",
+  "shared_prefilter_audit": "shared_prefilter_audit/passed.json",
+  "hierarchy_audit": "hierarchy_audit.json",
+  "full_framework_aggregation": "passed",
+  "final_visual_qa": "passed",
+  "recorded_at": "2026-11-23T08:21:42Z",
+  "framework_endpoints": {
+    "90_percent": "completed and verified",
+    "95_percent": "completed and verified",
+    "exact_strings": "completed and verified"
+  },
+  "completed_95_and_exact_artifact_checks": 59,
+  "completed_95_and_exact_visual_qa": "passed, including rendered phone chart screenshots",
+  "artifact_checks_passed": 86,
+  "chart_configurations_checked": 18,
+  "final_browser_control_states_checked": 18,
+  "visual_evidence": "results/visual_qa/browser_checks.json and counts_caption_check.json; visible chart screenshots inspected at desktop, narrow phone and dark mode",
+  "query_views_after_cleanup": "passed",
+  "verified_inline_sha256": "13ed2f987897da99df6acb80158db973df5ebcb5a12cb5faf382368de211630c"
+}

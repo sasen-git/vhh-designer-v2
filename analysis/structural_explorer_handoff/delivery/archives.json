@@ -1,0 +1,16 @@
+[
+  {
+    "file": "VHH_Claude_structure_starter.zip",
+    "bytes": 16999669,
+    "sha256": "85a31a381719fefceeb3f9ffaa2a42185241335e1f65c7d3522bc3d692716b93",
+    "files": 207,
+    "crc_verified": true
+  },
+  {
+    "file": "VHH_Claude_structure_full.zip",
+    "bytes": 71480160,
+    "sha256": "bbcf68d17422bf495a0e9f8528beb312a1fa207f7423f28913cb7660e46f2961",
+    "files": 217,
+    "crc_verified": true
+  }
+]

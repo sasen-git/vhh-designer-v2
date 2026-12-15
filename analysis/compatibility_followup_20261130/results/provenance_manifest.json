@@ -1,0 +1,423 @@
+{
+  "date": "2026-11-30",
+  "python": "3.11.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "statsmodels": "0.14.6",
+    "matplotlib": "3.11.2",
+    "antpack": "0.3.8.6.3",
+    "gemmi": "0.7.5",
+    "biopython": "1.88",
+    "duckdb": "2.0.1",
+    "pyarrow": "26.0.1"
+  },
+  "inputs": [
+    {
+      "path": "data_library/derived/germline-batch1-v1/sequences.parquet",
+      "bytes": 42452418,
+      "sha256": "6cbec910c1258c907f301f1ace2ff839f927e065115c820a7e4167cd187e80b3"
+    },
+    {
+      "path": "data_library/derived/germline-batch1-v1/structures.parquet",
+      "bytes": 192869,
+      "sha256": "b8cf24fa382568aada417e4da85a18e5050b6d870139ca675e1be0bc050bf6a5"
+    },
+    {
+      "path": "data_library/derived/germline-batch1-v1/provider_observations.parquet",
+      "bytes": 18645164,
+      "sha256": "a686bbe66cf4073228d265abc2303feab7341810584414befc580e5aa55023ff"
+    },
+    {
+      "path": "data_library/derived/cdr3-support-v1/experimental_structures.jsonl",
+      "bytes": 91491113,
+      "sha256": "e6efb8324ee16422a67bb384017deeada06766e395d5edf63af85e509c011278"
+    },
+    {
+      "path": "analysis/association_atlas/references/IGHV.fasta",
+      "bytes": 35027,
+      "sha256": "1008c346a4c3f8c646b843598059d7f2d9a631727014f82b3c9a710b5e403453"
+    },
+    {
+      "path": "analysis/association_atlas/references/translated.json",
+      "bytes": 14522,
+      "sha256": "48df35d48390492cb039b779eb475c4e2cff00a0a3322cd3eeee3552f9509042"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/geometry.parquet",
+      "bytes": 248281,
+      "sha256": "30217fd0b701b34ab80bec22811bffc7d81f072dbc94a4b20881e8c10ed3b2d2"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/structures.parquet",
+      "bytes": 231879,
+      "sha256": "6924892a07fe7be9b174b86546d598ea67039343b753782b5bf16af4f190f217"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/sequences.parquet",
+      "bytes": 93951925,
+      "sha256": "04fc30a0fe1dd375141e3cc1b791edb6b84825c7fb10b207be7f94ac84f713ab"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/nucleotide_sequence_audit.parquet",
+      "bytes": 13880616,
+      "sha256": "6aaacd7cf5da4450b8975f053ceed9ef24bff5f7998628b2a4a6b0cf26ee5b26"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/nucleotide_observations.parquet",
+      "bytes": 14955534,
+      "sha256": "f2c42f8b18c6415bec2ff7833176576baaadb80d0da23ff7ba92bca999288221"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/contact_observations.parquet",
+      "bytes": 385875,
+      "sha256": "0dc3d5d4535fadf41044d076afa4b69bc0fc579c70ea110422365550af2ef649"
+    },
+    {
+      "path": "data_library/derived/compatibility-followup-20261130/nucleotide_numbered_observations.parquet",
+      "bytes": 24215663,
+      "sha256": "f7b1e9dddf64a3fc1516bbc5e0a8a6bfed5368583beb39a55ebd8f6ed3383e3f"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "analysis/compatibility_followup_20261130/run.py",
+      "bytes": 14471,
+      "sha256": "1498c62449674ceb8808926f7d4f542ed4a1294591709c0b6425c316ae4598a4"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/REPORT.md",
+      "bytes": 1456,
+      "sha256": "789b748e6231a7615324d30bb3a3a984a1f18c5fbe3e4efe4f6153c8cb03c606"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/diagnostics.py",
+      "bytes": 3846,
+      "sha256": "76ca29acf112160aeafe07551defd026cbe6432c66539333c36a8b61770ea7e4"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/nucleotide.py",
+      "bytes": 8289,
+      "sha256": "f61041130956a272de132a7c6eacd9354cb03d092dea0f61bea1f9cc2c7558ca"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/stats.py",
+      "bytes": 5749,
+      "sha256": "64158777ee9b2b97f371c690f42ef209beda244519a8fc65ef33ca286a107f06"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/geometry.py",
+      "bytes": 4561,
+      "sha256": "a56ef1f1e60407aa7bb2a2acbed0b57bf6c6f528ced60b573053e0203e1f1053"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/RESEARCH_AND_METHODS.md",
+      "bytes": 17028,
+      "sha256": "d0ba2d3fdaabd1886002f4bb95855ad0d6d2e6184ce23515fb61c458286d170c"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/verify.py",
+      "bytes": 5598,
+      "sha256": "ecdaffe80ce33a317c4670f4b03a24f30c8b159e6e7a9ef602fd3e114dde6065"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/verify_delivery.py",
+      "bytes": 7526,
+      "sha256": "71a22f652182e372522cf025ecc89782ebcc5382264ac0b48022ff5305327eb4"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/panel.py",
+      "bytes": 3506,
+      "sha256": "946fa3df15726d2e4276b080f1279ccc95e95a6f5c345de235fa19d1cb67d8aa"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/report.py",
+      "bytes": 34339,
+      "sha256": "dc2ea36c71ec1322995d1a116e4dee6df5e2184c8e9d212e359ab1a12191d207"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/prepare.py",
+      "bytes": 5845,
+      "sha256": "151ba02cbe2321692502ea661ff683dc43efb80f3f2a9c464e45fe30c98502fe"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/PROTOCOL.md",
+      "bytes": 7033,
+      "sha256": "b8dd2b3d14f03a1bcfd55773436d0bc74fe3764eff6164bd8659f7597c793276"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/AMENDMENTS.md",
+      "bytes": 2942,
+      "sha256": "f70256f6a293b200beb54f96cc18220ca8a757346a3041178c692d5468601a0e"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/contact_coordinate_recheck.csv",
+      "bytes": 190,
+      "sha256": "67ef68c72cd301c9d31fc6dda0a5123edb91d84b42a3f5bdd91a7a2a7e54d891"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/delivery_verification.json",
+      "bytes": 2096,
+      "sha256": "52b0228d16ad4727b7d9e0d0b66234c01cf1dc869b9c74a24c95d6a9456851f4"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/observed_disulfide_pairs.csv",
+      "bytes": 9832,
+      "sha256": "bb6af752b2c4b0b00d493c7fc12a163160ab66f7ba7cd1f67a6fd5ec546a156f"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/base_vs_midpoint_geometry.csv",
+      "bytes": 105,
+      "sha256": "809784e3e1c737d854864790bd4a7d9919d3b3577f5826862a73d3a7f3dc68a9"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/g52_matched_outside_sequences.csv",
+      "bytes": 105,
+      "sha256": "f1ad5e6ba8c3c6dd1f4d6791070886d4dc0651bcac47eef1a868651c68fed3b2"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/cohort_audit.json",
+      "bytes": 334,
+      "sha256": "7d20c320f7d0afbcdd2b0190b54cc17651e62e8a0541dfc7adb0f85594c2b790"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/experimental_matched_pairs.csv",
+      "bytes": 2061,
+      "sha256": "51e7918e29f501a672200712f1889a7d4c8b346827b0aff437bec361a30e0f52"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/geometry_results.csv",
+      "bytes": 3399,
+      "sha256": "8f0c5df69088846dead17b48c37f4f7b5a250271b523db4b0e56ff445d955a03"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/cysteine_joint_cells.csv",
+      "bytes": 2212,
+      "sha256": "ae890d03d51bfa6d0a2658e2912324629c9c34350b0ba91a13cb3ade244cccd5"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/nucleotide_audit.json",
+      "bytes": 535,
+      "sha256": "21780e2a9cbb393400fafdb11ad7a0a8efb079c092261ff749d49cd277baadf1"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/g52_per_gene.json",
+      "bytes": 27264,
+      "sha256": "b7e41424762a95e080dbe1a66cac305187280447f70ff459ca0135d4056d81f5"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/sequence_anchor_states.csv",
+      "bytes": 80840,
+      "sha256": "4958d414f781a5631107f6448060148bf98ee27be52232ba76059ec0a49c9de0"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/nucleotide_results.json",
+      "bytes": 34088,
+      "sha256": "5cc2e8378c39c439ff1eab36849499cc087ed78a5f279780575b3fa93424242d"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/geometry_results.json",
+      "bytes": 75516,
+      "sha256": "11308117b2d86793967cdaa90a59b0a986e2047d37c926162608dbe7ec4fecee"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/FERG_CDR1_cysteine_positions.csv",
+      "bytes": 1131356,
+      "sha256": "e283de3e4b458b9052d20f856d362ca796351b4b8dbfced028eaa70fb8b27214"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/g52_per_gene.csv",
+      "bytes": 7384,
+      "sha256": "a42850b57c76650759791e6e53a7de92fce3ff3852224fee76205b143494ef66"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/protocol.sha256",
+      "bytes": 119,
+      "sha256": "6d1e83717430a350070e22b71c11726dca02e0dfc3b3e45c8818a145d7a7b1c6"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/primary_results.csv",
+      "bytes": 5684,
+      "sha256": "62fddb390ae6bf6548051b24427ce9b2da70ff2a9296ab0064e8416f1c85178f"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/FERG_species_cysteines.csv",
+      "bytes": 900,
+      "sha256": "a175ef22f7cfd52e67e34ced0f519a853f77d6c2c2eec39d8da5fabc79c5aa02"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/checkpoint_results.json",
+      "bytes": 519717,
+      "sha256": "27ecdb0ae9986e05c39efa4ca060805b4ee8e4da1c50136ef9973d573a55bd98"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/engineering_exclusion_results.json",
+      "bytes": 73711,
+      "sha256": "92bdcaa014448a6c55c9dfeb735d1e7d25f5fc89fb025dc96bc9dcff2d09f386"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/candidate_panel.fasta",
+      "bytes": 3682,
+      "sha256": "98dff4161ad64a4716211d650e5f9a7a514dcf9d6c2f8b05a0801c495c88a55b"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/FERG_cysteine_position_summary.csv",
+      "bytes": 4102,
+      "sha256": "634837bdaf5d079544cebe53956919245b667fc3c38f25df2e8a9d36733c0055"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/verification.json",
+      "bytes": 3102,
+      "sha256": "50f8f74ae5ff84b8bbebe15bb4da535490dd5f9877a5bbd411421380966e59a7"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/g52_matched_framework_sequences.csv",
+      "bytes": 1511,
+      "sha256": "02a339dd03e42e9643e07cd00f78918f567f1dab550198213444ac74dca89f93"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/all_results.json",
+      "bytes": 520864,
+      "sha256": "dfa3f24ac5f39fd5b53aa3547e7ca565687e6fadbc6b0f10665d86245ee4f649"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/report.html",
+      "bytes": 405776,
+      "sha256": "594f5be793913261c5ed5ef141cff208eac7f8e7b5386c9fece977c184131a3d"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/contact_length_bins.csv",
+      "bytes": 3867,
+      "sha256": "e3da61c41f404cb14b3e5d29d89c83a9697b8640630312ca1afc985317370b75"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/g52_gene_state_counts.csv",
+      "bytes": 2723,
+      "sha256": "58a8832bd9e843b3c8b582c11fbfcc21a8ff9bb125f410790fefb54f8650e747"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/all_results.csv",
+      "bytes": 31409,
+      "sha256": "2b3a1d70c5ade0577fa79b79bb69368605b357ee1bac5876ac9fca38bfd29c72"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/nucleotide_results.csv",
+      "bytes": 6889,
+      "sha256": "326e1ec42caa1b67f30079317a9996a4719b58cc3905acbea3df04718a87de59"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/candidate_parent_annotations.csv",
+      "bytes": 33987,
+      "sha256": "d2dcf7ab727e91348d8c8a6b79a88782a296913b71779b45331cdba35a3ddc86"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/experimental_geometry.csv",
+      "bytes": 108127,
+      "sha256": "9c8dd89a4e92121316c583a999abd79cfd0c938b06dbd527635a03747607da01"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/engineering_exclusion_results.csv",
+      "bytes": 2488,
+      "sha256": "9f81a3ef06d571ba55c7d538cef643148db5a8249c6e86490e3922e01a5a67e3"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/contact_partner_records.csv",
+      "bytes": 1104442,
+      "sha256": "ad8cfaf0ff604b500d498cddb69f7f34b620a51b7c82c5a742e4a732d8175b16"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/candidate_panel.csv",
+      "bytes": 7189,
+      "sha256": "d54f6c5f96ee7e5e33c492c14a8cb1217aa6c6ce1f453b66572ec7afeee0e2a2"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/01_contact_effects.svg",
+      "bytes": 27492,
+      "sha256": "81ed912a06068fc490ce6b639aa0793b0256a7c5cb01447e335854f765325df1"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/07_geometry.png",
+      "bytes": 188526,
+      "sha256": "46c56d153d1379de1026edd7d16a5125e5052f2d5cedb80ea6278e6d939b0e73"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/02_contact_sensitivity.png",
+      "bytes": 113972,
+      "sha256": "7ff11acf06ede3f7b72a0fd9b3767acf5d7e68af8148f3f66d575a233c7df604"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/03_g52.svg",
+      "bytes": 25706,
+      "sha256": "ec549bc8ffa33d023e73240db0f479ee47f71e3c77c7ee395ca40f320beda152"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/04_cysteine_species.png",
+      "bytes": 137747,
+      "sha256": "59c5e9a6636dfa797f4e1d37df35cdc0ec2d296bc11f9df47fdd5c5322ca0adb"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/04_cysteine_species.svg",
+      "bytes": 13541,
+      "sha256": "dbd8ce4ff3161c2f7d656e4900511c99e8d7645d118ba5bc826044c977764b5e"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/02_contact_sensitivity.svg",
+      "bytes": 26397,
+      "sha256": "a269a49639124c5ce4756ff69e093530502ea760032167bb44d3af9182c6f301"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/03_g52.png",
+      "bytes": 164995,
+      "sha256": "bc89a4d7a0f14bafdc44a1bd82e98e375e9b2cc40040de10a0efc3bae0876552"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/07_geometry.svg",
+      "bytes": 106693,
+      "sha256": "f5435bf485be6c4e79874e531af0d2d06e3a3545d2e16a5e30f8f05a81cf1c19"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/01_contact_effects.png",
+      "bytes": 138888,
+      "sha256": "ca13e3914c733d91f2df3b929053623ba69d8908e74cee282caf9610ef065f7e"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/08_contact_structures.png",
+      "bytes": 248663,
+      "sha256": "7b7c3d65c80d275223870e1685e3fe6f600f2e4f345d0c17211031252e68f049"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/06_independent_support.svg",
+      "bytes": 9956,
+      "sha256": "740d27dc1d1673925423ba0036dc3e1d7858df121b60b12da49b6db5b1e30066"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/05_cysteine_positions.svg",
+      "bytes": 36118,
+      "sha256": "69ed11ebebe10fce52033846dc0bd3b4b8d29378daa7bd333ee3ed9628309722"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/05_cysteine_positions.png",
+      "bytes": 124704,
+      "sha256": "877ebdee0b1b88b7d19f5f4533dbe48181323fea40d86e82db43822d5164d57a"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/06_independent_support.png",
+      "bytes": 98830,
+      "sha256": "7cfd7373d7a6c2a111641a8b7a3773b9f1fe76a4656b588d0cb0f6dde3daa527"
+    },
+    {
+      "path": "analysis/compatibility_followup_20261130/results/figures/08_contact_structures.svg",
+      "bytes": 62784,
+      "sha256": "2df3853dcee0c8e0b15276e6e122bc7bd807628c33fc6ff5abb7408ff56604dc"
+    }
+  ],
+  "original_structure_archive": {
+    "path": "data_library/raw/sabdab2/2026-11-22/single_domain_heavy_structures.tar",
+    "bytes": 557568000,
+    "note": "Three selected coordinate records re-read directly; full archive not rehashed in this compact manifest"
+  },
+  "new_experiments": false,
+  "new_predictions": false,
+  "designer_changed": false
+}

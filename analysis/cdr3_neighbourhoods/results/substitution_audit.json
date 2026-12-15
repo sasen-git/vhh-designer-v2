@@ -1,0 +1,10 @@
+{
+  "matched_pairs": 89078,
+  "unique_cdr3_pairs": 80668,
+  "programmes": 15,
+  "near_components": 16710,
+  "with_unchanged_framework_and_cdr1_cdr2": 3038,
+  "species_matching_same_provider_VJ": 43496,
+  "same_nonplaceholder_donor": 30781,
+  "event_classes": 1203
+}

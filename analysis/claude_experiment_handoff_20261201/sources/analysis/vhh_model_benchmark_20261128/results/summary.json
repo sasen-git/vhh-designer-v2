@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "model": "nbforge",
+      "name": "NbForge",
+      "median_rmsd": 3.6399356409834303,
+      "mean_rmsd": 4.833287407826137,
+      "median_contact_f1": 0.6741573033707865,
+      "under2": 0,
+      "extra_recovered": 3,
+      "quality_pass": 4,
+      "oracle_median": 3.6399356409834303
+    },
+    {
+      "model": "boltz",
+      "name": "Boltz-2",
+      "median_rmsd": 4.70235452296575,
+      "mean_rmsd": 5.508017477590195,
+      "median_contact_f1": 0.5797101449275363,
+      "under2": 1,
+      "extra_recovered": 2,
+      "quality_pass": 5,
+      "oracle_median": 2.9467067255841863
+    },
+    {
+      "model": "protenix",
+      "name": "Protenix",
+      "median_rmsd": 2.8483076517583354,
+      "mean_rmsd": 4.619183016986076,
+      "median_contact_f1": 0.813953488372093,
+      "under2": 2,
+      "extra_recovered": 3,
+      "quality_pass": 4,
+      "oracle_median": 1.9362680405156385
+    }
+  ],
+  "cases": 5,
+  "structures": 255,
+  "flexibility_evaluations": 40,
+  "flexibility_by_definition": {
+    "loop": 20,
+    "anchors": 20
+  }
+}

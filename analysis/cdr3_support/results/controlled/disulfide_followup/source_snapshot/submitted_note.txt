@@ -1,0 +1,51 @@
+Both done. One thing worth flagging first: my initial replication didn't match on 52/55/66, and the reason was a control I'd overlooked — `trends()` recomputes the ancestry proxy **separately for every position, with that position masked out**, so a tested site can't influence its own confounder adjustment. Once I did that, all seven published effects reproduced to ten decimal places. That validates both their pipeline and mine, and it's a subtler control than anything in the published literature here.
+
+## 1. Does the 57/66 effect survive with no disulfide at all?
+
+Yes — it gets stronger. Effects are per +4 residues, publication fixed effects, clustered CIs.
+
+| Position / outcome  | Full cohort (674)      | No extra S–S (560)        | No S–S, no CDR3 Cys (549) |
+| ------------------- | ---------------------- | ------------------------- | ------------------------- |
+| 57 any contact      | +0.288 [0.173, 0.403]  | **+0.302 [0.165, 0.438]** | +0.302 [0.166, 0.437]     |
+| 57 partner count    | +0.748 [0.408, 1.089]  | +0.728 [0.344, 1.112]     | +0.728 [0.346, 1.110]     |
+| 57 partner fraction | +0.033 [0.015, 0.051]  | +0.033 [0.012, 0.054]     | +0.033 [0.012, 0.054]     |
+| 66 any contact      | +0.213 [0.094, 0.332]  | **+0.259 [0.141, 0.376]** | +0.259 [0.142, 0.376]     |
+| 66 partner count    | +0.659 [0.369, 0.949]  | **+0.727 [0.384, 1.070]** | +0.727 [0.385, 1.069]     |
+| 52 any contact      | +0.192 [0.081, 0.303]  | **+0.255 [0.141, 0.369]** | +0.255 [0.141, 0.369]     |
+| 52 partner count    | +0.473 [0.156, 0.789]  | **+0.656 [0.383, 0.929]** | +0.656 [0.384, 0.928]     |
+| 55 partner count    | +0.471 [0.193, 0.748]  | +0.409 [0.055, 0.763]     | +0.409 [0.057, 0.762]     |
+| 42 partner count    | +0.452 [−0.056, 0.959] | **+0.686 [0.181, 1.192]** | +0.686 [0.183, 1.190]     |
+
+**My objection was wrong and I withdraw it.** The 57 and 66 length effects are not disulfide architecture — they are undiminished in 549 domains that contain no extra disulfide and no CDR3 cysteine at all. Contributing publications drop from 103 to 77, well above the ≥8 threshold. Two bonuses: 52 strengthens by a third (so its fragility is about residue composition, not cysteines), and 42 partner count goes from non-significant to clearly positive once C55 domains are removed — they were diluting it. Only 55 weakens, which is expected, since removing C55-bonded domains removes the cysteine partners at 55.
+
+This is stronger than the README claims. It says the effect "persists after controlling the observed extra-disulfide count"; you can now say it persists in a cohort with no extra disulfides whatsoever.
+
+Limitation: the complement is **not testable**. The 114 domains with an extra disulfide span 102 publications, so there is essentially no within-study length variation and the fixed-effect model is unidentified. I can confirm the effect without the disulfide; I can't say whether it differs with it.
+
+## 2. Does the C55 anchor change where the loop sits?
+
+**On the framework: no detectable difference at matched length.** In the 17–22 band (48 C55 vs 250 canonical, means 19.1 vs 18.8), the profile shows scattered gaps — +16.5pp at 0.75, −12.2pp at 0.85, both with non-overlapping clustered CIs. But under exact-length matching across 11 lengths the signs flip incoherently; bin 0.55, for instance, runs +76, +3, +7, −13, +20, −22, +54, +30, −8, +25, +22. With 3–15 C55 domains per length this is underpowered, so the honest statement is *no consistent difference detected*, not *no difference*.
+
+**On CDR2: one coherent signal, suggestive only.** C55-anchored loops engage CDR2 more in their first half:
+
+| Relative position | C55   | Canonical | Difference | Clustered 95% CI | Positive in  |
+| ----------------- | ----- | --------- | ---------- | ---------------- | ------------ |
+| 0.25              | 42.0% | 25.8%     | +16.2pp    | [+4.3, +28.9]    | 7/11 lengths |
+| 0.35              | 54.2% | 41.4%     | +12.8pp    | [+0.2, +24.9]    | 7/11 lengths |
+| 0.45              | 49.0% | 38.0%     | +11.0pp    | [−4.0, +26.6]    | 6/11 lengths |
+
+Bootstrap p = 0.009 at bin 0.25, but across the 10 bins tested that is **q ≈ 0.09** — it does not survive multiplicity, and 7/11 strata is not consistency. Treat it as a lead.
+
+**Intra-loop contact runs the other way**: C55 loops self-contact *less* near the C-terminal end (0.85: 82.3% vs 98.2%; 0.95: 90.6% vs 98.6%). Mechanistically sensible — the covalent tether substitutes for intra-loop packing — and also uncorrected.
+
+## What the two results do together
+
+Your three disulfide findings now line up into one clean statement. The extra C55 disulfide:
+
+- does **not** buy CDR3 length (repertoire matched strata: −0.05 [−0.54, +0.41]),
+- does **not** shift where the loop lands on the framework at matched length (this analysis),
+- and is **not** what drives the 57/66 length-dependent surface (this analysis).
+
+It is a local fixative, not a gate and not a placement switch. That is a sharper, more defensible version of what you had, and it's built on three independent nulls rather than one.
+
+Outputs are at `/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a1b_results.csv` and `/private/tmp/claude-501/-Users-sasenefrem/d91061b1-6c68-4625-b1d5-b7b161bc8022/scratchpad/a2_profiles.csv`, with the three scripts beside them. That directory gets cleared eventually — want me to write them into `analysis/cdr3_support/results/` with a short protocol note recording the pre-specification (disulfide-free subsets and the C55 profile comparison were both specified before I ran them, in my previous message), and update the artifact's disulfide section with the two new nulls?

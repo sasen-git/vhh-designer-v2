@@ -1,0 +1,567 @@
+{
+  "permutations": 49,
+  "seed": 20261121,
+  "results": [
+    {
+      "hypothesis": 0,
+      "observed_mi_bits": 0.3753982223455723,
+      "null_mean_bits": 0.078232772164535,
+      "null_95pct_bits": 0.07909623287332347,
+      "excess_over_null_mean": 0.2971654501810373,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 1,
+      "observed_mi_bits": 0.32067316428634796,
+      "null_mean_bits": 0.07473422260745574,
+      "null_95pct_bits": 0.07594688024351826,
+      "excess_over_null_mean": 0.24593894167889221,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 2,
+      "observed_mi_bits": 0.28557461109702903,
+      "null_mean_bits": 0.060592207691982695,
+      "null_95pct_bits": 0.0613511313874346,
+      "excess_over_null_mean": 0.22498240340504633,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 3,
+      "observed_mi_bits": 0.2737851989838365,
+      "null_mean_bits": 0.06371158890370207,
+      "null_95pct_bits": 0.06477651579244768,
+      "excess_over_null_mean": 0.21007361008013445,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 4,
+      "observed_mi_bits": 0.26883761521657007,
+      "null_mean_bits": 0.04707366383976701,
+      "null_95pct_bits": 0.048117148085523594,
+      "excess_over_null_mean": 0.22176395137680305,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 5,
+      "observed_mi_bits": 0.26221188176168814,
+      "null_mean_bits": 0.05506364892246476,
+      "null_95pct_bits": 0.055820222017057934,
+      "excess_over_null_mean": 0.20714823283922337,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 6,
+      "observed_mi_bits": 0.2387571563850961,
+      "null_mean_bits": 0.018406549647840966,
+      "null_95pct_bits": 0.018987923233444306,
+      "excess_over_null_mean": 0.22035060673725512,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 7,
+      "observed_mi_bits": 0.23301145456179403,
+      "null_mean_bits": 0.04281969316566074,
+      "null_95pct_bits": 0.043768271565664374,
+      "excess_over_null_mean": 0.1901917613961333,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 8,
+      "observed_mi_bits": 0.23238755711496895,
+      "null_mean_bits": 0.03639845450440823,
+      "null_95pct_bits": 0.03764647977291162,
+      "excess_over_null_mean": 0.1959891026105607,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 9,
+      "observed_mi_bits": 0.22640504393420524,
+      "null_mean_bits": 0.04495991473422522,
+      "null_95pct_bits": 0.045872901300201205,
+      "excess_over_null_mean": 0.18144512919998002,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 10,
+      "observed_mi_bits": 0.2259120866247661,
+      "null_mean_bits": 0.06428026731504709,
+      "null_95pct_bits": 0.06534375106131018,
+      "excess_over_null_mean": 0.16163181930971904,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 11,
+      "observed_mi_bits": 0.22438887935935048,
+      "null_mean_bits": 0.07174419714804564,
+      "null_95pct_bits": 0.07315977859612045,
+      "excess_over_null_mean": 0.15264468221130484,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 12,
+      "observed_mi_bits": 0.22064434275626107,
+      "null_mean_bits": 0.036392926666569625,
+      "null_95pct_bits": 0.037301703881099185,
+      "excess_over_null_mean": 0.18425141608969145,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 13,
+      "observed_mi_bits": 0.22021795615294165,
+      "null_mean_bits": 0.042290155577791144,
+      "null_95pct_bits": 0.04331505271697259,
+      "excess_over_null_mean": 0.1779278005751505,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 14,
+      "observed_mi_bits": 0.21371671970353404,
+      "null_mean_bits": 0.04122777013829531,
+      "null_95pct_bits": 0.04222563728317593,
+      "excess_over_null_mean": 0.17248894956523872,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 15,
+      "observed_mi_bits": 0.21305861533106063,
+      "null_mean_bits": 0.038067063452489426,
+      "null_95pct_bits": 0.03920430530291969,
+      "excess_over_null_mean": 0.1749915518785712,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 16,
+      "observed_mi_bits": 0.20527500289966716,
+      "null_mean_bits": 0.02786168758698307,
+      "null_95pct_bits": 0.028817543368665776,
+      "excess_over_null_mean": 0.1774133153126841,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 17,
+      "observed_mi_bits": 0.20474046183619649,
+      "null_mean_bits": 0.06387068668623558,
+      "null_95pct_bits": 0.06464447281499701,
+      "excess_over_null_mean": 0.1408697751499609,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 18,
+      "observed_mi_bits": 0.20349072206105587,
+      "null_mean_bits": 0.05640506167499071,
+      "null_95pct_bits": 0.05726292526259929,
+      "excess_over_null_mean": 0.14708566038606516,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 19,
+      "observed_mi_bits": 0.20277783956415082,
+      "null_mean_bits": 0.025307101743155185,
+      "null_95pct_bits": 0.026084304708401194,
+      "excess_over_null_mean": 0.17747073782099565,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 20,
+      "observed_mi_bits": 0.20138633999945743,
+      "null_mean_bits": 0.03854754938598553,
+      "null_95pct_bits": 0.03925872611426351,
+      "excess_over_null_mean": 0.1628387906134719,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 21,
+      "observed_mi_bits": 0.1998562337230053,
+      "null_mean_bits": 0.022265635626760538,
+      "null_95pct_bits": 0.022965275608547824,
+      "excess_over_null_mean": 0.17759059809624475,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 22,
+      "observed_mi_bits": 0.19892779831613702,
+      "null_mean_bits": 0.015189196950711524,
+      "null_95pct_bits": 0.01586956175150777,
+      "excess_over_null_mean": 0.1837386013654255,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 23,
+      "observed_mi_bits": 0.19733854396375355,
+      "null_mean_bits": 0.03490638119703073,
+      "null_95pct_bits": 0.035568912693883174,
+      "excess_over_null_mean": 0.16243216276672282,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 24,
+      "observed_mi_bits": 0.1934774389777304,
+      "null_mean_bits": 0.046902039452152856,
+      "null_95pct_bits": 0.0478771178768075,
+      "excess_over_null_mean": 0.14657539952557755,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 25,
+      "observed_mi_bits": 0.18973099200016444,
+      "null_mean_bits": 0.045172837935246235,
+      "null_95pct_bits": 0.04609216388740811,
+      "excess_over_null_mean": 0.1445581540649182,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 26,
+      "observed_mi_bits": 0.18724015098837277,
+      "null_mean_bits": 0.03232508508762316,
+      "null_95pct_bits": 0.03324773983526775,
+      "excess_over_null_mean": 0.1549150659007496,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 27,
+      "observed_mi_bits": 0.18602362621129928,
+      "null_mean_bits": 0.017884713222822438,
+      "null_95pct_bits": 0.018700322734983944,
+      "excess_over_null_mean": 0.16813891298847683,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 28,
+      "observed_mi_bits": 0.18437483265111107,
+      "null_mean_bits": 0.029847971883604954,
+      "null_95pct_bits": 0.03052071635755719,
+      "excess_over_null_mean": 0.1545268607675061,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 29,
+      "observed_mi_bits": 0.18435511257647777,
+      "null_mean_bits": 0.05437171853179134,
+      "null_95pct_bits": 0.055263118717750866,
+      "excess_over_null_mean": 0.12998339404468642,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 30,
+      "observed_mi_bits": 0.17381539285518366,
+      "null_mean_bits": 0.0177073891382148,
+      "null_95pct_bits": 0.01814211795923479,
+      "excess_over_null_mean": 0.15610800371696887,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 31,
+      "observed_mi_bits": 0.1579832475616694,
+      "null_mean_bits": 0.013667124551099506,
+      "null_95pct_bits": 0.01406954313236811,
+      "excess_over_null_mean": 0.1443161230105699,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 32,
+      "observed_mi_bits": 0.14573852511818838,
+      "null_mean_bits": 0.01742450870789429,
+      "null_95pct_bits": 0.01802605159705238,
+      "excess_over_null_mean": 0.1283140164102941,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 33,
+      "observed_mi_bits": 0.12954394305413472,
+      "null_mean_bits": 0.014431778432031249,
+      "null_95pct_bits": 0.014937799094480056,
+      "excess_over_null_mean": 0.11511216462210347,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 34,
+      "observed_mi_bits": 0.11770652617581584,
+      "null_mean_bits": 0.011600903663977093,
+      "null_95pct_bits": 0.012107202928798669,
+      "excess_over_null_mean": 0.10610562251183875,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 35,
+      "observed_mi_bits": 0.10977655296671719,
+      "null_mean_bits": 0.011263498114113129,
+      "null_95pct_bits": 0.01170922350932714,
+      "excess_over_null_mean": 0.09851305485260406,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 36,
+      "observed_mi_bits": 0.10365019904623715,
+      "null_mean_bits": 0.011595272246875326,
+      "null_95pct_bits": 0.011961156423413135,
+      "excess_over_null_mean": 0.09205492679936182,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 37,
+      "observed_mi_bits": 0.10015849041513482,
+      "null_mean_bits": 0.014172922846604742,
+      "null_95pct_bits": 0.014541891102001077,
+      "excess_over_null_mean": 0.08598556756853007,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 38,
+      "observed_mi_bits": 0.09991756431814114,
+      "null_mean_bits": 0.01675476796092909,
+      "null_95pct_bits": 0.01717828362717341,
+      "excess_over_null_mean": 0.08316279635721205,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 39,
+      "observed_mi_bits": 0.09744417851547701,
+      "null_mean_bits": 0.014296859202729688,
+      "null_95pct_bits": 0.014798143844641542,
+      "excess_over_null_mean": 0.08314731931274733,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 40,
+      "observed_mi_bits": 0.09638846831267654,
+      "null_mean_bits": 0.012345233553421825,
+      "null_95pct_bits": 0.012833250643949334,
+      "excess_over_null_mean": 0.08404323475925472,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 41,
+      "observed_mi_bits": 0.09507431167531455,
+      "null_mean_bits": 0.012023043612681797,
+      "null_95pct_bits": 0.012452518545859128,
+      "excess_over_null_mean": 0.08305126806263276,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 42,
+      "observed_mi_bits": 0.09436098740171511,
+      "null_mean_bits": 0.009547073946521017,
+      "null_95pct_bits": 0.009899982119089844,
+      "excess_over_null_mean": 0.0848139134551941,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 43,
+      "observed_mi_bits": 0.09282893288257643,
+      "null_mean_bits": 0.010499976825318056,
+      "null_95pct_bits": 0.010852391192322463,
+      "excess_over_null_mean": 0.08232895605725837,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 44,
+      "observed_mi_bits": 0.09226568242040498,
+      "null_mean_bits": 0.013883395912926089,
+      "null_95pct_bits": 0.014360835015530225,
+      "excess_over_null_mean": 0.07838228650747889,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 45,
+      "observed_mi_bits": 0.08987088426728304,
+      "null_mean_bits": 0.009363592078055587,
+      "null_95pct_bits": 0.00972236896959589,
+      "excess_over_null_mean": 0.08050729218922745,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 46,
+      "observed_mi_bits": 0.08507869592234135,
+      "null_mean_bits": 0.015630769122405,
+      "null_95pct_bits": 0.016216855703044094,
+      "excess_over_null_mean": 0.06944792679993636,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 47,
+      "observed_mi_bits": 0.08281091482239715,
+      "null_mean_bits": 0.009316542660430539,
+      "null_95pct_bits": 0.009709599388398526,
+      "excess_over_null_mean": 0.07349437216196661,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 48,
+      "observed_mi_bits": 0.07709907869197143,
+      "null_mean_bits": 0.01772485678751914,
+      "null_95pct_bits": 0.018446059927822694,
+      "excess_over_null_mean": 0.05937422190445228,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 49,
+      "observed_mi_bits": 0.07663182948214652,
+      "null_mean_bits": 0.0105447307193355,
+      "null_95pct_bits": 0.011022077306974989,
+      "excess_over_null_mean": 0.06608709876281102,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 50,
+      "observed_mi_bits": 0.07595536026538342,
+      "null_mean_bits": 0.01081199429116863,
+      "null_95pct_bits": 0.011545717439022834,
+      "excess_over_null_mean": 0.0651433659742148,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 51,
+      "observed_mi_bits": 0.07569718096937457,
+      "null_mean_bits": 0.0072473227079663,
+      "null_95pct_bits": 0.0076218000623291225,
+      "excess_over_null_mean": 0.06844985826140827,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 52,
+      "observed_mi_bits": 0.07439559795806326,
+      "null_mean_bits": 0.013658450677414367,
+      "null_95pct_bits": 0.014041029006337667,
+      "excess_over_null_mean": 0.0607371472806489,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 53,
+      "observed_mi_bits": 0.0737514813469674,
+      "null_mean_bits": 0.011845007794657053,
+      "null_95pct_bits": 0.01231509466600515,
+      "excess_over_null_mean": 0.061906473552310354,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 54,
+      "observed_mi_bits": 0.07367709797921604,
+      "null_mean_bits": 0.018433695712379274,
+      "null_95pct_bits": 0.019026636373765726,
+      "excess_over_null_mean": 0.055243402266836765,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 55,
+      "observed_mi_bits": 0.07337998847977494,
+      "null_mean_bits": 0.014083208409630009,
+      "null_95pct_bits": 0.014592041061743489,
+      "excess_over_null_mean": 0.059296780070144925,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 56,
+      "observed_mi_bits": 0.0729320212084737,
+      "null_mean_bits": 0.01849792329094617,
+      "null_95pct_bits": 0.01903031599081535,
+      "excess_over_null_mean": 0.05443409791752753,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 57,
+      "observed_mi_bits": 0.07256880844161728,
+      "null_mean_bits": 0.015549595601104093,
+      "null_95pct_bits": 0.016070085818849077,
+      "excess_over_null_mean": 0.057019212840513187,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 58,
+      "observed_mi_bits": 0.0713179401147918,
+      "null_mean_bits": 0.011513668217512105,
+      "null_95pct_bits": 0.011960855284681791,
+      "excess_over_null_mean": 0.059804271897279694,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 59,
+      "observed_mi_bits": 0.07120502533387942,
+      "null_mean_bits": 0.010433497933406971,
+      "null_95pct_bits": 0.010810269319478405,
+      "excess_over_null_mean": 0.060771527400472446,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 60,
+      "observed_mi_bits": 0.11616529458921898,
+      "null_mean_bits": 0.0007129477017283208,
+      "null_95pct_bits": 0.0008305256264209337,
+      "excess_over_null_mean": 0.11545234688749066,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 61,
+      "observed_mi_bits": 0.10685849275131397,
+      "null_mean_bits": 0.0006866750304338581,
+      "null_95pct_bits": 0.0008055740100451366,
+      "excess_over_null_mean": 0.10617181772088011,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 62,
+      "observed_mi_bits": 0.10660217053359064,
+      "null_mean_bits": 0.0006651305174432723,
+      "null_95pct_bits": 0.0007668319289155926,
+      "excess_over_null_mean": 0.10593704001614737,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 63,
+      "observed_mi_bits": 0.10174385325079177,
+      "null_mean_bits": 0.0006595539938242677,
+      "null_95pct_bits": 0.000777330828162645,
+      "excess_over_null_mean": 0.1010842992569675,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 64,
+      "observed_mi_bits": 0.09754884955107516,
+      "null_mean_bits": 0.0006721084302157746,
+      "null_95pct_bits": 0.0008337309462569632,
+      "excess_over_null_mean": 0.0968767411208594,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 65,
+      "observed_mi_bits": 0.0974361560730578,
+      "null_mean_bits": 0.0006588635909501498,
+      "null_95pct_bits": 0.000759915134860537,
+      "excess_over_null_mean": 0.09677729248210766,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 66,
+      "observed_mi_bits": 0.08734702904525556,
+      "null_mean_bits": 0.0006941375343621754,
+      "null_95pct_bits": 0.0008123306747367866,
+      "excess_over_null_mean": 0.08665289151089338,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 67,
+      "observed_mi_bits": 0.07920062503144082,
+      "null_mean_bits": 0.0006941151983246514,
+      "null_95pct_bits": 0.0007845507281875011,
+      "excess_over_null_mean": 0.07850650983311616,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 68,
+      "observed_mi_bits": 0.0783139795282006,
+      "null_mean_bits": 0.0006852540333256027,
+      "null_95pct_bits": 0.0007884393178827326,
+      "excess_over_null_mean": 0.077628725494875,
+      "coarse_permutation_p": 0.02
+    },
+    {
+      "hypothesis": 69,
+      "observed_mi_bits": 0.07575820501292893,
+      "null_mean_bits": 0.0006968097379687548,
+      "null_95pct_bits": 0.0008166821044035981,
+      "excess_over_null_mean": 0.07506139527496018,
+      "coarse_permutation_p": 0.02
+    }
+  ],
+  "warning": "Discovery diagnostic only. Within study/tetrad shuffling preserves marginal counts but not real ancestry. Selected hypotheses, coarse resolution and no multiplicity correction: these are not confirmation p-values."
+}

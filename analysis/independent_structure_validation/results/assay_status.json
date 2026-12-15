@@ -1,0 +1,40 @@
+{
+  "connection": "authenticated",
+  "wetLabAccess": false,
+  "requestAccessUrl": "https://app.tamarind.bio/app/assays",
+  "checked_date": "2026-11-28",
+  "status": "LOCAL DRAFT ONLY \u2014 not submitted to validate, estimate or order",
+  "reason": "Account lacks wet-lab access. No sequences sent to a lab.",
+  "catalogue_options": {
+    "Ginkgo_developability": {
+      "minimum_sequences": 20,
+      "supported_format": "VHH",
+      "expression_host_option": "EColi",
+      "assays": [
+        "titer",
+        "nanoDSF",
+        "AC-SINS (PBS)",
+        "HIC",
+        "PSP CHO"
+      ],
+      "turnaround": "4\u20136 weeks"
+    },
+    "Adaptyv_thermostability": {
+      "minimum_sequences": 1,
+      "assay": "nanoDSF",
+      "turnaround": "1\u20132 weeks",
+      "limitation": "Purified protein preparation/production must be confirmed"
+    },
+    "Adaptyv_expression": {
+      "minimum_sequences": 20,
+      "method": "cell-free",
+      "turnaround": "1\u20132 weeks"
+    }
+  },
+  "not_in_current_catalogue": [
+    "direct CDR3 structure determination",
+    "disulfide mapping",
+    "SEC-MALS",
+    "refolding curves as a specified deliverable"
+  ]
+}

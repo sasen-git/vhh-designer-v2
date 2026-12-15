@@ -1,0 +1,11 @@
+{
+  "sequence_rows": 353493,
+  "near_sequence_rows": 269480,
+  "framework52_unavailable": 386,
+  "structure_rows_excluding_9G13": 673,
+  "known_publication_structures": 562,
+  "primary_structure_rows": 517,
+  "primary_publications": 344,
+  "primary_structure_no9g13": true,
+  "exact_keys_preserve_FR_boundaries_and_other_CDRs": true
+}

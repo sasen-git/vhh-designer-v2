@@ -1,0 +1,17 @@
+{
+  "scope": "Selected residue-switch cohort; consistent primary V/J calls, all V-reference species matching and source observation matching the cohort programme. Not the complete database.",
+  "n": 31720,
+  "calls": {
+    "IGHV3S61*01": {
+      "n_sequences": 9042,
+      "n_other_in_top3": 7036,
+      "percent_other_in_top3": 77.81464277814642
+    },
+    "IGHV3S62*01": {
+      "n_sequences": 132,
+      "n_other_in_top3": 108,
+      "percent_other_in_top3": 81.81818181818181
+    }
+  },
+  "interpretation": "Top-three alternatives are not calibrated assignment probabilities or evidence that the alternative is equally likely."
+}

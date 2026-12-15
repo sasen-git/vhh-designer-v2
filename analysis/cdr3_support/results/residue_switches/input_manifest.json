@@ -1,0 +1,37 @@
+[
+  {
+    "path": "data_library/derived/cdr3-support-v1/residue_switches/cohort.parquet",
+    "bytes": 15308119,
+    "sha256": "b10e64c02df44dba33b4b167bf0ed478fd183c1daffa7d2743f3fe86b9a64d9d"
+  },
+  {
+    "path": "data_library/derived/cdr3-support-v1/residue_switches/raw.npz",
+    "bytes": 2687731,
+    "sha256": "ea515cb16b8dee90ea0e14892365ff2fb01d50c6134d2086e1c2f8ff9becc951"
+  },
+  {
+    "path": "data_library/derived/cdr3-support-v1/residue_switches/cdr3_features.npz",
+    "bytes": 15136721,
+    "sha256": "07de3cb5302781dfd7fbbda4599cb9f29a90636976a24d0fa1651bbbd7f80c1b"
+  },
+  {
+    "path": "data_library/derived/cdr3-support-v1/residue_switches/provider_gene_calls.parquet",
+    "bytes": 4947631,
+    "sha256": "2e631168346af1f4cb3bdcf4bd6e5aa6fe8b8f632eb526f28ead12fd329dd641"
+  },
+  {
+    "path": "data_library/derived/cdr3-support-v1/residue_switches/provider_gene_observations.parquet",
+    "bytes": 3466435,
+    "sha256": "4fa8fbb23328001f67821a34ee4d59fd7ba5b1b8f6aaeafc1039ee5a697d8aa8"
+  },
+  {
+    "path": "data_library/derived/cdr3-prediction-v1/reference_arrays.npz",
+    "bytes": 1882,
+    "sha256": "a2853343fe69c32bcc5441f6f8692844f9ae7e065b09285598656c5cc1624938"
+  },
+  {
+    "path": "analysis/association_atlas/references/translated.json",
+    "bytes": 14522,
+    "sha256": "48df35d48390492cb039b779eb475c4e2cff00a0a3322cd3eeee3552f9509042"
+  }
+]

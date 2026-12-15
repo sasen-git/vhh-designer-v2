@@ -1,0 +1,14 @@
+{
+  "original_cases": 9,
+  "added_cases": 6,
+  "selection": "Before inference, choose six post-weight-commit candidates with <80% H3 edit similarity in all three model proxy pools and NbFrame prior training, covering H3 12\u201323 aa and three extra-disulfide targets. Purposeful mechanistic pilot, not population sample.",
+  "screened_candidates": 68,
+  "selected_instances": [
+    "pdb_00009qjr-F",
+    "pdb_00009qto-F",
+    "pdb_00009vwq-A",
+    "pdb_00009w8a-B",
+    "pdb_00009y7f-A",
+    "pdb_00009yz8-B"
+  ]
+}

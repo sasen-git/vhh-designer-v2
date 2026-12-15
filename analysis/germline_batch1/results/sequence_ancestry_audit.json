@@ -1,0 +1,36 @@
+{
+  "n": 353493,
+  "unique_V_unmasked": 242278,
+  "unique_V_masked": 181670,
+  "tie_set_changed": 190343,
+  "disjoint_before_after": 18203,
+  "complete_masked_FW_coverage": 345813,
+  "masked_mismatch_quantiles": {
+    "0.0": 0.0,
+    "0.25": 5.0,
+    "0.5": 9.0,
+    "0.75": 13.0,
+    "0.95": 19.0,
+    "1.0": 37.0
+  },
+  "masked_tie_count_distribution": {
+    "1": 181670,
+    "2": 93639,
+    "3": 45872,
+    "4": 17887,
+    "5": 9407,
+    "6": 3084,
+    "7": 1042,
+    "8": 442,
+    "9": 215,
+    "10": 104,
+    "11": 62,
+    "12": 31,
+    "13": 22,
+    "14": 12,
+    "15": 3,
+    "18": 1
+  },
+  "provider_primary_in_masked_tie_set": 182794,
+  "provider_consistent_denominator": 270519
+}

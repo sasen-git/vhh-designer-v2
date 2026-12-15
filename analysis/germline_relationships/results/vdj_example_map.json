@@ -1,0 +1,728 @@
+{
+  "source": "OAS-nano / Tu_2020 / SRR12104911_1_Heavy_IGHG2C.csv.gz",
+  "read_id": "SRR12104911.4583079",
+  "sequence_hash": "0223fbd82ee5fa01e8f9deba7af350ee9bf0b07b407a35f97745c0c1e61043e4",
+  "species": "alpaca",
+  "study": "PRJNA642677",
+  "V": "IGHV3S65*01",
+  "D": "IGHD3*01",
+  "J": "IGHJ6*01",
+  "regions": [
+    {
+      "name": "FR1",
+      "residues": [
+        {
+          "imgt": "1",
+          "aa": "Q"
+        },
+        {
+          "imgt": "2",
+          "aa": "V"
+        },
+        {
+          "imgt": "3",
+          "aa": "Q"
+        },
+        {
+          "imgt": "4",
+          "aa": "L"
+        },
+        {
+          "imgt": "5",
+          "aa": "V"
+        },
+        {
+          "imgt": "6",
+          "aa": "E"
+        },
+        {
+          "imgt": "7",
+          "aa": "S"
+        },
+        {
+          "imgt": "8",
+          "aa": "G"
+        },
+        {
+          "imgt": "9",
+          "aa": "G"
+        },
+        {
+          "imgt": "11",
+          "aa": "G"
+        },
+        {
+          "imgt": "12",
+          "aa": "L"
+        },
+        {
+          "imgt": "13",
+          "aa": "V"
+        },
+        {
+          "imgt": "14",
+          "aa": "Q"
+        },
+        {
+          "imgt": "15",
+          "aa": "P"
+        },
+        {
+          "imgt": "16",
+          "aa": "G"
+        },
+        {
+          "imgt": "17",
+          "aa": "G"
+        },
+        {
+          "imgt": "18",
+          "aa": "S"
+        },
+        {
+          "imgt": "19",
+          "aa": "L"
+        },
+        {
+          "imgt": "20",
+          "aa": "R"
+        },
+        {
+          "imgt": "21",
+          "aa": "L"
+        },
+        {
+          "imgt": "22",
+          "aa": "S"
+        },
+        {
+          "imgt": "23",
+          "aa": "C"
+        },
+        {
+          "imgt": "24",
+          "aa": "A"
+        },
+        {
+          "imgt": "25",
+          "aa": "A"
+        },
+        {
+          "imgt": "26",
+          "aa": "S"
+        }
+      ],
+      "sequence": "QVQLVESGGGLVQPGGSLRLSCAAS"
+    },
+    {
+      "name": "CDR1",
+      "residues": [
+        {
+          "imgt": "27",
+          "aa": "G"
+        },
+        {
+          "imgt": "28",
+          "aa": "F"
+        },
+        {
+          "imgt": "29",
+          "aa": "T"
+        },
+        {
+          "imgt": "30",
+          "aa": "L"
+        },
+        {
+          "imgt": "35",
+          "aa": "D"
+        },
+        {
+          "imgt": "36",
+          "aa": "Y"
+        },
+        {
+          "imgt": "37",
+          "aa": "Y"
+        },
+        {
+          "imgt": "38",
+          "aa": "A"
+        }
+      ],
+      "sequence": "GFTLDYYA"
+    },
+    {
+      "name": "FR2",
+      "residues": [
+        {
+          "imgt": "39",
+          "aa": "I"
+        },
+        {
+          "imgt": "40",
+          "aa": "G"
+        },
+        {
+          "imgt": "41",
+          "aa": "W"
+        },
+        {
+          "imgt": "42",
+          "aa": "F"
+        },
+        {
+          "imgt": "43",
+          "aa": "R"
+        },
+        {
+          "imgt": "44",
+          "aa": "Q"
+        },
+        {
+          "imgt": "45",
+          "aa": "A"
+        },
+        {
+          "imgt": "46",
+          "aa": "P"
+        },
+        {
+          "imgt": "47",
+          "aa": "G"
+        },
+        {
+          "imgt": "48",
+          "aa": "K"
+        },
+        {
+          "imgt": "49",
+          "aa": "E"
+        },
+        {
+          "imgt": "50",
+          "aa": "R"
+        },
+        {
+          "imgt": "51",
+          "aa": "E"
+        },
+        {
+          "imgt": "52",
+          "aa": "G"
+        },
+        {
+          "imgt": "53",
+          "aa": "V"
+        },
+        {
+          "imgt": "54",
+          "aa": "S"
+        },
+        {
+          "imgt": "55",
+          "aa": "C"
+        }
+      ],
+      "sequence": "IGWFRQAPGKEREGVSC"
+    },
+    {
+      "name": "CDR2",
+      "residues": [
+        {
+          "imgt": "56",
+          "aa": "I"
+        },
+        {
+          "imgt": "57",
+          "aa": "S"
+        },
+        {
+          "imgt": "58",
+          "aa": "S"
+        },
+        {
+          "imgt": "59",
+          "aa": "S"
+        },
+        {
+          "imgt": "62",
+          "aa": "G"
+        },
+        {
+          "imgt": "63",
+          "aa": "G"
+        },
+        {
+          "imgt": "64",
+          "aa": "S"
+        },
+        {
+          "imgt": "65",
+          "aa": "T"
+        }
+      ],
+      "sequence": "ISSSGGST"
+    },
+    {
+      "name": "FR3",
+      "residues": [
+        {
+          "imgt": "66",
+          "aa": "N"
+        },
+        {
+          "imgt": "67",
+          "aa": "Y"
+        },
+        {
+          "imgt": "68",
+          "aa": "A"
+        },
+        {
+          "imgt": "69",
+          "aa": "D"
+        },
+        {
+          "imgt": "70",
+          "aa": "S"
+        },
+        {
+          "imgt": "71",
+          "aa": "V"
+        },
+        {
+          "imgt": "72",
+          "aa": "K"
+        },
+        {
+          "imgt": "74",
+          "aa": "G"
+        },
+        {
+          "imgt": "75",
+          "aa": "R"
+        },
+        {
+          "imgt": "76",
+          "aa": "F"
+        },
+        {
+          "imgt": "77",
+          "aa": "T"
+        },
+        {
+          "imgt": "78",
+          "aa": "I"
+        },
+        {
+          "imgt": "79",
+          "aa": "S"
+        },
+        {
+          "imgt": "80",
+          "aa": "R"
+        },
+        {
+          "imgt": "81",
+          "aa": "D"
+        },
+        {
+          "imgt": "82",
+          "aa": "N"
+        },
+        {
+          "imgt": "83",
+          "aa": "A"
+        },
+        {
+          "imgt": "84",
+          "aa": "K"
+        },
+        {
+          "imgt": "85",
+          "aa": "N"
+        },
+        {
+          "imgt": "86",
+          "aa": "T"
+        },
+        {
+          "imgt": "87",
+          "aa": "V"
+        },
+        {
+          "imgt": "88",
+          "aa": "Y"
+        },
+        {
+          "imgt": "89",
+          "aa": "L"
+        },
+        {
+          "imgt": "90",
+          "aa": "Q"
+        },
+        {
+          "imgt": "91",
+          "aa": "M"
+        },
+        {
+          "imgt": "92",
+          "aa": "N"
+        },
+        {
+          "imgt": "93",
+          "aa": "S"
+        },
+        {
+          "imgt": "94",
+          "aa": "L"
+        },
+        {
+          "imgt": "95",
+          "aa": "K"
+        },
+        {
+          "imgt": "96",
+          "aa": "P"
+        },
+        {
+          "imgt": "97",
+          "aa": "E"
+        },
+        {
+          "imgt": "98",
+          "aa": "D"
+        },
+        {
+          "imgt": "99",
+          "aa": "T"
+        },
+        {
+          "imgt": "100",
+          "aa": "A"
+        },
+        {
+          "imgt": "101",
+          "aa": "V"
+        },
+        {
+          "imgt": "102",
+          "aa": "Y"
+        },
+        {
+          "imgt": "103",
+          "aa": "Y"
+        },
+        {
+          "imgt": "104",
+          "aa": "C"
+        }
+      ],
+      "sequence": "NYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYC"
+    },
+    {
+      "name": "CDR3",
+      "residues": [
+        {
+          "imgt": "105",
+          "aa": "A"
+        },
+        {
+          "imgt": "106",
+          "aa": "A"
+        },
+        {
+          "imgt": "107",
+          "aa": "A"
+        },
+        {
+          "imgt": "108",
+          "aa": "P"
+        },
+        {
+          "imgt": "109",
+          "aa": "S"
+        },
+        {
+          "imgt": "110",
+          "aa": "C"
+        },
+        {
+          "imgt": "111",
+          "aa": "G"
+        },
+        {
+          "imgt": "111A",
+          "aa": "L"
+        },
+        {
+          "imgt": "112B",
+          "aa": "D"
+        },
+        {
+          "imgt": "112A",
+          "aa": "L"
+        },
+        {
+          "imgt": "112",
+          "aa": "W"
+        },
+        {
+          "imgt": "113",
+          "aa": "A"
+        },
+        {
+          "imgt": "114",
+          "aa": "D"
+        },
+        {
+          "imgt": "115",
+          "aa": "F"
+        },
+        {
+          "imgt": "116",
+          "aa": "G"
+        },
+        {
+          "imgt": "117",
+          "aa": "S"
+        }
+      ],
+      "sequence": "AAAPSCGLDLWADFGS"
+    },
+    {
+      "name": "FR4",
+      "residues": [
+        {
+          "imgt": "118",
+          "aa": "W"
+        },
+        {
+          "imgt": "119",
+          "aa": "G"
+        },
+        {
+          "imgt": "120",
+          "aa": "Q"
+        },
+        {
+          "imgt": "121",
+          "aa": "G"
+        },
+        {
+          "imgt": "122",
+          "aa": "T"
+        },
+        {
+          "imgt": "123",
+          "aa": "Q"
+        },
+        {
+          "imgt": "124",
+          "aa": "V"
+        },
+        {
+          "imgt": "125",
+          "aa": "T"
+        },
+        {
+          "imgt": "126",
+          "aa": "V"
+        },
+        {
+          "imgt": "127",
+          "aa": "S"
+        },
+        {
+          "imgt": "128",
+          "aa": "S"
+        }
+      ],
+      "sequence": "WGQGTQVTVSS"
+    }
+  ],
+  "cdr3_codons": [
+    {
+      "index": 1,
+      "aa": "A",
+      "nt": "GCA",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "105"
+    },
+    {
+      "index": 2,
+      "aa": "A",
+      "nt": "GCA",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "106"
+    },
+    {
+      "index": 3,
+      "aa": "A",
+      "nt": "GCC",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "107"
+    },
+    {
+      "index": 4,
+      "aa": "P",
+      "nt": "CCA",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "108"
+    },
+    {
+      "index": 5,
+      "aa": "S",
+      "nt": "TCG",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "109"
+    },
+    {
+      "index": 6,
+      "aa": "C",
+      "nt": "TGC",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "110"
+    },
+    {
+      "index": 7,
+      "aa": "G",
+      "nt": "GGG",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "111"
+    },
+    {
+      "index": 8,
+      "aa": "L",
+      "nt": "TTA",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "111A"
+    },
+    {
+      "index": 9,
+      "aa": "D",
+      "nt": "GAC",
+      "origins": [
+        "U",
+        "U",
+        "U"
+      ],
+      "imgt": "112B"
+    },
+    {
+      "index": 10,
+      "aa": "L",
+      "nt": "CTA",
+      "origins": [
+        "D",
+        "D",
+        "D"
+      ],
+      "imgt": "112A"
+    },
+    {
+      "index": 11,
+      "aa": "W",
+      "nt": "TGG",
+      "origins": [
+        "D",
+        "D",
+        "D"
+      ],
+      "imgt": "112"
+    },
+    {
+      "index": 12,
+      "aa": "A",
+      "nt": "GCT",
+      "origins": [
+        "D",
+        "J",
+        "J"
+      ],
+      "imgt": "113"
+    },
+    {
+      "index": 13,
+      "aa": "D",
+      "nt": "GAC",
+      "origins": [
+        "J",
+        "J",
+        "J"
+      ],
+      "imgt": "114"
+    },
+    {
+      "index": 14,
+      "aa": "F",
+      "nt": "TTT",
+      "origins": [
+        "J",
+        "J",
+        "J"
+      ],
+      "imgt": "115"
+    },
+    {
+      "index": 15,
+      "aa": "G",
+      "nt": "GGT",
+      "origins": [
+        "J",
+        "J",
+        "J"
+      ],
+      "imgt": "116"
+    },
+    {
+      "index": 16,
+      "aa": "S",
+      "nt": "TCC",
+      "origins": [
+        "J",
+        "J",
+        "J"
+      ],
+      "imgt": "117"
+    }
+  ],
+  "d_alignment_nt": "CTATGGG",
+  "d_alignment_length": 7,
+  "v_reference_partial_3prime": true,
+  "caveat": "Provider alignments, not experimentally confirmed segment ancestry. The V reference stops at C104; the unassigned V-D junction may include an unrepresented V tail. The D match is only 7 nt. The A codon at CDR3 index12 spans the inferred D/J boundary."
+}

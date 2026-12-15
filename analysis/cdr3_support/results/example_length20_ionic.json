@@ -1,0 +1,201 @@
+{
+  "length": 20,
+  "radius": 0,
+  "kind": "ionic",
+  "midpoint_only": false,
+  "n_domains": 70,
+  "n_publications": 58,
+  "contacting_sites_median": 0.0,
+  "contacting_sites_p10_p90": [
+    0.0,
+    1.0
+  ],
+  "sites": [
+    {
+      "outside_IMGT_position": "50",
+      "region": "FR2",
+      "contacting_domains": 6,
+      "observed_domains": 70,
+      "frequency": 0.08571428571428572,
+      "sequence_level_wilson_interval": [
+        0.0398766696451129,
+        0.17465672492339174
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.725,
+      "common_residue_pairs": [
+        {
+          "CDR3": "E",
+          "outside": "R",
+          "domains": 4
+        },
+        {
+          "CDR3": "D",
+          "outside": "R",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "35",
+      "region": "CDR1",
+      "contacting_domains": 2,
+      "observed_domains": 67,
+      "frequency": 0.029850746268656716,
+      "sequence_level_wilson_interval": [
+        0.008224694838898233,
+        0.10246555563351722
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.375,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "D",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "36",
+      "region": "CDR1",
+      "contacting_domains": 2,
+      "observed_domains": 70,
+      "frequency": 0.02857142857142857,
+      "sequence_level_wilson_interval": [
+        0.007870611945441475,
+        0.09832256118423621
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "D",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "38",
+      "region": "CDR1",
+      "contacting_domains": 2,
+      "observed_domains": 70,
+      "frequency": 0.02857142857142857,
+      "sequence_level_wilson_interval": [
+        0.007870611945441475,
+        0.09832256118423621
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.225,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "D",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "66",
+      "region": "framework",
+      "contacting_domains": 2,
+      "observed_domains": 70,
+      "frequency": 0.02857142857142857,
+      "sequence_level_wilson_interval": [
+        0.007870611945441475,
+        0.09832256118423621
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "D",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "62",
+      "region": "CDR2",
+      "contacting_domains": 1,
+      "observed_domains": 61,
+      "frequency": 0.01639344262295082,
+      "sequence_level_wilson_interval": [
+        0.002899730799299942,
+        0.0871886004464128
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.425,
+      "common_residue_pairs": [
+        {
+          "CDR3": "D",
+          "outside": "R",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "49",
+      "region": "FR2",
+      "contacting_domains": 1,
+      "observed_domains": 68,
+      "frequency": 0.014705882352941176,
+      "sequence_level_wilson_interval": [
+        0.0026006835761069047,
+        0.07870973128160591
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.725,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "E",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "69",
+      "region": "framework",
+      "contacting_domains": 1,
+      "observed_domains": 69,
+      "frequency": 0.014492753623188406,
+      "sequence_level_wilson_interval": [
+        0.0025629246445885573,
+        0.0776312246114445
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "D",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "28",
+      "region": "CDR1",
+      "contacting_domains": 1,
+      "observed_domains": 70,
+      "frequency": 0.014285714285714285,
+      "sequence_level_wilson_interval": [
+        0.002526246457890409,
+        0.07658187131208052
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "E",
+          "outside": "R",
+          "domains": 1
+        }
+      ]
+    }
+  ],
+  "interpretation": "Empirical arrangements among observed structures, with zero-contact domains retained. Not required contact sites or a folding probability. Site intervals are descriptive sequence-level Wilson intervals and do not account for publication/clone dependence."
+}

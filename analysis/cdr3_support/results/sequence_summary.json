@@ -1,0 +1,1631 @@
+{
+  "n": 353200,
+  "groups": [
+    {
+      "topology": "CDR1\u2013CDR3 compatible",
+      "n": 27696,
+      "mean": 18.886626227614094,
+      "median": 19.0,
+      "p10": 14.0,
+      "p90": 24.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 216,
+          "mean": 17.712962962962962
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 42,
+          "mean": 18.19047619047619
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 1,
+          "mean": 17.0
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 88,
+          "mean": 22.079545454545453
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 20,
+          "mean": 16.95
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 7438,
+          "mean": 20.142914762032806
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 9078,
+          "mean": 18.663141661158846
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 26,
+          "mean": 16.692307692307693
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 2480,
+          "mean": 13.599596774193548
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 32,
+          "mean": 16.46875
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 21,
+          "mean": 17.0
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 8231,
+          "mean": 19.619973271777425
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 23,
+          "mean": 17.869565217391305
+        }
+      ]
+    },
+    {
+      "topology": "CDR2\u2013CDR3 compatible",
+      "n": 2432,
+      "mean": 15.749588815789474,
+      "median": 14.0,
+      "p10": 10.0,
+      "p90": 21.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 242,
+          "mean": 20.074380165289256
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 190,
+          "mean": 19.573684210526316
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 19,
+          "mean": 19.789473684210527
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 17,
+          "mean": 18.470588235294116
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 27,
+          "mean": 19.22222222222222
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 9,
+          "mean": 18.666666666666668
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 47,
+          "mean": 18.893617021276597
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 54,
+          "mean": 18.62962962962963
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 1522,
+          "mean": 13.442838370565045
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 2,
+          "mean": 17.0
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 5,
+          "mean": 19.2
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 224,
+          "mean": 19.821428571428573
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 74,
+          "mean": 19.256756756756758
+        }
+      ]
+    },
+    {
+      "topology": "FR2(55)\u2013CDR3 compatible",
+      "n": 60298,
+      "mean": 19.6844505622077,
+      "median": 19.0,
+      "p10": 16.0,
+      "p90": 24.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 18127,
+          "mean": 19.580018756551002
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 9337,
+          "mean": 20.451965299346686
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 1994,
+          "mean": 19.607823470411233
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 1634,
+          "mean": 18.81640146878825
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 2543,
+          "mean": 18.46913094769957
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 243,
+          "mean": 19.847736625514404
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 125,
+          "mean": 18.616
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 5135,
+          "mean": 19.49678675754625
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 6,
+          "mean": 13.166666666666666
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 258,
+          "mean": 18.434108527131784
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 494,
+          "mean": 19.279352226720647
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 12265,
+          "mean": 19.805055034651446
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 8137,
+          "mean": 19.62652083077301
+        }
+      ]
+    },
+    {
+      "topology": "canonical pair only",
+      "n": 142256,
+      "mean": 14.533854459565854,
+      "median": 14.0,
+      "p10": 9.0,
+      "p90": 20.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 12086,
+          "mean": 15.2123117656793
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 13206,
+          "mean": 14.224443434802362
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 5457,
+          "mean": 13.296683159245006
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 4452,
+          "mean": 15.221248876909254
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 18819,
+          "mean": 14.899516446144853
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 2109,
+          "mean": 16.643907064959695
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 5030,
+          "mean": 14.091053677932406
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 5634,
+          "mean": 15.664891728789492
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 11531,
+          "mean": 12.704362154193046
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 3578,
+          "mean": 12.754891000558972
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 1666,
+          "mean": 14.744297719087635
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 48919,
+          "mean": 14.701506572088554
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 9769,
+          "mean": 14.841949022417852
+        }
+      ]
+    },
+    {
+      "topology": "intra-CDR3 compatible",
+      "n": 3761,
+      "mean": 17.11991491624568,
+      "median": 17.0,
+      "p10": 13.0,
+      "p90": 22.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 448,
+          "mean": 19.319196428571427
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 303,
+          "mean": 18.297029702970296
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 53,
+          "mean": 17.754716981132077
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 148,
+          "mean": 17.9527027027027
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 283,
+          "mean": 17.84452296819788
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 117,
+          "mean": 18.77777777777778
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 301,
+          "mean": 18.292358803986712
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 136,
+          "mean": 17.860294117647058
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 1081,
+          "mean": 14.220166512488436
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 40,
+          "mean": 16.8
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 16,
+          "mean": 18.6875
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 654,
+          "mean": 18.1131498470948
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 181,
+          "mean": 17.790055248618785
+        }
+      ]
+    },
+    {
+      "topology": "other / ambiguous",
+      "n": 113113,
+      "mean": 16.68615455341119,
+      "median": 17.0,
+      "p10": 10.0,
+      "p90": 22.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 20819,
+          "mean": 18.18564772563524
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 5867,
+          "mean": 18.945287199590933
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 1744,
+          "mean": 16.476490825688074
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 4674,
+          "mean": 16.989302524604195
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 8740,
+          "mean": 16.427231121281466
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 3677,
+          "mean": 19.232526516181668
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 11755,
+          "mean": 16.378562313908976
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 5557,
+          "mean": 18.0885369803851
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 22052,
+          "mean": 12.991338654090331
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 483,
+          "mean": 13.63768115942029
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 635,
+          "mean": 16.929133858267715
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 15492,
+          "mean": 17.774399690162664
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 11618,
+          "mean": 17.472542606300568
+        }
+      ]
+    },
+    {
+      "topology": "other framework\u2013CDR3 compatible",
+      "n": 3644,
+      "mean": 18.9327661909989,
+      "median": 19.0,
+      "p10": 12.0,
+      "p90": 26.0,
+      "programmes": 13,
+      "per_programme": [
+        {
+          "programme": "Hanke",
+          "n": 448,
+          "mean": 17.243303571428573
+        },
+        {
+          "programme": "PRJDB11899",
+          "n": 134,
+          "mean": 17.902985074626866
+        },
+        {
+          "programme": "PRJDB13473",
+          "n": 18,
+          "mean": 15.222222222222221
+        },
+        {
+          "programme": "PRJEB25673",
+          "n": 95,
+          "mean": 18.378947368421052
+        },
+        {
+          "programme": "PRJEB7678",
+          "n": 84,
+          "mean": 17.13095238095238
+        },
+        {
+          "programme": "PRJNA1066481",
+          "n": 350,
+          "mean": 20.337142857142858
+        },
+        {
+          "programme": "PRJNA321369",
+          "n": 712,
+          "mean": 19.53932584269663
+        },
+        {
+          "programme": "PRJNA642677",
+          "n": 162,
+          "mean": 17.45679012345679
+        },
+        {
+          "programme": "PRJNA756264",
+          "n": 85,
+          "mean": 13.670588235294117
+        },
+        {
+          "programme": "PRJNA830746",
+          "n": 9,
+          "mean": 11.666666666666666
+        },
+        {
+          "programme": "PRJNA984324",
+          "n": 6,
+          "mean": 19.333333333333332
+        },
+        {
+          "programme": "Wang_Zhang",
+          "n": 1401,
+          "mean": 19.80728051391863
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "n": 140,
+          "mean": 17.264285714285716
+        }
+      ]
+    }
+  ],
+  "external_anchor_length_contrasts": {
+    "CDR1_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -0.18272813429279952,
+          "covered_n": 4715,
+          "coverage": 0.09000496315809567,
+          "strata": 10
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -1.61461238148355,
+          "covered_n": 337,
+          "coverage": 0.011589119295711683,
+          "strata": 1
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": -0.8392396839982886,
+          "covered_n": 1674,
+          "coverage": 0.15070219661505221,
+          "strata": 7
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -1.0231770833333318,
+          "covered_n": 778,
+          "coverage": 0.02549482238825534,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.3418822382515785,
+          "covered_n": 3192,
+          "coverage": 0.22893208061392814,
+          "strata": 20
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.29859729987868155,
+          "covered_n": 4728,
+          "coverage": 0.17480035492457852,
+          "strata": 37
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.07003278241879221,
+          "covered_n": 35326,
+          "coverage": 0.9114740562995072,
+          "strata": 78
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.9951962950209965,
+          "covered_n": 14689,
+          "coverage": 0.16847888422453147,
+          "strata": 43
+        }
+      ],
+      "eligible_programmes": 6,
+      "mean_difference": 0.11395679954649345,
+      "positive_programmes": 4,
+      "interval": [
+        -0.33612710785131833,
+        0.5524394341125684
+      ]
+    },
+    "CDR2_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.04983594002213182,
+          "covered_n": 4559,
+          "coverage": 0.08702706830069103,
+          "strata": 9
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.22926002404266155,
+          "covered_n": 1140,
+          "coverage": 0.08176145736211719,
+          "strata": 2
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": -0.13661287795707366,
+          "covered_n": 504,
+          "coverage": 0.018633540372670808,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": -0.22877192982456052,
+          "covered_n": 490,
+          "coverage": 0.029334291187739465,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": -0.053015001426151,
+          "covered_n": 34333,
+          "coverage": 0.8858528781897463,
+          "strata": 56
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.6005499838242284,
+          "covered_n": 7424,
+          "coverage": 0.08515128575688757,
+          "strata": 5
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 4.009974907199152,
+          "covered_n": 1412,
+          "coverage": 0.04715783848774297,
+          "strata": 3
+        }
+      ],
+      "eligible_programmes": 4,
+      "mean_difference": 0.20665773661571768,
+      "positive_programmes": 3,
+      "interval": [
+        -0.0015895307020095915,
+        0.4628714728737042
+      ]
+    },
+    "C55": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -1.3515082823659974,
+          "covered_n": 12050,
+          "coverage": 0.23002328866491048,
+          "strata": 54
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -0.2438456669156377,
+          "covered_n": 2959,
+          "coverage": 0.10175728188727261,
+          "strata": 24
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": -0.42984120860249614,
+          "covered_n": 462,
+          "coverage": 0.04975231531337497,
+          "strata": 4
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": 0.8159527831026738,
+          "covered_n": 1303,
+          "coverage": 0.11730284479654303,
+          "strata": 9
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -0.19221789208588277,
+          "covered_n": 3386,
+          "coverage": 0.1109581858697077,
+          "strata": 13
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": -1.0576719245956172,
+          "covered_n": 515,
+          "coverage": 0.036936096966219606,
+          "strata": 3
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.193207751213922,
+          "covered_n": 738,
+          "coverage": 0.027284826974267967,
+          "strata": 2
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": 0.7228465343886048,
+          "covered_n": 2744,
+          "coverage": 0.164272030651341,
+          "strata": 8
+        },
+        {
+          "programme": "PRJNA984324",
+          "difference": -2.068350168350168,
+          "covered_n": 66,
+          "coverage": 0.02321491382342596,
+          "strata": 2
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": -0.07247412653442158,
+          "covered_n": 8497,
+          "coverage": 0.09745830752643773,
+          "strata": 29
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": -0.007744851528102687,
+          "covered_n": 5121,
+          "coverage": 0.17103065927459757,
+          "strata": 36
+        }
+      ],
+      "eligible_programmes": 7,
+      "mean_difference": -0.046998785991251936,
+      "positive_programmes": 2,
+      "interval": [
+        -0.5427491171418939,
+        0.40479124836312863
+      ]
+    },
+    "any_extra_outside_CDR3": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -1.144185364265071,
+          "covered_n": 14587,
+          "coverage": 0.27845225823693354,
+          "strata": 66
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -0.2034214366527318,
+          "covered_n": 3723,
+          "coverage": 0.1280305375012896,
+          "strata": 28
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": -0.6658194030134519,
+          "covered_n": 2234,
+          "coverage": 0.2405772130088305,
+          "strata": 7
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": 0.13550169776387802,
+          "covered_n": 3955,
+          "coverage": 0.35604969391429603,
+          "strata": 18
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -0.18670430628513454,
+          "covered_n": 11330,
+          "coverage": 0.3712806396644383,
+          "strata": 24
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.24695270964205487,
+          "covered_n": 2992,
+          "coverage": 0.21458796528724092,
+          "strata": 16
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.015576101947711718,
+          "covered_n": 5594,
+          "coverage": 0.20681750961254067,
+          "strata": 41
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": 0.4549118266562144,
+          "covered_n": 3206,
+          "coverage": 0.1919300766283525,
+          "strata": 10
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.0498727821432175,
+          "covered_n": 35890,
+          "coverage": 0.9260262662228759,
+          "strata": 96
+        },
+        {
+          "programme": "PRJNA984324",
+          "difference": 1.2333333333333343,
+          "covered_n": 25,
+          "coverage": 0.008793527963418923,
+          "strata": 1
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.638819212034342,
+          "covered_n": 25625,
+          "coverage": 0.2939118665840846,
+          "strata": 70
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.011897432324321661,
+          "covered_n": 6335,
+          "coverage": 0.21157571304522077,
+          "strata": 48
+        }
+      ],
+      "eligible_programmes": 11,
+      "mean_difference": -0.058781704336786283,
+      "positive_programmes": 7,
+      "interval": [
+        -0.36002489223189355,
+        0.1998757862530979
+      ]
+    }
+  },
+  "near_external_anchor_length_contrasts": {
+    "CDR1_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -0.5450303686575251,
+          "covered_n": 1029,
+          "coverage": 0.0338575941037115,
+          "strata": 3
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": -1.9409090909090896,
+          "covered_n": 54,
+          "coverage": 0.018848167539267015,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.31245876206268297,
+          "covered_n": 2252,
+          "coverage": 0.2164552095347943,
+          "strata": 16
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.282433757299587,
+          "covered_n": 3681,
+          "coverage": 0.16335315523209373,
+          "strata": 28
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.01931280979542651,
+          "covered_n": 33488,
+          "coverage": 0.9107176851323053,
+          "strata": 76
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.8938032808085762,
+          "covered_n": 12187,
+          "coverage": 0.15443785482562855,
+          "strata": 40
+        }
+      ],
+      "eligible_programmes": 4,
+      "mean_difference": 0.37700215249156815,
+      "positive_programmes": 4,
+      "interval": [
+        0.09259929786224061,
+        0.7409608999313289
+      ]
+    },
+    "CDR2_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.8255190038612896,
+          "covered_n": 1084,
+          "coverage": 0.0356672808633851,
+          "strata": 4
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": -1.2282442748091604,
+          "covered_n": 272,
+          "coverage": 0.026143790849673203,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": -0.04124347090185512,
+          "covered_n": 32467,
+          "coverage": 0.8829512387479264,
+          "strata": 54
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.4995768874521317,
+          "covered_n": 6803,
+          "coverage": 0.08620995539334955,
+          "strata": 4
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 4.901206382629939,
+          "covered_n": 667,
+          "coverage": 0.028711635314880978,
+          "strata": 2
+        }
+      ],
+      "eligible_programmes": 2,
+      "mean_difference": 0.2291667082751383,
+      "positive_programmes": 1,
+      "interval": null
+    },
+    "C55": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -1.5528577826255123,
+          "covered_n": 5151,
+          "coverage": 0.16948539089234008,
+          "strata": 30
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": 0.00026289257087084797,
+          "covered_n": 1704,
+          "coverage": 0.08565827175388327,
+          "strata": 16
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -0.02136707259970396,
+          "covered_n": 2859,
+          "coverage": 0.10958641573076776,
+          "strata": 12
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": -0.29023592618546945,
+          "covered_n": 243,
+          "coverage": 0.023356401384083045,
+          "strata": 2
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": -0.09554140127388422,
+          "covered_n": 167,
+          "coverage": 0.007411023342504659,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": 0.2330072495981328,
+          "covered_n": 1121,
+          "coverage": 0.1170757180156658,
+          "strata": 4
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": -0.07368502489982974,
+          "covered_n": 7565,
+          "coverage": 0.09586628142741281,
+          "strata": 24
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.15202499164458064,
+          "covered_n": 3194,
+          "coverage": 0.13748870044337308,
+          "strata": 21
+        }
+      ],
+      "eligible_programmes": 6,
+      "mean_difference": -0.21043579105191032,
+      "positive_programmes": 3,
+      "interval": [
+        -0.7669334089552482,
+        0.12790369854610426
+      ]
+    },
+    "any_extra_outside_CDR3": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -1.490005445864857,
+          "covered_n": 5427,
+          "coverage": 0.1785667280863385,
+          "strata": 28
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -0.07037672535267397,
+          "covered_n": 2117,
+          "coverage": 0.10641934348765898,
+          "strata": 18
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": 0.02603936799364417,
+          "covered_n": 348,
+          "coverage": 0.09138655462184873,
+          "strata": 2
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": 0.7380680561931878,
+          "covered_n": 463,
+          "coverage": 0.16160558464223385,
+          "strata": 5
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -0.026854179984636278,
+          "covered_n": 9072,
+          "coverage": 0.34773276093372685,
+          "strata": 21
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.23252009358410386,
+          "covered_n": 2131,
+          "coverage": 0.20482506728181468,
+          "strata": 13
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.054638949395855174,
+          "covered_n": 4204,
+          "coverage": 0.1865625277358658,
+          "strata": 29
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": 0.23581321053574836,
+          "covered_n": 1461,
+          "coverage": 0.15258485639686684,
+          "strata": 6
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.0023675866127140423,
+          "covered_n": 34027,
+          "coverage": 0.9253759756329716,
+          "strata": 93
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.6022765476829807,
+          "covered_n": 23451,
+          "coverage": 0.2971791362530414,
+          "strata": 64
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.09539399869178365,
+          "covered_n": 4063,
+          "coverage": 0.17489561361973224,
+          "strata": 33
+        }
+      ],
+      "eligible_programmes": 9,
+      "mean_difference": -0.040469551633220156,
+      "positive_programmes": 6,
+      "interval": [
+        -0.45400993483783353,
+        0.2454254156018733
+      ]
+    }
+  },
+  "canonical_pair_external_anchor_length_contrasts": {
+    "CDR1_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -0.10319728115928432,
+          "covered_n": 2947,
+          "coverage": 0.06519334572161756,
+          "strata": 5
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -1.801587301587304,
+          "covered_n": 325,
+          "coverage": 0.011615439599714082,
+          "strata": 1
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": -0.8560222478656029,
+          "covered_n": 1594,
+          "coverage": 0.15621324970599765,
+          "strata": 7
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -1.0132720105124822,
+          "covered_n": 771,
+          "coverage": 0.025808395260092386,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.3369407321431527,
+          "covered_n": 3153,
+          "coverage": 0.23007880910683012,
+          "strata": 20
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.30170474223910504,
+          "covered_n": 4618,
+          "coverage": 0.1739621788593385,
+          "strata": 36
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.07026518300078093,
+          "covered_n": 34794,
+          "coverage": 0.9122945016911822,
+          "strata": 77
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.9736865643850836,
+          "covered_n": 14222,
+          "coverage": 0.16952748772230963,
+          "strata": 41
+        }
+      ],
+      "eligible_programmes": 6,
+      "mean_difference": 0.12056294879053919,
+      "positive_programmes": 4,
+      "interval": [
+        -0.325228526034713,
+        0.543316677906455
+      ]
+    },
+    "CDR2_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.5265174868282857,
+          "covered_n": 2892,
+          "coverage": 0.06397663923546588,
+          "strata": 6
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.22026739339033663,
+          "covered_n": 1120,
+          "coverage": 0.08172796263864565,
+          "strata": 2
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": -0.17661408359082742,
+          "covered_n": 486,
+          "coverage": 0.018307842989527614,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": -0.1530845392231548,
+          "covered_n": 417,
+          "coverage": 0.02804492568430964,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": -0.057194577449303695,
+          "covered_n": 33778,
+          "coverage": 0.8856551036996251,
+          "strata": 55
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.5528060321485676,
+          "covered_n": 7226,
+          "coverage": 0.08613455395031708,
+          "strata": 5
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 3.962383883076092,
+          "covered_n": 1376,
+          "coverage": 0.046707399864222676,
+          "strata": 3
+        }
+      ],
+      "eligible_programmes": 4,
+      "mean_difference": 0.31059908372947154,
+      "positive_programmes": 3,
+      "interval": [
+        0.08153640797051646,
+        0.5396617594884267
+      ]
+    },
+    "C55": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -1.2970302017629045,
+          "covered_n": 9597,
+          "coverage": 0.21230422086541015,
+          "strata": 47
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -0.18934817473805007,
+          "covered_n": 2850,
+          "coverage": 0.10185847033595426,
+          "strata": 24
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": -0.4275237916749063,
+          "covered_n": 440,
+          "coverage": 0.04903599687952747,
+          "strata": 4
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": 0.8027220971076813,
+          "covered_n": 1181,
+          "coverage": 0.11573892591140729,
+          "strata": 9
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -0.17742442098238986,
+          "covered_n": 3327,
+          "coverage": 0.11136774452701345,
+          "strata": 13
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": -0.7096336107258447,
+          "covered_n": 322,
+          "coverage": 0.023496789258610623,
+          "strata": 2
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.3137110980622424,
+          "covered_n": 537,
+          "coverage": 0.020229036389663228,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": 0.5585552013075465,
+          "covered_n": 2458,
+          "coverage": 0.1653103772950434,
+          "strata": 7
+        },
+        {
+          "programme": "PRJNA984324",
+          "difference": -4.3097643097643115,
+          "covered_n": 38,
+          "coverage": 0.014323407463249152,
+          "strata": 1
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": -0.042338346082404325,
+          "covered_n": 8179,
+          "coverage": 0.09749439755876603,
+          "strata": 27
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.012672247558062464,
+          "covered_n": 4964,
+          "coverage": 0.16849966055668703,
+          "strata": 35
+        }
+      ],
+      "eligible_programmes": 7,
+      "mean_difference": -0.04745594251320836,
+      "positive_programmes": 3,
+      "interval": [
+        -0.5266622503062205,
+        0.3732315920668875
+      ]
+    },
+    "any_extra_outside_CDR3": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": -1.0224661639170078,
+          "covered_n": 11541,
+          "coverage": 0.2553092646668436,
+          "strata": 54
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": -0.1382853944929464,
+          "covered_n": 3434,
+          "coverage": 0.12273052180128663,
+          "strata": 25
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": -0.6671681161062857,
+          "covered_n": 2143,
+          "coverage": 0.23882759389278949,
+          "strata": 7
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": 0.07574623646903825,
+          "covered_n": 3621,
+          "coverage": 0.3548608388867111,
+          "strata": 17
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": -0.19317645573694953,
+          "covered_n": 10940,
+          "coverage": 0.3662047265180424,
+          "strata": 23
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.2529642779578451,
+          "covered_n": 2956,
+          "coverage": 0.21570344424985405,
+          "strata": 16
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.01848379169697488,
+          "covered_n": 5467,
+          "coverage": 0.20594439840277254,
+          "strata": 40
+        },
+        {
+          "programme": "PRJNA642677",
+          "difference": 0.27047756693399105,
+          "covered_n": 2582,
+          "coverage": 0.17364987558006592,
+          "strata": 7
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.048155094316265266,
+          "covered_n": 35283,
+          "coverage": 0.9251160229686148,
+          "strata": 92
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.6392206368547297,
+          "covered_n": 24818,
+          "coverage": 0.2958327373289467,
+          "strata": 69
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.01912810950347546,
+          "covered_n": 6197,
+          "coverage": 0.2103530210454854,
+          "strata": 47
+        }
+      ],
+      "eligible_programmes": 11,
+      "mean_difference": -0.06335640150189725,
+      "positive_programmes": 7,
+      "interval": [
+        -0.33502448219795916,
+        0.17252251557789966
+      ]
+    }
+  },
+  "external_anchor_to_cdr3_cysteine_at_fixed_length": {
+    "CDR1_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.022631719235361798,
+          "covered_n": 1618,
+          "coverage": 0.03088611461077387,
+          "strata": 6
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": -0.07026143790849673,
+          "covered_n": 123,
+          "coverage": 0.011073100468131076,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.6462317890389566,
+          "covered_n": 360,
+          "coverage": 0.025819407588037007,
+          "strata": 7
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.12397939424192947,
+          "covered_n": 1571,
+          "coverage": 0.05808192842354333,
+          "strata": 33
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.004927838500775526,
+          "covered_n": 30825,
+          "coverage": 0.7953401966096447,
+          "strata": 125
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.5803526644267795,
+          "covered_n": 1016,
+          "coverage": 0.011653247080953364,
+          "strata": 18
+        }
+      ],
+      "eligible_programmes": 2,
+      "mean_difference": 0.0644536163713525,
+      "positive_programmes": 2,
+      "interval": null
+    },
+    "CDR2_cysteine": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.07835262245444476,
+          "covered_n": 537,
+          "coverage": 0.010250830374527545,
+          "strata": 4
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": -0.5723684210526316,
+          "covered_n": 67,
+          "coverage": 0.0048052786344402205,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.006599493894838097,
+          "covered_n": 30241,
+          "coverage": 0.7802719508733906,
+          "strata": 104
+        }
+      ],
+      "eligible_programmes": 1,
+      "mean_difference": 0.006599493894838097,
+      "positive_programmes": 1,
+      "interval": null
+    },
+    "C55": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.2980459645025764,
+          "covered_n": 4485,
+          "coverage": 0.08561447715038369,
+          "strata": 32
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": 0.5441957537422034,
+          "covered_n": 331,
+          "coverage": 0.011382784827538774,
+          "strata": 7
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": -0.08457269700332959,
+          "covered_n": 282,
+          "coverage": 0.030368296360111995,
+          "strata": 1
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": -0.2603201347935973,
+          "covered_n": 148,
+          "coverage": 0.013323730644580483,
+          "strata": 2
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": 0.2857142857142857,
+          "covered_n": 42,
+          "coverage": 0.0013763271726307512,
+          "strata": 1
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.6680293786695229,
+          "covered_n": 644,
+          "coverage": 0.0073865070080058725,
+          "strata": 9
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.6104083476507254,
+          "covered_n": 472,
+          "coverage": 0.015763810032729943,
+          "strata": 9
+        }
+      ],
+      "eligible_programmes": 1,
+      "mean_difference": 0.2980459645025764,
+      "positive_programmes": 1,
+      "interval": null
+    },
+    "any_extra_outside_CDR3": {
+      "programmes": [
+        {
+          "programme": "Hanke",
+          "difference": 0.1523915605739806,
+          "covered_n": 4972,
+          "coverage": 0.09491085404497385,
+          "strata": 33
+        },
+        {
+          "programme": "PRJDB11899",
+          "difference": 0.5125884134522583,
+          "covered_n": 331,
+          "coverage": 0.011382784827538774,
+          "strata": 7
+        },
+        {
+          "programme": "PRJDB13473",
+          "difference": -0.06496549324363507,
+          "covered_n": 425,
+          "coverage": 0.04576782252853758,
+          "strata": 2
+        },
+        {
+          "programme": "PRJEB25673",
+          "difference": -0.0866372553607251,
+          "covered_n": 430,
+          "coverage": 0.03871083903492978,
+          "strata": 4
+        },
+        {
+          "programme": "PRJEB7678",
+          "difference": 0.2857142857142857,
+          "covered_n": 42,
+          "coverage": 0.0013763271726307512,
+          "strata": 1
+        },
+        {
+          "programme": "PRJNA1066481",
+          "difference": 0.7144490557158256,
+          "covered_n": 296,
+          "coverage": 0.021229290683497094,
+          "strata": 5
+        },
+        {
+          "programme": "PRJNA321369",
+          "difference": 0.1278116798425281,
+          "covered_n": 1337,
+          "coverage": 0.04943064182194617,
+          "strata": 27
+        },
+        {
+          "programme": "PRJNA756264",
+          "difference": 0.00772167919963704,
+          "covered_n": 31587,
+          "coverage": 0.815001161080579,
+          "strata": 152
+        },
+        {
+          "programme": "Wang_Zhang",
+          "difference": 0.2786344513674306,
+          "covered_n": 6507,
+          "coverage": 0.07463354208244442,
+          "strata": 44
+        },
+        {
+          "programme": "https://doi.org/10.5281/zenodo.18679417",
+          "difference": 0.5815796957564574,
+          "covered_n": 447,
+          "coverage": 0.014928862467437045,
+          "strata": 8
+        }
+      ],
+      "eligible_programmes": 3,
+      "mean_difference": 0.1462492303803494,
+      "positive_programmes": 3,
+      "interval": [
+        0.007721679199637041,
+        0.2786344513674306
+      ]
+    }
+  },
+  "count_audit": {
+    "full_framework_vs_base_position_discrepancies": 77,
+    "noncanonical_pair_n": 17381
+  },
+  "qualification": "Topology classes are sequence-compatible hypotheses, not observed bonds. CDR3 cysteine status is used descriptively/as an outcome, never as a forward length predictor. Matched strata: programme, cysteine-site-masked V-reference tie group, J proxy, mutation bin, tetrad and CDR1/2 lengths. Full framework cysteine counts include insertions; prediction models retain their predefined base-position framework count."
+}

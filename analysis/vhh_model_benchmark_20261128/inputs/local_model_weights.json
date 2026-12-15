@@ -1,0 +1,12 @@
+{
+  "NbForge": {
+    "tools/NbForge/build/lib/NbForge/weights/nbforge.ckpt": "1762018a09b1e6f12ef68de66db67df5ceca269f3fa53bcbf0f27998d0ad3195",
+    "tools/NbForge/src/NbForge/weights/nbforge.ckpt": "1762018a09b1e6f12ef68de66db67df5ceca269f3fa53bcbf0f27998d0ad3195"
+  },
+  "ITsFlexible": {
+    "tools/ITsFlexible/ITsFlexible/trained_model/align_loop_top.ckpt": "a63ed56c5ebac46fbeb5a9bc7d6f80d3e184e9d7039f05cae92a5ccf5200e374",
+    "tools/ITsFlexible/ITsFlexible/trained_model/align_anchors_top.ckpt": "5175ae196e599c4b2119799c22720f5f2860b4ab852065bb409a71d093a50405",
+    "tools/ITsFlexible/build/lib/ITsFlexible/trained_model/align_loop_top.ckpt": "a63ed56c5ebac46fbeb5a9bc7d6f80d3e184e9d7039f05cae92a5ccf5200e374",
+    "tools/ITsFlexible/build/lib/ITsFlexible/trained_model/align_anchors_top.ckpt": "5175ae196e599c4b2119799c22720f5f2860b4ab852065bb409a71d093a50405"
+  }
+}

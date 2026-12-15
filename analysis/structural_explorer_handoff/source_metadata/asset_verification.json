@@ -1,0 +1,214 @@
+{
+  "passed": true,
+  "date": "2026-11-25",
+  "structures": 22,
+  "totals": {
+    "atoms": 20469,
+    "residues": 2728,
+    "contact_edges": 1051
+  },
+  "checks": [
+    {
+      "id": "5IVN_A",
+      "atoms": 937,
+      "residues": 122,
+      "contact_edges": 35,
+      "nonwhite_preview_pixels": 56350,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "1XFP_A",
+      "atoms": 934,
+      "residues": 133,
+      "contact_edges": 76,
+      "nonwhite_preview_pixels": 73414,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "2P45_B",
+      "atoms": 907,
+      "residues": 121,
+      "contact_edges": 41,
+      "nonwhite_preview_pixels": 63551,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "4QGY_A",
+      "atoms": 951,
+      "residues": 129,
+      "contact_edges": 61,
+      "nonwhite_preview_pixels": 62985,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "8HR2_B",
+      "atoms": 981,
+      "residues": 128,
+      "contact_edges": 60,
+      "nonwhite_preview_pixels": 66210,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "6JB2_A",
+      "atoms": 954,
+      "residues": 127,
+      "contact_edges": 58,
+      "nonwhite_preview_pixels": 70273,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "8TNG_H",
+      "atoms": 911,
+      "residues": 121,
+      "contact_edges": 61,
+      "nonwhite_preview_pixels": 43642,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "7F5G_B",
+      "atoms": 917,
+      "residues": 117,
+      "contact_edges": 24,
+      "nonwhite_preview_pixels": 62649,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "8V62_D",
+      "atoms": 874,
+      "residues": 115,
+      "contact_edges": 25,
+      "nonwhite_preview_pixels": 64433,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "9YC3_A",
+      "atoms": 949,
+      "residues": 129,
+      "contact_edges": 59,
+      "nonwhite_preview_pixels": 67413,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "8EW6_V",
+      "atoms": 913,
+      "residues": 124,
+      "contact_edges": 37,
+      "nonwhite_preview_pixels": 75973,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "5U65_A",
+      "atoms": 947,
+      "residues": 127,
+      "contact_edges": 62,
+      "nonwhite_preview_pixels": 58946,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "5FOJ_A",
+      "atoms": 977,
+      "residues": 131,
+      "contact_edges": 56,
+      "nonwhite_preview_pixels": 42765,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "5TP3_A",
+      "atoms": 955,
+      "residues": 125,
+      "contact_edges": 48,
+      "nonwhite_preview_pixels": 62725,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "1ZMY_A",
+      "atoms": 954,
+      "residues": 133,
+      "contact_edges": 69,
+      "nonwhite_preview_pixels": 66913,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "3DWT_A",
+      "atoms": 942,
+      "residues": 128,
+      "contact_edges": 59,
+      "nonwhite_preview_pixels": 64253,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "9ATO_D",
+      "atoms": 879,
+      "residues": 115,
+      "contact_edges": 26,
+      "nonwhite_preview_pixels": 58393,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "7R20_B",
+      "atoms": 885,
+      "residues": 118,
+      "contact_edges": 30,
+      "nonwhite_preview_pixels": 62391,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "9R09_J000",
+      "atoms": 897,
+      "residues": 118,
+      "contact_edges": 31,
+      "nonwhite_preview_pixels": 58100,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "4B50_A",
+      "atoms": 935,
+      "residues": 122,
+      "contact_edges": 31,
+      "nonwhite_preview_pixels": 43524,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "6U55_A",
+      "atoms": 883,
+      "residues": 117,
+      "contact_edges": 29,
+      "nonwhite_preview_pixels": 59244,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    },
+    {
+      "id": "5U4L_B",
+      "atoms": 987,
+      "residues": 128,
+      "contact_edges": 73,
+      "nonwhite_preview_pixels": 54073,
+      "original_coordinates_recovered": true,
+      "pdb_rounding_tolerance_A": 0.000501
+    }
+  ],
+  "dataset_hashes_verified": 350,
+  "archive_crc_checks": 9,
+  "explicit_mapping_edge_cases_passed": true,
+  "scope": "Coordinate identity, mapping, rigid transforms, complete precomputed contact edges, disulfide distances, actual nonblank PyMOL renders, dataset integrity. No claim of testing a future Claude browser artifact or validating biological causality."
+}

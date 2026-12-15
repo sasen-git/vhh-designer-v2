@@ -1,0 +1,8 @@
+{
+  "attempted": 171260,
+  "matched": 63281,
+  "excluded_differing_species_labels": 25203,
+  "draws": 256,
+  "matching": "exact framework mismatch count, numbered gap mismatch count, shared observed framework positions; identical framework string required when observed pair has it",
+  "controls": "same original study/V/J tie set/species/exact CDR3 length as both observed pair members, CDR3 Hamming distance >=5; one candidate per exact CDR3 context"
+}

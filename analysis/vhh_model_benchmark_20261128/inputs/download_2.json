@@ -1,0 +1,732 @@
+{
+  "count": 180,
+  "totalBytes": 22220659,
+  "totalSizeHuman": "21.2MB",
+  "downloadType": "zip",
+  "expiresInSeconds": 3600,
+  "files": [
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/best.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/input.json",
+      "size": 449
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/metrics.csv",
+      "size": 7336
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/msa.log",
+      "size": 100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/output.log",
+      "size": 8789
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/settings.json",
+      "size": 735
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B.a3m",
+      "size": 1984845
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_1.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_2.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_3.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_4.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_1.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_2.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_3.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_4.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_1.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_2.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_3.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_4.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_1.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_2.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_3.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_4.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_0.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_1.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_2.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_3.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9yz8-B/vhh-20261128-protenix-screened5-protenix-9yz8-B/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9yz8-B_sample_4.pdb",
+      "size": 78092
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/best.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/input.json",
+      "size": 454
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/metrics.csv",
+      "size": 7340
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/msa.log",
+      "size": 100
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/output.log",
+      "size": 8799
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/settings.json",
+      "size": 740
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F.a3m",
+      "size": 2134928
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_1.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_2.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_3.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261128/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_4.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_1.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_2.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_3.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_4.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_1.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_2.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_3.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_4.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_1.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_2.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_3.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_4.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_0.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_1.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_2.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_3.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9qjr-F/vhh-20261128-protenix-screened5-protenix-9qjr-F/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9qjr-F_sample_4.pdb",
+      "size": 79550
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_1.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_2.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_3.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261129/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_4.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_1.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_2.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_3.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261130/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_4.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_1.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_2.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_3.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261131/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_4.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_0.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_1.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_2.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_3.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-protenix-screened5-protenix-9y7f-A/vhh-20261128-protenix-screened5-protenix-9y7f-A/seed_20261132/predictions/vhh-20261128-protenix-screened5-protenix-9y7f-A_sample_4.pdb",
+      "size": 75905
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/best.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/metrics.csv",
+      "size": 7793
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/msa.log",
+      "size": 56352
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/output.log",
+      "size": 12061
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/per_residue_confidence.csv",
+      "size": 167646
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_0.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_1.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_10.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_11.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_12.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_13.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_14.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_15.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_16.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_17.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_18.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_19.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_2.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_20.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_21.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_22.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_23.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_24.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_3.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_4.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_5.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_6.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_7.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_8.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/predictions/result/result_model_9.pdb",
+      "size": 78083
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/settings.json",
+      "size": 980
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9yz8-B/vhh-20261128-boltz-screened5-boltz-9yz8-B_1.a3m",
+      "size": 1984845
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/best.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/metrics.csv",
+      "size": 7657
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/msa.log",
+      "size": 56320
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/output.log",
+      "size": 12061
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/per_residue_confidence.csv",
+      "size": 159472
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_0.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_1.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_10.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_11.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_12.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_13.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_14.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_15.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_16.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_17.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_18.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_19.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_2.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_20.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_21.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_22.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_23.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_24.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_3.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_4.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_5.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_6.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_7.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_8.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/predictions/result/result_model_9.pdb",
+      "size": 72818
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/settings.json",
+      "size": 974
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9vwq-A/vhh-20261128-boltz-screened5-boltz-9vwq-A_1.a3m",
+      "size": 2012096
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/best.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/metrics.csv",
+      "size": 7698
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/msa.log",
+      "size": 56316
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/output.log",
+      "size": 12061
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/per_residue_confidence.csv",
+      "size": 162239
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_0.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_1.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_10.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_11.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_12.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_13.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_14.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_15.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_16.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_17.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_18.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_19.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_2.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_20.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_21.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_22.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_23.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_24.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_3.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_4.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_5.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_6.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_7.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_8.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/predictions/result/result_model_9.pdb",
+      "size": 75896
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/settings.json",
+      "size": 976
+    },
+    {
+      "s3Path": "vhh-20261128-boltz-screened5-boltz-9y7f-A/vhh-20261128-boltz-screened5-boltz-9y7f-A_1.a3m",
+      "size": 1834983
+    }
+  ],
+  "zipLayout": "nested under <jobName>/",
+  "download_sha256": "9298861e3e600143c661e7408d409a022b02fe840f936fd99ecbf5cdabaf6825",
+  "downloaded": true
+}

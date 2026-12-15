@@ -1,0 +1,14 @@
+{
+  "accepted": 22,
+  "failures": [],
+  "mapping": "Entity polymer sequence + label_seq_id; all observed residue identities checked",
+  "altloc": "Per-residue highest summed occupancy; A wins ties; shared atoms retained",
+  "model": "1",
+  "contact": "Minimum heavy-atom distance \u22645 \u00c5, |sequence index difference|\u22654; CDR3-to-non-CDR3 only",
+  "disulfide_geometry_A": [
+    1.8,
+    2.3
+  ],
+  "original_coordinates_unmodified": true,
+  "geometry_transformation": "Rigid common-framework alignment; no mutations, rebuilding or relaxation"
+}

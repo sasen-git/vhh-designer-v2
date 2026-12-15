@@ -1,0 +1,27 @@
+{
+  "primary_n": 353493,
+  "components": 270072,
+  "cross_programme_components_excluded": 592,
+  "retained_n": 269480,
+  "per_programme": {
+    "PRJNA1066481": 10404,
+    "PRJEB7678": 26089,
+    "PRJNA321369": 22534,
+    "PRJDB11899": 19893,
+    "Hanke": 30392,
+    "PRJNA756264": 36771,
+    "Wang_Zhang": 78912,
+    "PRJEB25673": 2865,
+    "PRJNA642677": 9575,
+    "PRJDB13473": 3808,
+    "https://doi.org/10.5281/zenodo.18679417": 23231,
+    "PRJNA984324": 2095,
+    "PRJNA830746": 2726,
+    "PRJDB7792": 57,
+    "PRJEB88774": 105,
+    "PRJDB2382": 13,
+    "PRJEB85614": 10
+  },
+  "largest_component": 2199,
+  "definition": "Equal-length CDR3 amino-acid connected components with edges at <=1 substitution, in the study-balanced sample. Exclude cross-programme components; one minimum-SHA256 full domain per remaining component. Not true clonotyping."
+}

@@ -1,0 +1,5 @@
+{
+  "threshold": 0.9,
+  "starting_threshold": 0.95,
+  "method": "Hierarchical merge of 95% framework groups; every member must meet 90% identity and 98% bidirectional coverage to the new representative. One Linclust2 all-member refinement pass; not an independent full 90% run."
+}

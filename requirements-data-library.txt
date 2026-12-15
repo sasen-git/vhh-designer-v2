@@ -1,0 +1,5 @@
+# Optional local data-library environment, compatible with Python 3.11.
+requests>=2.32,<3
+pyarrow>=20,<27
+duckdb>=1.4,<3
+openpyxl>=3.1,<4

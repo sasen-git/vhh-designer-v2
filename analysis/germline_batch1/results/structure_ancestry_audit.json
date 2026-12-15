@@ -1,0 +1,26 @@
+{
+  "n": 674,
+  "unique_V_unmasked": 549,
+  "unique_V_masked": 436,
+  "tie_set_changed": 283,
+  "disjoint_before_after": 30,
+  "complete_masked_FW_coverage": 641,
+  "masked_mismatch_quantiles": {
+    "0.0": 0.0,
+    "0.25": 4.0,
+    "0.5": 6.0,
+    "0.75": 9.0,
+    "0.95": 13.0,
+    "1.0": 25.0
+  },
+  "masked_tie_count_distribution": {
+    "1": 436,
+    "2": 156,
+    "3": 45,
+    "4": 18,
+    "5": 14,
+    "6": 2,
+    "8": 2,
+    "9": 1
+  }
+}

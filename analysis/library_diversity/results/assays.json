@@ -1,0 +1,7 @@
+{
+  "measured_observations_retained": 1684,
+  "linked_to_complete_inventory": 1605,
+  "unique_sequences_with_these_measurements": 726,
+  "independent_experiments": null,
+  "note": "All source-native assay fields remain in the original indexed records. This explicit endpoint table covers the thermal/yield/refolding subset. Repeated database records are not independent experiments; no values were averaged or imputed."
+}

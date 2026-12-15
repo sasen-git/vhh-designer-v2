@@ -1,0 +1,258 @@
+{
+  "all": {
+    "IgFold": {
+      "n": 43,
+      "frameworks": 17,
+      "publications_or_pdb_labels": 34,
+      "median_cdr3_rmsd": 2.028148517648306,
+      "mean_cdr3_rmsd": 2.857308272949736,
+      "p90_cdr3_rmsd": 6.877638184037687,
+      "fraction_under_2A": 0.4883720930232558,
+      "class_accuracy": 0.6046511627906976,
+      "balanced_accuracy_present_classes": 0.5462962962962963,
+      "majority_baseline": 0.4186046511627907,
+      "median_site_jaccard": 0.6363636363636364,
+      "median_edge_jaccard": 0.5555555555555556,
+      "observed_classes": {
+        "contacting": 18,
+        "detached": 17,
+        "mixed": 8
+      }
+    },
+    "NanoBodyBuilder2": {
+      "n": 43,
+      "frameworks": 17,
+      "publications_or_pdb_labels": 34,
+      "median_cdr3_rmsd": 0.5701720586913271,
+      "mean_cdr3_rmsd": 1.6594035099564477,
+      "p90_cdr3_rmsd": 5.313702166850314,
+      "fraction_under_2A": 0.8372093023255814,
+      "class_accuracy": 0.9069767441860465,
+      "balanced_accuracy_present_classes": 0.8995098039215685,
+      "majority_baseline": 0.4186046511627907,
+      "median_site_jaccard": 0.8333333333333334,
+      "median_edge_jaccard": 0.7857142857142857,
+      "observed_classes": {
+        "contacting": 18,
+        "detached": 17,
+        "mixed": 8
+      }
+    }
+  },
+  "by_combined_overlap": {
+    "close homologue": {
+      "IgFold": {
+        "n": 5,
+        "frameworks": 5,
+        "publications_or_pdb_labels": 5,
+        "median_cdr3_rmsd": 1.9565318126446336,
+        "mean_cdr3_rmsd": 2.276521143855166,
+        "p90_cdr3_rmsd": 3.249062838138168,
+        "fraction_under_2A": 0.6,
+        "class_accuracy": 0.8,
+        "balanced_accuracy_present_classes": 0.8333333333333334,
+        "majority_baseline": 0.4,
+        "median_site_jaccard": 0.6666666666666666,
+        "median_edge_jaccard": 0.625,
+        "observed_classes": {
+          "contacting": 2,
+          "detached": 2,
+          "mixed": 1
+        }
+      },
+      "NanoBodyBuilder2": {
+        "n": 5,
+        "frameworks": 5,
+        "publications_or_pdb_labels": 5,
+        "median_cdr3_rmsd": 0.9598696977886692,
+        "mean_cdr3_rmsd": 1.098959308271937,
+        "p90_cdr3_rmsd": 1.5955778693720646,
+        "fraction_under_2A": 1.0,
+        "class_accuracy": 1.0,
+        "balanced_accuracy_present_classes": 1.0,
+        "majority_baseline": 0.4,
+        "median_site_jaccard": 0.8,
+        "median_edge_jaccard": 0.8181818181818182,
+        "observed_classes": {
+          "contacting": 2,
+          "detached": 2,
+          "mixed": 1
+        }
+      }
+    },
+    "direct/exact": {
+      "IgFold": {
+        "n": 29,
+        "frameworks": 13,
+        "publications_or_pdb_labels": 23,
+        "median_cdr3_rmsd": 1.876208445870436,
+        "mean_cdr3_rmsd": 2.0075461690303253,
+        "p90_cdr3_rmsd": 2.971248443369118,
+        "fraction_under_2A": 0.5517241379310345,
+        "class_accuracy": 0.4827586206896552,
+        "balanced_accuracy_present_classes": 0.5,
+        "majority_baseline": 0.4827586206896552,
+        "median_site_jaccard": 0.6666666666666666,
+        "median_edge_jaccard": 0.5555555555555556,
+        "observed_classes": {
+          "contacting": 14,
+          "detached": 8,
+          "mixed": 7
+        }
+      },
+      "NanoBodyBuilder2": {
+        "n": 29,
+        "frameworks": 13,
+        "publications_or_pdb_labels": 23,
+        "median_cdr3_rmsd": 0.4783736150453122,
+        "mean_cdr3_rmsd": 0.49013878596558813,
+        "p90_cdr3_rmsd": 0.6714385595727246,
+        "fraction_under_2A": 1.0,
+        "class_accuracy": 0.9310344827586207,
+        "balanced_accuracy_present_classes": 0.9107142857142857,
+        "majority_baseline": 0.4827586206896552,
+        "median_site_jaccard": 0.875,
+        "median_edge_jaccard": 0.8260869565217391,
+        "observed_classes": {
+          "contacting": 14,
+          "detached": 8,
+          "mixed": 7
+        }
+      }
+    },
+    "no close hit detected": {
+      "IgFold": {
+        "n": 9,
+        "frameworks": 5,
+        "publications_or_pdb_labels": 7,
+        "median_cdr3_rmsd": 7.317632819449126,
+        "mean_cdr3_rmsd": 5.918090123964822,
+        "p90_cdr3_rmsd": 8.28565769423761,
+        "fraction_under_2A": 0.2222222222222222,
+        "class_accuracy": 0.8888888888888888,
+        "balanced_accuracy_present_classes": 0.75,
+        "majority_baseline": 0.7777777777777778,
+        "median_site_jaccard": 0.5,
+        "median_edge_jaccard": 0.47058823529411764,
+        "observed_classes": {
+          "detached": 7,
+          "contacting": 2
+        }
+      },
+      "NanoBodyBuilder2": {
+        "n": 9,
+        "frameworks": 5,
+        "publications_or_pdb_labels": 7,
+        "median_cdr3_rmsd": 5.462939359388718,
+        "mean_cdr3_rmsd": 5.738392177085055,
+        "p90_cdr3_rmsd": 8.995837358269078,
+        "fraction_under_2A": 0.2222222222222222,
+        "class_accuracy": 0.7777777777777778,
+        "balanced_accuracy_present_classes": 0.8571428571428572,
+        "majority_baseline": 0.7777777777777778,
+        "median_site_jaccard": 0.5,
+        "median_edge_jaccard": 0.46153846153846156,
+        "observed_classes": {
+          "detached": 7,
+          "contacting": 2
+        }
+      }
+    }
+  },
+  "native_models": "Four members each, native reference-free winner; no optional external refinement. Accuracy is selected-set calibration, not a prospective benchmark.",
+  "paired_framework_contrasts": [
+    {
+      "subset": "all",
+      "n": 43,
+      "frameworks": 17,
+      "framework_equal_weight_mean_delta_NBB2_minus_IgFold": -1.1652604512210682,
+      "bootstrap_95_low": -1.6594053125842643,
+      "bootstrap_95_high": -0.6880149313603178,
+      "caution": "Descriptive cluster bootstrap; selected sample and overlapping study histories limit generalization."
+    },
+    {
+      "subset": "close homologue",
+      "n": 5,
+      "frameworks": 5,
+      "framework_equal_weight_mean_delta_NBB2_minus_IgFold": -1.1775618355832285,
+      "bootstrap_95_low": -2.075294204228332,
+      "bootstrap_95_high": -0.338924661599785,
+      "caution": "Descriptive cluster bootstrap; selected sample and overlapping study histories limit generalization."
+    },
+    {
+      "subset": "direct/exact",
+      "n": 29,
+      "frameworks": 13,
+      "framework_equal_weight_mean_delta_NBB2_minus_IgFold": -1.5307858523652307,
+      "bootstrap_95_low": -2.019299371937766,
+      "bootstrap_95_high": -1.095483446578516,
+      "caution": "Descriptive cluster bootstrap; selected sample and overlapping study histories limit generalization."
+    },
+    {
+      "subset": "no close hit detected",
+      "n": 9,
+      "frameworks": 5,
+      "framework_equal_weight_mean_delta_NBB2_minus_IgFold": -0.12720018049210663,
+      "bootstrap_95_low": -0.9481005670284693,
+      "bootstrap_95_high": 0.4201426917901433,
+      "caution": "Descriptive cluster bootstrap; selected sample and overlapping study histories limit generalization."
+    }
+  ],
+  "repertoire": {
+    "n": 114,
+    "frameworks": 18,
+    "same_contact_category_n": 85,
+    "same_contact_category_fraction": 0.7456140350877193,
+    "median_between_model_cdr3_rmsd": 2.630154589292413,
+    "p90_between_model_cdr3_rmsd": 4.9037769491183685,
+    "median_edge_jaccard": 0.5714285714285714,
+    "native_ensemble_unanimous": {
+      "IgFold": 80,
+      "NanoBodyBuilder2": 56
+    }
+  },
+  "matched_pair_threshold_agreement": [
+    {
+      "cutoff_A": 1.5,
+      "pairs": 372,
+      "agreement": 0.793010752688172,
+      "nbb2_close_fraction": 0.15591397849462366,
+      "igfold_close_fraction": 0.2661290322580645
+    },
+    {
+      "cutoff_A": 2.0,
+      "pairs": 372,
+      "agreement": 0.6854838709677419,
+      "nbb2_close_fraction": 0.42473118279569894,
+      "igfold_close_fraction": 0.40591397849462363
+    },
+    {
+      "cutoff_A": 3.0,
+      "pairs": 372,
+      "agreement": 0.7016129032258065,
+      "nbb2_close_fraction": 0.8387096774193549,
+      "igfold_close_fraction": 0.717741935483871
+    }
+  ],
+  "mean_within_framework_bucket_ARI": {
+    "1.5": 0.3637466759511454,
+    "2.0": 0.2841123691874093,
+    "3.0": 0.43782352924029977
+  },
+  "contact_cutoff_sensitivity": {
+    "IgFold": {
+      "4p0": 0.627906976744186,
+      "4p5": 0.6046511627906976,
+      "5p0": 0.5813953488372093
+    },
+    "NanoBodyBuilder2": {
+      "4p0": 0.9302325581395349,
+      "4p5": 0.9069767441860465,
+      "5p0": 0.8604651162790697
+    }
+  },
+  "no_close_hit_date_range": {
+    "min": "2022-11-23",
+    "max": "2026-09-09"
+  }
+}

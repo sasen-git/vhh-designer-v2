@@ -1,0 +1,13 @@
+{
+  "groups": 13240812,
+  "varying_frameworks": 2790099,
+  "varying_cdr1_length": 230411,
+  "varying_cdr2_length": 464896,
+  "radius1_buckets": 9166002,
+  "radius2_buckets": 7020307,
+  "radius2_shells": {
+    "0": 7020307,
+    "1": 2990576,
+    "2": 3229929
+  }
+}

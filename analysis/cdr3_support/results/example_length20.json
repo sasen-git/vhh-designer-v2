@@ -1,0 +1,1281 @@
+{
+  "length": 20,
+  "radius": 0,
+  "kind": "any",
+  "midpoint_only": false,
+  "n_domains": 70,
+  "n_publications": 58,
+  "contacting_sites_median": 19.0,
+  "contacting_sites_p10_p90": [
+    17.0,
+    22.0
+  ],
+  "sites": [
+    {
+      "outside_IMGT_position": "38",
+      "region": "CDR1",
+      "contacting_domains": 70,
+      "observed_domains": 70,
+      "frequency": 1.0,
+      "sequence_level_wilson_interval": [
+        0.9479769375897358,
+        1.0
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "A",
+          "domains": 31
+        },
+        {
+          "CDR3": "Y",
+          "outside": "A",
+          "domains": 21
+        },
+        {
+          "CDR3": "G",
+          "outside": "A",
+          "domains": 11
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "39",
+      "region": "FR2",
+      "contacting_domains": 70,
+      "observed_domains": 70,
+      "frequency": 1.0,
+      "sequence_level_wilson_interval": [
+        0.9479769375897358,
+        1.0
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.075,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "M",
+          "domains": 48
+        },
+        {
+          "CDR3": "Y",
+          "outside": "M",
+          "domains": 28
+        },
+        {
+          "CDR3": "A",
+          "outside": "I",
+          "domains": 14
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "40",
+      "region": "FR2",
+      "contacting_domains": 70,
+      "observed_domains": 70,
+      "frequency": 1.0,
+      "sequence_level_wilson_interval": [
+        0.9479769375897358,
+        1.0
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.125,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "G",
+          "domains": 49
+        },
+        {
+          "CDR3": "Y",
+          "outside": "G",
+          "domains": 27
+        },
+        {
+          "CDR3": "Y",
+          "outside": "A",
+          "domains": 10
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "42",
+      "region": "FR2",
+      "contacting_domains": 70,
+      "observed_domains": 70,
+      "frequency": 1.0,
+      "sequence_level_wilson_interval": [
+        0.9479769375897358,
+        1.0
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.675,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "F",
+          "domains": 56
+        },
+        {
+          "CDR3": "Y",
+          "outside": "F",
+          "domains": 53
+        },
+        {
+          "CDR3": "T",
+          "outside": "F",
+          "domains": 18
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "118",
+      "region": "framework",
+      "contacting_domains": 69,
+      "observed_domains": 70,
+      "frequency": 0.9857142857142858,
+      "sequence_level_wilson_interval": [
+        0.9234181286879195,
+        0.9974737535421097
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.025,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "W",
+          "domains": 63
+        },
+        {
+          "CDR3": "P",
+          "outside": "W",
+          "domains": 12
+        },
+        {
+          "CDR3": "Q",
+          "outside": "W",
+          "domains": 7
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "4",
+      "region": "framework",
+      "contacting_domains": 69,
+      "observed_domains": 70,
+      "frequency": 0.9857142857142858,
+      "sequence_level_wilson_interval": [
+        0.9234181286879195,
+        0.9974737535421097
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.075,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "L",
+          "domains": 64
+        },
+        {
+          "CDR3": "Y",
+          "outside": "L",
+          "domains": 43
+        },
+        {
+          "CDR3": "L",
+          "outside": "L",
+          "domains": 9
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "37",
+      "region": "CDR1",
+      "contacting_domains": 68,
+      "observed_domains": 70,
+      "frequency": 0.9714285714285714,
+      "sequence_level_wilson_interval": [
+        0.9016774388157638,
+        0.9921293880545585
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "Y",
+          "domains": 30
+        },
+        {
+          "CDR3": "R",
+          "outside": "Y",
+          "domains": 19
+        },
+        {
+          "CDR3": "Y",
+          "outside": "Y",
+          "domains": 18
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "55",
+      "region": "FR2",
+      "contacting_domains": 68,
+      "observed_domains": 70,
+      "frequency": 0.9714285714285714,
+      "sequence_level_wilson_interval": [
+        0.9016774388157638,
+        0.9921293880545585
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.575,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "A",
+          "domains": 31
+        },
+        {
+          "CDR3": "C",
+          "outside": "C",
+          "domains": 9
+        },
+        {
+          "CDR3": "L",
+          "outside": "A",
+          "domains": 8
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "66",
+      "region": "framework",
+      "contacting_domains": 67,
+      "observed_domains": 70,
+      "frequency": 0.9571428571428572,
+      "sequence_level_wilson_interval": [
+        0.8814033125147275,
+        0.9853184589958882
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.525,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "Y",
+          "domains": 14
+        },
+        {
+          "CDR3": "Y",
+          "outside": "Y",
+          "domains": 8
+        },
+        {
+          "CDR3": "A",
+          "outside": "Y",
+          "domains": 8
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "52",
+      "region": "FR2",
+      "contacting_domains": 66,
+      "observed_domains": 70,
+      "frequency": 0.9428571428571428,
+      "sequence_level_wilson_interval": [
+        0.8620804952516207,
+        0.9775562208992882
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "F",
+          "domains": 23
+        },
+        {
+          "CDR3": "R",
+          "outside": "F",
+          "domains": 8
+        },
+        {
+          "CDR3": "A",
+          "outside": "F",
+          "domains": 7
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "36",
+      "region": "CDR1",
+      "contacting_domains": 64,
+      "observed_domains": 70,
+      "frequency": 0.9142857142857143,
+      "sequence_level_wilson_interval": [
+        0.8253432750766082,
+        0.9601233303548872
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "T",
+          "domains": 8
+        },
+        {
+          "CDR3": "T",
+          "outside": "T",
+          "domains": 6
+        },
+        {
+          "CDR3": "R",
+          "outside": "S",
+          "domains": 5
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "2",
+      "region": "framework",
+      "contacting_domains": 56,
+      "observed_domains": 61,
+      "frequency": 0.9180327868852459,
+      "sequence_level_wilson_interval": [
+        0.82205338197075,
+        0.9644804333931257
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.975,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "V",
+          "domains": 35
+        },
+        {
+          "CDR3": "A",
+          "outside": "V",
+          "domains": 6
+        },
+        {
+          "CDR3": "L",
+          "outside": "V",
+          "domains": 6
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "57",
+      "region": "CDR2",
+      "contacting_domains": 63,
+      "observed_domains": 70,
+      "frequency": 0.9,
+      "sequence_level_wilson_interval": [
+        0.8076708515143292,
+        0.9507106985574596
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.425,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "R",
+          "domains": 9
+        },
+        {
+          "CDR3": "S",
+          "outside": "R",
+          "domains": 8
+        },
+        {
+          "CDR3": "L",
+          "outside": "R",
+          "domains": 8
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "104",
+      "region": "framework",
+      "contacting_domains": 62,
+      "observed_domains": 70,
+      "frequency": 0.8857142857142857,
+      "sequence_level_wilson_interval": [
+        0.7903577841784594,
+        0.9409387105336225
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.975,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "C",
+          "domains": 40
+        },
+        {
+          "CDR3": "L",
+          "outside": "C",
+          "domains": 6
+        },
+        {
+          "CDR3": "S",
+          "outside": "C",
+          "domains": 5
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "50",
+      "region": "FR2",
+      "contacting_domains": 47,
+      "observed_domains": 70,
+      "frequency": 0.6714285714285714,
+      "sequence_level_wilson_interval": [
+        0.555009357388344,
+        0.7700113069281368
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.725,
+      "common_residue_pairs": [
+        {
+          "CDR3": "P",
+          "outside": "R",
+          "domains": 9
+        },
+        {
+          "CDR3": "Q",
+          "outside": "R",
+          "domains": 7
+        },
+        {
+          "CDR3": "E",
+          "outside": "R",
+          "domains": 6
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "64",
+      "region": "CDR2",
+      "contacting_domains": 35,
+      "observed_domains": 70,
+      "frequency": 0.5,
+      "sequence_level_wilson_interval": [
+        0.38595717645302685,
+        0.6140428235469731
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.475,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "S",
+          "domains": 6
+        },
+        {
+          "CDR3": "D",
+          "outside": "T",
+          "domains": 4
+        },
+        {
+          "CDR3": "Y",
+          "outside": "S",
+          "domains": 4
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "56",
+      "region": "CDR2",
+      "contacting_domains": 34,
+      "observed_domains": 70,
+      "frequency": 0.4857142857142857,
+      "sequence_level_wilson_interval": [
+        0.37245878383038866,
+        0.6004561608099047
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.525,
+      "common_residue_pairs": [
+        {
+          "CDR3": "P",
+          "outside": "I",
+          "domains": 5
+        },
+        {
+          "CDR3": "Y",
+          "outside": "I",
+          "domains": 4
+        },
+        {
+          "CDR3": "L",
+          "outside": "V",
+          "domains": 4
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "1",
+      "region": "framework",
+      "contacting_domains": 25,
+      "observed_domains": 51,
+      "frequency": 0.49019607843137253,
+      "sequence_level_wilson_interval": [
+        0.3585748589437108,
+        0.6231907610542996
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.975,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "Q",
+          "domains": 17
+        },
+        {
+          "CDR3": "F",
+          "outside": "Q",
+          "domains": 2
+        },
+        {
+          "CDR3": "R",
+          "outside": "Q",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "58",
+      "region": "CDR2",
+      "contacting_domains": 28,
+      "observed_domains": 70,
+      "frequency": 0.4,
+      "sequence_level_wilson_interval": [
+        0.29334257725561885,
+        0.517062035226434
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.275,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "W",
+          "domains": 3
+        },
+        {
+          "CDR3": "V",
+          "outside": "W",
+          "domains": 3
+        },
+        {
+          "CDR3": "A",
+          "outside": "R",
+          "domains": 3
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "67",
+      "region": "framework",
+      "contacting_domains": 28,
+      "observed_domains": 70,
+      "frequency": 0.4,
+      "sequence_level_wilson_interval": [
+        0.29334257725561885,
+        0.517062035226434
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "Y",
+          "domains": 6
+        },
+        {
+          "CDR3": "R",
+          "outside": "Y",
+          "domains": 5
+        },
+        {
+          "CDR3": "Y",
+          "outside": "Y",
+          "domains": 5
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "65",
+      "region": "CDR2",
+      "contacting_domains": 27,
+      "observed_domains": 70,
+      "frequency": 0.38571428571428573,
+      "sequence_level_wilson_interval": [
+        0.28047691301539157,
+        0.5028426441069546
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.475,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "T",
+          "domains": 7
+        },
+        {
+          "CDR3": "L",
+          "outside": "A",
+          "domains": 6
+        },
+        {
+          "CDR3": "P",
+          "outside": "T",
+          "domains": 5
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "35",
+      "region": "CDR1",
+      "contacting_domains": 23,
+      "observed_domains": 67,
+      "frequency": 0.34328358208955223,
+      "sequence_level_wilson_interval": [
+        0.2408900627276317,
+        0.4626733540965069
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "S",
+          "domains": 9
+        },
+        {
+          "CDR3": "T",
+          "outside": "S",
+          "domains": 4
+        },
+        {
+          "CDR3": "S",
+          "outside": "S",
+          "domains": 4
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "68",
+      "region": "framework",
+      "contacting_domains": 21,
+      "observed_domains": 68,
+      "frequency": 0.3088235294117647,
+      "sequence_level_wilson_interval": [
+        0.21172386467552204,
+        0.426368116935092
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "A",
+          "domains": 4
+        },
+        {
+          "CDR3": "L",
+          "outside": "A",
+          "domains": 3
+        },
+        {
+          "CDR3": "L",
+          "outside": "T",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "61A",
+      "region": "CDR2",
+      "contacting_domains": 1,
+      "observed_domains": 1,
+      "frequency": 1.0,
+      "sequence_level_wilson_interval": [
+        0.20654931437724644,
+        0.9999999999999999
+      ],
+      "low_support": true,
+      "CDR3_relative_position_median": 0.425,
+      "common_residue_pairs": [
+        {
+          "CDR3": "F",
+          "outside": "L",
+          "domains": 1
+        },
+        {
+          "CDR3": "M",
+          "outside": "L",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "28",
+      "region": "CDR1",
+      "contacting_domains": 21,
+      "observed_domains": 70,
+      "frequency": 0.3,
+      "sequence_level_wilson_interval": [
+        0.2053660525763821,
+        0.41544317238772355
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "R",
+          "domains": 5
+        },
+        {
+          "CDR3": "A",
+          "outside": "Y",
+          "domains": 4
+        },
+        {
+          "CDR3": "L",
+          "outside": "Y",
+          "domains": 3
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "59",
+      "region": "CDR2",
+      "contacting_domains": 19,
+      "observed_domains": 69,
+      "frequency": 0.2753623188405797,
+      "sequence_level_wilson_interval": [
+        0.183945216318419,
+        0.39047297214332766
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.375,
+      "common_residue_pairs": [
+        {
+          "CDR3": "C",
+          "outside": "G",
+          "domains": 4
+        },
+        {
+          "CDR3": "L",
+          "outside": "S",
+          "domains": 4
+        },
+        {
+          "CDR3": "D",
+          "outside": "S",
+          "domains": 3
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "54",
+      "region": "FR2",
+      "contacting_domains": 18,
+      "observed_domains": 70,
+      "frequency": 0.2571428571428571,
+      "sequence_level_wilson_interval": [
+        0.16929275741344046,
+        0.37026130147154496
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "A",
+          "domains": 4
+        },
+        {
+          "CDR3": "W",
+          "outside": "S",
+          "domains": 4
+        },
+        {
+          "CDR3": "C",
+          "outside": "A",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "30",
+      "region": "CDR1",
+      "contacting_domains": 15,
+      "observed_domains": 69,
+      "frequency": 0.21739130434782608,
+      "sequence_level_wilson_interval": [
+        0.13640766010620445,
+        0.32818296408760583
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.175,
+      "common_residue_pairs": [
+        {
+          "CDR3": "Y",
+          "outside": "F",
+          "domains": 5
+        },
+        {
+          "CDR3": "A",
+          "outside": "F",
+          "domains": 4
+        },
+        {
+          "CDR3": "G",
+          "outside": "F",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "53",
+      "region": "FR2",
+      "contacting_domains": 14,
+      "observed_domains": 70,
+      "frequency": 0.2,
+      "sequence_level_wilson_interval": [
+        0.1230473924836312,
+        0.3081664449625273
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.625,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "V",
+          "domains": 5
+        },
+        {
+          "CDR3": "W",
+          "outside": "V",
+          "domains": 4
+        },
+        {
+          "CDR3": "V",
+          "outside": "V",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "61",
+      "region": "CDR2",
+      "contacting_domains": 1,
+      "observed_domains": 2,
+      "frequency": 0.5,
+      "sequence_level_wilson_interval": [
+        0.09453120573423457,
+        0.9054687942657654
+      ],
+      "low_support": true,
+      "CDR3_relative_position_median": 0.325,
+      "common_residue_pairs": [
+        {
+          "CDR3": "C",
+          "outside": "G",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "62",
+      "region": "CDR2",
+      "contacting_domains": 9,
+      "observed_domains": 61,
+      "frequency": 0.14754098360655737,
+      "sequence_level_wilson_interval": [
+        0.07961168507932892,
+        0.2572323529472075
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.375,
+      "common_residue_pairs": [
+        {
+          "CDR3": "C",
+          "outside": "R",
+          "domains": 4
+        },
+        {
+          "CDR3": "D",
+          "outside": "R",
+          "domains": 4
+        },
+        {
+          "CDR3": "F",
+          "outside": "R",
+          "domains": 3
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "29",
+      "region": "CDR1",
+      "contacting_domains": 10,
+      "observed_domains": 70,
+      "frequency": 0.14285714285714285,
+      "sequence_level_wilson_interval": [
+        0.07948941717066729,
+        0.24338419883666432
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.075,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "I",
+          "domains": 3
+        },
+        {
+          "CDR3": "R",
+          "outside": "T",
+          "domains": 2
+        },
+        {
+          "CDR3": "A",
+          "outside": "I",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "31",
+      "region": "CDR1",
+      "contacting_domains": 1,
+      "observed_domains": 3,
+      "frequency": 0.3333333333333333,
+      "sequence_level_wilson_interval": [
+        0.061491944720398706,
+        0.7923403991979452
+      ],
+      "low_support": true,
+      "CDR3_relative_position_median": 0.525,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "F",
+          "domains": 1
+        },
+        {
+          "CDR3": "Y",
+          "outside": "F",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "63",
+      "region": "CDR2",
+      "contacting_domains": 7,
+      "observed_domains": 69,
+      "frequency": 0.10144927536231885,
+      "sequence_level_wilson_interval": [
+        0.05001663810846088,
+        0.19491885754947672
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.525,
+      "common_residue_pairs": [
+        {
+          "CDR3": "D",
+          "outside": "G",
+          "domains": 2
+        },
+        {
+          "CDR3": "D",
+          "outside": "K",
+          "domains": 2
+        },
+        {
+          "CDR3": "I",
+          "outside": "E",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "25",
+      "region": "framework",
+      "contacting_domains": 7,
+      "observed_domains": 70,
+      "frequency": 0.1,
+      "sequence_level_wilson_interval": [
+        0.049289301442540456,
+        0.19232914848567093
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.075,
+      "common_residue_pairs": [
+        {
+          "CDR3": "V",
+          "outside": "A",
+          "domains": 4
+        },
+        {
+          "CDR3": "R",
+          "outside": "V",
+          "domains": 2
+        },
+        {
+          "CDR3": "Q",
+          "outside": "A",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "3",
+      "region": "framework",
+      "contacting_domains": 5,
+      "observed_domains": 68,
+      "frequency": 0.07352941176470588,
+      "sequence_level_wilson_interval": [
+        0.03181484425111869,
+        0.1608518839571744
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.975,
+      "common_residue_pairs": [
+        {
+          "CDR3": "L",
+          "outside": "Q",
+          "domains": 2
+        },
+        {
+          "CDR3": "V",
+          "outside": "Q",
+          "domains": 2
+        },
+        {
+          "CDR3": "F",
+          "outside": "Q",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "49",
+      "region": "FR2",
+      "contacting_domains": 5,
+      "observed_domains": 68,
+      "frequency": 0.07352941176470588,
+      "sequence_level_wilson_interval": [
+        0.03181484425111869,
+        0.1608518839571744
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.725,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "E",
+          "domains": 2
+        },
+        {
+          "CDR3": "P",
+          "outside": "Q",
+          "domains": 1
+        },
+        {
+          "CDR3": "W",
+          "outside": "E",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "41",
+      "region": "FR2",
+      "contacting_domains": 5,
+      "observed_domains": 70,
+      "frequency": 0.07142857142857142,
+      "sequence_level_wilson_interval": [
+        0.030894217037847713,
+        0.15655412217095016
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.475,
+      "common_residue_pairs": [
+        {
+          "CDR3": "W",
+          "outside": "W",
+          "domains": 2
+        },
+        {
+          "CDR3": "L",
+          "outside": "W",
+          "domains": 1
+        },
+        {
+          "CDR3": "T",
+          "outside": "W",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "69",
+      "region": "framework",
+      "contacting_domains": 4,
+      "observed_domains": 69,
+      "frequency": 0.057971014492753624,
+      "sequence_level_wilson_interval": [
+        0.022772388880371773,
+        0.13979243357661356
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.575,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "D",
+          "domains": 3
+        },
+        {
+          "CDR3": "D",
+          "outside": "A",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "51",
+      "region": "FR2",
+      "contacting_domains": 4,
+      "observed_domains": 70,
+      "frequency": 0.05714285714285714,
+      "sequence_level_wilson_interval": [
+        0.022443779100711797,
+        0.13791950474837936
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.675,
+      "common_residue_pairs": [
+        {
+          "CDR3": "G",
+          "outside": "E",
+          "domains": 1
+        },
+        {
+          "CDR3": "P",
+          "outside": "E",
+          "domains": 1
+        },
+        {
+          "CDR3": "Q",
+          "outside": "E",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "103",
+      "region": "framework",
+      "contacting_domains": 2,
+      "observed_domains": 70,
+      "frequency": 0.02857142857142857,
+      "sequence_level_wilson_interval": [
+        0.007870611945441475,
+        0.09832256118423621
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.8,
+      "common_residue_pairs": [
+        {
+          "CDR3": "W",
+          "outside": "Y",
+          "domains": 1
+        },
+        {
+          "CDR3": "Y",
+          "outside": "Y",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "87",
+      "region": "framework",
+      "contacting_domains": 2,
+      "observed_domains": 70,
+      "frequency": 0.02857142857142857,
+      "sequence_level_wilson_interval": [
+        0.007870611945441475,
+        0.09832256118423621
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.025,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "M",
+          "domains": 2
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "82",
+      "region": "framework",
+      "contacting_domains": 1,
+      "observed_domains": 69,
+      "frequency": 0.014492753623188406,
+      "sequence_level_wilson_interval": [
+        0.0025629246445885573,
+        0.0776312246114445
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.375,
+      "common_residue_pairs": [
+        {
+          "CDR3": "R",
+          "outside": "N",
+          "domains": 1
+        }
+      ]
+    },
+    {
+      "outside_IMGT_position": "5",
+      "region": "framework",
+      "contacting_domains": 1,
+      "observed_domains": 70,
+      "frequency": 0.014285714285714285,
+      "sequence_level_wilson_interval": [
+        0.002526246457890409,
+        0.07658187131208052
+      ],
+      "low_support": false,
+      "CDR3_relative_position_median": 0.525,
+      "common_residue_pairs": [
+        {
+          "CDR3": "A",
+          "outside": "V",
+          "domains": 1
+        },
+        {
+          "CDR3": "T",
+          "outside": "V",
+          "domains": 1
+        }
+      ]
+    }
+  ],
+  "interpretation": "Empirical arrangements among observed structures, with zero-contact domains retained. Not required contact sites or a folding probability. Site intervals are descriptive sequence-level Wilson intervals and do not account for publication/clone dependence."
+}

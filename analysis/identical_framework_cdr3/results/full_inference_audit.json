@@ -1,0 +1,8 @@
+{
+  "domains": 8771259,
+  "study_link": "one original study per sequence required; known overlapping studies merged for programme-level inference",
+  "strata": "exact four-part framework + fixed other CDR + original study + exact CDR3 length for chemistry; variable CDR length as covariate",
+  "weights": "equal total weight per framework within programme",
+  "species": "full-catalogue analysis controls study, not independently recovered per-domain species; species-matched detailed-panel sensitivity reported separately",
+  "clones": "full-domain deduplicated, but no verified clonotype identities"
+}

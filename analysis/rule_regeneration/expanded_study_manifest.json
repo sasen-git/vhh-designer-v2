@@ -1,0 +1,51 @@
+{
+  "studies": {
+    "PRJNA642677": {
+      "before_overlap": 869321,
+      "corrected_rows": 3326889,
+      "removed_shared_proxy_or_sequence": 435,
+      "retained_groups": 868886
+    },
+    "PRJEB7678": {
+      "before_overlap": 1251568,
+      "corrected_rows": 2744964,
+      "removed_shared_proxy_or_sequence": 509,
+      "retained_groups": 1251059
+    },
+    "PRJNA321369": {
+      "before_overlap": 607987,
+      "corrected_rows": 896765,
+      "removed_shared_proxy_or_sequence": 354,
+      "retained_groups": 607633
+    },
+    "PRJDB7792": {
+      "before_overlap": 26365,
+      "corrected_rows": 72057,
+      "removed_shared_proxy_or_sequence": 408,
+      "retained_groups": 25957
+    },
+    "PRJNA638614": {
+      "before_overlap": 670375,
+      "corrected_rows": 1848235,
+      "removed_shared_proxy_or_sequence": 209,
+      "retained_groups": 670166
+    },
+    "PRJDB2382": {
+      "before_overlap": 22598,
+      "corrected_rows": 75060,
+      "removed_shared_proxy_or_sequence": 411,
+      "retained_groups": 22187
+    },
+    "PRJEB25673": {
+      "before_overlap": 120268,
+      "corrected_rows": 488752,
+      "removed_shared_proxy_or_sequence": 214,
+      "retained_groups": 120054
+    }
+  },
+  "total_groups": 3565942,
+  "shared_proxy_ids": 1105,
+  "shared_representative_sequence_ids": 0,
+  "sampling": "All primary-QC rows passing corrected completeness; one minimum-sequence-hash representative per exact CDR3/tetrad/CDR1-length/CDR2-length proxy per study. Remove every proxy or representative sequence observed in multiple studies, symmetrically. No study cap. Not biological clonotyping.",
+  "status": "Retrospective sensitivity analysis following capped-sample results; not new external validation."
+}

@@ -1,0 +1,40 @@
+{
+  "brute_force_radius_1": {
+    "nodes": 315,
+    "edges": 263,
+    "exact_match": true,
+    "no_duplicates": true
+  },
+  "brute_force_radius_2": {
+    "nodes": 315,
+    "edges": 1124,
+    "exact_match": true,
+    "no_duplicates": true
+  },
+  "brute_force_radius_3": {
+    "nodes": 315,
+    "edges": 2510,
+    "exact_match": true,
+    "no_duplicates": true
+  },
+  "brute_force_radius_4": {
+    "nodes": 315,
+    "edges": 3051,
+    "exact_match": true,
+    "no_duplicates": true
+  },
+  "all_context_programme_means_and_45_test_BH_families_verified": true,
+  "weighted_fixed_effects_vs_explicit_design_verified": true,
+  "signed_models_invariant_to_pair_orientation": true,
+  "full_catalogue_verification": {
+    "all_full_edges_verified": 114066237,
+    "all_nodes_verified_at_both_radii": 13240812,
+    "same_length_verified": true,
+    "hamming_counts_verified": true,
+    "BLOSUM_penalties_verified": true,
+    "all_bucket_members_within_stated_centre_radius": true,
+    "centre_members_do_not_chain": true,
+    "binary_edge_bytes": 11,
+    "portable_edge_parquet": "data_library/derived/cdr3-neighbourhoods-v1/full_edges_r2.parquet"
+  }
+}

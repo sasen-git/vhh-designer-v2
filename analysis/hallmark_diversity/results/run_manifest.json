@@ -1,0 +1,24 @@
+{
+  "packages": {
+    "antpack": "0.3.8.6.3",
+    "duckdb": "2.0.1",
+    "pyarrow": "26.0.1",
+    "numpy": "2.4.6",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2"
+  },
+  "scripts": {
+    "test_metrics.py": "f3379bc20ca8c58ecae80fdf8e28ce0c6ba1644554758c122b127950f9868822",
+    "annotate.py": "af09270727057320d0c89dd6151ff5135e881da4d6a2543d66142458beeb7ca5",
+    "vernier_annotate.py": "e98dfaa27acd937e2160e466b2735f53bd8bc72c39ab18418e7b4a0274c979a8",
+    "vernier_analyze.py": "f7bed8fe512d6058d4e29f9e65380a1ee48dd259bf4bf1a2a101429f6bcd2ddf",
+    "qa_browser.py": "4cff8ebd41b3375e354bcb1dd7ba130090a18b16f5883c71943cbdbb313dc92e",
+    "report.py": "297283107fb6ba84977f84bbdd0f06e7fcd175974e88596296379dbae01d0098",
+    "analyze.py": "7d91298ceb160ed4d69fb22a0f985a0ec721d340c9916cc9f61a9e1d8b999520"
+  },
+  "source_inventory": "data_library/derived/crossdb-v1/sequences.parquet",
+  "source_inventory_bytes": 4575576776,
+  "visual_sha256": "7b5665a34097554650bce3d2f5a7ef516e3ff81d28ffe50a2a12280d045823fc",
+  "visual_bytes": 853652,
+  "free_GiB": 304.1
+}

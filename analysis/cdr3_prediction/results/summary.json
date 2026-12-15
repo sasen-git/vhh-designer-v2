@@ -1,0 +1,173 @@
+{
+  "labels": {
+    "median": "No sequence information",
+    "tetrad__boost": "Tetrad \u00b7 4 positions",
+    "vernier__boost": "Vernier \u00b7 17 positions",
+    "tetrad_vernier__boost": "Tetrad + vernier \u00b7 20 positions",
+    "framework__boost": "All frameworks \u00b7 93 positions",
+    "all_residues__boost": "Frameworks + CDR1/2 residues",
+    "all_features__boost": "Frameworks + CDR1/2 + loop properties",
+    "cdr12__boost": "CDR1/2 only",
+    "sparse1__boost": "Selected 1 position",
+    "sparse2__boost": "Selected 2 positions",
+    "sparse4__boost": "Selected 4 positions",
+    "sparse8__boost": "Selected 8 positions",
+    "pair__boost": "Selected residue pair",
+    "ancestry__boost": "V/J ancestry proxies",
+    "ancestry_all__boost": "All predictors + ancestry proxies",
+    "framework_no_fr4__boost": "Frameworks without FR4",
+    "all_no_fr4__boost": "All sequence predictors without FR4",
+    "cdr12_lengths__boost": "CDR1/2 lengths only"
+  },
+  "programme_labels": {
+    "Wang_Zhang": "Wang / Zhang",
+    "Hanke": "Hanke 2020 / 2022",
+    "PRJDB11899": "Matsuda \u00b7 PRJDB11899",
+    "PRJDB13473": "Rafique \u00b7 PRJDB13473",
+    "PRJEB25673": "PRJEB25673",
+    "PRJEB7678": "McCoy \u00b7 PRJEB7678",
+    "PRJNA1066481": "Ma \u00b7 PRJNA1066481",
+    "PRJNA321369": "Li \u00b7 PRJNA321369",
+    "PRJNA642677": "Tu \u00b7 PRJNA642677",
+    "PRJNA756264": "Chen \u00b7 PRJNA756264",
+    "PRJNA830746": "Khilji \u00b7 PRJNA830746",
+    "PRJNA984324": "Dizicheh \u00b7 PRJNA984324",
+    "https://doi.org/10.5281/zenodo.18679417": "Kropivsek \u00b7 Zenodo"
+  },
+  "main_n": 353200,
+  "main_programmes": 13,
+  "main_studies": 15,
+  "observed_tetrads_in_primary_sample": 4925,
+  "paired_comparisons": [
+    {
+      "from": "median",
+      "to": "all_features__boost",
+      "mae_gain": 0.8260409495600124,
+      "programme_bootstrap_interval": [
+        0.5515657020868098,
+        1.0960576527151533
+      ],
+      "programmes_improved": 12,
+      "programmes": 13
+    },
+    {
+      "from": "tetrad__boost",
+      "to": "tetrad_vernier__boost",
+      "mae_gain": 0.006437376908018224,
+      "programme_bootstrap_interval": [
+        -0.05057231183260103,
+        0.05234879658747678
+      ],
+      "programmes_improved": 9,
+      "programmes": 13
+    },
+    {
+      "from": "tetrad_vernier__boost",
+      "to": "framework__boost",
+      "mae_gain": 0.1449165600412254,
+      "programme_bootstrap_interval": [
+        0.07794599045709419,
+        0.23134241045024787
+      ],
+      "programmes_improved": 12,
+      "programmes": 13
+    },
+    {
+      "from": "framework__boost",
+      "to": "all_features__boost",
+      "mae_gain": 0.04380022120327183,
+      "programme_bootstrap_interval": [
+        0.015929880946725334,
+        0.07411943121827451
+      ],
+      "programmes_improved": 10,
+      "programmes": 13
+    },
+    {
+      "from": "all_residues__boost",
+      "to": "all_features__boost",
+      "mae_gain": 0.0051489698847988485,
+      "programme_bootstrap_interval": [
+        -0.003003737270311137,
+        0.014372640650157722
+      ],
+      "programmes_improved": 9,
+      "programmes": 13
+    },
+    {
+      "from": "all_no_fr4__boost",
+      "to": "all_features__boost",
+      "mae_gain": 0.07850724520262056,
+      "programme_bootstrap_interval": [
+        0.024920645094285203,
+        0.15030777554109248
+      ],
+      "programmes_improved": 11,
+      "programmes": 13
+    },
+    {
+      "from": "ancestry__boost",
+      "to": "ancestry_all__boost",
+      "mae_gain": 0.28361715106842095,
+      "programme_bootstrap_interval": [
+        0.16985964499532163,
+        0.42162570452330095
+      ],
+      "programmes_improved": 13,
+      "programmes": 13
+    },
+    {
+      "from": "all_features__linear",
+      "to": "all_features__boost",
+      "mae_gain": 0.09056547740048891,
+      "programme_bootstrap_interval": [
+        0.028585064920009864,
+        0.15017917355938823
+      ],
+      "programmes_improved": 11,
+      "programmes": 13
+    },
+    {
+      "from": "pair_additive",
+      "to": "pair_joint",
+      "mae_gain": 0.01912441620396996,
+      "programme_bootstrap_interval": [
+        -0.024844617474052574,
+        0.05569421532511201
+      ],
+      "programmes_improved": 10,
+      "programmes": 13
+    },
+    {
+      "from": "sparse8__boost",
+      "to": "all_features__boost",
+      "mae_gain": 0.17823922299268263,
+      "programme_bootstrap_interval": [
+        0.12305864107405684,
+        0.2343474704106314
+      ],
+      "programmes_improved": 13,
+      "programmes": 13
+    }
+  ],
+  "context": {
+    "all_exact_context_groups": 340979,
+    "groups_at_least_10_distinct_cdr3s": 343,
+    "domains_in_these_groups": 6693,
+    "groups_with_multiple_lengths": 82,
+    "median_within_context_length_sd": 0.0,
+    "median_observed_length_span": 0.0,
+    "definition": "Identical full framework sequence and full CDR1/CDR2 strings, with distinct CDR3 sequences after primary collapse. Descriptive sample statistic, not an estimated irreducible prediction bound."
+  },
+  "target_quantiles": {
+    "min": 1.0,
+    "p01": 5.0,
+    "p05": 8.0,
+    "p50": 17.0,
+    "p95": 24.0,
+    "p99": 27.0,
+    "max": 57.0
+  },
+  "extreme_target_count_outside_5_35": 940,
+  "best_sequence_boost": "all_features__boost"
+}

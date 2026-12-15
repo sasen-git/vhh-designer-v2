@@ -1,0 +1,5 @@
+candidate,sequence_verified,IMGT57,sequence_index57,IMGT110,sequence_index110,length,cdr3_length,canonical_Cys_preserved
+5IMM_B_parent,True,R,52,D,102,125,18,True
+5IMM_B_R57G,True,G,52,D,102,125,18,True
+5IMM_B_D110N,True,R,52,N,102,125,18,True
+5IMM_B_R57G_D110N,True,G,52,N,102,125,18,True

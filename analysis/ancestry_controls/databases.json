@@ -1,0 +1,756 @@
+{
+  "date": "2026-11-22",
+  "scope": "Broad checked catalog of dedicated nanobody repositories and relevant general archives; not a claim that every repository worldwide was found. Access routes and metadata checked; bulk sequence archives have not been acquired.",
+  "resources": [
+    {
+      "name": "OAS-nano",
+      "category": "Repertoires",
+      "access": "Free / open data",
+      "url": "https://oas-nano.opig.stats.ox.ac.uk/",
+      "download": "https://oas-nano.opig.stats.ox.ac.uk/search/",
+      "license": "CC BY 4.0",
+      "benefit": "347 downloadable units; 73,063,384 sequence records after provider deduplication, across 17 studies. Nucleotide sequences, V/D/J calls, alternative calls, subject and primer metadata.",
+      "overlap": "12 studies absent from our current seven. Five overlap. New accession does not guarantee independent animals or clones.",
+      "priority": "Start here",
+      "sources": [
+        "https://oas-nano.opig.stats.ox.ac.uk/documentation/",
+        "https://doi.org/10.1093/nar/gkag1009"
+      ],
+      "status": "Live catalog saved; 347 download URLs indexed; study overlap checked through ENA",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "INDI2 \u00b7 your Drive folder",
+      "category": "Integrated data",
+      "access": "Free with restrictions",
+      "url": "https://naturalantibody.com/indi2/",
+      "download": "https://drive.google.com/drive/u/0/folders/1fb2PSrkexx4aIThAxL-RiYDt0kwbpqyK",
+      "license": "CC BY-NC 4.0; provider specifies noncommercial organisations and noncommercial research. Commercial use: contact provider; price not published.",
+      "benefit": "Repertoires, patent sequences, structures, therapeutics, GenBank and antigen-binding records. Public release is a subset of the provider\u2019s larger databases.",
+      "overlap": "10 annotated-read BioProject folders: four overlap our data; six are additional here, and all six are also in OAS-nano. Metadata has 11 study rows, including one without an annotated-read folder.",
+      "priority": "Start here",
+      "sources": [
+        "https://naturalantibody.com/indi2/",
+        "https://drive.google.com/file/d/1ee1SdTTkRutKMAFg6zbBrcjIeN8BrA3O/view"
+      ],
+      "status": "Drive access verified; study metadata downloaded; sequence folders listed",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "PLAbDab-nano",
+      "category": "Curated sequences",
+      "access": "Free / terms to check",
+      "url": "https://opig.stats.ox.ac.uk/webapps/plabdab-nano/",
+      "download": "https://opig.stats.ox.ac.uk/webapps/plabdab-nano/static/downloads/vhh_sequences.csv.gz",
+      "license": "Free public download; confirm database reuse terms separately from the paper\u2019s license.",
+      "benefit": "VHH-only download plus separate VNAR data. Source-linked patent and literature sequences; precomputed models are predictions.",
+      "overlap": "Overlaps INDI, PDB and literature. Better identity curation is valuable, but repository names are not independent replications.",
+      "priority": "Start here",
+      "sources": [
+        "https://opig.stats.ox.ac.uk/webapps/plabdab-nano/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "SAbDab2 / SAbDab2-nano",
+      "category": "Structures",
+      "access": "Free / open data",
+      "url": "https://sabdab.opig.stats.ox.ac.uk/",
+      "download": "https://sabdab.opig.stats.ox.ac.uk/api/openapi.json",
+      "license": "API declares CC BY 4.0.",
+      "benefit": "Experimental antibody structures, numbering, antigen and quality metadata. Filter single-domain heavy-chain constructs; audit VHH identity.",
+      "overlap": "PDB-derived; overlaps AVIDbase, SNAC-DB and INDI structures. Cluster sequences and respect predictor training dates.",
+      "priority": "Start here",
+      "sources": [
+        "https://sabdab.opig.stats.ox.ac.uk/api/openapi.json",
+        "https://doi.org/10.1093/nar/gkag1091"
+      ],
+      "status": "Live API schema and license checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "AVIDbase",
+      "category": "Structures",
+      "access": "Free / open data",
+      "url": "https://github.com/Novartis/AVIDbase",
+      "download": "https://zenodo.org/records/21675248",
+      "license": "Dataset CC BY 4.0 (Zenodo metadata).",
+      "benefit": "Curated biological VHH\u2013antigen interfaces; distinguishes missing density, non-protein contacts and redundant interfaces.",
+      "overlap": "Derived from SAbDab/PDB. Excellent structural annotation, not an independent repertoire.",
+      "priority": "Start here",
+      "sources": [
+        "https://github.com/Novartis/AVIDbase",
+        "https://zenodo.org/records/21675248"
+      ],
+      "status": "Latest Zenodo release checked; workbook ~0.9 MB, structure archive ~373 MB",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "NbThermo",
+      "category": "Measured properties",
+      "access": "Free / terms to check",
+      "url": "https://valdes-tresanco-ms.github.io/NbThermo/",
+      "download": "https://github.com/Valdes-Tresanco-MS/NbThermo",
+      "license": "Public site/repository; explicit dataset reuse license not found in the repository root.",
+      "benefit": "Manually curated nanobody melting-temperature measurements; publication reported 564 nanobodies. Preserve assay conditions and original studies.",
+      "overlap": "Substantial overlap with NanoMelt. Do not combine reported sizes as independent measurements.",
+      "priority": "Start here",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/37042467/",
+        "https://github.com/Valdes-Tresanco-MS/NbThermo"
+      ],
+      "status": "Site and public source repository accessible",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "NanoMelt dataset",
+      "category": "Measured properties",
+      "access": "Free / terms to check",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11730357/",
+      "download": "https://gitlab.developers.cam.ac.uk/ch/sormanni/nanomelt",
+      "license": "Paper/data described as freely available; article CC BY 4.0. Verify repository terms before redistribution or model use.",
+      "benefit": "640 distinct-sequence apparent melting-temperature measurements, including 129 new measurements. Paper supplements offer an alternate access route.",
+      "overlap": "Combines NbThermo and other studies; hold out entire source studies and mutation families.",
+      "priority": "Start here",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11730357/"
+      ],
+      "status": "Primary paper verified; GitLab returned 403 to this research tool; not downloaded",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "TNP experimental panel",
+      "category": "Measured properties",
+      "access": "Free / partial sequences",
+      "url": "https://tnp.opig.stats.ox.ac.uk/",
+      "download": "https://github.com/oxpig/TNP",
+      "license": "Public experimental tables; some sequences are proprietary, so not all assays can be joined to sequence.",
+      "benefit": "108 assayed VHHs include 36 clinical-stage and 72 proprietary candidates. Assays cover several developability properties; constructs were IgG fusions.",
+      "overlap": "Clinical sequences overlap Thera-SAbDab. Predicted descriptor collections are not new experimental measurements.",
+      "priority": "Start here",
+      "sources": [
+        "https://tnp.opig.stats.ox.ac.uk/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12963540/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "NanoSaurus",
+      "category": "Curated sequences",
+      "access": "Free / terms to check",
+      "url": "https://nanosaurus.org/",
+      "download": "https://nanosaurus.org/",
+      "license": "Public open-access knowledge base; bulk export/API and redistribution terms not verified. ORCID authentication is used for contributor access.",
+      "benefit": "Direct deposition and curation of characterized single-domain antibodies.",
+      "overlap": "Potentially new paper/lab entries; inspect accession and publication overlap.",
+      "priority": "Useful",
+      "sources": [
+        "https://nanosaurus.org/",
+        "https://nanosaurus.org/policy"
+      ],
+      "status": "Search page found; bulk acquisition not verified",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "NanoLAS 2.0",
+      "category": "Integrated data",
+      "access": "Free / terms to check",
+      "url": "https://www.nanolas2.online/",
+      "download": "https://www.nanolas2.online/download",
+      "license": "Public download links; explicit data license not verified.",
+      "benefit": "Current download page lists a 30,667-sequence workbook plus structure, binding-site and active-residue tables.",
+      "overlap": "Aggregates INDI, SAbDab, PDB and sdAb-DB. Predictions and duplicate source records must remain separate.",
+      "priority": "Useful",
+      "sources": [
+        "https://www.nanolas2.online/download",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10833066/"
+      ],
+      "status": "Live download page and its five public file links inspected",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "SNAC-DB",
+      "category": "Structures",
+      "access": "Free with restrictions",
+      "url": "https://github.com/Sanofi-Public/SNAC-DB",
+      "download": "https://zenodo.org/records/18378437",
+      "license": "Custom academic/nonprofit, noncommercial license. Explicitly reserves other rights including text/data mining and AI training. Commercial use requires contact; no published price.",
+      "benefit": "Curated antibody and VHH complexes with biological-interface versus crystal-contact treatment.",
+      "overlap": "PDB-derived. Treat as alternative structural curation, not additional independent sequences.",
+      "priority": "Useful",
+      "sources": [
+        "https://github.com/Sanofi-Public/SNAC-DB/blob/main/LICENSE.txt",
+        "https://zenodo.org/records/18378437"
+      ],
+      "status": "Release and bundled license checked; ~11.1 GB archive not downloaded",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "Thera-SAbDab",
+      "category": "Therapeutics",
+      "access": "Free / terms to check",
+      "url": "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/search/",
+      "download": "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/search/",
+      "license": "Public search and therapeutic listing; check current download terms.",
+      "benefit": "Publicly sequenced antibody and single-domain therapeutics linked to structures and development metadata.",
+      "overlap": "Overlaps TNP and INDI therapeutic sequences. Clinical status is a selected outcome, not a folding assay.",
+      "priority": "Useful",
+      "sources": [
+        "https://opig.stats.ox.ac.uk/webapps/sabdab-sabpred/therasabdab/search/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "CoV-AbDab",
+      "category": "Curated sequences",
+      "access": "Free / open data",
+      "url": "https://opig.stats.ox.ac.uk/webapps/covabdab/",
+      "download": "https://opig.stats.ox.ac.uk/webapps/covabdab/",
+      "license": "CC BY 4.0.",
+      "benefit": "Antibody and single-domain sequences with coronavirus binding annotations; filter the VHH subset. Page snapshot last updated February 2024.",
+      "overlap": "Target-selected repertoire; overlaps PLAbDab, patents and structures.",
+      "priority": "Useful",
+      "sources": [
+        "https://opig.stats.ox.ac.uk/webapps/covabdab/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "ABCD / Expasy",
+      "category": "Curated sequences",
+      "access": "Free / terms to check",
+      "url": "https://web.expasy.org/abcd/",
+      "download": "https://web.expasy.org/abcd/",
+      "license": "Public search; bulk export and dataset reuse terms not verified.",
+      "benefit": "Curated, sequence-defined antibody identities and target links; includes nanobody searches.",
+      "overlap": "Broader antibody database, not VHH-only. Source overlap with publications/PDB must be resolved.",
+      "priority": "Useful",
+      "sources": [
+        "https://web.expasy.org/abcd/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "MO-IISA species-curated dataset",
+      "category": "Curated sequences",
+      "access": "Free / terms to check",
+      "url": "https://github.com/Javiersp4/MO-IISA",
+      "download": "https://github.com/Javiersp4/MO-IISA",
+      "license": "Public data repository cited by primary paper; verify dataset-specific license.",
+      "benefit": "2,053 curated single-domain antibodies with species and antigen context in the publication.",
+      "overlap": "Recuration of existing databases; not 2,053 independent new discoveries.",
+      "priority": "Useful",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12729405/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "ANDD unified antibody/nanobody dataset",
+      "category": "Integrated data",
+      "access": "Free / terms to check",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932709/",
+      "download": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932709/",
+      "license": "Open primary paper with data availability links; inherited source licenses require checking.",
+      "benefit": "Harmonized sequence, structure and affinity compilation; useful for schema comparison.",
+      "overlap": "Aggregates existing databases. Count underlying publications, molecules and experiments instead of aggregate rows.",
+      "priority": "Secondary",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12932709/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "sdAb-DB",
+      "category": "Curated sequences",
+      "access": "Availability unresolved",
+      "url": "https://www.sdab-db.ca/",
+      "download": "https://pubs.acs.org/doi/10.1021/acssynbio.8b00407",
+      "license": "Historically free; current host and terms could not be verified.",
+      "benefit": "Older single-domain antibody sequences and characterization; paper describes FASTA export.",
+      "overlap": "Much already incorporated in newer databases. Reverse-translated DNA is synthetic, not native germline evidence.",
+      "priority": "Secondary",
+      "sources": [
+        "https://pubs.acs.org/doi/10.1021/acssynbio.8b00407"
+      ],
+      "status": "Current website failed from these tools; primary paper accessible",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "iCAN",
+      "category": "Curated sequences",
+      "access": "Availability unresolved",
+      "url": "http://ican.ils.seu.edu.cn/",
+      "download": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5646159/",
+      "license": "Historically freely accessible; current service/license unresolved.",
+      "benefit": "Early patent/literature nanobody collection, with antigen and sequence search.",
+      "overlap": "Older collection is likely largely represented in newer resources.",
+      "priority": "Secondary",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5646159/"
+      ],
+      "status": "Current host connection failed; paper and historical access route verified",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "IMGT reference directories",
+      "category": "Germline references",
+      "access": "Free / open data",
+      "url": "https://www.imgt.org/vquest/refseqh.html",
+      "download": "https://www.imgt.org/download/V-QUEST/IMGT_V-QUEST_reference_directory/",
+      "license": "Current terms: data/metadata CC BY 4.0 for public and private users; tools/services have separate conditions.",
+      "benefit": "V/D/J references for ancestry assignment. Current camelid species coverage remains incomplete.",
+      "overlap": "Reference sequences are not independent repertoire observations. Critical to improve germline controls.",
+      "priority": "Start here",
+      "sources": [
+        "https://www.imgt.org/about/termsofuse.php",
+        "https://oas-nano.opig.stats.ox.ac.uk/documentation/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "ENA / SRA / DDBJ raw archives",
+      "category": "Repertoires",
+      "access": "Free / public archive",
+      "url": "https://www.ebi.ac.uk/ena/browser/home",
+      "download": "https://www.ncbi.nlm.nih.gov/sra",
+      "license": "Public sequencing access; retain accession provenance and record-level conditions.",
+      "benefit": "Native nucleotide reads with study, sample, experiment and run metadata. Best route for donor-aware reanalysis where annotations exist.",
+      "overlap": "These archives share underlying submissions. A sequencing run is not necessarily a distinct donor.",
+      "priority": "Start here",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/sra/docs/submitmeta/",
+        "https://www.ebi.ac.uk/ena/browser/home"
+      ],
+      "status": "ENA metadata queried for every accessioned OAS-nano study",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "GenBank / NCBI Protein",
+      "category": "Curated sequences",
+      "access": "Free / public archive",
+      "url": "https://www.ncbi.nlm.nih.gov/genbank/",
+      "download": "https://www.ncbi.nlm.nih.gov/genbank/",
+      "license": "NCBI places no restrictions on GenBank data distribution; submitter intellectual-property claims may remain.",
+      "benefit": "Original sequence accession and nucleotide provenance; targeted VHH searches need identity verification.",
+      "overlap": "Substantial overlap with INDI and PLAbDab. Shares submissions with ENA/DDBJ.",
+      "priority": "Useful",
+      "sources": [
+        "https://www.ncbi.nlm.nih.gov/genbank/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "RCSB / wwPDB",
+      "category": "Structures",
+      "access": "Free / open data",
+      "url": "https://www.rcsb.org/",
+      "download": "https://www.rcsb.org/docs/programmatic-access/file-download-services",
+      "license": "PDB archive files and RCSB API data: CC0.",
+      "benefit": "Original experimental structures, coordinates and quality reports; source for structural benchmark extensions.",
+      "overlap": "All PDB-derived nanobody databases overlap here; engineered constructs and resolved successes are selected samples.",
+      "priority": "Start here",
+      "sources": [
+        "https://www.rcsb.org/pages/usage-policy"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "UniProt",
+      "category": "Curated sequences",
+      "access": "Free / public archive",
+      "url": "https://www.uniprot.org/",
+      "download": "https://www.uniprot.org/help/api_queries",
+      "license": "Public protein-sequence access; consult current UniProt license page for redistribution.",
+      "benefit": "Protein identifiers, species and literature cross-references; not a complete nanobody repertoire.",
+      "overlap": "Often mirrors source submissions already indexed elsewhere.",
+      "priority": "Secondary",
+      "sources": [
+        "https://www.uniprot.org/help/license"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "Zenodo / BioStudies",
+      "category": "Study deposits",
+      "access": "Free / record-specific terms",
+      "url": "https://zenodo.org/",
+      "download": "https://www.ebi.ac.uk/biostudies/",
+      "license": "Each record has its own license and file access status.",
+      "benefit": "Author-deposited data, supplements and raw measurements that may be missing from curated nanobody databases.",
+      "overlap": "An archive is a host, not a new independent dataset. Match DOI, study and sequence identities.",
+      "priority": "Useful",
+      "sources": [
+        "https://www.ebi.ac.uk/biostudies/",
+        "https://zenodo.org/records/21675248"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "MaveDB",
+      "category": "Measured properties",
+      "access": "Free / record-specific terms",
+      "url": "https://www.mavedb.org/",
+      "download": "https://www.mavedb.org/docs/mavedb/finding-data/downloading.html",
+      "license": "Public score-set downloads; inspect individual dataset license.",
+      "benefit": "Mutation-effect archive and bulk metadata. Useful for future mutation-response evidence.",
+      "overlap": "No specific VHH score set was verified in this search; do not count it as acquired nanobody data.",
+      "priority": "Secondary",
+      "sources": [
+        "https://www.mavedb.org/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "NaturalAntibody ASD",
+      "category": "Measured properties",
+      "access": "Free with restrictions",
+      "url": "https://naturalantibody.com/asd/",
+      "download": "https://naturalantibody.com/asd/",
+      "license": "CC BY-NC 4.0; noncommercial organisations/research. Commercial access by agreement; price not published.",
+      "benefit": "Antibody\u2013antigen measurements; VHH records form a subset. INDI2 contains a VHH-selected slice.",
+      "overlap": "Underlying datasets and source papers overlap. The full ASD is not all VHH and not all stability measurements.",
+      "priority": "Useful",
+      "sources": [
+        "https://naturalantibody.com/asd/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "NaturalAntibody NAStructuralDB",
+      "category": "Structures",
+      "access": "Free with restrictions",
+      "url": "https://naturalantibody.com/na-structural/",
+      "download": "https://naturalantibody.com/na-structural/",
+      "license": "Free for noncommercial organisations and purposes; commercial access requires provider agreement.",
+      "benefit": "Bound and unbound antibody/VHH structure curation. VHH subset available in the supplied INDI2 folder.",
+      "overlap": "PDB-derived and overlaps the INDI2 structural release.",
+      "priority": "Secondary",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12973472/"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    },
+    {
+      "name": "abYsis on-premises platform",
+      "category": "Commercial tools",
+      "access": "Commercial / quote needed",
+      "url": "https://info.abysis.org/",
+      "download": "https://info.abysis.org/docs/abYsis%20-%20Install%20Guide.pdf",
+      "license": "Installation requires a license key; current price and entitlement not verified.",
+      "benefit": "Integrated antibody sequence/structure analysis software. Evaluate only if its workflow offers something the free data stack lacks.",
+      "overlap": "A software platform, not a verified source of unique VHH repertoire data.",
+      "priority": "Secondary",
+      "sources": [
+        "https://info.abysis.org/",
+        "https://info.abysis.org/docs/abYsis%20-%20Install%20Guide.pdf"
+      ],
+      "status": "Public page checked",
+      "checked": "2026-11-22"
+    }
+  ],
+  "study_overlap": {
+    "oas_studies": 17,
+    "oas_new_studies": 12,
+    "indi2_read_studies": [
+      "PRJNA830746",
+      "PRJNA814713",
+      "PRJNA638614",
+      "PRJNA756264",
+      "PRJNA321369",
+      "PRJEB7678",
+      "PRJNA1066481",
+      "PRJDB7792",
+      "PRJDB11899",
+      "PRJDB13473"
+    ],
+    "indi2_new_studies": [
+      "PRJDB11899",
+      "PRJDB13473",
+      "PRJNA1066481",
+      "PRJNA756264",
+      "PRJNA814713",
+      "PRJNA830746"
+    ],
+    "indi2_overlap": [
+      "PRJDB7792",
+      "PRJEB7678",
+      "PRJNA321369",
+      "PRJNA638614"
+    ],
+    "note": "Novel accession labels are candidates for independent validation, not a verified count of independent donors."
+  },
+  "study_catalog": [
+    {
+      "name": "Chen_2021",
+      "run": "SRR15527222",
+      "ena": [
+        {
+          "run_accession": "SRR15527222",
+          "study_accession": "PRJNA756264",
+          "secondary_study_accession": "SRP333334",
+          "scientific_name": "Lama glama",
+          "study_title": "A cell-free nanobody engineering platform rapidly generates SARS-CoV-2 neutralizing nanobodies",
+          "sample_accession": "SAMN20862238"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Dietrich_2022",
+      "run": "ERR14275149",
+      "ena": [
+        {
+          "run_accession": "ERR14275149",
+          "study_accession": "PRJEB85614",
+          "secondary_study_accession": "ERP168989",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Next-Generation Sequencing of phage display panning outputs to find nanobodies against domains 13 and 14 of Pfs230",
+          "sample_accession": "SAMEA117661313"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Dizicheh_2023",
+      "run": "SRR24939906",
+      "ena": [
+        {
+          "run_accession": "SRR24939906",
+          "study_accession": "PRJNA984324",
+          "secondary_study_accession": "SRP444223",
+          "scientific_name": "Lama glama",
+          "study_title": "Llama VHH immune repertoire",
+          "sample_accession": "SAMN35764433"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Hanke_2020",
+      "run": "SRR11974622",
+      "ena": [
+        {
+          "run_accession": "SRR11974622",
+          "study_accession": "PRJNA638614",
+          "secondary_study_accession": "SRP266774",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Alpaca nanobodies against SARS-CoV-2: Tyson",
+          "sample_accession": "SAMN15198417"
+        }
+      ],
+      "overlap_current": true
+    },
+    {
+      "name": "Hanke_2022",
+      "run": "SRR18293077",
+      "ena": [
+        {
+          "run_accession": "SRR18293077",
+          "study_accession": "PRJNA814713",
+          "secondary_study_accession": "SRP363481",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Multivariate mining of an alpaca immune repertoire identifies potent cross-neutralizing SARS-CoV-2 nanobodies",
+          "sample_accession": "SAMN26565337"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Khilji_2022",
+      "run": "SRR18887216",
+      "ena": [
+        {
+          "run_accession": "SRR18887216",
+          "study_accession": "PRJNA830746",
+          "secondary_study_accession": "SRP371700",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Alpaca VHH library",
+          "sample_accession": "SAMN27737834"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Kropivsek_2026",
+      "run": null,
+      "archive": "https://doi.org/10.5281/zenodo.18679417",
+      "overlap_current": false
+    },
+    {
+      "name": "Li_2016",
+      "run": "SRR3544218",
+      "ena": [
+        {
+          "run_accession": "SRR3544218",
+          "study_accession": "PRJNA321369",
+          "secondary_study_accession": "SRP075395",
+          "scientific_name": "Camelus bactrianus",
+          "study_title": "Camelus bactrianus",
+          "sample_accession": "SAMN04992859"
+        }
+      ],
+      "overlap_current": true
+    },
+    {
+      "name": "Lyons_2026",
+      "run": "ERR14868975",
+      "ena": [
+        {
+          "run_accession": "ERR14868975",
+          "study_accession": "PRJEB88774",
+          "secondary_study_accession": "ERP171836",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Pfs48/45 nanobodies",
+          "sample_accession": "SAMEA118017750"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Ma_2023",
+      "run": "SRR27638441",
+      "ena": [
+        {
+          "run_accession": "SRR27638441",
+          "study_accession": "PRJNA1066481",
+          "secondary_study_accession": "SRP484614",
+          "scientific_name": "Camelus bactrianus",
+          "study_title": "Screening and Preliminary Identification of Inhibin alpha Subunit-Specific Nanobodies Through High-Throughput Sequencing Combined with Mass Spectrometry",
+          "sample_accession": "SAMN39488830"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Matsuda_2024",
+      "run": "DRR305352",
+      "ena": [
+        {
+          "run_accession": "DRR305352",
+          "study_accession": "PRJDB11899",
+          "secondary_study_accession": "DRP007442",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "VHH repertoire of immunized alpaca",
+          "sample_accession": "SAMD00387608"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "McCoy_2014",
+      "run": "ERR668430",
+      "ena": [
+        {
+          "run_accession": "ERR668430",
+          "study_accession": "PRJEB7678",
+          "secondary_study_accession": "ERP008612",
+          "scientific_name": "Lama glama",
+          "study_title": "Molecular_evolution_of_broadly_neutralizing_llama_antibodies_to_the_CD4_binding_site_of_HIV_1",
+          "sample_accession": "SAMEA3110673"
+        }
+      ],
+      "overlap_current": true
+    },
+    {
+      "name": "Rafique_2019",
+      "run": "DRR163245",
+      "ena": [
+        {
+          "run_accession": "DRR163245",
+          "study_accession": "PRJDB7792",
+          "secondary_study_accession": "DRP004686",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Isolation and characterization of Fab-specific Alpaca VHH for affinity purification",
+          "sample_accession": "SAMD00155278"
+        }
+      ],
+      "overlap_current": true
+    },
+    {
+      "name": "Rafique_2023",
+      "run": "DRR378864",
+      "ena": [
+        {
+          "run_accession": "DRR378864",
+          "study_accession": "PRJDB13473",
+          "secondary_study_accession": "DRP008612",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "A strategy for searching tumor-specific VHH antibodies derived through phage display library combined with high throughput sequencing",
+          "sample_accession": "SAMD00467676"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Tu_2020",
+      "run": "SRR12104911",
+      "ena": [
+        {
+          "run_accession": "SRR12104911",
+          "study_accession": "PRJNA642677",
+          "secondary_study_accession": "SRP269112",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "VHH Repertoire in Alpaca",
+          "sample_accession": "SAMN15395819"
+        }
+      ],
+      "overlap_current": true
+    },
+    {
+      "name": "Wang_2024",
+      "run": "SRR30246842",
+      "ena": [
+        {
+          "run_accession": "SRR30246842",
+          "study_accession": "PRJNA1148326",
+          "secondary_study_accession": "SRP526500",
+          "scientific_name": "Vicugna pacos",
+          "study_title": "Distinct types of VHHs in Alpaca",
+          "sample_accession": "SAMN43195560"
+        }
+      ],
+      "overlap_current": false
+    },
+    {
+      "name": "Zhang_2025",
+      "run": "SRR34534802",
+      "ena": [
+        {
+          "run_accession": "SRR34534802",
+          "study_accession": "PRJNA1291406",
+          "secondary_study_accession": "SRP600768",
+          "scientific_name": "Lama glama",
+          "study_title": "Comparative analysis of CDR3 lengthdependent patterns in VHHs",
+          "sample_accession": "SAMN49963884"
+        }
+      ],
+      "overlap_current": false
+    }
+  ],
+  "downloads": [
+    {
+      "name": "OAS-nano \u00b7 347 units, study labels and download URLs",
+      "url": "oas_nano_download_manifest.csv"
+    },
+    {
+      "name": "INDI2 \u00b7 observed sequence-folder inventory",
+      "url": "indi2_folder_inventory.json"
+    }
+  ]
+}

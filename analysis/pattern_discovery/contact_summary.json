@@ -1,0 +1,506 @@
+{
+  "unique_experimental_sequences": 32,
+  "pdb_ids": [
+    "7ANQ",
+    "7APJ",
+    "7AR0",
+    "7DJX",
+    "7E53",
+    "7F07",
+    "7F1G",
+    "7FAU",
+    "7NDF",
+    "7NFQ",
+    "7NFR",
+    "7NP9",
+    "7O06",
+    "7O0S",
+    "7OLZ",
+    "7OM5",
+    "7OMN",
+    "7OMT",
+    "7ON5",
+    "7Q6C",
+    "7R20",
+    "7R63",
+    "7R73",
+    "7RG7",
+    "7S7R",
+    "7VFA",
+    "7VFB",
+    "7VNB",
+    "7W1S",
+    "7ZMV",
+    "7ZXU",
+    "8CWU"
+  ],
+  "metric": "minimum observed heavy-atom distance <=4.5 A; ignore immediate sequence neighbors when interpreting nonlocal contacts",
+  "cdr3_framework_contacts": [
+    {
+      "position": 1,
+      "observed": 23,
+      "fraction_within_4p5A": 0.391304347826087
+    },
+    {
+      "position": 2,
+      "observed": 29,
+      "fraction_within_4p5A": 0.8620689655172413
+    },
+    {
+      "position": 3,
+      "observed": 31,
+      "fraction_within_4p5A": 0.12903225806451613
+    },
+    {
+      "position": 4,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 5,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 6,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 7,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 8,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 9,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 10,
+      "observed": 0,
+      "fraction_within_4p5A": null
+    },
+    {
+      "position": 11,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 12,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 13,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 14,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 15,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 16,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 17,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 18,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 19,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 20,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 21,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 22,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 23,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 24,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 25,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0625
+    },
+    {
+      "position": 26,
+      "observed": 32,
+      "fraction_within_4p5A": 0.03125
+    },
+    {
+      "position": 39,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 40,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 41,
+      "observed": 32,
+      "fraction_within_4p5A": 0.03125
+    },
+    {
+      "position": 42,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 43,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 44,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 45,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 46,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 47,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 48,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 49,
+      "observed": 32,
+      "fraction_within_4p5A": 0.09375
+    },
+    {
+      "position": 50,
+      "observed": 32,
+      "fraction_within_4p5A": 0.40625
+    },
+    {
+      "position": 51,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0625
+    },
+    {
+      "position": 52,
+      "observed": 32,
+      "fraction_within_4p5A": 0.65625
+    },
+    {
+      "position": 53,
+      "observed": 32,
+      "fraction_within_4p5A": 0.09375
+    },
+    {
+      "position": 54,
+      "observed": 32,
+      "fraction_within_4p5A": 0.09375
+    },
+    {
+      "position": 55,
+      "observed": 32,
+      "fraction_within_4p5A": 0.6875
+    },
+    {
+      "position": 66,
+      "observed": 32,
+      "fraction_within_4p5A": 0.46875
+    },
+    {
+      "position": 67,
+      "observed": 32,
+      "fraction_within_4p5A": 0.125
+    },
+    {
+      "position": 68,
+      "observed": 32,
+      "fraction_within_4p5A": 0.09375
+    },
+    {
+      "position": 69,
+      "observed": 32,
+      "fraction_within_4p5A": 0.03125
+    },
+    {
+      "position": 70,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 71,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 72,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 73,
+      "observed": 0,
+      "fraction_within_4p5A": null
+    },
+    {
+      "position": 74,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 75,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 76,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 77,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 78,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 79,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 80,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 81,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 82,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 83,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 84,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 85,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 86,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 87,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 88,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 89,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 90,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 91,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 92,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 93,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 94,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 95,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 96,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 97,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 98,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 99,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 100,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 101,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 102,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 103,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 104,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 118,
+      "observed": 32,
+      "fraction_within_4p5A": 1.0
+    },
+    {
+      "position": 119,
+      "observed": 32,
+      "fraction_within_4p5A": 0.46875
+    },
+    {
+      "position": 120,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 121,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 122,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 123,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 124,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 125,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 126,
+      "observed": 32,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 127,
+      "observed": 31,
+      "fraction_within_4p5A": 0.0
+    },
+    {
+      "position": 128,
+      "observed": 26,
+      "fraction_within_4p5A": 0.0
+    }
+  ],
+  "limitations": "Selected small bound-structure set. Contact supports physical plausibility but does not prove epistasis or favorable mutation effects."
+}

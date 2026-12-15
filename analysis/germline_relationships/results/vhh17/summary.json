@@ -1,0 +1,57 @@
+{
+  "reference_count": 17,
+  "occupied_columns": 96,
+  "invariant_columns": 65,
+  "variable_columns": 31,
+  "pair_count": 136,
+  "pair_identity_min": 0.7916666666666666,
+  "pair_identity_median": 0.8645833333333334,
+  "pair_identity_max": 0.9895833333333334,
+  "tetrad_counts": {
+    "FERF": 4,
+    "YQRL": 2,
+    "YERL": 3,
+    "FERG": 6,
+    "VERL": 1,
+    "FERW": 1
+  },
+  "variable_columns_by_region": {
+    "FR1": 6,
+    "CDR1": 6,
+    "FR2": 7,
+    "CDR2": 4,
+    "FR3": 8
+  },
+  "closest_pairs": [
+    {
+      "a": "IGHV3S61*01",
+      "b": "IGHV3S62*01",
+      "compared": 96,
+      "matches": 95,
+      "identity": 0.9895833333333334,
+      "changes": [
+        {
+          "position": 99,
+          "region": "FR3",
+          "a": "T",
+          "b": "P"
+        }
+      ]
+    },
+    {
+      "a": "IGHV3S61*01",
+      "b": "IGHV3S63*01",
+      "compared": 96,
+      "matches": 95,
+      "identity": 0.9895833333333334,
+      "changes": [
+        {
+          "position": 15,
+          "region": "FR1",
+          "a": "P",
+          "b": "A"
+        }
+      ]
+    }
+  ]
+}

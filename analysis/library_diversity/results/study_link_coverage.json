@@ -1,0 +1,163 @@
+{
+  "unique_complete_sequences_with_ngs_project": 38361789,
+  "sequence_project_links": 38412665,
+  "project_groups": 19,
+  "unique_complete_sequences_without_ngs_project": 147639,
+  "fraction_with_ngs_project": 0.9961661596220022,
+  "project_count_histogram": [
+    {
+      "projects": 1,
+      "unique_complete_sequences": 38310913
+    },
+    {
+      "projects": 2,
+      "unique_complete_sequences": 50876
+    }
+  ],
+  "unique_complete_sequences_in_multiple_projects": 50876,
+  "multi_project_pairs": [
+    {
+      "projects": [
+        "PRJNA638614",
+        "PRJNA814713"
+      ],
+      "shared_databases": true,
+      "unique_sequences": 33894
+    },
+    {
+      "projects": [
+        "PRJNA638614",
+        "PRJNA814713"
+      ],
+      "shared_databases": false,
+      "unique_sequences": 10157
+    },
+    {
+      "projects": [
+        "PRJNA1148326",
+        "PRJNA1291406"
+      ],
+      "shared_databases": false,
+      "unique_sequences": 5505
+    },
+    {
+      "projects": [
+        "PRJDB11899",
+        "PRJDB13473"
+      ],
+      "shared_databases": true,
+      "unique_sequences": 860
+    },
+    {
+      "projects": [
+        "PRJDB11899",
+        "PRJDB13473"
+      ],
+      "shared_databases": false,
+      "unique_sequences": 450
+    },
+    {
+      "projects": [
+        "PRJDB11899",
+        "PRJDB7792"
+      ],
+      "shared_databases": true,
+      "unique_sequences": 5
+    },
+    {
+      "projects": [
+        "PRJDB11899",
+        "PRJDB7792"
+      ],
+      "shared_databases": false,
+      "unique_sequences": 4
+    },
+    {
+      "projects": [
+        "PRJEB7678",
+        "PRJNA1291406"
+      ],
+      "shared_databases": true,
+      "unique_sequences": 1
+    }
+  ],
+  "sequences_shared_across_databases_and_projects": 34760,
+  "project_sequence_counts": [
+    {
+      "study": "PRJNA1148326",
+      "unique_complete_sequences": 14254628
+    },
+    {
+      "study": "PRJNA1291406",
+      "unique_complete_sequences": 9015366
+    },
+    {
+      "study": "PRJNA642677",
+      "unique_complete_sequences": 3432280
+    },
+    {
+      "study": "PRJDB11899",
+      "unique_complete_sequences": 2801583
+    },
+    {
+      "study": "PRJEB7678",
+      "unique_complete_sequences": 2752565
+    },
+    {
+      "study": "PRJNA814713",
+      "unique_complete_sequences": 2110103
+    },
+    {
+      "study": "PRJNA638614",
+      "unique_complete_sequences": 1908345
+    },
+    {
+      "study": "https://doi.org/10.5281/zenodo.18679417",
+      "unique_complete_sequences": 1604481
+    },
+    {
+      "study": "PRJDB13473",
+      "unique_complete_sequences": 299330
+    },
+    {
+      "study": "PRJNA756264",
+      "unique_complete_sequences": 59524
+    },
+    {
+      "study": "PRJEB25673",
+      "unique_complete_sequences": 49229
+    },
+    {
+      "study": "PRJNA321369",
+      "unique_complete_sequences": 47210
+    },
+    {
+      "study": "PRJNA1066481",
+      "unique_complete_sequences": 39004
+    },
+    {
+      "study": "PRJNA830746",
+      "unique_complete_sequences": 32802
+    },
+    {
+      "study": "PRJNA984324",
+      "unique_complete_sequences": 5355
+    },
+    {
+      "study": "PRJEB88774",
+      "unique_complete_sequences": 583
+    },
+    {
+      "study": "PRJDB7792",
+      "unique_complete_sequences": 247
+    },
+    {
+      "study": "PRJDB2382",
+      "unique_complete_sequences": 18
+    },
+    {
+      "study": "PRJEB85614",
+      "unique_complete_sequences": 12
+    }
+  ]
+}

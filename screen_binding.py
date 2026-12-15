@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Fold candidate:target complexes on the structure service, then score binding
-locally and rank by paratope quality.
+locally and report contact-location and energy estimates.
 
 This is the closing stage of the pipeline. It replaces three earlier one-off
 screening scripts (per-run candidate screens plus a separate parent-baseline
@@ -14,8 +14,7 @@ input files, so no sequence is ever embedded in source.
         --out-dir results/my_run
 
 `--candidates` is a JSON list of objects with at least ``name`` and
-``sequence``; any other keys (plddt, esm2_loss, patch_score, ...) are carried
-through to the output CSV. Mark the parent/reference molecule with
+``sequence``; any other keys (plddt, esm2_loss, patch_score, ...) are namespaced in the output CSV as input_metadata_json. Mark the parent/reference molecule with
 ``"baseline": true`` so it is labelled in the ranking rather than competing.
 
 `--target` is a FASTA or plain-text file holding the antigen chain.
@@ -43,7 +42,18 @@ import requests
 
 import esmfold_heimdall as EH
 from fold_complex_heimdall import _build_fasta, _submit_complex
-from evaluate_binding_prodigy import score_complex
+
+def result_row(name, metadata, payload, scores):
+    """Keep prior input measurements separate from newly computed outputs."""
+    return {
+        'name': name, 'baseline': bool(metadata.get('baseline', False)),
+        'iptm': payload.get('iptm'), 'complex_plddt': payload.get('complex_plddt'),
+        'dG': scores['ba_val'], 'kd_nM': round(scores['kd_M'] * 1e9, 1),
+        'cdr_frac': scores['cdr_frac'], 'fr2face_frac': scores['fr2face_frac'],
+        'n_contacts': scores['n_contacts'],
+        'input_metadata_json': json.dumps({k: v for k, v in metadata.items()
+            if k not in ('name','sequence','baseline')}, sort_keys=True),
+    }
 
 
 def read_target(path: str) -> str:
@@ -72,8 +82,8 @@ def main() -> int:
     ap.add_argument("--deadline-min", type=float, default=45.0,
                     help="overall wall-clock budget; unfinished jobs are cancelled")
     ap.add_argument("--poll-sec", type=float, default=30.0)
-    ap.add_argument("--rank", default="cdr", choices=("cdr", "dg"),
-                    help="cdr = paratope quality first (default); dg = raw affinity first")
+    ap.add_argument("--rank", default="none", choices=("none", "cdr", "dg"),
+                    help="none = input order; cdr = descriptive CDR contact fraction; dg = estimated binding energy")
     args = ap.parse_args()
 
     target = read_target(args.target)
@@ -127,19 +137,7 @@ def main() -> int:
                     print(f"[screen] SCORING FAILED {name}: {e}", file=sys.stderr)
                     continue
                 m = meta[name]
-                rows.append({
-                    "name": name,
-                    "baseline": bool(m.get("baseline", False)),
-                    "iptm": round(payload.get("iptm") or 0, 3),
-                    "complex_plddt": round(payload.get("complex_plddt") or 0, 3),
-                    "dG": b["ba_val"],
-                    "kd_nM": round(b["kd_M"] * 1e9, 1),
-                    "cdr_frac": b["cdr_frac"],
-                    "fr2face_frac": b["fr2face_frac"],
-                    "n_contacts": b["n_contacts"],
-                    **{k: v for k, v in m.items()
-                       if k not in ("name", "sequence", "baseline")},
-                })
+                rows.append(result_row(name, m, payload, b))
                 print(f"[screen] DONE {name}: CDR%={b['cdr_frac']*100:.0f} "
                       f"FR2%={b['fr2face_frac']*100:.0f} dG={b['ba_val']}", file=sys.stderr)
             elif status in ("FAILURE", "REVOKED"):
@@ -161,8 +159,11 @@ def main() -> int:
     # -- rank, report, persist --------------------------------------------- #
     if args.rank == "cdr":
         rows.sort(key=lambda r: (-r["cdr_frac"], r["dG"]))
-    else:
+    elif args.rank == "dg":
         rows.sort(key=lambda r: r["dG"])
+    else:
+        order = {c["name"]: i for i, c in enumerate(cands)}
+        rows.sort(key=lambda r: order[r["name"]])
 
     out_csv = os.path.join(args.out_dir, "binding_screen.csv")
     cols = list(dict.fromkeys(
@@ -178,7 +179,7 @@ def main() -> int:
     for r in rows:
         tag = f"{r['name'][:29]} *" if r["baseline"] else r["name"][:33]
         print(f"{tag:<34}{r['cdr_frac']*100:>5.0f}%{r['fr2face_frac']*100:>5.0f}%"
-              f"{r['dG']:>8.1f}{r['kd_nM']:>10.1f}{r['iptm']:>7.2f}{r['n_contacts']:>6}")
+              f"{r['dG']:>8.1f}{r['kd_nM']:>10.1f}{(r['iptm'] if r['iptm'] is not None else float('nan')):>7.2f}{r['n_contacts']:>6}")
     if any(r["baseline"] for r in rows):
         print("\n  * = reference baseline. A candidate only counts as an improvement if it "
               "beats\n    the baseline on BOTH paratope quality (CDR%) and affinity (dG).")

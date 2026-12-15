@@ -1,0 +1,6 @@
+{
+  "view_combinations_passed": 560,
+  "missing_data_state_passed": true,
+  "scope": "Source-level render logic only. Exported scientific charts inspected separately.",
+  "browser_preview": "Not performed: the app browser blocks local-file URLs."
+}

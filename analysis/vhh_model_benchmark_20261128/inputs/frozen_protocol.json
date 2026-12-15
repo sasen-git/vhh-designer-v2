@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-11-29T01:49:58.325555+00:00",
+  "sha256": {
+    "PROTOCOL.md": "17c7efacfdc83725fe2bf4a7467502010d2357fad536cc7bd00918309495c150",
+    "inputs/run_cases.json": "02a2a14984e8782c7905322faae5e3c13f71ec53670dd7028b04b047834abc1c",
+    "inputs/run_jobs.json": "a4f92238fbf7f690e56c41925241702a214f39334fb77ced56d1f7fd2b979322",
+    "results/training_audit.csv": "d7a5f4c1801c137c9cc89e6229cc7b77c85b5e835b6e69570f08f283e8bf23a1"
+  }
+}

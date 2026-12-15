@@ -33,6 +33,10 @@ from typing import Dict, List, Any, Optional, Iterable, Tuple
 
 import numpy as np
 
+if __package__ in (None, ""):
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from vhh_designer.schema import SCHEMA_VERSION, ordered_region, family_label
+
 # Optional deps
 try:
     import pandas as pd
@@ -124,7 +128,7 @@ def anarci_imgt_numbering(seqs: List[str], quiet: bool = True, ncpu: Optional[in
     """Run ANARCI and return {IMGT_position:int -> AA:str} for each input sequence.
 
     NOTE: ANARCI's return schema differs slightly across versions; this parser is defensive.
-    We only keep non-insertion IMGT positions as integers.
+    Integer labels and insertion labels are retained in sequence order.
     """
     if not HAVE_ANARCI:
         raise RuntimeError("ANARCI not installed but --use-anarci was requested")
@@ -215,11 +219,9 @@ def anarci_imgt_numbering(seqs: List[str], quiet: bool = True, ncpu: Optional[in
                 # key can be (pos, ins) OR just pos
                 if isinstance(key, tuple) and len(key) == 2:
                     pos, ins = key
-                    # Keep only non-insertion positions
-                    if ins not in ("", " "):
-                        continue
                 else:
                     pos = key
+                    ins = ""
 
                 try:
                     pos_i = int(pos)
@@ -227,7 +229,8 @@ def anarci_imgt_numbering(seqs: List[str], quiet: bool = True, ncpu: Optional[in
                     continue
 
                 if isinstance(aa, str) and aa != "-" and aa != "":
-                    posmap[pos_i] = aa
+                    code = f"{pos_i}{str(ins).strip()}" if str(ins).strip() else pos_i
+                    posmap[code] = aa
 
             if posmap:
                 # Prefer the first non-empty domain (VHHs should be single-domain)
@@ -259,30 +262,11 @@ def safe_str(x: Any) -> str:
 
 
 def slice_region(imgt: Dict[int, str], start: int, end: int) -> str:
-    # inclusive range
-    return "".join(imgt.get(p, "") for p in range(start, end + 1))
+    return ordered_region(imgt, start, end)
 
 
 def compute_hallmarks(imgt: Dict[int, str]) -> str:
     return "".join(imgt.get(p, "") for p in HALLMARK_POSITIONS)
-
-
-def classify_family_from_hallmarks(h: str) -> str:
-    """
-    Very lightweight family labeling used by downstream scripts.
-    You can refine later; this just preserves rough groupings.
-    """
-    # Common patterns seen in your dataset printouts: FERG, FERF, VGLW, YQRL, FERA, YERL, etc.
-    if len(h) != 4 or any(c == "" for c in h):
-        return "unknown"
-    if h.startswith("Y"):
-        # Yxxx are often Y_C2 / Y-related groups
-        return "Y_like"
-    if h[0] == "F" and h[1:3] == "ER":
-        return "F_C2"
-    if h.startswith("VG"):
-        return "VH_like"
-    return "other"
 
 
 def iter_indices(n: int, chunk_size: int) -> Iterable[Tuple[int, int]]:
@@ -415,8 +399,9 @@ def process_npz_shard(
         "fr1","cdr1","fr2","cdr2","fr3","cdr3","fr4",
         "len_v","len_fr1","len_cdr1","len_fr2","len_cdr2","len_fr3","len_cdr3","len_fr4",
         "source_shard",
+        "annotation_schema", "imgt_numbering_json",
     ]
-    imgt_cols: List[str] = []
+    imgt_cols: List[str] = [f"imgt_{p}" for p in range(1, 27)]
     if emit_imgt_fr3fr4:
         imgt_cols += [f"imgt_{p}" for p in range(66, 105)]
         imgt_cols += [f"imgt_{p}" for p in range(118, 129)]
@@ -425,6 +410,7 @@ def process_npz_shard(
     # Always include hallmark columns explicitly for debugging/joins
     imgt_cols += [f"imgt_{p}" for p in HALLMARK_POSITIONS if f"imgt_{p}" not in imgt_cols]
 
+    meta_keys = [k for k in meta_keys if k not in set(core_cols + imgt_cols)]
     output_cols = core_cols + imgt_cols + meta_keys
 
     # Write header now so you can watch files appear immediately
@@ -500,10 +486,14 @@ def process_npz_shard(
 
             h = compute_hallmarks(imgt)
             row["hallmarks"] = h
-            fam = classify_family_from_hallmarks(h)
+            fam = family_label(imgt, seq)
             row["family"] = fam
 
             # per-position IMGT columns
+            row["annotation_schema"] = SCHEMA_VERSION
+            row["imgt_numbering_json"] = json.dumps(list(imgt.items()))
+            for p in range(1, 27):
+                row[f"imgt_{p}"] = imgt.get(p, "")
             for p in HALLMARK_POSITIONS:
                 row[f"imgt_{p}"] = imgt.get(p, "")
             if emit_imgt_fr3fr4:

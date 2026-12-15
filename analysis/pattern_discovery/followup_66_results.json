@@ -1,0 +1,42 @@
+{
+  "target": "IMGT66Y",
+  "status": "Exploratory: target chosen after observing initial heldout results. Reuses those studies, so this is attribution, not independent confirmation.",
+  "models": {
+    "cdr1": {
+      "converged": true,
+      "omitted": "cdr1",
+      "validation": {
+        "PRJNA642677": {
+          "cross_entropy_bits": 0.923976758833879
+        },
+        "PRJEB7678": {
+          "cross_entropy_bits": 0.8084913214694889
+        }
+      }
+    },
+    "cdr2": {
+      "converged": true,
+      "omitted": "cdr2",
+      "validation": {
+        "PRJNA642677": {
+          "cross_entropy_bits": 0.9201367560004141
+        },
+        "PRJEB7678": {
+          "cross_entropy_bits": 0.8340499758480732
+        }
+      }
+    },
+    "cdr3": {
+      "converged": true,
+      "omitted": "cdr3",
+      "validation": {
+        "PRJNA642677": {
+          "cross_entropy_bits": 0.9234335195772652
+        },
+        "PRJEB7678": {
+          "cross_entropy_bits": 0.8067007674404252
+        }
+      }
+    }
+  }
+}

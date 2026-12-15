@@ -1,0 +1,8 @@
+species_call,V_call_reference_species,n
+alpaca,alpaca,31770
+alpaca,dromedary,312
+alpaca|llama,alpaca,3
+domestic_bactrian_camel,alpaca,5948
+domestic_bactrian_camel,dromedary,17621
+llama,alpaca,16623
+llama,dromedary,2099

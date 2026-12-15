@@ -1,0 +1,6 @@
+species,n,metadata_available,unique_unmasked,unique_masked,disjoint_assignments,median_masked_mismatches,strict_provider_calls
+alpaca,129822,129822,95250,67768,7934,9.0,128425
+alpaca|llama,18,18,16,13,0,10.5,0
+domestic_bactrian_camel,43186,43186,15740,14336,1145,12.0,0
+llama,97706,97706,77425,54437,3864,6.0,0
+unknown,82761,0,53847,45116,5260,8.0,0

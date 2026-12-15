@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="refresh" content="0; url=results/report.html">
+  <title>Opening the VHH report</title>
+  <style>
+    body { margin: 0; background: #f8faf7; color: #173444; font: 18px/1.6 system-ui, sans-serif; }
+    main { max-width: 640px; margin: 12vh auto; padding: 28px; }
+    h1 { font-size: 32px; letter-spacing: -.03em; }
+    a { color: #1261c9; text-underline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Opening the complete report…</h1>
+    <p><a id="report-link" href="results/report.html">Open the VHH report, structures and experimental panel</a></p>
+  </main>
+  <script>
+    window.location.replace(new URL('results/report.html', window.location.href));
+  </script>
+</body>
+</html>

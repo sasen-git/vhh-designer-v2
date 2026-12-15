@@ -1,0 +1,8 @@
+{
+  "patterns": 128,
+  "cdr_rows": 384,
+  "annotation_rows": 38509428,
+  "histogram_sums_and_diversity_bounds": true,
+  "study_threshold_monotonicity": true,
+  "global_count_partition": true
+}

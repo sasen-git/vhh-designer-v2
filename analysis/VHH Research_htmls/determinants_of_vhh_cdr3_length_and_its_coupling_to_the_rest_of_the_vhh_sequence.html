@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VHH CDR3 determinants</title>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500&display=swap");
+:root{color-scheme:light;--n-50:#fdfbfa;--n-100:#f5f2ee;--n-200:#eae7e2;--n-400:#b5b2ac;--n-700:#363534;--blue-50:#e9f2fa;--blue-500:#2080d0;--blue-700:#134d7d;--blue-900:#061a2a;--purple-100:#f2ebf8;--purple-500:#bf9ddc;--purple-900:#261f2c;--green-100:#e6fff6;--green-700:#4e987d;--green-900:#1a332a;--orange-100:#fff2ed;--orange-700:#987163;--orange-900:#332621;--red-500:#ca495f;--bg:#faf8f5;--fg:#1d1714;--card:#fff;--muted-fg:#75695e;--border:var(--n-200);--radius:4px;--pill:999px;--sans:'IBM Plex Sans',system-ui,sans-serif;--serif:'IBM Plex Serif',Georgia,serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+html.dark{color-scheme:dark;--n-50:#1f1e1d;--n-100:#2e2c2a;--n-200:#3a3836;--n-400:#6b6862;--n-700:#d6d3ce;--blue-50:#10283b;--blue-500:#4aa3e6;--blue-700:#8fc4ec;--blue-900:#cfe6f7;--purple-100:#2f2638;--purple-500:#c9aee0;--purple-900:#e7daf0;--green-100:#15302a;--green-700:#5fbf9a;--green-900:#a9ead0;--orange-100:#3a2a12;--orange-700:#caa08c;--orange-900:#f0cbba;--red-500:#e06576;--bg:#171615;--fg:#ededec;--card:#242322;--muted-fg:#a3a09a;--border:#3a3836}
+*{box-sizing:border-box}body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--fg);line-height:1.6;font-size:16px}
+a{color:var(--blue-700);text-decoration:none;border-bottom:1px solid var(--blue-50)}a:hover{border-bottom-color:var(--blue-500)}
+.doc{max-width:1100px;margin:0 auto;padding:44px 28px 80px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:48px}
+@media(max-width:900px){.doc{grid-template-columns:1fr}.toc{position:static!important}}
+.toc{position:sticky;top:28px;align-self:start;font-family:var(--mono);font-size:.75rem;line-height:1.7}
+.toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--border)}.toc a{display:block;padding:3px 12px;color:var(--muted-fg);border:none}.toc a:hover{color:var(--fg)}
+.toc__label{text-transform:uppercase;letter-spacing:.06em;color:var(--muted-fg);margin-bottom:10px}
+.article{max-width:72ch;min-width:0}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-700);margin-bottom:12px}
+h1{font-size:2.1rem;line-height:1.15;font-weight:600;letter-spacing:-.02em;margin:0 0 14px}
+.lede{font-family:var(--serif);font-size:1.15rem;line-height:1.55;color:var(--n-700)}
+.meta{font-family:var(--mono);font-size:.75rem;color:var(--muted-fg);margin-top:12px}
+header{padding-bottom:26px;border-bottom:1px solid var(--border);margin-bottom:8px}
+h2{font-size:1.5rem;font-weight:600;margin:44px 0 8px;letter-spacing:-.01em}h2 .n{font-family:var(--mono);font-size:.8rem;color:var(--muted-fg);margin-right:10px}
+h3{font-size:1.1rem;font-weight:500;margin:26px 0 6px}
+.article p,.article li{font-family:var(--serif);font-size:1.03rem;line-height:1.7;color:var(--n-700);margin:0 0 .9em}
+.article ul{padding-left:1.2em;margin:0 0 1em}
+strong{color:var(--fg);font-weight:600}
+code,.mono{font-family:var(--mono);font-size:.88em}
+sup.cite{font-family:var(--mono);font-size:.72em}sup.cite a{border:none}
+.pill{display:inline-flex;font-family:var(--mono);font-size:.72rem;padding:2px 8px;border-radius:var(--pill);white-space:nowrap}
+.p-pub{background:var(--blue-50);color:var(--blue-900)}.p-pass{background:var(--green-100);color:var(--green-900)}.p-warn{background:var(--orange-100);color:var(--orange-900)}.p-ins{background:var(--purple-100);color:var(--purple-900)}
+.callout{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--blue-500);border-radius:var(--radius);padding:18px 22px;margin:20px 0}
+.callout.warn{border-left-color:var(--orange-700)}.callout.ins{border-left-color:var(--purple-500)}
+.callout .l{font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted-fg);margin-bottom:6px}
+.callout p,.callout li{font-size:.98rem}.callout p:last-child,.callout ul:last-child{margin-bottom:0}
+.tw{margin:22px 0;border:1px solid var(--border);border-radius:var(--radius);overflow:auto;background:var(--card)}
+.tw .h{padding:12px 16px;border-bottom:1px solid var(--border);font-family:var(--mono);font-size:.74rem;text-transform:uppercase;letter-spacing:.04em}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.84rem}
+th{font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted-fg);text-align:left;padding:10px 14px;background:var(--n-50);border-bottom:1px solid var(--border)}
+td{padding:10px 14px;border-bottom:1px solid var(--n-100);color:var(--n-700);vertical-align:top}tr:last-child td{border-bottom:none}
+td.num,th.num{text-align:right;font-family:var(--mono)}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:22px 0}
+.k{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+.k b{display:block;font-family:var(--mono);font-size:1.5rem;font-weight:500;color:var(--fg)}.k span{display:block;font-family:var(--mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted-fg);margin-top:8px}.k i{display:block;font-style:normal;font-size:.8rem;color:var(--n-700);margin-top:4px}
+figure{margin:24px 0;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}figure svg{display:block;width:100%;height:auto}
+figcaption{padding:12px 18px;border-top:1px solid var(--border);font-size:.84rem;color:var(--muted-fg)}figcaption b{font-family:var(--mono);color:var(--fg);margin-right:8px;font-size:.74rem}
+.refs{list-style:none;padding:0;margin:12px 0 0;counter-reset:r}.refs li{counter-increment:r;position:relative;padding:11px 0 11px 40px;border-top:1px solid var(--border);font-family:var(--sans);font-size:.84rem;line-height:1.5}
+.refs li:last-child{border-bottom:1px solid var(--border)}.refs li:before{content:counter(r);position:absolute;left:0;top:11px;width:26px;text-align:center;font-family:var(--mono);font-size:.72rem;color:var(--blue-700);background:var(--blue-50);border-radius:var(--pill);padding:1px 0}
+.refs .m{display:block;font-family:var(--mono);font-size:.72rem;color:var(--muted-fg)}
+footer{margin-top:50px;padding-top:18px;border-top:1px solid var(--border);font-family:var(--mono);font-size:.72rem;color:var(--muted-fg)}
+</style></head><body><div class="doc">
+<nav class="toc"><div class="toc__label">Contents</div><ol>
+<li><a href="#abs">Abstract</a></li><li><a href="#kf">Key findings</a></li><li><a href="#meth">Methods</a></li><li><a href="#germ">1 Germline / subfamily</a></li><li><a href="#hall">2 Hallmarks &amp; residue 42</a></li><li><a href="#cys">3 Extra cysteines</a></li><li><a href="#chg">4 Charge &amp; composition</a></li><li><a href="#rank">5 Provisional ranking</a></li><li><a href="#ev">Evidence strength</a></li><li><a href="#lim">Limitations</a></li><li><a href="#refs">References</a></li></ol></nav>
+<article class="article">
+<header><div class="eyebrow">Antibody engineering · Single-domain antibodies</div>
+<h1>What predicts VHH CDR3 length and character from the rest of the sequence?</h1>
+<p class="lede">Across the literature retrieved, V-germline identity is the best-supported predictor of CDR3 length and conformation. It carries the FR2 hallmark class, residue 42, the position of a germline-encoded extra cysteine, and CDR1/CDR2 charge. Charge of CDR3 itself behaves more like a consequence of length than a driver.</p>
+<div class="meta">Retrieved 24 Nov 2026 · PubMed, BenchSci corpus, BenchSci Knowledge Graph, NIH iCite · Prepared by EMET</div>
+<div style="margin-top:14px;display:flex;gap:6px;flex-wrap:wrap"><span class="pill p-pub">Publication</span><span class="pill p-ins">Synthesis</span></div></header>
+
+<section id="abs"><h2><span class="n">00</span>Abstract</h2>
+<div class="callout"><div class="l">Summary</div>
+<p>Alpaca and llama repertoires show V-gene-specific CDR3 length preferences<sup class="cite"><a href="#r1">1</a></sup>, and CDR-H3 conformation (kinked versus extended) tracks V-germline usage<sup class="cite"><a href="#r2">2</a></sup>. Classical VHHs with hallmark residues differ from non-classical VHHs in CDR3 length and net charge<sup class="cite"><a href="#r3">3</a></sup>. Residue 42 (Tyr versus Phe) separates extended from FR2-folded CDR3 loops<sup class="cite"><a href="#r3">3</a></sup>, and long CDR3s co-occur with a germline-encoded extra cysteine pair whose partner position differs by species<sup class="cite"><a href="#r4">4</a></sup><sup class="cite"><a href="#r5">5</a></sup>. Longer CDR3s are more acidic<sup class="cite"><a href="#r1">1</a></sup>. No retrieved study ranked these predictors in one multivariable model, so the ranking in this report is a synthesis of reported effect sizes.</p></div></section>
+
+<section id="kf"><h2><span class="n">01</span>Key findings</h2>
+<div class="kp">
+<div class="k"><b>#1</b><span>Germline identity</span><i>Best-supported predictor; bundles hallmarks, cysteines, CDR1/2 charge</i></div>
+<div class="k"><b>0.53</b><span>CDR3-FR2 distance vs length</span><i>Pearson R = &minus;0.528 in alpaca/llama<sup class="cite"><a href="#r1">1</a></sup></i></div>
+<div class="k"><b>91.0%</b><span>Classical VHHs</span><i>In one alpaca dataset<sup class="cite"><a href="#r3">3</a></sup></i></div>
+<div class="k"><b>&ge;16 aa</b><span>CDR3 with cysteine</span><i>Tends to carry a CDR3 cysteine disulfide<sup class="cite"><a href="#r6">6</a></sup></i></div>
+</div></section>
+
+<section id="meth"><h2><span class="n">02</span>Methods</h2>
+<p>I searched PubMed with title/abstract queries combining VHH, nanobody, single-domain antibody and heavy-chain antibody terms with CDR3, length, germline, hallmark, FR2, disulfide and V-gene (65 and 22 hits for the two queries). I also queried the BenchSci corpus (abstract and full-text passage indices, plus paragraph-level semantic search) and the BenchSci Knowledge Graph. Citation impact was scored with NIH iCite. No citation-graph expansion was run. Findings are reported as stated in the retrieved passages and abstracts.</p></section>
+
+<section id="germ"><h2><span class="n">03</span>Germline and subfamily</h2>
+<p>In alpaca and llama, IGHV3S65*01-derived VHHs had the longest CDR3s and IGHV3S53*01-derived VHHs the shortest. The same preference was not clearly evident in Bactrian camel<sup class="cite"><a href="#r1">1</a></sup>.</p>
+<p>CDR-H3 conformation follows the same logic. IGHV3-3-derived antibodies almost exclusively adopt kinked CDR-H3 loops, whereas most IGHV3S53-derived antibodies adopt extended ones. Kinked loops are longer on average<sup class="cite"><a href="#r2">2</a></sup>. The authors saw no V(D)J recombination bias and attribute the pattern to selection during B-cell development<sup class="cite"><a href="#r2">2</a></sup>; this rests on one study.</p>
+<p>Subfamily effects are species-specific. A llama subfamily (VHH3) carries an extended CDR3 stabilised by a Cys50 disulfide but is rarely isolated, and most llama VHHs have CDR3 lengths similar to human VH<sup class="cite"><a href="#r7">7</a></sup>.</p></section>
+
+<section id="hall"><h2><span class="n">04</span>FR2 hallmarks and residue 42</h2>
+<p>Non-classical VHHs, which lack hallmark residues, had significantly shorter CDR3s and higher CDR3 net charge than classical VHHs. Tyr42 VHHs tend to have extended CDR3 and Phe42 VHHs tend to have CDR3 bent over FR2<sup class="cite"><a href="#r3">3</a></sup>. Short CDR3s favour Tyr at IMGT 42 and long CDR3s favour Phe, and positions 39, 42, 49 and 52 each show opposite residue-length correlations<sup class="cite"><a href="#r1">1</a></sup>.</p>
+<p>Structurally, Phe37, Arg45 and Gly47 (Kabat) are contacted by CDR3 residues in camel structures, and a long CDR3 covers the former VL interface<sup class="cite"><a href="#r8">8</a></sup>. The coupling is not intrinsic to heavy-chain-only antibodies: light-chain-deficient mouse heavy-chain-only antibodies lacked hallmark substitutions and lengthened CDR3<sup class="cite"><a href="#r9">9</a></sup>, as did rat IgG2a heavy-chain-only antibodies<sup class="cite"><a href="#r10">10</a></sup>. This points to a camelid-specific adaptation.</p></section>
+
+<section id="cys"><h2><span class="n">05</span>Non-canonical cysteines</h2>
+<p>The partner cysteine is germline-encoded and species-biased, lying near CDR1 in camels and dromedaries and near CDR2 in llamas and alpacas. Roughly two-thirds of camel/dromedary heavy-chain antibodies carry the extra disulfide versus about one-third in llama/alpaca<sup class="cite"><a href="#r4">4</a></sup>. A second review reports enrichment at CDR1 position 38 in camels versus FR2 position 55 in llamas/alpacas, and longer CDR3s in VHHs with an extra disulfide<sup class="cite"><a href="#r5">5</a></sup>. The CDR3-side cysteine position is variable while the partner cysteines are conserved<sup class="cite"><a href="#r11">11</a></sup>.</p>
+<p>Disulfide presence does not necessarily track stability: in one camel comparison only the long-CDR3 VHH had the extra bridge, with little difference in &Delta;G<sup class="cite"><a href="#r12">12</a></sup>.</p></section>
+
+<section id="chg"><h2><span class="n">06</span>Charge and composition</h2>
+<p>Longer CDR3s in alpaca/llama correlate with lower net charge, more acidic residues, a larger negative surface patch and lower surface hydrophobicity, with more Cys and less Asn at position 105. Germline contributes (IGHV3S65*01 encodes Asp at IMGT 35 and Glu at 49), but the authors state it cannot explain the pattern alone<sup class="cite"><a href="#r1">1</a></sup>. Longer loops also contact CDR1, FR2 and CDR2 more, strongest for CDR2 (R &gt; 0.5)<sup class="cite"><a href="#r1">1</a></sup>. CDR2 length is linked to CDR3 shape; in one PDB-derived set, 87% of Roll-type VHHs had a 17-aa CDR2<sup class="cite"><a href="#r6">6</a></sup>.</p></section>
+
+<section id="rank"><h2><span class="n">07</span>Provisional ranking</h2>
+<div class="tw"><div class="h">Table 1 · Predictors of CDR3 length / conformation</div><table><thead><tr><th>Rank</th><th>Determinant</th><th>Basis</th><th>Confidence</th></tr></thead><tbody>
+<tr><td class="num">1</td><td>V-germline identity</td><td>Length preference and conformation by V gene<sup class="cite"><a href="#r1">1</a></sup><sup class="cite"><a href="#r2">2</a></sup></td><td><span class="pill p-pass">Moderate</span></td></tr>
+<tr><td class="num">2</td><td>Residue 42 and hallmark class</td><td>Classical vs non-classical; Tyr vs Phe<sup class="cite"><a href="#r3">3</a></sup><sup class="cite"><a href="#r1">1</a></sup></td><td><span class="pill p-pass">Moderate</span></td></tr>
+<tr><td class="num">3</td><td>Extra cysteine pair</td><td>Species-biased; partly germline-linked<sup class="cite"><a href="#r4">4</a></sup><sup class="cite"><a href="#r5">5</a></sup></td><td><span class="pill p-warn">Moderate, not independent of #1</span></td></tr>
+<tr><td class="num">4</td><td>CDR1/CDR2 charge and CDR2 length</td><td>Contacts and charge correlations<sup class="cite"><a href="#r1">1</a></sup><sup class="cite"><a href="#r6">6</a></sup></td><td><span class="pill p-warn">Low-moderate</span></td></tr>
+<tr><td class="num">5</td><td>CDR3 net charge</td><td>Follows length rather than driving it<sup class="cite"><a href="#r1">1</a></sup></td><td><span class="pill p-warn">Low</span></td></tr>
+</tbody></table></div>
+<p>This ordering is my synthesis. It is not a head-to-head comparison from a single dataset.</p></section>
+
+<section id="ev"><h2><span class="n">08</span>Evidence strength</h2>
+<p>NIH iCite relative citation ratios (RCR, field- and time-normalised) for the sources used. Recent papers have had little time to accrue citations, so low RCR does not mean low quality.</p>
+<figure><svg viewBox="0 0 720 330" role="img" aria-label="iCite RCR for key sources" style="font-family:var(--mono);font-size:11px">
+<g fill="var(--fg)">
+<text x="10" y="26">Harmsen 2007 (PMID 17704915)</text><rect x="250" y="14" width="410" height="16" fill="var(--blue-500)" rx="2"/><text x="665" y="27">14.2</text>
+<text x="10" y="56">Evers 2025 (41193399)</text><rect x="250" y="44" width="145" height="16" fill="var(--blue-500)" rx="2"/><text x="400" y="57">5.0</text>
+<text x="10" y="86">Koch-Nolte 2024 (39212236)</text><rect x="250" y="74" width="125" height="16" fill="var(--blue-500)" rx="2"/><text x="380" y="87">4.3</text>
+<text x="10" y="116">Zhang 2025 (40895531)</text><rect x="250" y="104" width="119" height="16" fill="var(--blue-500)" rx="2"/><text x="374" y="117">4.1</text>
+<text x="10" y="146">Ewert 2002 (11888279)</text><rect x="250" y="134" width="98" height="16" fill="var(--blue-500)" rx="2"/><text x="353" y="147">3.4</text>
+<text x="10" y="176">Desmyter 2001 (11342547)</text><rect x="250" y="164" width="84" height="16" fill="var(--blue-500)" rx="2"/><text x="339" y="177">2.9</text>
+<text x="10" y="206">Bahrami Dizicheh 2023 (37598276)</text><rect x="250" y="194" width="78" height="16" fill="var(--blue-500)" rx="2"/><text x="333" y="207">2.7</text>
+<text x="10" y="236">Murakami 2022 (35225868)</text><rect x="250" y="224" width="77" height="16" fill="var(--blue-500)" rx="2"/><text x="332" y="237">2.7</text>
+<text x="10" y="266">Wang X 2024 (39600702)</text><rect x="250" y="254" width="40" height="16" fill="var(--blue-500)" rx="2"/><text x="295" y="267">1.4</text>
+<text x="10" y="296">Baselga 2025 (41440489)</text><rect x="250" y="284" width="17" height="16" fill="var(--blue-500)" rx="2"/><text x="272" y="297">0.6</text>
+</g></svg>
+<figcaption><b>Figure 1</b>iCite relative citation ratio per source (values from NIH iCite; 1.0 is the NIH-funded average for the field).</figcaption></figure></section>
+
+<section id="lim"><h2><span class="n">09</span>Limitations</h2>
+<div class="callout warn"><div class="l">Caution</div><ul>
+<li>Most quantitative findings come from alpaca/llama NGS and PDB-derived structures. Camel and Bactrian patterns are weaker or different<sup class="cite"><a href="#r1">1</a></sup>.</li>
+<li>Studies are correlational and rarely adjust for germline, species or antigen selection together.</li>
+<li>Two directly relevant papers are content-restricted for display in this workspace: <a href="https://pubmed.ncbi.nlm.nih.gov/32506493/">32506493</a> (alpaca HCAb repertoire) and <a href="https://pubmed.ncbi.nlm.nih.gov/39422475/">39422475</a> (humanization and structural determinants). Their data are not used here.</li>
+<li>Sources searched: PubMed, BenchSci corpus, BenchSci Knowledge Graph. No multivariable or machine-learning model of CDR3 length versus germline, residue 42, cysteines and charge was found in those sources; that is a statement about this search, not the whole literature.</li>
+<li>Subfamily nomenclature is not harmonised across species, so subfamily comparisons across studies should be made with caution.</li></ul></div>
+<p><strong>Suggested next step:</strong> test the ranking directly on an in-house VHH NGS dataset, for example by estimating how much CDR3-length variance is explained by germline alone versus germline plus residue 42, cysteine status and charge.</p></section>
+
+<section id="refs"><h2><span class="n">10</span>References</h2>
+<ol class="refs">
+<li id="r1">Zhang L, et al. Comparative analysis of CDR3 length-dependent patterns in VHHs. <em>Front Immunol</em> 2025.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/40895531/">PMID 40895531</a></span></li>
+<li id="r2">Bahrami Dizicheh Z, et al. VHH CDR-H3 conformation is determined by VH germline usage. <em>Commun Biol</em> 2023.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/37598276/">PMID 37598276</a></span></li>
+<li id="r3">Wang X, et al. Distinct types of VHHs in Alpaca. <em>Front Immunol</em> 2024.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/39600702/">PMID 39600702</a></span></li>
+<li id="r4">Koch-Nolte F. Nanobody-based heavy chain antibodies and chimeric antibodies. <em>Immunol Rev</em> 2024.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/39212236/">PMID 39212236</a></span></li>
+<li id="r5">Evers A, et al. From discovery to the clinic: camelid-derived single-domain antibodies. <em>mAbs</em> 2025.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/41193399/">PMID 41193399</a></span></li>
+<li id="r6">Murakami T, et al. Construction of a humanized artificial VHH library reproducing structural features of camelid VHHs. <em>Antibodies</em> 2022.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/35225868/">PMID 35225868</a></span></li>
+<li id="r7">Harmsen MM, et al. Properties, production, and applications of camelid single-domain antibody fragments. <em>Appl Microbiol Biotechnol</em> 2007.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/17704915/">PMID 17704915</a></span></li>
+<li id="r8">Desmyter A, et al. Antigen specificity and high affinity binding provided by one single loop of a camel single-domain antibody. <em>J Biol Chem</em> 2001.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/11342547/">PMID 11342547</a></span></li>
+<li id="r9">Zou X, et al. Heavy chain-only antibodies are spontaneously produced in light chain-deficient mice. <em>J Exp Med</em> 2007.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/18086860/">PMID 18086860</a></span></li>
+<li id="r10">Li Z, et al. Genetic removal of the CH1 exon leads to the production of hypofunctional heavy chain-only IgG2a in rats. <em>Transgenic Res</em> 2020.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/32078126/">PMID 32078126</a></span></li>
+<li id="r11">Baselga M, et al. Species-dependent structural variations in single-domain antibodies. <em>Antibodies</em> 2025.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/41440489/">PMID 41440489</a></span></li>
+<li id="r12">Ewert S, et al. Biophysical properties of camelid V(HH) domains compared to those of human V(H)3 domains. <em>Biochemistry</em> 2002.<span class="m"><a href="https://pubmed.ncbi.nlm.nih.gov/11888279/">PMID 11888279</a></span></li>
+</ol></section>
+<footer>EMET co-scientist · AI-assisted synthesis · Data retrieved 2026-11-24 from PubMed, BenchSci corpus, BenchSci Knowledge Graph and NIH iCite</footer>
+</article></div></body></html>

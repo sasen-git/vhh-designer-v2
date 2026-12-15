@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-28",
+  "cases": 15,
+  "framework_groups": 11,
+  "public_sabdab_rows": 4539,
+  "missing_release_rows": 0,
+  "protenix_index_unique_pdbs": 168011,
+  "itsflexible": {
+    "loop_train": {
+      "observations": 73292,
+      "unique_sequences": 15120
+    },
+    "loop_val": {
+      "observations": 2763,
+      "unique_sequences": 2763
+    },
+    "loop_test": {
+      "observations": 92772,
+      "unique_sequences": 2844
+    },
+    "anchors_train": {
+      "observations": 107667,
+      "unique_sequences": 23276
+    },
+    "anchors_val": {
+      "observations": 5469,
+      "unique_sequences": 5469
+    },
+    "anchors_test": {
+      "observations": 128866,
+      "unique_sequences": 5506
+    }
+  },
+  "similarity": "1 - Levenshtein distance / maximum length; nearest full domain and CDR3 searched independently",
+  "close_threshold": 0.8,
+  "limitations": [
+    "No complete NbForge folding split located; NbFrame splits audit its architecture prior only.",
+    "NbForge 2026-02-12 is public weight commit date, not a declared training cutoff; hosted checksum unresolved.",
+    "Boltz PDB date pool is a conservative proxy; exact training, distillation and MD membership unresolved.",
+    "Protenix PDB index audited, but homology search restricted to public single-domain-heavy pool.",
+    "Public sequence/MSA exposure is separate from structural-label exposure; none of these screens proves no leakage.",
+    "Near H3 matches in ITsFlexible general-loop training do not prove the entire VHH structure was seen."
+  ],
+  "sources": {
+    "nbforge": "https://gitlab.doc.ic.ac.uk/sormanni-lab/nbforge",
+    "itsflexible": "https://github.com/oxpig/ITsFlexible",
+    "protenix_indices": "https://protenix.tos-cn-beijing.volces.com/indices.tar.gz",
+    "boltz": "https://github.com/jwohlwend/boltz"
+  },
+  "sha256": {
+    "rcsb_release_batch_010.json": "f767a82f7245b66098b2276890a400a4adbd06d21b1c3efa6151a1c2f2e05c8c",
+    "nbforge_tree.txt": "b4d999fb6ad8bb0034e610b4c728ea771404572ae66112ece93de7b2ff298bde",
+    "rcsb_release_batch_006.json": "a5b80500592275e69c02f4ac0ce798db00473e20e5c0fcf4b11c104f7dbc8750",
+    "protenix_data_config.py": "6726361b80bcf74286a9c3b7937b2d889ded241d4a2f39ff893fb6abe9889806",
+    "itsflexible__data__val_align_loop.csv": "7ad2e633ff09bab1307952600bfe9e5c0fc6271ec1f77afb987971f13576f162",
+    "download_manifest.json": "2a8af8a06f3374ab8e2fadefcfd225ee51e97f9699d0b413d5ac5c221958e5d5",
+    "protenix_weightedPDB_indices_before_2021-09-30_wo_posebusters_resolution_below_9.csv.gz": "66f05ac472a3fa30f058968d4fd6fcc9909396aa5879232144405ad8de23bd3e",
+    "nbforge_weight_commits.json": "55fe7024176f64336c38b32145e454bab70ba13c62c17840c7c9dec798bf680d",
+    "itsflexible__data__CDRA3_test_align_loop.csv": "37a0d0e0e83ae73e5cb011bca5b28975863db29db1e83804124b8f2e170a10e0",
+    "itsflexible__data__CDRH3_test_align_Fv.csv": "2c7ada6e3ae0c31bc6078ed5a6ce66089629812b331ae75712a9e78237aa84f7",
+    "nbforge__src__NbForge__nbframe__data__supplementary_table_all_929_structures.csv": "f5b9d6a316ce772570c2468c33eff592a945f7ebdf85602f1cd7cd907375cd50",
+    "rcsb_release_batch_007.json": "253fd456712de252db7897b3534430644a044e6b26265acf375639cd0211e8a3",
+    "rcsb_release_batch_011.json": "c1e1508c0d1a833c1a0fbf8ec89289d679c3acb17a42edc2906401650e2689fd",
+    "rcsb_release_batch_020.json": "91228ab0faa6887c189dd80bec8006f248811af53ffd8ce4dde195b47d1dc580",
+    "rcsb_release_batch_016.json": "a1fe272c4e0a6bd4752ec561caf9421f30c12b640cb97a76944d3fb1039e1df0",
+    "rcsb_release_batch_000.json": "d60958b30293c177919544c9c69db43576687f18adc765eefa097b318e8722e7",
+    "itsflexible__data__train_align_loop.csv": "739aaabba5582110af8a1df1e5801ac4dade537824dbce5e92773bebc8e731d3",
+    "itsflexible__data__test_align_loop.csv": "464ce95b55eec597fb5a0fdc42ed6ab20cde04c502365ac1addf31809ead0d7e",
+    "protenix_prepare.txt": "8c26be979184878904a37c0a36dc808259fa59fafe3a802b07ef9fb8e75ae324",
+    "nbforge__src__NbForge__stages__train.py": "19be07d1045b5b23d6e706a9e18620211535916ff680e85ebf414d0281ba853c",
+    "rcsb_release_batch_001.json": "ecbe9884593576592796ba1c0ca8762ab05cc4676d4f39619b096efd10fb149a",
+    "nbforge_commit.json": "dc41d4c073cf73906569e775ac761fbdb06c22d93db439d298fb2c3a7ba48307",
+    "rcsb_release_batch_017.json": "469e523d9bed3b24d6cb8cd43883c813192319a345ac74718aa89ff962d83905",
+    "nbforge__src__NbForge__nbframe__data__structure_classifier_metadata_2026-01-19.json": "75617b19ec2d72aa8867e570b82a844a04ab106a3a28130681c6c88e27fd132e",
+    "protenix_tree.json": "ad28ccdd50a044fda690e0d191b7345d8503e2dfd54e1801d4f5ff4cc0b4907a",
+    "rcsb_release_batch_021.json": "e2b646834bfa319b72cbeb3626826c72aad0f98acbf25d6a4b5c896f413de343",
+    "itsflexible__data__test_align_anchors.csv": "b5df534ca1e829633b2bf6024263be4444dedb0fa205998c91c02b57480d45af",
+    "protenix_download_script.sh": "8083c1b70db7422fc051643d23576913faabe953ae82d98b043644133d28b777",
+    "rcsb_release_batch_022.json": "adc24cd1410613b7fb7fae1cece8f562a396588587a881704fad5521b0766598",
+    "itsflexible__data__CDRL3_test_align_Fv.csv": "a3cc57b65ed337b1d0ea4faa56c87dbb53fd50773416cda50f30cb96edb76420",
+    "itsflexible__data__CDRA3_test_align_Fv.csv": "cfec072ec1a8833c05dc8a9657bd38a6a966648911252cf66c9e1f1887f08b91",
+    "boltz_training.txt": "4574fa3cac9d086708dce59de68a144dc337722af3242db9adfd6798bb37e21c",
+    "rcsb_release_batch_018.json": "e8a6bdb4ad9209e361ade2b4e1fd3fba23725ae6ef72e11a7c01fb4040183f9a",
+    "nbforge_package.txt": "df70faad151fa2b526562b0ada42232dfefe6cf853bf194b8da7e6e5c196e938",
+    "rcsb_release_batch_002.json": "0012882985a9e18b4138b2afff724f5b446162809ddc76e182f47d23405f378c",
+    "itsflexible__data__CDRL3_test_align_loop.csv": "1ab9152c403a1b48803b0546c57908ad0967c1a02aef17b1729239439d5d4ff5",
+    "rcsb_release_batch_014.json": "7d57b5ea96e6e021a6fb258007ba473cac43f2108dc0d5d7fe52c93f7ee9dda9",
+    "rcsb_release_batch_015.json": "447ac5e300d3e20639c9ffb96fc133aebb879eef35b14e1ef031b01508d4392a",
+    "nbforge_readme.txt": "bc2d136b3763ce9174dde767b7544bb956bca13cdb8f2cc4761e93a39fa51f03",
+    "rcsb_release_batch_003.json": "70b9e96d5064cf83803adb1e48cce77f654586f9e9d60ab23d3a8579d01bd3a0",
+    "itsflexible__data__train_align_anchors.csv": "e82009cb84241d2684beec4d24234dfd5a534ea31881c02f4c1fbaa6b887fea9",
+    "itsflexible__data__CDRB3_test_align_Fv.csv": "608a6c14e2b27bf9bd2758d332afeb2549a7d568e52833d78d001371084f8ebe",
+    "rcsb_release_batch_019.json": "67fd2ac0ff0d0bef5ccbd99a847528ccd26644d8a18bd3afe2ff3188db508b3d",
+    "rcsb_release_batch_023.json": "74e8c40f14ad8c454e4b46f6f0555bc2a5aa147565a50ac81ea3c179c543df53",
+    "rcsb_releases.json": "c096e8876be8766be320aff804453d54866dcd7b20ea077c8176c57d4da8a11c",
+    "itsflexible_tree.txt": "12a84e57ae959da3c174122c19e7ca154cc9db89a9d92fb2e86fcedb9b8f1a9a",
+    "itsflexible__data__CDRH3_test_align_loop.csv": "e6cfbf207db451ec2db8869b1d04857634fbef1b2c8b9e5ccd2c480970d5388d",
+    "rcsb_release_batch_004.json": "b1ab48e8b7c6f5df23117d0605f6659cd6cf3849a9230f62887bdf3227e75cb1",
+    "rcsb_release_batch_012.json": "83af9d32b7f28b5892dc49643fb388d8b7cf54f648dcd5a5aa6911b2427bac43",
+    "itsflexible__data__CDRB3_test_align_loop.csv": "9dcd112e0f955377725973fb56dcefda1cd47fd728b67ca1e75893fdc0ca8470",
+    "rcsb_release_batch_024.json": "703d52f3dc6b03a3c4a0910fb55047afa9cb9f5b8b6d7389c4fba4e012bc3222",
+    "nbforge_weight_headers.json": "adb56636a73c669c5dfa809966bd47436e6e89d62ca39f30c4e704cee3aad62d",
+    "rcsb_release_batch_008.json": "236e100c5397a0e1b2e7d90c3e531addeb8dc4d57b37171f60c4b6f2331df694",
+    "nbforge__src__NbForge__nbframe__data__sequence_classifier_metadata_2026-01-19.json": "890a4c6588635116104cbe575ed64afdf1cfe254f03651d709d4b058f0637eb2",
+    "nbforge_tree_complete.json": "41d66571257bdc8a579802f361784bb5e7d6242ce07ff42cd9ce9a71408d992c",
+    "protenix_training_inference.md": "89f1d7b9a81de36637fafbcaf20d24397220ef654b09fc41796c77e3fa6ed30e",
+    "itsflexible__data__val_align_anchors.csv": "6fccec8052e6cc3a0314bfea239e9d8755df413430ab226436617bf6be15d0db",
+    "rcsb_release_batch_009.json": "a64cdacdc28af2c25a65097383fdf28c71a1d2e82e4f2ef70393e036527b56a8",
+    "nbforge__src__NbForge__nbframe__data__supplementary_table_test_predictions.csv": "da00e3a4b61b085d33af74c0492dc254e86f0b030ff5dc9f787a7d6612ee9227",
+    "nbforge__src__NbForge__dataloader.py": "f78de86077f160ee4f6a36adf6770fbec1d0cab2c73e3a94a06c89bec347cca1",
+    "rcsb_release_batch_013.json": "b185531d773d097e4b3d8642e724ff6bbb957d279e19b066a2474b213142be91",
+    "rcsb_release_batch_005.json": "13a24d4f1776d8f0713e1800275bc77e8f296d7c8764fbe43e46585922f910fd"
+  }
+}

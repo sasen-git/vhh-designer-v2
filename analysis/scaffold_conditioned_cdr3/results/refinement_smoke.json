@@ -1,0 +1,96 @@
+{
+  "cases": [
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "framework_id": "fc0aae185c3452c5295286659a20aebf988f402015ada5d49314db6b2a1d183e",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "local",
+      "extra_bond": false,
+      "folder": "data_library/derived/scaffold-conditioned-cdr3-v1/refined/d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a/own_IgFold_local_canonical",
+      "setup_version": 3,
+      "native_member": 0,
+      "status": "ok",
+      "seconds": 45.36279582977295,
+      "seed": 1692687106,
+      "disulfide_hypothesis": [
+        [
+          "23",
+          "104"
+        ]
+      ],
+      "disulfide_distances": [
+        2.0011338703617425
+      ],
+      "initial_energy_kJmol": 69143.73050910307,
+      "final_energy_kJmol": -14479.899372729666,
+      "movable_rms_force_kJmol_nm": 6.1821547958537,
+      "fixed_atoms": 384,
+      "local_backbone_atoms": 44,
+      "max_fixed_atom_drift_A": 0.0,
+      "provided_backbone_rms_movement_A": 0.09046567126018541,
+      "provided_backbone_max_movement_A": 0.6706618490727903,
+      "provided_backbone_atoms": 424,
+      "all_peptide_bond_min_A": 1.0221445609673472,
+      "all_peptide_bond_max_A": 1.3625426746609393,
+      "loop_peptide_bond_min_A": 1.332211764053676,
+      "loop_peptide_bond_max_A": 1.3625426746609393,
+      "chirality_flips": [],
+      "inverted_chiral_centers": [],
+      "initial_inverted_centers": [],
+      "closure_ok": true,
+      "topology_bonds_ok": true,
+      "versions": {
+        "openmm": "8.6.1"
+      }
+    },
+    {
+      "id": "d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a",
+      "instance": "pdb_00007tjc-A",
+      "framework_id": "fc0aae185c3452c5295286659a20aebf988f402015ada5d49314db6b2a1d183e",
+      "condition": "own",
+      "method": "IgFold",
+      "mode": "fixed",
+      "extra_bond": false,
+      "folder": "data_library/derived/scaffold-conditioned-cdr3-v1/refined/d393f518bb38f5957dd51d8cb31ce3da57f8722ab3a6d13d27b66d32c0df064a/own_IgFold_fixed_canonical",
+      "setup_version": 3,
+      "native_member": 0,
+      "status": "ok",
+      "seconds": 52.76050305366516,
+      "seed": 1817304613,
+      "disulfide_hypothesis": [
+        [
+          "23",
+          "104"
+        ]
+      ],
+      "disulfide_distances": [
+        2.021023667257757
+      ],
+      "initial_energy_kJmol": 9434032.14206751,
+      "final_energy_kJmol": -14751.319751401097,
+      "movable_rms_force_kJmol_nm": 6.348295000503634,
+      "fixed_atoms": 428,
+      "local_backbone_atoms": 0,
+      "max_fixed_atom_drift_A": 0.0,
+      "provided_backbone_rms_movement_A": 0.0,
+      "provided_backbone_max_movement_A": 0.0,
+      "provided_backbone_atoms": 424,
+      "all_peptide_bond_min_A": 1.0221445609673472,
+      "all_peptide_bond_max_A": 1.3602062912534105,
+      "loop_peptide_bond_min_A": 1.3300667239452055,
+      "loop_peptide_bond_max_A": 1.3602062912534105,
+      "chirality_flips": [],
+      "inverted_chiral_centers": [],
+      "initial_inverted_centers": [],
+      "closure_ok": true,
+      "topology_bonds_ok": true,
+      "versions": {
+        "openmm": "8.6.1"
+      }
+    }
+  ],
+  "tasks": 2,
+  "protocol": "Amber ff14SB + OBC2; target sequence sidechains; canonical23-104; separate extra-bond hypothesis; fixed outside backbone versus local 6A neighbourhood with 10kcal/mol/A2 restraints; 1500-step cap"
+}

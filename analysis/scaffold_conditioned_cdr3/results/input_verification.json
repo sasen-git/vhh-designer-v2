@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "frozen target set",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "synthetic 9G13 excluded",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "template pairs complete",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "all masks, template hashes, donor identities and outside coordinate mappings",
+      "passed": true,
+      "details": {
+        "templates": 86,
+        "CDR3_input_coordinates": 0
+      }
+    },
+    {
+      "check": "inference completion",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "all inference sequences and native ranks",
+      "passed": true,
+      "details": {
+        "new_template_models": 344,
+        "control_models": 4
+      }
+    },
+    {
+      "check": "sequence-only numerical reproduction",
+      "passed": true,
+      "details": {
+        "max_coordinate_component_difference_A": 0
+      }
+    },
+    {
+      "check": "masked-coordinate invariance runtime assertion",
+      "passed": true,
+      "details": null
+    },
+    {
+      "check": "earlier audit RMSD reproduced",
+      "passed": true,
+      "details": {
+        "rows": 86,
+        "max_delta_A": 0.0
+      }
+    },
+    {
+      "check": "independent framework-fit RMSD calculation",
+      "passed": true,
+      "details": {
+        "selected_template_models": 86,
+        "max_delta_A": 1.1546319456101628e-14
+      }
+    }
+  ]
+}

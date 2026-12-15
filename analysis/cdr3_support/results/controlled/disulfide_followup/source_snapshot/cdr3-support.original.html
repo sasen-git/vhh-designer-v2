@@ -1,0 +1,881 @@
+<title>Long CDR3 Support</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#ffffff; --surface:#f7f8fa; --surface-2:#eef1f5; --border:#e2e6ec; --border-2:#cbd2db;
+  --ink:#15181d; --ink-2:#555e6b; --ink-3:#848c99;
+  --fw:#2a78d6; --c1:#1baf7a; --c2:#e0821f; --slf:#c2317f; --neu:#7a828e;
+  --L1:#a8cbf2; --L2:#6ba2e4; --L3:#2a78d6; --L4:#0d3a74;
+  --good:#1baf7a; --warn:#b06d12; --crit:#b9293f;
+  --grid:#e6eaf0; --axis:#b7bfca;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#15171c; --surface:#1c1f26; --surface-2:#23272f; --border:#2b303a; --border-2:#3a414e;
+  --ink:#e9ebef; --ink-2:#a4adba; --ink-3:#79818d;
+  --fw:#4a8ddc; --c1:#107a52; --c2:#c57f1f; --slf:#d4479c; --neu:#8b939f;
+  --L1:#cfe1f8; --L2:#8fb6ea; --L3:#4a80c9; --L4:#2b5a8c;
+  --good:#2fa877; --warn:#c08b2a; --crit:#d9566a;
+  --grid:#272c35; --axis:#454d5a;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#15171c; --surface:#1c1f26; --surface-2:#23272f; --border:#2b303a; --border-2:#3a414e;
+  --ink:#e9ebef; --ink-2:#a4adba; --ink-3:#79818d;
+  --fw:#4a8ddc; --c1:#107a52; --c2:#c57f1f; --slf:#d4479c; --neu:#8b939f;
+  --L1:#cfe1f8; --L2:#8fb6ea; --L3:#4a80c9; --L4:#2b5a8c;
+  --good:#2fa877; --warn:#c08b2a; --crit:#d9566a;
+  --grid:#272c35; --axis:#454d5a;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);
+  font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 72px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:-.022em;font-weight:700;
+  margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(20px,3vw,26px);line-height:1.2;letter-spacing:-.016em;font-weight:600;
+  margin:0 0 10px;text-wrap:balance}
+h3{font-size:16px;line-height:1.3;letter-spacing:-.008em;font-weight:600;margin:0 0 8px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--fw)}
+.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,monospace;font-variant-ligatures:none}
+.eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-3);margin:0 0 10px}
+header.top{padding-block:48px 8px;border-bottom:1px solid var(--border);margin-bottom:34px}
+.lede{font-size:clamp(16px,2.1vw,19px);line-height:1.55;color:var(--ink-2);max-width:62ch;margin:0 0 20px}
+section{padding-block:34px;border-top:1px solid var(--border)}
+section:first-of-type{border-top:0}
+.q{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--ink-3);
+  border-radius:0 10px 10px 0;padding:16px 18px;margin:0 0 24px}
+.q p{margin:0;color:var(--ink-2);font-size:14.5px}
+.q .who{font-size:11.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:7px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0 0 8px}
+.tile{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:16px 16px 14px}
+.tile .n{font-size:clamp(26px,3.6vw,34px);line-height:1;font-weight:600;letter-spacing:-.02em;
+  font-family:"IBM Plex Mono",monospace;margin-bottom:7px}
+.tile .k{font-size:12.5px;line-height:1.35;color:var(--ink-2)}
+.tile .s{font-size:11.5px;color:var(--ink-3);margin-top:6px;line-height:1.35}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;
+  padding:18px 18px 14px;margin:0 0 18px}
+.card.plain{background:transparent}
+.ct{font-size:15px;font-weight:600;margin:0 0 3px;letter-spacing:-.008em}
+.cs{font-size:12.5px;color:var(--ink-2);margin:0 0 14px;max-width:70ch;line-height:1.45}
+.chart{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:"IBM Plex Sans",sans-serif}
+svg text.m{font-family:"IBM Plex Mono",monospace}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 2px;font-size:12px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.legend i{width:11px;height:11px;border-radius:3px;flex:none;display:block}
+.legend i.ln{height:3px;border-radius:2px;width:15px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 4px}
+table{border-collapse:collapse;width:100%;font-size:12.5px;min-width:430px}
+th,td{text-align:right;padding:7px 9px;border-bottom:1px solid var(--border);white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:11px;letter-spacing:.055em;text-transform:uppercase;color:var(--ink-3);
+  font-weight:600;border-bottom:1px solid var(--border-2)}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{font-family:"IBM Plex Mono",monospace}
+tr.hi td{background:var(--surface-2)}
+.note{font-size:12px;color:var(--ink-3);line-height:1.5;margin:10px 0 0;max-width:72ch}
+.verdict{display:grid;grid-template-columns:auto 1fr;gap:12px 14px;align-items:start;
+  background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+.verdict .b{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  padding:4px 8px;border-radius:999px;white-space:nowrap;margin-top:2px}
+.b.yes{background:color-mix(in srgb,var(--good) 16%,transparent);color:var(--good);
+  border:1px solid color-mix(in srgb,var(--good) 38%,transparent)}
+.b.no{background:color-mix(in srgb,var(--crit) 14%,transparent);color:var(--crit);
+  border:1px solid color-mix(in srgb,var(--crit) 36%,transparent)}
+.b.part{background:color-mix(in srgb,var(--warn) 16%,transparent);color:var(--warn);
+  border:1px solid color-mix(in srgb,var(--warn) 38%,transparent)}
+.verdict p{margin:0;font-size:14px}
+.verdict p strong{font-weight:600}
+.funnel{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin:4px 0 12px}
+.fs{flex:1 1 130px;min-width:0;background:var(--surface-2);border:1px solid var(--border);
+  border-radius:9px;padding:11px 12px}
+.fs .fn{font-family:"IBM Plex Mono",monospace;font-size:19px;font-weight:600;line-height:1}
+.fs .fk{font-size:11.5px;color:var(--ink-2);margin-top:5px;line-height:1.35}
+.seq{font-family:"IBM Plex Mono",monospace;font-size:13px;letter-spacing:.055em;
+  word-break:break-all;line-height:1.75}
+.seq b{background:color-mix(in srgb,var(--c2) 26%,transparent);
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--c2) 48%,transparent);border-radius:2px;font-weight:600}
+.ex{border:1px solid var(--border);border-radius:10px;padding:13px 14px;margin:0 0 10px;background:var(--bg)}
+.ex .eh{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:8px}
+.ex .pid{font-family:"IBM Plex Mono",monospace;font-weight:600;font-size:14px}
+.ex .meta{font-size:11.5px;color:var(--ink-3);font-family:"IBM Plex Mono",monospace}
+ul.tight{margin:0 0 14px;padding-left:20px;max-width:68ch}
+ul.tight li{margin-bottom:7px;font-size:14.5px}
+.kvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0 0}
+.kv{background:var(--surface-2);border-radius:8px;padding:10px 12px}
+.kv .kvk{font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.kv .kvv{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;margin-top:4px}
+#tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .1s;z-index:50;
+  background:var(--ink);color:var(--bg);font-size:11.5px;line-height:1.45;padding:7px 9px;
+  border-radius:7px;max-width:250px;font-family:"IBM Plex Mono",monospace;
+  box-shadow:0 4px 16px rgba(0,0,0,.3)}
+#tip.on{opacity:1}
+.hit{cursor:crosshair}
+footer{border-top:1px solid var(--border);padding-block:26px;margin-top:10px;
+  font-size:12px;color:var(--ink-3);line-height:1.6}
+footer p{max-width:72ch;margin:0 0 9px}
+</style>
+<div id="tip"></div>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">VHH structural analysis &middot; 721 domains &middot; 465 publications</p>
+  <h1>Does the middle of a long CDR3 escape the scaffold?</h1>
+  <p class="lede">The hypothesis was that past some length a CDR3 must become self-supporting &mdash;
+  too long to fold back onto the domain, so the framework and the other CDRs stop mattering.
+  Measured in experimental coordinates, the opposite happens. Long loops engage the scaffold
+  <em>more</em>, not less. What changes is which part of the scaffold holds them.</p>
+  <div class="q">
+    <div class="who">The hypothesis as posed</div>
+    <p>&ldquo;Presumably this cannot fold back onto the VHH in a substantial way and it has to be
+    relatively self-supporting&hellip; up until length x the scaffold and other CDRs have to support it,
+    but for an extended loop it&rsquo;s almost unrelated.&rdquo;</p>
+  </div>
+  <div class="tiles" id="tiles"></div>
+</header>
+
+<section>
+  <h2>Four answers</h2>
+  <div id="verdicts"></div>
+</section>
+
+<section>
+  <h2>Where the length actually goes</h2>
+  <p>If extra residues projected further into solvent, reach would keep growing with length.
+  It does not. Reach is the furthest C&alpha; in the loop from the midpoint of the two anchor
+  C&alpha; atoms (IMGT 104 and 118) &mdash; how far the loop gets from its own base. Its slope
+  roughly halves: about 1.4&nbsp;&Aring; per residue up to length 13, then about 0.75&nbsp;&Aring;
+  per residue from 16 to 26. Compactness is the cleaner read on the same thing. It sits between
+  0.57 and 0.78 residues per &Aring;ngstr&ouml;m for every length up to 15, steps to roughly 1.0
+  at length 16, and then stays there for the whole remaining range. Past 16 residues, added length
+  largely stops extending the loop and starts folding back into it.</p>
+  <div class="grid2">
+    <div class="card">
+      <p class="ct">Reach from the loop base</p>
+      <p class="cs">Median with interquartile band, by exact CDR3 length. Lengths with at least 3 structures.</p>
+      <div id="c-reach"></div>
+    </div>
+    <div class="card">
+      <p class="ct">Compactness</p>
+      <p class="cs">Residues per &Aring;ngstr&ouml;m of reach. Higher means more residues packed into the same span.</p>
+      <div id="c-cmp"></div>
+    </div>
+  </div>
+  <div class="card">
+    <p class="ct">Structures per CDR3 length</p>
+    <p class="cs">The cohort&rsquo;s own length distribution, so you can see which parts of the curves above are well supported.</p>
+    <div id="c-hist"></div>
+  </div>
+</section>
+
+<section>
+  <h2>The contact profile along the loop</h2>
+  <p>Each loop is divided into ten bins by relative position, so loops of different length are
+  comparable. Every structure contributes one value per bin, and the bins are averaged across
+  structures. A residue counts as contacting a region if any of its non-hydrogen atoms comes within
+  4.5&nbsp;&Aring; of that region.</p>
+  <p>The framework curve is the one that answers the question. Short loops dip to a shallow minimum
+  near the middle and stay there. Long loops dive much deeper early &mdash; at a quarter of the way
+  along, only 3% of the longest loops touch the framework &mdash; and then <em>come back down onto
+  it</em>, reaching 79% contact at roughly two-thirds along. That return is the fold-back. It is not
+  the exception for long loops; it is their standard shape.</p>
+  <div class="card">
+    <p class="ct">Framework contact along the loop</p>
+    <p class="cs">Fraction of structures in which the residue at that relative position touches framework
+    (FR1&ndash;FR4 including FR2, excluding CDR1 and CDR2) within 4.5&nbsp;&Aring;.</p>
+    <div id="c-prof-fw"></div>
+    <div class="legend" id="leg-bins"></div>
+    <p class="note">Both ends sit at or near 1.0 by construction: the first and last CDR3 residues are
+    covalently adjacent to the anchor framework residues IMGT&nbsp;104 and 118.</p>
+  </div>
+  <div class="grid3">
+    <div class="card"><p class="ct">CDR1</p><p class="cs">Falls away as loops lengthen.</p><div id="c-prof-c1"></div></div>
+    <div class="card"><p class="ct">CDR2</p><p class="cs">Only engaged once the loop is long.</p><div id="c-prof-c2"></div></div>
+    <div class="card"><p class="ct">The loop itself</p><p class="cs">Contacts &ge;4 positions away in sequence.</p><div id="c-prof-slf"></div></div>
+  </div>
+  <p>This is the real finding. Support is not released as the loop grows &mdash; it is handed over.
+  CDR1 contact with the loop centre falls from 0.35 to 0.19 across the length range while CDR2 rises
+  from 0.03 to 0.29 and the loop&rsquo;s own internal contacts rise from 0.44 to 0.73. The part of the
+  hypothesis that survives is self-support: long loops really are substantially held together by
+  themselves. They just do not stop touching the domain.</p>
+</section>
+
+<section>
+  <h2>The midpoint window</h2>
+  <p>Taking the midpoint explicitly: the five central residues at odd lengths, four at even
+  (midpoint &plusmn;2). A midpoint is <em>contacting</em> if at least half of those residues touch
+  framework, <em>detached</em> if none do, <em>mixed</em> otherwise.</p>
+  <div class="grid2">
+    <div class="card">
+      <p class="ct">Midpoint class by length</p>
+      <p class="cs">Detached midpoints are commonest among the <em>shortest</em> loops, not the longest.</p>
+      <div id="c-class"></div>
+      <div class="legend" id="leg-class"></div>
+    </div>
+    <div class="card">
+      <p class="ct">What the midpoint touches</p>
+      <p class="cs">Mean fraction of midpoint residues contacting each partner, by length bin.</p>
+      <div id="c-handoff"></div>
+      <div class="legend" id="leg-reg"></div>
+    </div>
+  </div>
+  <p>Framework engagement at the midpoint is non-monotonic: 23% of loops at
+  &le;12 residues, 38% at 13&ndash;16, 69% at 17&ndash;20, then easing to 41% at &ge;21.
+  The Spearman correlation with length over the whole range is <span class="mono">+0.26</span> &mdash;
+  positive, the opposite sign to the hypothesis. The partial reversal at &ge;21 is the one place the
+  data leans the hypothesis&rsquo; way, and it rests on 88 structures with a wide interval.</p>
+  <div class="card">
+    <p class="ct">How wide a &ldquo;middle&rdquo; survives without framework contact</p>
+    <p class="cs">Fraction of loops whose central window is completely free of framework contact,
+    across window widths and distance cut-offs. Widen the window and the escape nearly vanishes.</p>
+    <div class="tw"><table id="t-sens"></table></div>
+  </div>
+</section>
+
+<section>
+  <h2>Two architectures, and length does not choose between them</h2>
+  <p>Among the 266 structures with loops of 18 residues or more, the folded-back form dominates.
+  The protruding form &mdash; a genuinely detached midpoint &mdash; exists, but it is a tenth of them,
+  and it is barely longer than the folded-back group &mdash; 21.1 residues against 19.8. What
+  separates them is shape, not size. Detached midpoints reach further (median 23&nbsp;&Aring;
+  against 19&nbsp;&Aring;), are less compact, and take the least CDR1 support of any class. Across
+  the whole primary set they also contact antigen with the midpoint most often, 73% against 58%
+  for contacting midpoints &mdash; a protruding middle is more often the part that does the binding.</p>
+  <div class="card">
+    <p class="ct">Reach against length, coloured by midpoint class</p>
+    <p class="cs">One point per unique domain sequence (n&nbsp;=&nbsp;720 with a measurable reach).</p>
+    <div id="c-scatter"></div>
+    <div class="legend" id="leg-class2"></div>
+  </div>
+  <div class="tw"><table id="t-arch"></table></div>
+  <p class="note">Classes here are operational contact classes, not the published C-terminal
+  kink-angle classification. A contact-free midpoint is not necessarily straight, fully
+  solvent-exposed, or autonomously folded.</p>
+  <div class="grid2" style="margin-top:18px">
+    <div>
+      <h3>Protruding: long loop, detached middle</h3>
+      <div id="ex-det"></div>
+    </div>
+    <div>
+      <h3>Folded back: long loop, middle pinned to framework</h3>
+      <div id="ex-fold"></div>
+    </div>
+  </div>
+  <p class="note">Highlighted residues are the midpoint window. Both sets are the
+  best-resolution examples in their class, not cherry-picked for shape.</p>
+</section>
+
+<section>
+  <h2>The bed the loop lands on</h2>
+  <p>If long loops fold back, they must fold back onto something specific. They do, and it is a
+  small, sharply defined surface. Across all 721 domains, contact with the central part of the loop
+  (excluding two residues at each end) is concentrated on about a dozen positions. FR2 contact
+  alternates with &beta;-strand periodicity: positions 39, 40 and 42 nearly always touch the loop,
+  43&ndash;48 essentially never, then 50, 52 and 55 return.</p>
+  <div class="card">
+    <p class="ct">Contact with the loop centre, by IMGT position</p>
+    <p class="cs">Fraction of 721 domains in which that position comes within 4.5&nbsp;&Aring; of the
+    CDR3 centre. Positions observed in at least 600 domains; those reaching 8% are shown.</p>
+    <div id="c-bed"></div>
+    <div class="legend" id="leg-bed"></div>
+  </div>
+  <div class="verdict" style="margin-top:4px">
+    <span class="b part">Note for the tetrad work</span>
+    <p>Three of the four hallmark positions are loop-support positions and the fourth is not.
+    IMGT&nbsp;42 touches the loop centre in <strong>77%</strong> of domains, 52 in <strong>64%</strong>,
+    50 in <strong>44%</strong> &mdash; and 49 in <strong>5%</strong>. Position 49 faces the other way.
+    The tetrad is not four equivalent hallmarks: it is three residues forming the CDR3 bed plus one
+    on the former V<sub>L</sub> face.</p>
+  </div>
+</section>
+<section>
+  <h2>Does the extra disulfide license the length?</h2>
+  <p>The obvious mechanism for holding a long loop down is the extra disulfide &mdash; your C4
+  families. In the structures it looks decisive. Domains with a second geometric disulfide carry
+  CDR3s <strong>3.9 residues longer</strong> on average, and two thirds of them have a
+  framework-contacting midpoint against 44% for canonical-only domains. The commonest topology is a
+  bond to FR2 position 55, which staples the loop directly onto the bed shown above.</p>
+  <div class="grid2">
+    <div class="card">
+      <p class="ct">CDR3 length by disulfide count, structures</p>
+      <p class="cs">One geometric bond against two. Bars are means with bootstrap intervals;
+      ticks mark the 10th and 90th percentiles.</p>
+      <div id="c-bonds"></div>
+    </div>
+    <div class="card">
+      <p class="ct">Midpoint contact by bond topology</p>
+      <p class="cs">Fraction of loops whose midpoint contacts framework, by the bond observed.</p>
+      <div class="tw"><table id="t-top"></table></div>
+    </div>
+  </div>
+  <p>Then the controls run, and the effect mostly dissolves. Stratify the structural comparison by
+  species and hallmark motif and the 3.9-residue gap falls to <span class="mono">1.8</span>.
+  At repertoire scale, across 353,200 exact-CDR3 representatives from 13 sequencing programmes, the
+  raw gap is even larger &mdash; a sequence-compatible C55 anchor goes with CDR3s
+  <span class="mono">19.7</span> residues long against <span class="mono">14.5</span> for
+  canonical-only. But matching on programme, V-reference tie group, J proxy, mutation load, tetrad
+  and CDR1/CDR2 lengths, the difference is <strong>&minus;0.05 residues</strong>, interval
+  &minus;0.54 to +0.41. It is gone.</p>
+  <div class="card">
+    <p class="ct">Matched-strata contrasts in CDR3 length, repertoire</p>
+    <p class="cs">Mean per-programme difference in CDR3 length between sequences with and without each
+    external cysteine anchor, within matched strata. Equal programme weighting.</p>
+    <div class="tw"><table id="t-matched"></table></div>
+  </div>
+  <div class="verdict">
+    <span class="b no">Not a gate</span>
+    <p>The extra disulfide does not buy loop length. It co-occurs with long loops because both
+    track germline and hallmark composition. What it does do, at fixed length, is predict a
+    cysteine in the CDR3 to pair with &mdash; so the pairing itself is real. Read the C4 families as
+    a <strong>conformational</strong> device that fixes where a long loop sits, not a
+    <strong>permissive</strong> one that allows it to exist.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Does the rest of the domain care at all?</h2>
+  <p>This is the sharpest version of the original question, and here the hypothesis does well.
+  Predicting CDR3 length from everything except the CDR3 &mdash; framework, CDR1, CDR2, cysteine
+  sites, the hallmark tetrad &mdash; held out across sequencing programmes, the full model reaches
+  R<sup>2</sup>&nbsp;=&nbsp;0.139. The whole rest of the domain accounts for about a seventh of the
+  variance in how long the loop is.</p>
+  <div class="card">
+    <p class="ct">Predicting CDR3 length from the scaffold alone</p>
+    <p class="cs">Mean absolute error in residues, macro-averaged over 13 programme-separated folds,
+    with intervals. Lower is better; the baseline predicts the training mean.</p>
+    <div id="c-bench"></div>
+  </div>
+  <p>So both things are true at once, and they are not in conflict. The scaffold does not
+  <em>determine</em> the loop&rsquo;s length &mdash; sequence covariation between the two is weak.
+  But whatever length arrives, the loop lands on the same small bed. Nothing in the data supports a
+  length past which the domain stops being involved.</p>
+  <div class="verdict">
+    <span class="b part">Where this leaves the design question</span>
+    <p>If you are grafting a long CDR3 onto a scaffold, the framework positions that matter are
+    not softly distributed &mdash; they are 37, 38, 40, 42, 52, 55 and 118, plus CDR2 once the loop
+    passes about 16 residues. A long loop does not free you from choosing them correctly. It makes
+    CDR2 part of the choice, which a short loop does not.</p>
+  </div>
+</section>
+
+<section>
+  <h2>How this was measured</h2>
+  <div class="funnel" id="funnel"></div>
+  <ul class="tight">
+    <li><strong>Source.</strong> SAbDab single-domain heavy-chain structures, archive dated
+    2026-11-22. Camelid-labelled domains, X-ray or electron microscopy, resolution
+    &le;&nbsp;3.0&nbsp;&Aring;.</li>
+    <li><strong>Numbering.</strong> The full V domain numbered independently with AntPack
+    (IMGT); observed atoms mapped back to the full sequence. Domains needing complete CDR
+    C&alpha; coverage. Parsing with gemmi.</li>
+    <li><strong>Deduplication.</strong> Exact domain sequence, keeping the best eligible resolution.
+    Collapsing identical CDR3 strings instead is reported as a sensitivity check.</li>
+    <li><strong>Contacts.</strong> Minimum non-hydrogen atom distance &le;&nbsp;4.5&nbsp;&Aring;,
+    with 4.0 and 5.0&nbsp;&Aring; reported alongside. Intra-loop contacts counted only to residues
+    at least four sequence positions away.</li>
+    <li><strong>Disulfides.</strong> Geometric: SG&ndash;SG distance 1.8&ndash;2.3&nbsp;&Aring;,
+    no cysteine assigned twice, with 2.1 and 2.5&nbsp;&Aring; sensitivity. Ambiguous states excluded
+    from the one-bond group.</li>
+    <li><strong>Pre-registration.</strong> Windows, cut-offs, length bins and the midpoint classes
+    were fixed in writing before the midpoint results were inspected, and no universal cut-off was
+    chosen after the fact.</li>
+  </ul>
+  <h3 style="margin-top:22px">What this does not show</h3>
+  <ul class="tight">
+    <li>A geometric contact is not a measured stabilising energy, and SG geometry in a deposited
+    model is not a solution-state bond.</li>
+    <li>This is a selected structural cohort. Structures exist because someone solved them, which
+    favours well-behaved, often antigen-bound binders. 465 publications is not 465 independent
+    draws &mdash; clone families and programmes repeat.</li>
+    <li>Crystal symmetry mates are not considered, and missing side chains limit contact calls.</li>
+    <li>Antigen contact is read from chains present in the deposited coordinates. A missing partner
+    is not evidence of antigen-free conditions.</li>
+    <li>Nothing here tests folding success or expression. A loop architecture that is rare in the
+    PDB may be rare because it fails, or merely because nobody crystallised it.</li>
+  </ul>
+</section>
+
+<footer>
+  <p><strong>Provenance.</strong> Every number on this page is read directly from
+  <span class="mono">analysis/cdr3_support/results/</span> in the VHH Designer repository &mdash;
+  <span class="mono">midpoint_summary.json</span>, <span class="mono">structural_summary.json</span>,
+  <span class="mono">sequence_summary.json</span>, <span class="mono">benchmark.json</span> and
+  <span class="mono">midpoint_domains.csv</span> &mdash; and from the pre-registered protocols
+  <span class="mono">MIDPOINT_PROTOCOL.md</span> and <span class="mono">PROTOCOL.md</span>.
+  Nothing was transcribed by hand.</p>
+  <p>Structural cohort: 721 unique complete domains, 674 at CDR3 length &ge;&nbsp;9, from 465
+  publications. Repertoire arm: 353,200 exact-CDR3 representatives across 13 programmes.
+  Tooling: gemmi 0.7.5, AntPack 0.3.8.6.2.</p>
+</footer>
+</div>
+<script>
+const D={"cohort":{"attempted":2460,"accepted":2068,"mismatch":366,"numbering":26,"unique_sequences":752,"complete":721,"primary":674,"publications":465,"repertoire":353200,"programmes":13,"gemmi":"0.7.5","antpack":"0.3.8.6.2"},"definition":"Midpoint \u00b12 positions: 5 residues at odd length, 4 at even length. Contacting: at least half touch framework within 4.5 \u00c5; detached: none. Primary length >=9. These are contact classes, not canonical kink-angle labels.","profiles":[{"length_bin":"\u226412","region":"framework","relative_position":0.05,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"framework","relative_position":0.15,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"framework","relative_position":0.25,"n":118,"fraction":0.4703389830508475},{"length_bin":"\u226412","region":"framework","relative_position":0.35,"n":118,"fraction":0.2711864406779661},{"length_bin":"\u226412","region":"framework","relative_position":0.45,"n":102,"fraction":0.19607843137254902},{"length_bin":"\u226412","region":"framework","relative_position":0.55,"n":118,"fraction":0.19491525423728814},{"length_bin":"\u226412","region":"framework","relative_position":0.65,"n":118,"fraction":0.2033898305084746},{"length_bin":"\u226412","region":"framework","relative_position":0.75,"n":118,"fraction":0.3601694915254237},{"length_bin":"\u226412","region":"framework","relative_position":0.85,"n":118,"fraction":0.9491525423728814},{"length_bin":"\u226412","region":"framework","relative_position":0.95,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"CDR1","relative_position":0.05,"n":118,"fraction":0.7796610169491526},{"length_bin":"\u226412","region":"CDR1","relative_position":0.15,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"CDR1","relative_position":0.25,"n":118,"fraction":0.9491525423728814},{"length_bin":"\u226412","region":"CDR1","relative_position":0.35,"n":118,"fraction":0.7288135593220338},{"length_bin":"\u226412","region":"CDR1","relative_position":0.45,"n":102,"fraction":0.4117647058823529},{"length_bin":"\u226412","region":"CDR1","relative_position":0.55,"n":118,"fraction":0.2033898305084746},{"length_bin":"\u226412","region":"CDR1","relative_position":0.65,"n":118,"fraction":0.1016949152542373},{"length_bin":"\u226412","region":"CDR1","relative_position":0.75,"n":118,"fraction":0.16101694915254236},{"length_bin":"\u226412","region":"CDR1","relative_position":0.85,"n":118,"fraction":0.05084745762711865},{"length_bin":"\u226412","region":"CDR1","relative_position":0.95,"n":118,"fraction":0.2796610169491525},{"length_bin":"\u226412","region":"CDR2","relative_position":0.05,"n":118,"fraction":0.0},{"length_bin":"\u226412","region":"CDR2","relative_position":0.15,"n":118,"fraction":0.0},{"length_bin":"\u226412","region":"CDR2","relative_position":0.25,"n":118,"fraction":0.0423728813559322},{"length_bin":"\u226412","region":"CDR2","relative_position":0.35,"n":118,"fraction":0.0847457627118644},{"length_bin":"\u226412","region":"CDR2","relative_position":0.45,"n":102,"fraction":0.058823529411764705},{"length_bin":"\u226412","region":"CDR2","relative_position":0.55,"n":118,"fraction":0.00423728813559322},{"length_bin":"\u226412","region":"CDR2","relative_position":0.65,"n":118,"fraction":0.0},{"length_bin":"\u226412","region":"CDR2","relative_position":0.75,"n":118,"fraction":0.00423728813559322},{"length_bin":"\u226412","region":"CDR2","relative_position":0.85,"n":118,"fraction":0.0},{"length_bin":"\u226412","region":"CDR2","relative_position":0.95,"n":118,"fraction":0.0},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.05,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.15,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.25,"n":118,"fraction":0.9830508474576272},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.35,"n":118,"fraction":0.8050847457627118},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.45,"n":102,"fraction":0.5686274509803921},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.55,"n":118,"fraction":0.3686440677966102},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.65,"n":118,"fraction":0.2711864406779661},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.75,"n":118,"fraction":0.4449152542372881},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.85,"n":118,"fraction":0.9576271186440678},{"length_bin":"\u226412","region":"nonCDR3","relative_position":0.95,"n":118,"fraction":1.0},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.05,"n":118,"fraction":0.9745762711864406},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.15,"n":118,"fraction":0.940677966101695},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.25,"n":118,"fraction":0.8686440677966102},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.35,"n":118,"fraction":0.635593220338983},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.45,"n":102,"fraction":0.23529411764705882},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.55,"n":118,"fraction":0.2627118644067797},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.65,"n":118,"fraction":0.5932203389830508},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.75,"n":118,"fraction":0.8008474576271186},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.85,"n":118,"fraction":0.864406779661017},{"length_bin":"\u226412","region":"self_nonlocal","relative_position":0.95,"n":118,"fraction":0.9491525423728814},{"length_bin":"13\u201316","region":"framework","relative_position":0.05,"n":196,"fraction":1.0},{"length_bin":"13\u201316","region":"framework","relative_position":0.15,"n":196,"fraction":0.5},{"length_bin":"13\u201316","region":"framework","relative_position":0.25,"n":196,"fraction":0.23469387755102042},{"length_bin":"13\u201316","region":"framework","relative_position":0.35,"n":196,"fraction":0.2423469387755102},{"length_bin":"13\u201316","region":"framework","relative_position":0.45,"n":196,"fraction":0.28061224489795916},{"length_bin":"13\u201316","region":"framework","relative_position":0.55,"n":196,"fraction":0.375},{"length_bin":"13\u201316","region":"framework","relative_position":0.65,"n":196,"fraction":0.4005102040816326},{"length_bin":"13\u201316","region":"framework","relative_position":0.75,"n":196,"fraction":0.1326530612244898},{"length_bin":"13\u201316","region":"framework","relative_position":0.85,"n":196,"fraction":0.6811224489795918},{"length_bin":"13\u201316","region":"framework","relative_position":0.95,"n":196,"fraction":0.9693877551020408},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.05,"n":196,"fraction":0.8852040816326531},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.15,"n":196,"fraction":0.9974489795918368},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.25,"n":196,"fraction":0.8647959183673469},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.35,"n":196,"fraction":0.6632653061224489},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.45,"n":196,"fraction":0.30612244897959184},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.55,"n":196,"fraction":0.1683673469387755},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.65,"n":196,"fraction":0.058673469387755105},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.75,"n":196,"fraction":0.13520408163265307},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.85,"n":196,"fraction":0.2372448979591837},{"length_bin":"13\u201316","region":"CDR1","relative_position":0.95,"n":196,"fraction":0.3673469387755102},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.05,"n":196,"fraction":0.002551020408163265},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.15,"n":196,"fraction":0.017857142857142856},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.25,"n":196,"fraction":0.0663265306122449},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.35,"n":196,"fraction":0.21428571428571427},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.45,"n":196,"fraction":0.10204081632653061},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.55,"n":196,"fraction":0.07142857142857142},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.65,"n":196,"fraction":0.017857142857142856},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.75,"n":196,"fraction":0.007653061224489796},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.85,"n":196,"fraction":0.0},{"length_bin":"13\u201316","region":"CDR2","relative_position":0.95,"n":196,"fraction":0.0},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.05,"n":196,"fraction":1.0},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.15,"n":196,"fraction":1.0},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.25,"n":196,"fraction":0.8979591836734694},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.35,"n":196,"fraction":0.7270408163265306},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.45,"n":196,"fraction":0.47959183673469385},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.55,"n":196,"fraction":0.4744897959183674},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.65,"n":196,"fraction":0.42346938775510207},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.75,"n":196,"fraction":0.25255102040816324},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.85,"n":196,"fraction":0.6989795918367347},{"length_bin":"13\u201316","region":"nonCDR3","relative_position":0.95,"n":196,"fraction":0.9770408163265306},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.05,"n":196,"fraction":0.9948979591836735},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.15,"n":196,"fraction":0.9617346938775511},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.25,"n":196,"fraction":0.8214285714285714},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.35,"n":196,"fraction":0.6581632653061225},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.45,"n":196,"fraction":0.4260204081632653},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.55,"n":196,"fraction":0.4362244897959184},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.65,"n":196,"fraction":0.5943877551020408},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.75,"n":196,"fraction":0.7755102040816326},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.85,"n":196,"fraction":0.9438775510204082},{"length_bin":"13\u201316","region":"self_nonlocal","relative_position":0.95,"n":196,"fraction":0.9464285714285714},{"length_bin":"17\u201320","region":"framework","relative_position":0.05,"n":272,"fraction":1.0},{"length_bin":"17\u201320","region":"framework","relative_position":0.15,"n":272,"fraction":0.14154411764705882},{"length_bin":"17\u201320","region":"framework","relative_position":0.25,"n":272,"fraction":0.10661764705882353},{"length_bin":"17\u201320","region":"framework","relative_position":0.35,"n":272,"fraction":0.16544117647058823},{"length_bin":"17\u201320","region":"framework","relative_position":0.45,"n":272,"fraction":0.35661764705882354},{"length_bin":"17\u201320","region":"framework","relative_position":0.55,"n":272,"fraction":0.7003676470588235},{"length_bin":"17\u201320","region":"framework","relative_position":0.65,"n":272,"fraction":0.78125},{"length_bin":"17\u201320","region":"framework","relative_position":0.75,"n":272,"fraction":0.2959558823529412},{"length_bin":"17\u201320","region":"framework","relative_position":0.85,"n":272,"fraction":0.6047794117647058},{"length_bin":"17\u201320","region":"framework","relative_position":0.95,"n":272,"fraction":0.9227941176470589},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.05,"n":272,"fraction":0.9558823529411765},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.15,"n":272,"fraction":0.9669117647058824},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.25,"n":272,"fraction":0.75},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.35,"n":272,"fraction":0.4338235294117647},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.45,"n":272,"fraction":0.3014705882352941},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.55,"n":272,"fraction":0.18933823529411764},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.65,"n":272,"fraction":0.05698529411764706},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.75,"n":272,"fraction":0.02022058823529412},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.85,"n":272,"fraction":0.38235294117647056},{"length_bin":"17\u201320","region":"CDR1","relative_position":0.95,"n":272,"fraction":0.31433823529411764},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.05,"n":272,"fraction":0.0},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.15,"n":272,"fraction":0.042279411764705885},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.25,"n":272,"fraction":0.26838235294117646},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.35,"n":272,"fraction":0.4411764705882353},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.45,"n":272,"fraction":0.40808823529411764},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.55,"n":272,"fraction":0.18382352941176472},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.65,"n":272,"fraction":0.04411764705882353},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.75,"n":272,"fraction":0.0055147058823529415},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.85,"n":272,"fraction":0.001838235294117647},{"length_bin":"17\u201320","region":"CDR2","relative_position":0.95,"n":272,"fraction":0.0},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.05,"n":272,"fraction":1.0},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.15,"n":272,"fraction":0.9742647058823529},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.25,"n":272,"fraction":0.7977941176470589},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.35,"n":272,"fraction":0.6415441176470589},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.45,"n":272,"fraction":0.59375},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.55,"n":272,"fraction":0.7371323529411765},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.65,"n":272,"fraction":0.7996323529411765},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.75,"n":272,"fraction":0.31066176470588236},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.85,"n":272,"fraction":0.6268382352941176},{"length_bin":"17\u201320","region":"nonCDR3","relative_position":0.95,"n":272,"fraction":0.9356617647058824},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.05,"n":272,"fraction":0.9926470588235294},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.15,"n":272,"fraction":0.9338235294117647},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.25,"n":272,"fraction":0.5661764705882353},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.35,"n":272,"fraction":0.4944852941176471},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.45,"n":272,"fraction":0.6360294117647058},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.55,"n":272,"fraction":0.6397058823529411},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.65,"n":272,"fraction":0.6066176470588235},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.75,"n":272,"fraction":0.42463235294117646},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.85,"n":272,"fraction":0.9595588235294118},{"length_bin":"17\u201320","region":"self_nonlocal","relative_position":0.95,"n":272,"fraction":0.9779411764705882},{"length_bin":"\u226521","region":"framework","relative_position":0.05,"n":88,"fraction":0.9696969696969698},{"length_bin":"\u226521","region":"framework","relative_position":0.15,"n":88,"fraction":0.10795454545454546},{"length_bin":"\u226521","region":"framework","relative_position":0.25,"n":88,"fraction":0.032196969696969696},{"length_bin":"\u226521","region":"framework","relative_position":0.35,"n":88,"fraction":0.14015151515151514},{"length_bin":"\u226521","region":"framework","relative_position":0.45,"n":88,"fraction":0.29545454545454547},{"length_bin":"\u226521","region":"framework","relative_position":0.55,"n":88,"fraction":0.4223484848484848},{"length_bin":"\u226521","region":"framework","relative_position":0.65,"n":88,"fraction":0.7897727272727273},{"length_bin":"\u226521","region":"framework","relative_position":0.75,"n":88,"fraction":0.6818181818181818},{"length_bin":"\u226521","region":"framework","relative_position":0.85,"n":88,"fraction":0.4431818181818182},{"length_bin":"\u226521","region":"framework","relative_position":0.95,"n":88,"fraction":0.9242424242424242},{"length_bin":"\u226521","region":"CDR1","relative_position":0.05,"n":88,"fraction":0.9715909090909091},{"length_bin":"\u226521","region":"CDR1","relative_position":0.15,"n":88,"fraction":0.9128787878787878},{"length_bin":"\u226521","region":"CDR1","relative_position":0.25,"n":88,"fraction":0.5700757575757576},{"length_bin":"\u226521","region":"CDR1","relative_position":0.35,"n":88,"fraction":0.34469696969696967},{"length_bin":"\u226521","region":"CDR1","relative_position":0.45,"n":88,"fraction":0.19696969696969696},{"length_bin":"\u226521","region":"CDR1","relative_position":0.55,"n":88,"fraction":0.20075757575757572},{"length_bin":"\u226521","region":"CDR1","relative_position":0.65,"n":88,"fraction":0.13825757575757575},{"length_bin":"\u226521","region":"CDR1","relative_position":0.75,"n":88,"fraction":0.0303030303030303},{"length_bin":"\u226521","region":"CDR1","relative_position":0.85,"n":88,"fraction":0.2689393939393939},{"length_bin":"\u226521","region":"CDR1","relative_position":0.95,"n":88,"fraction":0.3806818181818182},{"length_bin":"\u226521","region":"CDR2","relative_position":0.05,"n":88,"fraction":0.0},{"length_bin":"\u226521","region":"CDR2","relative_position":0.15,"n":88,"fraction":0.03598484848484848},{"length_bin":"\u226521","region":"CDR2","relative_position":0.25,"n":88,"fraction":0.293560606060606},{"length_bin":"\u226521","region":"CDR2","relative_position":0.35,"n":88,"fraction":0.3901515151515151},{"length_bin":"\u226521","region":"CDR2","relative_position":0.45,"n":88,"fraction":0.39962121212121215},{"length_bin":"\u226521","region":"CDR2","relative_position":0.55,"n":88,"fraction":0.20075757575757572},{"length_bin":"\u226521","region":"CDR2","relative_position":0.65,"n":88,"fraction":0.07954545454545454},{"length_bin":"\u226521","region":"CDR2","relative_position":0.75,"n":88,"fraction":0.0037878787878787876},{"length_bin":"\u226521","region":"CDR2","relative_position":0.85,"n":88,"fraction":0.011363636363636364},{"length_bin":"\u226521","region":"CDR2","relative_position":0.95,"n":88,"fraction":0.0},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.05,"n":88,"fraction":1.0},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.15,"n":88,"fraction":0.918560606060606},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.25,"n":88,"fraction":0.625},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.35,"n":88,"fraction":0.5625},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.45,"n":88,"fraction":0.6022727272727273},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.55,"n":88,"fraction":0.5113636363636364},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.65,"n":88,"fraction":0.7897727272727273},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.75,"n":88,"fraction":0.6931818181818182},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.85,"n":88,"fraction":0.4715909090909091},{"length_bin":"\u226521","region":"nonCDR3","relative_position":0.95,"n":88,"fraction":0.9583333333333333},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.05,"n":88,"fraction":1.0},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.15,"n":88,"fraction":0.8863636363636364},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.25,"n":88,"fraction":0.5587121212121212},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.35,"n":88,"fraction":0.5549242424242424},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.45,"n":88,"fraction":0.6837121212121212},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.55,"n":88,"fraction":0.7708333333333333},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.65,"n":88,"fraction":0.7443181818181818},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.75,"n":88,"fraction":0.4753787878787879},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.85,"n":88,"fraction":0.8560606060606062},{"length_bin":"\u226521","region":"self_nonlocal","relative_position":0.95,"n":88,"fraction":0.962121212121212}],"summary":[{"group":"all \u22659","n":674,"mean_length":16.485163204747774,"framework_classes":{"contacting":325,"mixed":175,"detached":174},"framework_contacting_fraction":0.4821958456973294,"framework_contacting_interval":[0.4446800978444671,0.5199133927311091],"nonCDR3_classes":{"contacting":461,"mixed":163,"detached":50},"nonCDR3_contacting_fraction":0.6839762611275965,"nonCDR3_contacting_interval":[0.6479183998029308,0.7179488642494474],"framework_mean_mid_fraction":0.4020029673590505,"CDR1_mean_mid_fraction":0.2603857566765579,"CDR2_mean_mid_fraction":0.17611275964391693,"FR2_mean_mid_fraction":0.32002967359050444,"nonCDR3_mean_mid_fraction":0.5813056379821958,"self_nonlocal_mean_mid_fraction":0.5718100890207715,"antigen_mean_mid_fraction":0.65,"antigen_observed_n":403},{"group":"13\u201316","n":196,"mean_length":14.653061224489797,"framework_classes":{"detached":78,"contacting":75,"mixed":43},"framework_contacting_fraction":0.3826530612244898,"framework_contacting_interval":[0.3174845788760052,0.4523329541251268],"nonCDR3_classes":{"contacting":113,"mixed":53,"detached":30},"nonCDR3_contacting_fraction":0.576530612244898,"nonCDR3_contacting_interval":[0.5065378828047891,0.6435811174118637],"framework_mean_mid_fraction":0.34795918367346934,"CDR1_mean_mid_fraction":0.2737244897959184,"CDR2_mean_mid_fraction":0.09515306122448978,"FR2_mean_mid_fraction":0.30127551020408166,"nonCDR3_mean_mid_fraction":0.5089285714285714,"self_nonlocal_mean_mid_fraction":0.49795918367346936,"antigen_mean_mid_fraction":0.6608527131782945,"antigen_observed_n":129},{"group":"17\u201320","n":272,"mean_length":18.386029411764707,"framework_classes":{"contacting":187,"mixed":61,"detached":24},"framework_contacting_fraction":0.6875,"framework_contacting_interval":[0.6301274860117925,0.7396501407310512],"nonCDR3_classes":{"contacting":218,"mixed":44,"detached":10},"nonCDR3_contacting_fraction":0.8014705882352942,"nonCDR3_contacting_interval":[0.7500120688418471,0.8445323506270387],"framework_mean_mid_fraction":0.5281250000000001,"CDR1_mean_mid_fraction":0.23327205882352942,"CDR2_mean_mid_fraction":0.25845588235294115,"FR2_mean_mid_fraction":0.4386029411764706,"nonCDR3_mean_mid_fraction":0.6797794117647059,"self_nonlocal_mean_mid_fraction":0.6283088235294118,"antigen_mean_mid_fraction":0.614527027027027,"antigen_observed_n":148},{"group":"\u226412","n":118,"mean_length":10.711864406779661,"framework_classes":{"detached":59,"mixed":32,"contacting":27},"framework_contacting_fraction":0.2288135593220339,"framework_contacting_interval":[0.16228680042994956,0.3124404342941143],"nonCDR3_classes":{"contacting":73,"mixed":40,"detached":5},"nonCDR3_contacting_fraction":0.6186440677966102,"nonCDR3_contacting_interval":[0.5285768789457032,0.7012299558625189],"framework_mean_mid_fraction":0.22033898305084745,"CDR1_mean_mid_fraction":0.35296610169491527,"CDR2_mean_mid_fraction":0.03474576271186441,"FR2_mean_mid_fraction":0.1555084745762712,"nonCDR3_mean_mid_fraction":0.49533898305084745,"self_nonlocal_mean_mid_fraction":0.4436440677966102,"antigen_mean_mid_fraction":0.7314285714285714,"antigen_observed_n":70},{"group":"\u226521","n":88,"mean_length":22.431818181818183,"framework_classes":{"mixed":39,"contacting":36,"detached":13},"framework_contacting_fraction":0.4090909090909091,"framework_contacting_interval":[0.3122675920054929,0.5135191473881234],"nonCDR3_classes":{"contacting":57,"mixed":26,"detached":5},"nonCDR3_contacting_fraction":0.6477272727272727,"nonCDR3_contacting_interval":[0.5436598679108786,0.7394366805744947],"framework_mean_mid_fraction":0.37613636363636366,"CDR1_mean_mid_fraction":0.1903409090909091,"CDR2_mean_mid_fraction":0.29147727272727275,"FR2_mean_mid_fraction":0.2159090909090909,"nonCDR3_mean_mid_fraction":0.553409090909091,"self_nonlocal_mean_mid_fraction":0.7335227272727273,"antigen_mean_mid_fraction":0.6169642857142856,"antigen_observed_n":56},{"group":"long \u226518","n":266,"mean_length":20.214285714285715,"framework_classes":{"contacting":164,"mixed":75,"detached":27},"framework_contacting_fraction":0.6165413533834586,"framework_contacting_interval":[0.5568443785109155,0.672920166459167],"nonCDR3_classes":{"contacting":202,"mixed":55,"detached":9},"nonCDR3_contacting_fraction":0.7593984962406015,"nonCDR3_contacting_interval":[0.7045712931561339,0.8068401133901788],"framework_mean_mid_fraction":0.462218045112782,"CDR1_mean_mid_fraction":0.21503759398496242,"CDR2_mean_mid_fraction":0.2900375939849624,"FR2_mean_mid_fraction":0.33646616541353386,"nonCDR3_mean_mid_fraction":0.6263157894736842,"self_nonlocal_mean_mid_fraction":0.6340225563909774,"antigen_mean_mid_fraction":0.621875,"antigen_observed_n":160}],"classes":[{"class":"contacting","n":325,"mean_length":17.443076923076923,"median_reach":17.389258897376852,"median_compactness":1.0066786340465779,"mean_self_mid_fraction":0.6233846153846154,"mean_antigen_mid_fraction":0.5945945945945945,"antigen_observed_n":185},{"class":"detached","n":174,"mean_length":14.35632183908046,"median_reach":20.54974456308031,"median_compactness":0.6719299524622939,"mean_self_mid_fraction":0.4744252873563219,"mean_antigen_mid_fraction":0.7665048543689319,"antigen_observed_n":103},{"class":"mixed","n":175,"mean_length":16.822857142857142,"median_reach":18.80589558081747,"median_compactness":0.9196571258760573,"mean_self_mid_fraction":0.5728571428571428,"mean_antigen_mid_fraction":0.6347826086956522,"antigen_observed_n":115}],"sensitivity":[{"window_halfwidth":1,"cutoff":4.0,"group":"all \u22659","n":674,"contacting_fraction":0.46735905044510384,"detached_fraction":0.4169139465875371},{"window_halfwidth":1,"cutoff":4.0,"group":"long \u226518","n":266,"contacting_fraction":0.5413533834586466,"detached_fraction":0.2932330827067669},{"window_halfwidth":1,"cutoff":4.5,"group":"all \u22659","n":674,"contacting_fraction":0.49554896142433236,"detached_fraction":0.39317507418397624},{"window_halfwidth":1,"cutoff":4.5,"group":"long \u226518","n":266,"contacting_fraction":0.5864661654135338,"detached_fraction":0.2781954887218045},{"window_halfwidth":1,"cutoff":5.0,"group":"all \u22659","n":674,"contacting_fraction":0.5089020771513353,"detached_fraction":0.3798219584569733},{"window_halfwidth":1,"cutoff":5.0,"group":"long \u226518","n":266,"contacting_fraction":0.6052631578947368,"detached_fraction":0.2631578947368421},{"window_halfwidth":2,"cutoff":4.0,"group":"all \u22659","n":674,"contacting_fraction":0.41543026706231456,"detached_fraction":0.28635014836795253},{"window_halfwidth":2,"cutoff":4.0,"group":"long \u226518","n":266,"contacting_fraction":0.5375939849624061,"detached_fraction":0.12030075187969924},{"window_halfwidth":2,"cutoff":4.5,"group":"all \u22659","n":674,"contacting_fraction":0.4821958456973294,"detached_fraction":0.258160237388724},{"window_halfwidth":2,"cutoff":4.5,"group":"long \u226518","n":266,"contacting_fraction":0.6165413533834586,"detached_fraction":0.10150375939849623},{"window_halfwidth":2,"cutoff":5.0,"group":"all \u22659","n":674,"contacting_fraction":0.5118694362017804,"detached_fraction":0.23887240356083086},{"window_halfwidth":2,"cutoff":5.0,"group":"long \u226518","n":266,"contacting_fraction":0.650375939849624,"detached_fraction":0.09774436090225563},{"window_halfwidth":3,"cutoff":4.0,"group":"all \u22659","n":674,"contacting_fraction":0.3620178041543027,"detached_fraction":0.1795252225519288},{"window_halfwidth":3,"cutoff":4.0,"group":"long \u226518","n":266,"contacting_fraction":0.4398496240601504,"detached_fraction":0.03007518796992481},{"window_halfwidth":3,"cutoff":4.5,"group":"all \u22659","n":674,"contacting_fraction":0.4658753709198813,"detached_fraction":0.1513353115727003},{"window_halfwidth":3,"cutoff":4.5,"group":"long \u226518","n":266,"contacting_fraction":0.575187969924812,"detached_fraction":0.03007518796992481},{"window_halfwidth":3,"cutoff":5.0,"group":"all \u22659","n":674,"contacting_fraction":0.5192878338278932,"detached_fraction":0.12759643916913946},{"window_halfwidth":3,"cutoff":5.0,"group":"long \u226518","n":266,"contacting_fraction":0.6578947368421053,"detached_fraction":0.03007518796992481},{"window_halfwidth":"third","cutoff":4.0,"group":"all \u22659","n":674,"contacting_fraction":0.41543026706231456,"detached_fraction":0.25667655786350146},{"window_halfwidth":"third","cutoff":4.0,"group":"long \u226518","n":266,"contacting_fraction":0.45864661654135336,"detached_fraction":0.03759398496240601},{"window_halfwidth":"third","cutoff":4.5,"group":"all \u22659","n":674,"contacting_fraction":0.5044510385756676,"detached_fraction":0.23590504451038577},{"window_halfwidth":"third","cutoff":4.5,"group":"long \u226518","n":266,"contacting_fraction":0.6203007518796992,"detached_fraction":0.03759398496240601},{"window_halfwidth":"third","cutoff":5.0,"group":"all \u22659","n":674,"contacting_fraction":0.543026706231454,"detached_fraction":0.22403560830860533},{"window_halfwidth":"third","cutoff":5.0,"group":"long \u226518","n":266,"contacting_fraction":0.6954887218045113,"detached_fraction":0.03759398496240601}],"corr":{"framework":0.26409670490265796,"CDR1":-0.22766411522626587,"CDR2":0.438399565580352,"nonCDR3":0.15813338778479202,"self_nonlocal":0.3584571240415224},"reach":[{"L":5,"n":11,"med":8.797,"q1":8.709,"q3":9.194,"cmp":0.5684},{"L":6,"n":5,"med":9.253,"q1":9.201,"q3":10.04,"cmp":0.6485},{"L":7,"n":7,"med":11.109,"q1":10.387,"q3":11.441,"cmp":0.6301},{"L":8,"n":24,"med":11.331,"q1":10.551,"q3":14.141,"cmp":0.706},{"L":9,"n":16,"med":14.976,"q1":14.632,"q3":15.501,"cmp":0.6009},{"L":10,"n":33,"med":14.376,"q1":11.219,"q3":16.02,"cmp":0.6956},{"L":11,"n":38,"med":16.561,"q1":15.152,"q3":17.218,"cmp":0.6642},{"L":12,"n":31,"med":16.953,"q1":15.253,"q3":17.85,"cmp":0.7078},{"L":13,"n":26,"med":19.807,"q1":17.174,"q3":21.48,"cmp":0.6563},{"L":14,"n":71,"med":18.261,"q1":16.085,"q3":21.283,"cmp":0.7667},{"L":15,"n":44,"med":19.258,"q1":15.656,"q3":22.283,"cmp":0.7789},{"L":16,"n":54,"med":16.424,"q1":15.841,"q3":20.196,"cmp":0.9742},{"L":17,"n":94,"med":16.975,"q1":15.899,"q3":18.19,"cmp":1.0015},{"L":18,"n":49,"med":18.096,"q1":17.615,"q3":18.939,"cmp":0.9947},{"L":19,"n":59,"med":18.881,"q1":17.932,"q3":19.789,"cmp":1.0063},{"L":20,"n":70,"med":20.267,"q1":19.088,"q3":21.426,"cmp":0.9868},{"L":21,"n":31,"med":19.849,"q1":18.579,"q3":21.15,"cmp":1.058},{"L":22,"n":25,"med":19.724,"q1":18.749,"q3":21.628,"cmp":1.1154},{"L":23,"n":13,"med":21.467,"q1":20.593,"q3":23.212,"cmp":1.0714},{"L":24,"n":9,"med":22.708,"q1":21.672,"q3":23.048,"cmp":1.0569},{"L":26,"n":8,"med":23.984,"q1":23.834,"q3":29.1,"cmp":1.0841}],"scatter":[[15,18.4,0],[19,20.59,1],[18,18.33,0],[14,13.4,0],[19,16.54,0],[17,16.8,1],[19,17.12,0],[14,15.16,1],[20,19.05,0],[17,15.07,0],[19,17.71,0],[12,17.09,1],[12,13.35,0],[17,17.25,0],[18,18.37,0],[19,18.34,0],[15,22.04,1],[13,20.15,2],[17,17.61,1],[11,11.85,0],[20,28.41,2],[11,16.78,2],[20,18.96,0],[17,20.06,1],[14,17.92,2],[14,17.22,1],[16,24.01,2],[16,15.98,0],[16,15.75,0],[17,16.58,0],[19,18.26,0],[12,15.72,0],[15,14.66,0],[12,16.95,2],[6,10.21,0],[16,16.34,1],[18,15.65,0],[17,15.4,0],[17,18.3,1],[13,13.86,0],[20,22.37,0],[14,13.54,0],[22,20.28,0],[19,17.78,0],[16,25.47,2],[14,18.33,2],[21,19.25,0],[11,17.13,1],[16,14.59,0],[14,17.35,1],[12,16.41,1],[7,11.47,0],[18,18.94,0],[19,19.79,1],[14,20.33,1],[16,15.13,0],[8,14.18,0],[17,17.01,1],[26,23.83,0],[20,25.1,1],[20,22.93,1],[17,17.15,0],[14,13.22,0],[14,13.24,0],[14,14.58,0],[13,21.52,2],[12,13.92,0],[22,23.37,0],[11,16.12,2],[13,21.48,2],[20,19.11,0],[17,16.62,0],[17,16.65,0],[12,13.68,0],[14,15.8,0],[14,23.33,2],[15,14.08,1],[5,9.23,0],[18,18.27,0],[14,14.44,0],[9,15.13,1],[11,16.31,2],[15,14.87,0],[21,19.81,0],[18,19.29,0],[14,18.39,2],[17,16.02,0],[20,20.97,1],[20,21.43,0],[17,22.39,2],[7,10.89,1],[19,14.93,1],[23,23.21,1],[19,20.62,1],[22,22.2,0],[9,11.24,0],[10,17.11,2],[17,17.3,1],[10,14.85,2],[20,21.69,0],[21,19.22,1],[5,9.19,0],[20,18.48,0],[16,17.33,0],[15,21.36,1],[12,21.09,2],[20,17.08,0],[20,19.88,0],[19,18.19,0],[16,23.09,2],[20,19.54,0],[11,16.57,2],[17,15.39,0],[20,18.94,1],[18,16.58,0],[13,18.03,1],[20,19.01,0],[7,10.39,1],[9,14.86,1],[14,18.21,2],[18,17.96,0],[16,24.41,2],[8,9.71,0],[19,18.55,1],[16,16.19,0],[13,18.73,2],[17,25.74,2],[15,14.87,0],[18,16.0,0],[19,22.69,1],[15,16.5,0],[15,22.79,2],[5,8.63,0],[10,12.23,1],[10,11.23,0],[6,10.04,0],[17,15.99,0],[17,14.99,0],[7,9.9,0],[19,18.41,0],[21,19.85,0],[12,20.61,2],[15,23.47,2],[9,15.5,1],[23,21.1,1],[14,21.97,2],[15,19.25,1],[17,20.89,1],[11,16.67,2],[18,18.65,0],[17,17.63,0],[8,9.56,0],[17,19.26,1],[13,20.54,2],[13,16.54,0],[14,13.52,0],[21,17.4,0],[24,24.22,0],[16,17.87,0],[17,15.72,0],[11,16.45,1],[18,17.58,0],[22,21.88,0],[8,13.44,1],[26,29.1,2],[20,17.16,0],[22,19.0,1],[20,21.21,1],[11,18.11,2],[13,21.97,2],[14,16.92,2],[13,20.56,2],[12,15.25,2],[14,13.26,1],[14,13.61,0],[17,15.42,0],[15,22.28,1],[17,15.36,0],[14,16.33,1],[20,21.48,0],[21,24.15,0],[19,19.1,0],[16,17.32,0],[21,22.76,0],[17,24.2,2],[14,22.64,2],[20,25.4,0],[17,18.36,1],[6,9.18,0],[15,14.16,1],[14,16.29,2],[17,17.8,1],[15,17.56,0],[19,19.47,0],[17,15.95,0],[18,17.22,0],[15,14.19,0],[10,15.93,1],[10,16.02,2],[19,21.24,0],[17,16.63,1],[17,15.9,0],[11,15.15,1],[20,21.62,0],[21,20.98,1],[6,9.25,0],[19,19.14,0],[17,14.81,1],[11,17.69,1],[17,16.64,0],[22,28.58,2],[11,16.99,1],[11,17.22,2],[18,17.83,0],[18,16.96,0],[16,16.29,0],[20,16.99,0],[15,15.33,0],[5,9.26,0],[11,18.51,2],[26,24.0,0],[14,13.82,0],[19,19.01,1],[17,15.28,0],[12,17.02,0],[20,18.66,0],[14,21.14,2],[18,19.26,0],[14,22.04,2],[14,22.47,2],[19,17.83,0],[12,17.36,2],[21,17.92,1],[16,22.24,2],[13,14.43,1],[17,19.68,1],[17,19.03,1],[22,20.21,1],[21,21.13,0],[15,23.03,2],[16,15.89,0],[11,17.73,2],[16,16.42,0],[20,18.86,0],[15,15.98,0],[22,17.01,0],[16,16.14,0],[11,15.63,2],[21,20.52,1],[18,18.29,0],[23,21.3,2],[11,16.62,2],[17,16.43,1],[18,18.8,0],[10,13.75,1],[21,21.77,1],[12,19.5,1],[17,15.98,0],[20,25.89,0],[17,16.22,0],[20,19.75,0],[20,20.92,2],[10,10.8,0],[18,18.02,0],[10,11.12,0],[15,14.23,0],[26,19.89,1],[18,18.16,1],[10,10.88,0],[14,20.82,2],[8,14.51,2],[10,9.22,0],[19,18.88,1],[14,20.14,0],[10,15.13,2],[14,23.13,2],[14,22.97,2],[22,17.83,0],[13,19.18,2],[17,17.77,2],[15,14.55,0],[22,21.63,1],[17,16.59,1],[14,16.8,0],[16,17.95,1],[17,16.95,1],[19,26.79,2],[16,25.7,2],[11,17.0,2],[14,13.12,0],[19,16.46,1],[13,17.08,0],[19,20.43,0],[18,21.8,2],[8,13.49,1],[14,18.19,2],[15,16.92,1],[17,16.6,0],[8,10.61,0],[14,16.89,2],[22,20.09,2],[11,15.75,2],[18,17.01,0],[18,20.66,2],[10,11.18,0],[19,18.45,0],[15,22.81,1],[14,16.58,1],[10,16.58,2],[11,17.72,2],[18,17.99,0],[18,18.1,0],[21,17.48,0],[20,19.62,0],[23,18.45,0],[17,26.03,2],[14,22.27,2],[14,22.24,2],[5,8.23,0],[21,19.78,1],[17,15.92,0],[16,21.03,2],[23,20.2,0],[15,20.71,2],[12,14.6,1],[8,10.56,0],[17,18.49,1],[17,17.44,0],[21,18.78,1],[14,21.8,2],[22,19.17,1],[9,15.32,1],[15,22.33,1],[17,20.06,0],[16,15.84,0],[17,15.14,0],[14,17.39,0],[21,18.78,1],[14,22.17,2],[8,9.42,0],[9,13.76,1],[19,17.93,0],[16,17.93,2],[24,19.24,0],[8,14.27,1],[16,14.31,0],[21,22.97,1],[10,15.02,2],[17,16.28,0],[11,11.66,0],[17,18.79,1],[8,9.68,0],[21,17.54,0],[18,18.0,0],[8,11.17,0],[16,20.2,1],[24,22.95,1],[20,19.26,1],[15,17.75,0],[17,15.62,0],[19,19.59,0],[10,11.91,1],[17,26.74,1],[13,17.17,1],[21,23.07,1],[9,14.63,2],[17,17.26,1],[10,16.95,2],[16,15.77,0],[17,17.41,1],[18,18.06,0],[20,20.95,0],[19,19.3,0],[17,25.83,2],[17,18.19,0],[10,16.21,2],[14,14.5,0],[10,11.59,1],[18,19.95,0],[7,11.11,0],[12,17.91,1],[20,19.73,0],[9,15.1,2],[19,17.23,0],[14,16.62,0],[23,20.59,0],[17,17.26,0],[16,14.36,0],[14,16.63,1],[20,19.57,0],[8,10.91,0],[20,20.0,0],[22,18.75,0],[17,17.0,0],[17,17.72,1],[14,23.43,2],[9,14.65,2],[21,18.23,0],[15,23.51,1],[16,15.67,0],[19,19.07,0],[20,18.28,1],[20,20.92,0],[15,15.66,0],[14,20.5,2],[10,16.11,1],[20,21.79,1],[10,15.38,1],[13,21.31,2],[21,20.21,1],[19,20.33,1],[10,12.32,2],[18,18.92,0],[17,15.64,0],[15,23.06,2],[20,23.32,0],[21,20.74,1],[10,10.91,1],[8,11.47,0],[17,17.0,0],[15,21.59,1],[20,23.24,0],[23,28.36,1],[5,8.8,0],[20,19.69,0],[5,8.97,0],[21,29.54,2],[15,23.33,2],[17,16.81,0],[17,14.93,0],[10,12.61,0],[15,18.3,2],[11,14.59,0],[20,23.23,0],[15,22.25,0],[15,23.55,2],[20,20.01,0],[10,15.39,1],[22,19.07,2],[12,17.55,2],[20,18.18,0],[19,15.65,1],[14,20.97,2],[11,15.03,2],[12,17.87,2],[8,14.14,1],[5,8.71,0],[10,11.22,0],[17,17.0,0],[12,11.28,0],[19,18.69,1],[12,17.85,2],[18,16.89,0],[17,15.72,0],[14,15.47,0],[15,23.27,2],[23,20.29,0],[17,19.63,1],[18,20.68,0],[14,21.25,2],[18,20.16,0],[14,16.09,0],[20,21.22,0],[11,17.28,2],[16,16.45,0],[17,15.24,0],[17,15.35,0],[12,20.55,2],[15,19.66,1],[14,21.4,2],[17,18.13,0],[19,16.18,0],[19,19.24,0],[13,17.31,2],[18,17.75,0],[23,28.23,1],[19,27.5,2],[9,14.73,2],[20,18.74,0],[18,16.97,0],[16,16.27,0],[16,15.87,0],[19,18.06,0],[19,17.99,0],[20,20.42,0],[17,15.19,0],[18,17.78,0],[12,14.61,0],[16,15.57,0],[18,17.5,0],[19,17.8,0],[16,15.84,0],[26,24.29,0],[15,19.18,1],[17,15.43,0],[24,22.33,2],[17,15.11,0],[12,19.92,2],[18,16.09,0],[22,19.63,1],[26,29.22,2],[11,15.44,0],[5,8.72,0],[14,22.26,2],[22,18.43,0],[20,21.31,0],[13,21.27,2],[23,22.89,1],[11,13.97,1],[24,21.01,1],[16,15.36,0],[19,15.73,0],[14,21.28,1],[18,17.77,0],[11,16.17,2],[11,14.97,0],[26,20.03,0],[15,16.22,1],[15,14.51,0],[10,16.73,2],[17,17.92,0],[15,19.99,2],[8,11.19,0],[8,14.32,1],[14,14.83,0],[19,19.12,0],[8,13.38,0],[21,17.75,1],[19,18.09,1],[18,17.88,0],[16,16.03,0],[20,20.83,0],[20,21.28,0],[20,21.29,0],[13,21.5,2],[20,17.99,1],[17,16.23,0],[7,11.44,0],[13,21.54,2],[22,24.11,1],[20,20.11,0],[13,22.18,2],[14,16.08,0],[22,19.39,1],[16,15.17,0],[7,11.15,0],[12,16.29,2],[18,20.62,0],[21,20.47,0],[21,19.9,1],[19,18.07,0],[10,11.19,0],[11,11.82,0],[9,11.03,0],[24,22.71,0],[22,19.72,1],[19,18.91,0],[13,19.77,2],[14,21.52,2],[9,15.75,1],[17,17.74,0],[18,19.16,0],[20,19.31,1],[19,27.34,2],[19,27.05,2],[17,16.11,0],[17,14.86,1],[18,18.39,0],[6,9.2,0],[14,16.62,0],[21,17.76,1],[12,17.74,1],[8,9.13,0],[21,22.73,0],[20,20.07,0],[16,20.56,2],[9,15.68,1],[16,16.9,0],[12,17.37,2],[14,18.26,1],[24,25.75,2],[14,20.01,2],[11,17.27,2],[16,15.61,0],[19,19.09,0],[17,20.67,2],[11,14.95,0],[12,16.82,2],[11,16.55,2],[20,20.83,2],[25,18.5,1],[8,14.34,2],[12,17.09,2],[9,15.19,1],[20,17.18,0],[16,19.57,0],[17,17.71,0],[15,21.96,2],[16,23.87,2],[22,19.82,2],[19,27.17,2],[14,19.11,1],[13,19.85,1],[14,21.87,2],[22,18.09,1],[24,23.05,2],[17,16.85,0],[17,17.6,0],[17,21.07,0],[10,15.19,2],[19,19.52,0],[8,10.55,0],[8,10.33,0],[16,16.07,0],[16,21.07,2],[13,18.83,2],[17,15.63,0],[17,17.94,0],[19,19.23,0],[14,21.62,2],[21,18.58,1],[17,14.83,0],[17,14.38,0],[12,16.32,2],[18,21.7,0],[12,16.35,2],[22,18.16,0],[20,19.28,1],[22,16.55,0],[13,16.17,1],[20,16.72,0],[18,24.11,2],[16,21.46,1],[23,27.8,1],[20,21.81,2],[14,19.11,1],[14,21.28,1],[18,18.84,0],[17,28.99,2],[23,22.33,1],[11,17.06,2],[5,8.76,0],[9,12.45,1],[11,17.89,2],[14,16.25,2],[19,20.66,1],[16,22.63,2],[14,18.58,2],[15,14.1,0],[20,21.28,1],[16,17.79,2],[24,21.67,1],[17,19.41,0],[21,21.15,0],[5,9.14,0],[18,17.62,0],[12,16.55,2],[19,18.57,1],[15,19.74,1],[14,19.0,2],[20,20.89,0],[18,19.57,0],[16,19.67,0],[16,15.85,0],[20,21.7,2],[11,18.55,2],[16,18.79,0],[17,17.13,0],[19,18.82,1],[13,15.98,1],[19,19.9,1],[20,20.47,1],[11,16.01,2],[20,18.92,1],[19,16.8,0],[15,19.27,1],[10,16.7,2],[17,15.97,0],[19,18.46,1],[15,20.92,1],[16,15.21,0],[23,21.47,1],[11,14.93,1],[18,17.95,0],[14,17.51,2],[16,15.37,0],[14,21.16,1],[22,20.52,2],[10,14.38,2],[20,20.69,0],[19,18.89,0],[14,20.73,1],[20,19.43,1],[20,21.52,1],[8,14.07,1],[11,17.06,2],[20,19.09,0],[25,23.9,1],[17,23.89,2],[16,16.42,0],[10,16.79,1],[22,23.19,2],[26,23.97,0],[20,19.37,0],[16,17.42,2],[18,16.87,0],[10,10.3,0],[21,19.82,0],[9,15.56,2],[8,13.95,2],[19,20.14,0],[19,17.39,0],[16,23.05,2],[13,21.85,2],[18,18.75,0],[17,27.31,2],[20,21.07,1],[17,16.27,0],[20,21.63,2],[12,14.98,0]],"bed":[{"p":"27","reg":"CDR1","n":721,"any":0.0194,"cen":0.0111},{"p":"28","reg":"CDR1","n":721,"any":0.4452,"cen":0.19},{"p":"29","reg":"CDR1","n":721,"any":0.2178,"cen":0.1567},{"p":"30","reg":"CDR1","n":702,"any":0.3219,"cen":0.1952},{"p":"35","reg":"CDR1","n":691,"any":0.2721,"cen":0.2663},{"p":"36","reg":"CDR1","n":706,"any":0.728,"cen":0.7096},{"p":"37","reg":"CDR1","n":721,"any":0.9556,"cen":0.8752},{"p":"38","reg":"CDR1","n":721,"any":1.0,"cen":0.9626},{"p":"56","reg":"CDR2","n":721,"any":0.3509,"cen":0.3509},{"p":"57","reg":"CDR2","n":721,"any":0.5243,"cen":0.5243},{"p":"58","reg":"CDR2","n":721,"any":0.3065,"cen":0.3051},{"p":"59","reg":"CDR2","n":705,"any":0.1348,"cen":0.1348},{"p":"63","reg":"CDR2","n":717,"any":0.0432,"cen":0.0432},{"p":"64","reg":"CDR2","n":721,"any":0.2968,"cen":0.2968},{"p":"65","reg":"CDR2","n":721,"any":0.1803,"cen":0.1803},{"p":"39","reg":"FR2","n":721,"any":1.0,"cen":0.4993},{"p":"40","reg":"FR2","n":721,"any":1.0,"cen":0.706},{"p":"41","reg":"FR2","n":721,"any":0.0943,"cen":0.0583},{"p":"42","reg":"FR2","n":721,"any":0.9861,"cen":0.7712},{"p":"43","reg":"FR2","n":720,"any":0.0042,"cen":0.0028},{"p":"44","reg":"FR2","n":720,"any":0.0153,"cen":0.0083},{"p":"45","reg":"FR2","n":712,"any":0.0,"cen":0},{"p":"46","reg":"FR2","n":703,"any":0.0,"cen":0},{"p":"47","reg":"FR2","n":701,"any":0.0,"cen":0},{"p":"48","reg":"FR2","n":707,"any":0.0,"cen":0},{"p":"49","reg":"FR2","n":713,"any":0.0519,"cen":0.0519},{"p":"50","reg":"FR2","n":720,"any":0.4514,"cen":0.4361},{"p":"51","reg":"FR2","n":720,"any":0.0625,"cen":0.0625},{"p":"52","reg":"FR2","n":720,"any":0.6472,"cen":0.6403},{"p":"53","reg":"FR2","n":721,"any":0.1373,"cen":0.1373},{"p":"54","reg":"FR2","n":721,"any":0.1734,"cen":0.1692},{"p":"55","reg":"FR2","n":721,"any":0.6976,"cen":0.6824},{"p":"2","reg":"framework","n":673,"any":0.9212,"cen":0.1694},{"p":"3","reg":"framework","n":710,"any":0.0958,"cen":0.0085},{"p":"4","reg":"framework","n":717,"any":0.9847,"cen":0.0153},{"p":"5","reg":"framework","n":719,"any":0.0028,"cen":0},{"p":"6","reg":"framework","n":718,"any":0.0028,"cen":0},{"p":"7","reg":"framework","n":719,"any":0.0014,"cen":0},{"p":"8","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"9","reg":"framework","n":711,"any":0.0,"cen":0},{"p":"11","reg":"framework","n":709,"any":0.0,"cen":0},{"p":"12","reg":"framework","n":711,"any":0.0,"cen":0},{"p":"13","reg":"framework","n":711,"any":0.0,"cen":0},{"p":"14","reg":"framework","n":710,"any":0.0,"cen":0},{"p":"15","reg":"framework","n":708,"any":0.0,"cen":0},{"p":"16","reg":"framework","n":709,"any":0.0,"cen":0},{"p":"17","reg":"framework","n":710,"any":0.0,"cen":0},{"p":"18","reg":"framework","n":717,"any":0.0,"cen":0},{"p":"19","reg":"framework","n":718,"any":0.0,"cen":0},{"p":"20","reg":"framework","n":719,"any":0.0,"cen":0},{"p":"21","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"22","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"23","reg":"framework","n":720,"any":0.0153,"cen":0},{"p":"24","reg":"framework","n":721,"any":0.0028,"cen":0},{"p":"25","reg":"framework","n":721,"any":0.111,"cen":0.0153},{"p":"26","reg":"framework","n":721,"any":0.0083,"cen":0.0014},{"p":"66","reg":"framework","n":721,"any":0.5506,"cen":0.5506},{"p":"67","reg":"framework","n":721,"any":0.208,"cen":0.208},{"p":"68","reg":"framework","n":718,"any":0.1685,"cen":0.1685},{"p":"69","reg":"framework","n":715,"any":0.028,"cen":0.028},{"p":"70","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"71","reg":"framework","n":717,"any":0.0,"cen":0},{"p":"72","reg":"framework","n":718,"any":0.0125,"cen":0.0125},{"p":"74","reg":"framework","n":719,"any":0.0,"cen":0},{"p":"75","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"76","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"77","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"78","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"79","reg":"framework","n":721,"any":0.0,"cen":0},{"p":"80","reg":"framework","n":721,"any":0.0028,"cen":0},{"p":"81","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"82","reg":"framework","n":717,"any":0.0014,"cen":0.0014},{"p":"83","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"84","reg":"framework","n":718,"any":0.0014,"cen":0},{"p":"85","reg":"framework","n":721,"any":0.0125,"cen":0.0042},{"p":"86","reg":"framework","n":721,"any":0.0028,"cen":0},{"p":"87","reg":"framework","n":721,"any":0.0264,"cen":0},{"p":"88","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"89","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"90","reg":"framework","n":719,"any":0.0,"cen":0},{"p":"91","reg":"framework","n":719,"any":0.0,"cen":0},{"p":"92","reg":"framework","n":718,"any":0.0,"cen":0},{"p":"93","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"94","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"95","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"96","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"97","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"98","reg":"framework","n":718,"any":0.0,"cen":0},{"p":"99","reg":"framework","n":718,"any":0.0,"cen":0},{"p":"100","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"101","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"102","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"103","reg":"framework","n":721,"any":0.9875,"cen":0.0222},{"p":"104","reg":"framework","n":721,"any":1.0,"cen":0.0055},{"p":"118","reg":"framework","n":720,"any":1.0,"cen":0.7097},{"p":"119","reg":"framework","n":720,"any":0.5375,"cen":0.0097},{"p":"120","reg":"framework","n":720,"any":0.0097,"cen":0.0014},{"p":"121","reg":"framework","n":720,"any":0.0014,"cen":0},{"p":"122","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"123","reg":"framework","n":720,"any":0.0,"cen":0},{"p":"124","reg":"framework","n":716,"any":0.0,"cen":0},{"p":"125","reg":"framework","n":715,"any":0.0,"cen":0},{"p":"126","reg":"framework","n":707,"any":0.0,"cen":0},{"p":"127","reg":"framework","n":681,"any":0.0,"cen":0}],"topology":[{"t":"canonical only","n":560,"contacting":247,"mixed":150,"detached":163,"frac":0.4411,"meanL":15.99},{"t":"FR2\u2013CDR3 (55)","n":72,"contacting":52,"mixed":13,"detached":7,"frac":0.7222,"meanL":19.04},{"t":"CDR1\u2013CDR3","n":27,"contacting":17,"mixed":7,"detached":3,"frac":0.6296,"meanL":18.81},{"t":"intra-CDR3","n":10,"contacting":5,"mixed":4,"detached":1,"frac":0.5,"meanL":19.1},{"t":"FR2\u2013CDR3","n":3,"contacting":2,"mixed":1,"detached":0,"frac":0.6667,"meanL":16.33},{"t":"CDR2\u2013CDR3","n":1,"contacting":1,"mixed":0,"detached":0,"frac":1.0,"meanL":20},{"t":"other","n":1,"contacting":1,"mixed":0,"detached":0,"frac":1.0,"meanL":17}],"arch":[{"cls":"contacting","n":164,"meanL":19.77,"reach":19.06,"cmp":1.013,"self":0.623,"cdr1":0.226,"cdr2":0.317,"extra":0.323},{"cls":"mixed","n":75,"meanL":20.88,"reach":19.9,"cmp":1.029,"self":0.645,"cdr1":0.235,"cdr2":0.262,"extra":0.227},{"cls":"detached","n":27,"meanL":21.07,"reach":23.05,"cmp":0.917,"self":0.672,"cdr1":0.096,"cdr2":0.204,"extra":0.222}],"longn":266,"extrabond":[{"extra":0,"n":560,"meanL":15.99,"fw":0.381,"contacting":0.441},{"extra":1,"n":114,"meanL":18.91,"fw":0.504,"contacting":0.684}],"ex_detached":[{"pdb":"7ON5","ch":"A","L":20,"res":1.25,"reach":28.4,"cmp":0.7,"top":"canonical only","cdr3":"AYGPLTKYGSSWYWPYEYDY","mid":"GSSW","fw":0.0,"slf":0.5,"fr2":0.0},{"pdb":"9GV3","ch":"E","L":26,"res":1.751,"reach":29.1,"cmp":0.89,"top":"canonical only","cdr3":"ALDTTDRYDSANGRYYCTISSDTYAY","mid":"NGRY","fw":0.0,"slf":0.75,"fr2":0.0},{"pdb":"7KN5","ch":"C","L":22,"res":1.87,"reach":28.6,"cmp":0.77,"top":"FR2\u2013CDR3 (55)","cdr3":"ALTVGTYYSGNYHYTCSDDMDY","mid":"GNYH","fw":0.0,"slf":0.75,"fr2":0.0},{"pdb":"9FCM","ch":"B","L":23,"res":1.94,"reach":21.3,"cmp":1.08,"top":"canonical only","cdr3":"GAAYVSKANYGSLWYQDSRRYDY","mid":"YGSLW","fw":0.0,"slf":1.0,"fr2":0.0}],"ex_folded":[{"pdb":"8YJ8","ch":"C","L":18,"res":1.65,"reach":16.0,"cmp":1.13,"top":"FR2\u2013CDR3 (55)","cdr3":"AAFPYSDYCPDSDDFLQH","mid":"YCPD","fw":1.0,"slf":0.5,"fr2":1.0},{"pdb":"4W6X","ch":"B","L":18,"res":1.88,"reach":17.0,"cmp":1.06,"top":"canonical only","cdr3":"ALSSNSVCPPGHVAWYND","mid":"CPPG","fw":1.0,"slf":0.5,"fr2":0.75},{"pdb":"3EAK","ch":"B","L":18,"res":1.95,"reach":18.8,"cmp":0.96,"top":"canonical only","cdr3":"AAVRGYFMRLPSSHNFRY","mid":"MRLP","fw":1.0,"slf":0.25,"fr2":0.5},{"pdb":"6FYS","ch":"D","L":22,"res":2.0,"reach":17.8,"cmp":1.23,"top":"FR2\u2013CDR3 (55)","cdr3":"ATTTAGGGLCWDGTTFSRLASS","mid":"CWDG","fw":1.0,"slf":1.0,"fr2":0.5}],"bonds":{"one":{"n":490,"mean":14.97,"med":15.0,"p10":9.0,"p90":20.0,"ci":[14.61,15.35]},"two":{"n":105,"mean":18.87,"med":19.0,"p10":14.4,"p90":23.0,"ci":[18.15,19.57]},"diff":3.89,"diffci":[3.09,4.69],"topologies":{"FR2\u2013CDR3 (55)":66,"FR2\u2013CDR3":4,"CDR1\u2013CDR3":26,"intra-CDR3":8,"other":1},"species":[{"control":"species","w":4.11,"strata":[{"s":"camelus dromedarius","one":32,"two":23,"d":2.21},{"s":"vicugna pacos","one":143,"two":43,"d":5.59},{"s":"lama glama","one":288,"two":31,"d":3.27}]},{"control":"species_hallmark","w":1.76,"strata":[{"s":"camelus dromedarius:FERG","one":14,"two":9,"d":2.64},{"s":"vicugna pacos:FERG","one":7,"two":33,"d":0.7},{"s":"lama glama:FERG","one":7,"two":23,"d":1.99}]}],"sens":[{"SG_cutoff":2.1,"one_n":464,"two_n":95,"difference":3.8938294010889276},{"SG_cutoff":2.3,"one_n":490,"two_n":105,"difference":3.8931972789115648},{"SG_cutoff":2.5,"one_n":496,"two_n":109,"difference":3.9559411068363417}]},"rep_topology":[{"t":"CDR1\u2013CDR3 compatible","n":27696,"mean":18.89,"med":19.0,"p10":14.0,"p90":24.0},{"t":"CDR2\u2013CDR3 compatible","n":2432,"mean":15.75,"med":14.0,"p10":10.0,"p90":21.0},{"t":"FR2(55)\u2013CDR3 compatible","n":60298,"mean":19.68,"med":19.0,"p10":16.0,"p90":24.0},{"t":"canonical pair only","n":142256,"mean":14.53,"med":14.0,"p10":9.0,"p90":20.0},{"t":"intra-CDR3 compatible","n":3761,"mean":17.12,"med":17.0,"p10":13.0,"p90":22.0},{"t":"other / ambiguous","n":113113,"mean":16.69,"med":17.0,"p10":10.0,"p90":22.0},{"t":"other framework\u2013CDR3 compatible","n":3644,"mean":18.93,"med":19.0,"p10":12.0,"p90":26.0}],"matched":[{"k":"CDR1_cysteine","mean":0.114,"ci":[-0.336,0.552],"elig":6,"pos":4,"n":8},{"k":"CDR2_cysteine","mean":0.207,"ci":[-0.002,0.463],"elig":4,"pos":3,"n":7},{"k":"C55","mean":-0.047,"ci":[-0.543,0.405],"elig":7,"pos":2,"n":11},{"k":"any_extra_outside_CDR3","mean":-0.059,"ci":[-0.36,0.2],"elig":11,"pos":7,"n":12}],"matched_qual":"Topology classes are sequence-compatible hypotheses, not observed bonds. CDR3 cysteine status is used descriptively/as an outcome, never as a forward length predictor. Matched strata: programme, cysteine-site-masked V-reference tie group, J proxy, mutation bin, tetrad and CDR1/2 lengths. Full framework cysteine counts include insertions; prediction models retain their predefined base-position framework count.","bench":[{"m":"baseline","mae":3.848,"r2":-0.2848,"w2":0.3898,"ci":[3.594,4.105]},{"m":"cdr2","mae":3.598,"r2":-0.179,"w2":0.4322,"ci":[3.373,3.835]},{"m":"cdr1","mae":3.357,"r2":-0.0349,"w2":0.4645,"ci":[3.162,3.563]},{"m":"cdr12_joint","mae":3.337,"r2":-0.0383,"w2":0.47,"ci":[3.13,3.553]},{"m":"cys_sites","mae":3.443,"r2":-0.0545,"w2":0.4628,"ci":[3.285,3.617]},{"m":"cdr12_cys","mae":3.251,"r2":0.0202,"w2":0.4843,"ci":[3.058,3.458]},{"m":"tetrad_cdr12","mae":3.182,"r2":0.0324,"w2":0.4917,"ci":[2.976,3.405]},{"m":"all_support","mae":3.019,"r2":0.139,"w2":0.5063,"ci":[2.875,3.17]}],"wholeloop":[{"reg":"CDR1","has":1.0,"medres":4.0,"medfrac":0.4444,"rho_n":0.082,"rho_f":-0.201},{"reg":"CDR2","has":0.5936,"medres":1.0,"medfrac":0.0588,"rho_n":0.637,"rho_f":0.59},{"reg":"FR2","has":1.0,"medres":5.0,"medfrac":0.3529,"rho_n":0.588,"rho_f":0.06}],"centralloop":[{"reg":"CDR1","has":0.982,"medres":3.0,"medfrac":0.3846,"rho_n":0.158,"rho_f":-0.208},{"reg":"CDR2","has":0.5936,"medres":1.0,"medfrac":0.0769,"rho_n":0.638,"rho_f":0.56},{"reg":"FR2","has":0.8183,"medres":5.0,"medfrac":0.3077,"rho_n":0.592,"rho_f":0.239}],"lenhist":{"15":44,"19":59,"18":49,"14":71,"17":94,"20":70,"12":31,"13":26,"11":38,"16":55,"6":5,"22":25,"21":31,"7":7,"8":24,"26":8,"5":11,"9":16,"23":13,"10":33,"24":9,"25":2}};
+(function(){
+var BINS=['≤12','13–16','17–20','≥21'];
+var BINC=['var(--L1)','var(--L2)','var(--L3)','var(--L4)'];
+var REG=[['framework','Framework','var(--fw)'],['CDR1','CDR1','var(--c1)'],
+         ['CDR2','CDR2','var(--c2)'],['self_nonlocal','Loop itself','var(--slf)']];
+var CLS=[['contacting','Contacting','var(--fw)'],['mixed','Mixed','var(--neu)'],
+         ['detached','Detached','var(--c2)']];
+var pct=function(v,d){return (v*100).toFixed(d||0)+'%';};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');};
+var tip=function(t){return ' data-tip="'+esc(t)+'" class="hit"';};
+var put=function(id,h){var e=document.getElementById(id);if(e)e.innerHTML=h;};
+function svg(w,h,b){return '<svg viewBox="0 0 '+w+' '+h+'" class="chart" preserveAspectRatio="xMidYMid meet">'+b+'</svg>';}
+function halo(x,y,t,anch,fs,fill){
+  return '<text x="'+x+'" y="'+y+'" text-anchor="'+(anch||'start')+'" font-size="'+(fs||10.5)+
+    '" font-weight="600" fill="'+(fill||'var(--ink-2)')+'" paint-order="stroke" stroke="var(--bg)" '+
+    'stroke-width="3" stroke-linejoin="round">'+t+'</text>';}
+
+// ---- generic frame -------------------------------------------------------
+function Frame(c){
+  this.c=c;
+  var w=c.w,h=c.h;
+  this.px=function(v){return c.ml+(v-c.xmin)/(c.xmax-c.xmin)*(w-c.ml-c.mr);};
+  this.py=function(v){return h-c.mb-(v-c.ymin)/(c.ymax-c.ymin)*(h-c.mt-c.mb);};
+}
+Frame.prototype.grid=function(){
+  var c=this.c,s='',i,y,x;
+  for(i=0;i<c.yticks.length;i++){y=this.py(c.yticks[i]);
+    s+='<line x1="'+c.ml+'" y1="'+y+'" x2="'+(c.w-c.mr)+'" y2="'+y+'" stroke="var(--grid)" stroke-width="1"/>'+
+       '<text class="m" x="'+(c.ml-7)+'" y="'+(y+3.4)+'" text-anchor="end" font-size="9.5" fill="var(--ink-3)">'+
+       c.yfmt(c.yticks[i])+'</text>';}
+  s+='<line x1="'+c.ml+'" y1="'+(c.h-c.mb)+'" x2="'+(c.w-c.mr)+'" y2="'+(c.h-c.mb)+'" stroke="var(--axis)" stroke-width="1"/>';
+  for(i=0;i<c.xticks.length;i++){x=this.px(c.xticks[i].v);
+    s+='<text class="m" x="'+x+'" y="'+(c.h-c.mb+14)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">'+
+       c.xticks[i].l+'</text>';}
+  if(c.ylab)s+='<text x="1" y="'+(c.mt-6)+'" font-size="9.5" fill="var(--ink-3)">'+c.ylab+'</text>';
+  if(c.xlab)s+='<text x="'+((c.ml+c.w-c.mr)/2)+'" y="'+(c.h-2)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">'+c.xlab+'</text>';
+  return s;};
+
+// label a set of lines at the x where they are most separated
+function lineLabels(F,series,xs){
+  var best=0,bs=-1,i,j,v,mn,mx;
+  for(i=0;i<xs.length;i++){mn=9e9;mx=-9e9;
+    for(j=0;j<series.length;j++){v=series[j].vals[i];if(v==null)continue;
+      if(v<mn)mn=v;if(v>mx)mx=v;}
+    if(mx-mn>bs){bs=mx-mn;best=i;}}
+  var items=[];
+  for(j=0;j<series.length;j++){v=series[j].vals[best];if(v==null)continue;
+    items.push({y:F.py(v),t:series[j].name,c:series[j].color});}
+  items.sort(function(a,b){return a.y-b.y;});
+  for(i=1;i<items.length;i++)if(items[i].y-items[i-1].y<11.5)items[i].y=items[i-1].y+11.5;
+  var top=F.c.mt+4,bot=F.c.h-F.c.mb-2;
+  if(items.length&&items[items.length-1].y>bot){var sh=items[items.length-1].y-bot;
+    for(i=0;i<items.length;i++)items[i].y=Math.max(top,items[i].y-sh);}
+  var x=F.px(xs[best])+7,s='';
+  for(i=0;i<items.length;i++)s+=halo(x,items[i].y+3.3,items[i].t,'start',10,items[i].c);
+  return s;}
+
+function path(F,xs,vals){
+  var d='',i,n=0;
+  for(i=0;i<xs.length;i++){if(vals[i]==null)continue;
+    d+=(n++?'L':'M')+F.px(xs[i]).toFixed(1)+' '+F.py(vals[i]).toFixed(1);}
+  return d;}
+
+// ---- 1. reach ------------------------------------------------------------
+function reachChart(){
+  var R=D.reach,W=470,H=250;
+  var F=new Frame({w:W,h:H,ml:34,mr:12,mt:16,mb:30,xmin:4,xmax:26,ymin:0,ymax:32,
+    yticks:[0,8,16,24,32],yfmt:function(v){return v;},
+    xticks:[4,8,12,16,20,24,26].map(function(v){return {v:v,l:v};}),
+    ylab:'reach (Å)',xlab:'CDR3 length (IMGT, residues)'});
+  var s=F.grid(),i,up='',dn='';
+  for(i=0;i<R.length;i++)up+=(i?'L':'M')+F.px(R[i].L).toFixed(1)+' '+F.py(R[i].q3).toFixed(1);
+  for(i=R.length-1;i>=0;i--)dn+='L'+F.px(R[i].L).toFixed(1)+' '+F.py(R[i].q1).toFixed(1);
+  s+='<path d="'+up+dn+'Z" fill="var(--fw)" fill-opacity=".14"/>';
+  s+='<path d="'+path(F,R.map(function(r){return r.L;}),R.map(function(r){return r.med;}))+
+     '" fill="none" stroke="var(--fw)" stroke-width="2" stroke-linejoin="round"/>';
+  // the saturation marker
+  var xm=F.px(16);
+  s+='<line x1="'+xm+'" y1="'+F.c.mt+'" x2="'+xm+'" y2="'+(H-F.c.mb)+'" stroke="var(--ink-3)" '+
+     'stroke-width="1" stroke-dasharray="3 3"/>'+halo(xm+5,F.c.mt+11,'length 16','start',9.5,'var(--ink-3)');
+  for(i=0;i<R.length;i++)s+='<circle cx="'+F.px(R[i].L).toFixed(1)+'" cy="'+F.py(R[i].med).toFixed(1)+
+    '" r="3.4" fill="var(--fw)" stroke="var(--bg)" stroke-width="1.6"'+
+    tip('length '+R[i].L+' · n='+R[i].n+'\nmedian reach '+R[i].med.toFixed(1)+' Å\nIQR '+R[i].q1.toFixed(1)+'–'+R[i].q3.toFixed(1)+' Å')+'/>';
+  s+=halo(F.px(20),F.py(D.reach[D.reach.length-6].med)-13,'median reach','start',10,'var(--fw)');
+  put('c-reach',svg(W,H,s));}
+
+// ---- 2. compactness ------------------------------------------------------
+function cmpChart(){
+  var R=D.reach,W=470,H=250;
+  var F=new Frame({w:W,h:H,ml:34,mr:12,mt:16,mb:30,xmin:4,xmax:26,ymin:.4,ymax:1.2,
+    yticks:[.4,.6,.8,1,1.2],yfmt:function(v){return v.toFixed(1);},
+    xticks:[4,8,12,16,20,24,26].map(function(v){return {v:v,l:v};}),
+    ylab:'residues per Å',xlab:'CDR3 length (IMGT, residues)'});
+  var s=F.grid(),i,y1=F.py(1);
+  s+='<line x1="'+F.c.ml+'" y1="'+y1+'" x2="'+(W-F.c.mr)+'" y2="'+y1+'" stroke="var(--slf)" '+
+     'stroke-width="1.4" stroke-dasharray="4 3"/>'+halo(F.c.ml+4,y1-6,'1.0 residue / Å','start',9.5,'var(--slf)');
+  s+='<path d="'+path(F,R.map(function(r){return r.L;}),R.map(function(r){return r.cmp;}))+
+     '" fill="none" stroke="var(--fw)" stroke-width="2" stroke-linejoin="round"/>';
+  for(i=0;i<R.length;i++)s+='<circle cx="'+F.px(R[i].L).toFixed(1)+'" cy="'+F.py(R[i].cmp).toFixed(1)+
+    '" r="3.4" fill="var(--fw)" stroke="var(--bg)" stroke-width="1.6"'+
+    tip('length '+R[i].L+' · n='+R[i].n+'\ncompactness '+R[i].cmp.toFixed(2)+' res/Å')+'/>';
+  put('c-cmp',svg(W,H,s));}
+
+// ---- 3. length histogram -------------------------------------------------
+function histChart(){
+  var ks=Object.keys(D.lenhist).map(Number).sort(function(a,b){return a-b;});
+  var W=960,H=150,mx=0,i;
+  for(i=0;i<ks.length;i++)mx=Math.max(mx,D.lenhist[ks[i]]);
+  var F=new Frame({w:W,h:H,ml:30,mr:8,mt:14,mb:28,xmin:ks[0]-.6,xmax:ks[ks.length-1]+.6,ymin:0,ymax:100,
+    yticks:[0,50,100],yfmt:function(v){return v;},
+    xticks:ks.map(function(v){return {v:v,l:v};}),
+    ylab:'structures',xlab:'CDR3 length (IMGT, residues)'});
+  var s=F.grid(),bw=(W-F.c.ml-F.c.mr)/(ks.length+1.2)-2;
+  for(i=0;i<ks.length;i++){var v=D.lenhist[ks[i]],x=F.px(ks[i])-bw/2,y=F.py(v),hh=F.py(0)-y;
+    s+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+bw.toFixed(1)+'" height="'+hh.toFixed(1)+
+       '" rx="3" fill="var(--fw)" fill-opacity=".72"'+tip('length '+ks[i]+'\n'+v+' structures')+'/>';}
+  put('c-hist',svg(W,H,s));}
+
+// ---- 4. profiles ---------------------------------------------------------
+function profSeries(region){
+  var xs=[],out=[],i,b;
+  for(b=0;b<BINS.length;b++){
+    var vals=[];xs=[];
+    for(i=0;i<D.profiles.length;i++){var p=D.profiles[i];
+      if(p.length_bin===BINS[b]&&p.region===region){vals.push(p.fraction);xs.push(p.relative_position);}}
+    out.push({name:BINS[b],color:BINC[b],vals:vals,xs:xs});}
+  return {xs:xs,series:out};}
+function profChart(id,region,W,H,lab){
+  var PS=profSeries(region),F,s,i,j;
+  F=new Frame({w:W,h:H,ml:30,mr:lab?46:34,mt:16,mb:28,xmin:0,xmax:1,ymin:0,ymax:1,
+    yticks:[0,.25,.5,.75,1],yfmt:function(v){return (v*100).toFixed(0)+'%';},
+    xticks:[{v:0,l:'start'},{v:.25,l:'¼'},{v:.5,l:'mid'},{v:.75,l:'¾'},{v:1,l:'end'}],
+    ylab:'structures in contact',xlab:'position along CDR3'});
+  s=F.grid();
+  for(j=0;j<PS.series.length;j++){var S=PS.series[j];
+    s+='<path d="'+path(F,PS.xs,S.vals)+'" fill="none" stroke="'+S.color+
+       '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>';}
+  for(j=0;j<PS.series.length;j++){var S2=PS.series[j];
+    for(i=0;i<PS.xs.length;i++){if(S2.vals[i]==null)continue;
+      s+='<circle cx="'+F.px(PS.xs[i]).toFixed(1)+'" cy="'+F.py(S2.vals[i]).toFixed(1)+
+        '" r="'+(W>400?3.2:2.6)+'" fill="'+S2.color+'" stroke="var(--bg)" stroke-width="1.5"'+
+        tip(region.replace('self_nonlocal','loop itself')+' · length '+S2.name+
+            '\nposition '+Math.round(PS.xs[i]*100)+'% along\n'+pct(S2.vals[i],0)+' of structures in contact')+'/>';}}
+  if(lab)s+=lineLabels(F,PS.series,PS.xs);
+  put(id,svg(W,H,s));}
+// ---- 5. midpoint class by bin (stacked) ----------------------------------
+function classChart(){
+  var W=470,H=250,rows=[],i,j;
+  for(i=0;i<BINS.length;i++)for(j=0;j<D.summary.length;j++)
+    if(D.summary[j].group===BINS[i])rows.push(D.summary[j]);
+  var ml=56,mr=14,mt=26,mb=30,bh=28,gap=((H-mt-mb)-rows.length*bh)/(rows.length-1);
+  var s='',x0=ml,bwTot=W-ml-mr;
+  s+='<text x="1" y="'+(mt-12)+'" font-size="9.5" fill="var(--ink-3)">share of structures in each class</text>';
+  for(i=0;i<rows.length;i++){
+    var r=rows[i],y=mt+i*(bh+gap),acc=0;
+    s+='<text class="m" x="'+(ml-8)+'" y="'+(y+bh/2+3.6)+'" text-anchor="end" font-size="11" '+
+       'font-weight="600" fill="var(--ink-2)">'+BINS[i]+'</text>';
+    for(j=0;j<CLS.length;j++){
+      var k=CLS[j][0],n=r.framework_classes[k]||0,f=n/r.n;
+      if(!f)continue;
+      var w=f*bwTot-2,x=x0+acc*bwTot;
+      var ci=k==='contacting'?('\n95% interval '+pct(r.framework_contacting_interval[0],0)+'–'+pct(r.framework_contacting_interval[1],0)):'';
+      s+='<rect x="'+x.toFixed(1)+'" y="'+y+'" width="'+Math.max(0,w).toFixed(1)+'" height="'+bh+
+         '" rx="3" fill="'+CLS[j][2]+'"'+tip(BINS[i]+' residues · n='+r.n+'\n'+CLS[j][1]+' midpoint: '+n+
+         ' ('+pct(f,0)+')'+ci)+'/>';
+      if(w>40)s+='<text class="m" x="'+(x+w/2).toFixed(1)+'" y="'+(y+bh/2+3.8)+'" text-anchor="middle" '+
+         'font-size="10.5" font-weight="600" fill="#fff" paint-order="stroke" stroke="rgba(0,0,0,.34)" '+
+         'stroke-width="2.4" stroke-linejoin="round">'+pct(f,0)+'</text>';
+      acc+=f;}
+    s+='<text class="m" x="'+(W-mr)+'" y="'+(y-3)+'" text-anchor="end" font-size="9" fill="var(--ink-3)">n='+r.n+'</text>';}
+  s+='<text x="'+((ml+W-mr)/2)+'" y="'+(H-6)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">CDR3 length band</text>';
+  put('c-class',svg(W,H,s));}
+
+// ---- 6. support handoff (grouped bars) ----------------------------------
+function handoffChart(){
+  var W=470,H=250,rows=[],i,j;
+  for(i=0;i<BINS.length;i++)for(j=0;j<D.summary.length;j++)
+    if(D.summary[j].group===BINS[i])rows.push(D.summary[j]);
+  var F=new Frame({w:W,h:H,ml:34,mr:10,mt:18,mb:40,xmin:0,xmax:rows.length,ymin:0,ymax:.8,
+    yticks:[0,.2,.4,.6,.8],yfmt:function(v){return (v*100).toFixed(0)+'%';},xticks:[],
+    ylab:'mean fraction of midpoint residues in contact'});
+  var s=F.grid(),gw=(W-F.c.ml-F.c.mr)/rows.length,bw=(gw-14)/REG.length;
+  for(i=0;i<rows.length;i++){
+    var gx=F.c.ml+i*gw+7;
+    s+='<text class="m" x="'+(gx+(gw-14)/2)+'" y="'+(H-F.c.mb+15)+'" text-anchor="middle" font-size="10.5" '+
+       'font-weight="600" fill="var(--ink-2)">'+BINS[i]+'</text>';
+    for(j=0;j<REG.length;j++){
+      var v=rows[i][REG[j][0]+'_mean_mid_fraction'],x=gx+j*bw,y=F.py(v),hh=F.py(0)-y;
+      s+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+(bw-2).toFixed(1)+'" height="'+hh.toFixed(1)+
+         '" rx="3" fill="'+REG[j][2]+'"'+tip(REG[j][1]+' · length '+BINS[i]+' (n='+rows[i].n+')\n'+
+         'mean '+pct(v,1)+' of midpoint residues in contact')+'/>';}}
+  s+='<text x="'+((F.c.ml+W-F.c.mr)/2)+'" y="'+(H-4)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">CDR3 length band</text>';
+  put('c-handoff',svg(W,H,s));}
+
+// ---- 7. scatter ---------------------------------------------------------
+function scatterChart(){
+  var W=960,H=320,i;
+  var F=new Frame({w:W,h:H,ml:36,mr:12,mt:16,mb:34,xmin:3,xmax:27,ymin:4,ymax:32,
+    yticks:[4,12,20,28,32],yfmt:function(v){return v;},
+    xticks:[4,6,8,10,12,14,16,18,20,22,24,26].map(function(v){return {v:v,l:v};}),
+    ylab:'reach (Å)',xlab:'CDR3 length (IMGT, residues)'});
+  var s=F.grid(),cols=['var(--fw)','var(--neu)','var(--c2)'],jit;
+  for(i=0;i<D.scatter.length;i++){
+    var p=D.scatter[i];
+    jit=((i*2654435761)%1000)/1000-.5;
+    s+='<circle cx="'+F.px(p[0]+jit*.62).toFixed(1)+'" cy="'+F.py(p[1]).toFixed(1)+
+       '" r="3" fill="'+cols[p[2]]+'" fill-opacity=".8" stroke="var(--bg)" stroke-width="1.1"'+
+       tip('length '+p[0]+' · reach '+p[1].toFixed(1)+' Å\nmidpoint '+CLS[p[2]][1].toLowerCase())+'/>';}
+  put('c-scatter',svg(W,H,s));}
+
+// ---- 8. the scaffold bed ------------------------------------------------
+function bedChart(){
+  var HALL={'42':1,'49':1,'50':1,'52':1};
+  var rows=D.bed.filter(function(b){return b.cen>=.08||HALL[b.p];});
+  rows.sort(function(a,b){return b.cen-a.cen;});
+  var RC={CDR1:'var(--c1)',CDR2:'var(--c2)',FR2:'var(--fw)',framework:'var(--neu)'};
+  var W=960,rh=19,mt=26,mb=26,ml=120,mr=14,H=mt+rows.length*rh+mb,i;
+  var bwTot=W-ml-mr;
+  var s='<text x="1" y="'+(mt-12)+'" font-size="9.5" fill="var(--ink-3)">share of 721 domains contacting the CDR3 centre</text>';
+  for(i=0;i<=4;i++){var gx=ml+i/4*bwTot;
+    s+='<line x1="'+gx+'" y1="'+(mt-4)+'" x2="'+gx+'" y2="'+(H-mb+2)+'" stroke="var(--grid)" stroke-width="1"/>'+
+       '<text class="m" x="'+gx+'" y="'+(H-mb+15)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">'+(i*25)+'%</text>';}
+  for(i=0;i<rows.length;i++){
+    var b=rows[i],y=mt+i*rh,w=b.cen*bwTot,hl=HALL[b.p];
+    s+='<text class="m" x="'+(ml-9)+'" y="'+(y+rh/2+3.4)+'" text-anchor="end" font-size="10.5" '+
+       'fill="'+(hl?'var(--ink)':'var(--ink-2)')+'" font-weight="'+(hl?'700':'500')+'">IMGT '+b.p+
+       '<tspan fill="var(--ink-3)" font-weight="400" font-size="9.5"> '+b.reg+'</tspan></text>';
+    s+='<rect x="'+ml+'" y="'+(y+2.5)+'" width="'+Math.max(1.5,w).toFixed(1)+'" height="'+(rh-6)+
+       '" rx="3" fill="'+(RC[b.reg]||'var(--neu)')+'" fill-opacity="'+(hl?'1':'.7')+'"'+
+       tip('IMGT '+b.p+' ('+b.reg+')\nobserved in '+b.n+' domains\ntouches CDR3 centre in '+pct(b.cen,1)+
+           '\ntouches CDR3 anywhere in '+pct(b.any,1))+'/>';
+    s+=halo(ml+Math.max(1.5,w)+6,y+rh/2+3.4,pct(b.cen,0)+(hl?'  ◂ hallmark':''),'start',10,
+            hl?'var(--ink)':'var(--ink-3)');}
+  put('c-bed',svg(W,H,s));}
+
+// ---- 9. bonds -----------------------------------------------------------
+function bondsChart(){
+  var W=470,H=200,B=[['one',D.bonds.one,'One disulfide (canonical only)','var(--neu)'],
+                     ['two',D.bonds.two,'Two disulfides','var(--fw)']];
+  var F=new Frame({w:W,h:H,ml:26,mr:14,mt:30,mb:34,xmin:6,xmax:26,ymin:0,ymax:1,
+    yticks:[],yfmt:function(v){return v;},
+    xticks:[8,12,16,20,24].map(function(v){return {v:v,l:v};}),
+    xlab:'CDR3 length (residues)'});
+  var s='',i,gx;
+  for(i=0;i<=4;i++){gx=F.px(8+i*4);
+    s+='<line x1="'+gx+'" y1="'+(F.c.mt-8)+'" x2="'+gx+'" y2="'+(H-F.c.mb)+'" stroke="var(--grid)" stroke-width="1"/>';}
+  s+='<line x1="'+F.c.ml+'" y1="'+(H-F.c.mb)+'" x2="'+(W-F.c.mr)+'" y2="'+(H-F.c.mb)+'" stroke="var(--axis)"/>';
+  s+='<text class="m" x="'+F.px(8)+'" y="'+(H-F.c.mb+14)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">8</text>';
+  for(i=1;i<=4;i++)s+='<text class="m" x="'+F.px(8+i*4)+'" y="'+(H-F.c.mb+14)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">'+(8+i*4)+'</text>';
+  var bh=30;
+  for(i=0;i<B.length;i++){
+    var b=B[i][1],y=F.c.mt+i*54;
+    s+=halo(F.c.ml,y-8,B[i][2]+'  (n='+b.n+')','start',10.5,'var(--ink-2)');
+    // p10-p90 whisker
+    s+='<line x1="'+F.px(b.p10)+'" y1="'+(y+bh/2)+'" x2="'+F.px(b.p90)+'" y2="'+(y+bh/2)+
+       '" stroke="'+B[i][3]+'" stroke-width="1.5" stroke-opacity=".5"/>';
+    s+='<line x1="'+F.px(b.p10)+'" y1="'+(y+6)+'" x2="'+F.px(b.p10)+'" y2="'+(y+bh-6)+'" stroke="'+B[i][3]+'" stroke-width="1.5" stroke-opacity=".5"/>';
+    s+='<line x1="'+F.px(b.p90)+'" y1="'+(y+6)+'" x2="'+F.px(b.p90)+'" y2="'+(y+bh-6)+'" stroke="'+B[i][3]+'" stroke-width="1.5" stroke-opacity=".5"/>';
+    // CI bar
+    s+='<rect x="'+F.px(b.ci[0])+'" y="'+(y+bh/2-7)+'" width="'+(F.px(b.ci[1])-F.px(b.ci[0]))+'" height="14" rx="3" fill="'+B[i][3]+'" fill-opacity=".3"'+
+       tip(B[i][2]+'\nn='+b.n+'\nmean '+b.mean+' residues (95% '+b.ci[0]+'–'+b.ci[1]+')\nmedian '+b.med+
+           '\n10th–90th percentile '+b.p10+'–'+b.p90)+'/>';
+    s+='<circle cx="'+F.px(b.mean)+'" cy="'+(y+bh/2)+'" r="5" fill="'+B[i][3]+'" stroke="var(--bg)" stroke-width="1.8"/>';
+    s+=halo(F.px(b.mean)+9,y+bh/2+3.6,b.mean+' res','start',10.5,'var(--ink)');}
+  s+=halo(F.c.ml,H-6,'difference +'+D.bonds.diff+' residues (95% '+D.bonds.diffci[0]+' to '+D.bonds.diffci[1]+
+          ')  ·  within species × hallmark strata +'+D.bonds.species[1].w,'start',10,'var(--ink-2)');
+  put('c-bonds',svg(W,H,s));}
+
+// ---- 10. benchmark ------------------------------------------------------
+function benchChart(){
+  var NM={baseline:'Training mean (baseline)',cdr2:'CDR2 only',cdr1:'CDR1 only',
+    cdr12_joint:'CDR1 + CDR2',cys_sites:'Cysteine sites only',cdr12_cys:'CDR1 + CDR2 + cysteines',
+    tetrad_cdr12:'Tetrad + CDR1 + CDR2',all_support:'Full framework + all loops'};
+  var B=D.bench,W=960,rh=30,ml=210,mr=16,mt=24,mb=30,H=mt+B.length*rh+mb,i;
+  var x0=2.4,x1=4.3,bwTot=W-ml-mr;
+  var px=function(v){return ml+(v-x0)/(x1-x0)*bwTot;};
+  var s='<text x="1" y="'+(mt-10)+'" font-size="9.5" fill="var(--ink-3)">mean absolute error in residues (lower is better)</text>';
+  for(i=0;i<=4;i++){var gv=2.5+i*.45,gx=px(gv);
+    s+='<line x1="'+gx+'" y1="'+(mt-2)+'" x2="'+gx+'" y2="'+(H-mb+2)+'" stroke="var(--grid)" stroke-width="1"/>'+
+       '<text class="m" x="'+gx+'" y="'+(H-mb+15)+'" text-anchor="middle" font-size="9.5" fill="var(--ink-3)">'+gv.toFixed(2)+'</text>';}
+  for(i=0;i<B.length;i++){
+    var b=B[i],y=mt+i*rh,base=b.m==='baseline',col=base?'var(--neu)':(b.m==='all_support'?'var(--fw)':'var(--L2)');
+    s+='<text x="'+(ml-10)+'" y="'+(y+rh/2+3.6)+'" text-anchor="end" font-size="11" fill="'+
+       (base?'var(--ink-3)':'var(--ink-2)')+'" font-weight="'+(base||b.m==='all_support'?'600':'400')+'">'+NM[b.m]+'</text>';
+    s+='<line x1="'+px(b.ci[0])+'" y1="'+(y+rh/2)+'" x2="'+px(b.ci[1])+'" y2="'+(y+rh/2)+
+       '" stroke="'+col+'" stroke-width="2.4" stroke-opacity=".45" stroke-linecap="round"/>';
+    s+='<line x1="'+px(b.ci[0])+'" y1="'+(y+9)+'" x2="'+px(b.ci[0])+'" y2="'+(y+rh-7)+'" stroke="'+col+'" stroke-width="1.4" stroke-opacity=".6"/>';
+    s+='<line x1="'+px(b.ci[1])+'" y1="'+(y+9)+'" x2="'+px(b.ci[1])+'" y2="'+(y+rh-7)+'" stroke="'+col+'" stroke-width="1.4" stroke-opacity=".6"/>';
+    s+='<circle cx="'+px(b.mae)+'" cy="'+(y+rh/2)+'" r="5.4" fill="'+col+'" stroke="var(--bg)" stroke-width="1.8"'+
+       tip(NM[b.m]+'\nMAE '+b.mae+' residues (95% '+b.ci[0]+'–'+b.ci[1]+')\nR² '+b.r2+
+           '\nwithin 2 residues: '+pct(b.w2,1))+'/>';
+    s+=halo(px(b.mae)+8,y+rh/2+3.6,b.mae.toFixed(2)+'   R² '+(b.r2>0?'+':'')+b.r2.toFixed(3),'start',10,
+            b.m==='all_support'?'var(--ink)':'var(--ink-3)');}
+  put('c-bench',svg(W,H,s));}
+// ---- tables -------------------------------------------------------------
+function sensTable(){
+  var W=['1','2','3','third'],C=[4,4.5,5],LB={'1':'midpoint ±1 (3 res)','2':'midpoint ±2 (4–5 res)',
+    '3':'midpoint ±3 (6–7 res)','third':'middle third of the loop'};
+  var find=function(w,c,g){var i;for(i=0;i<D.sensitivity.length;i++){var s=D.sensitivity[i];
+    if(String(s.window_halfwidth)===w&&s.cutoff===c&&s.group.indexOf(g)>=0)return s;}return null;};
+  var h='<thead><tr><th>Central window</th>'+
+    '<th class="num" colspan="3">Long loops ≥18 res</th><th class="num" colspan="3">All loops ≥9 res</th></tr>'+
+    '<tr><th></th><th class="num">4.0 Å</th><th class="num">4.5 Å</th><th class="num">5.0 Å</th>'+
+    '<th class="num">4.0 Å</th><th class="num">4.5 Å</th><th class="num">5.0 Å</th></tr></thead><tbody>';
+  W.forEach(function(w){
+    h+='<tr'+(w==='third'?' class="hi"':'')+'><td>'+LB[w]+'</td>';
+    ['≥18','≥9'].forEach(function(g){C.forEach(function(c){
+      var s=find(w,c,g);h+='<td class="num">'+(s?pct(s.detached_fraction,1):'—')+'</td>';});});
+    h+='</tr>';});
+  h+='</tbody>';
+  put('t-sens',h);}
+
+function archTable(){
+  var h='<thead><tr><th>Midpoint class</th><th class="num">n</th><th class="num">mean length</th>'+
+    '<th class="num">median reach</th><th class="num">compactness</th><th class="num">CDR1</th>'+
+    '<th class="num">CDR2</th><th class="num">loop itself</th><th class="num">2nd S–S</th></tr></thead><tbody>';
+  D.arch.forEach(function(a){
+    h+='<tr'+(a.cls==='detached'?' class="hi"':'')+'><td><b style="color:'+
+      (a.cls==='contacting'?'var(--fw)':a.cls==='mixed'?'var(--neu)':'var(--c2)')+'">'+
+      a.cls.charAt(0).toUpperCase()+a.cls.slice(1)+'</b></td>'+
+      '<td class="num">'+a.n+'</td><td class="num">'+a.meanL.toFixed(1)+'</td>'+
+      '<td class="num">'+a.reach.toFixed(1)+' Å</td><td class="num">'+a.cmp.toFixed(2)+'</td>'+
+      '<td class="num">'+pct(a.cdr1,0)+'</td><td class="num">'+pct(a.cdr2,0)+'</td>'+
+      '<td class="num">'+pct(a.self,0)+'</td><td class="num">'+pct(a.extra,0)+'</td></tr>';});
+  h+='</tbody><tfoot><tr><td colspan="9" style="border:0;padding-top:9px;font-size:11.5px;color:var(--ink-3);'+
+    'text-align:left;white-space:normal">Structures with CDR3 length ≥18 ('+D.longn+' domains). '+
+    'CDR1 / CDR2 / loop columns are the mean fraction of midpoint residues contacting that partner.</td></tr></tfoot>';
+  put('t-arch',h);}
+
+function topTable(){
+  var h='<thead><tr><th>Observed bond</th><th class="num">n</th><th class="num">mean length</th>'+
+    '<th class="num">midpoint contacting</th></tr></thead><tbody>';
+  D.topology.filter(function(t){return t.n>=3;}).forEach(function(t){
+    h+='<tr'+(t.t.indexOf('55')>=0?' class="hi"':'')+'><td class="mono">'+esc(t.t)+'</td>'+
+      '<td class="num">'+t.n+'</td><td class="num">'+t.meanL.toFixed(1)+'</td>'+
+      '<td class="num">'+pct(t.frac,0)+'</td></tr>';});
+  h+='</tbody><tfoot><tr><td colspan="4" style="border:0;padding-top:9px;font-size:11.5px;color:var(--ink-3);'+
+    'text-align:left;white-space:normal">Loops ≥9 residues. Topologies seen in fewer than 3 domains omitted.</td></tr></tfoot>';
+  put('t-top',h);}
+
+function matchedTable(){
+  var NM={CDR1_cysteine:'Cysteine in CDR1',CDR2_cysteine:'Cysteine in CDR2',
+    C55:'Cysteine at FR2 position 55',any_extra_outside_CDR3:'Any anchor outside CDR3'};
+  var h='<thead><tr><th>External cysteine anchor</th><th class="num">Δ length</th>'+
+    '<th class="num">95% interval</th><th class="num">programmes</th></tr></thead><tbody>';
+  D.matched.forEach(function(m){
+    h+='<tr'+(m.k==='C55'?' class="hi"':'')+'><td>'+NM[m.k]+'</td>'+
+      '<td class="num">'+(m.mean>0?'+':'')+m.mean.toFixed(2)+'</td>'+
+      '<td class="num">'+(m.ci?m.ci[0].toFixed(2)+' to '+(m.ci[1]>0?'+':'')+m.ci[1].toFixed(2):'—')+'</td>'+
+      '<td class="num">'+m.pos+' of '+m.elig+' positive</td></tr>';});
+  h+='</tbody><tfoot><tr><td colspan="4" style="border:0;padding-top:9px;font-size:11.5px;color:var(--ink-3);'+
+    'text-align:left;white-space:normal">'+esc(D.matched_qual)+'</td></tr></tfoot>';
+  put('t-matched',h);}
+
+// ---- tiles, verdicts, funnel, examples ----------------------------------
+function tiles(){
+  var third=null,i;
+  for(i=0;i<D.sensitivity.length;i++){var s=D.sensitivity[i];
+    if(String(s.window_halfwidth)==='third'&&s.cutoff===4.5&&s.group.indexOf('≥18')>=0)third=s;}
+  var T=[
+    ['3.8%','of long loops have a framework-free middle','Middle third, loops ≥18 residues, n='+third.n+'. At midpoint ±3 it is 3.0%.'],
+    ['+0.26','Spearman ρ, midpoint framework contact vs length','Positive: longer loops touch the framework more, not less.'],
+    ['16','residues, where folding replaces extending','Compactness steps to ~1.0 res/Å here and plateaus; the reach slope halves.'],
+    ['0.139','R² predicting CDR3 length from the whole rest of the domain','Held out across 13 sequencing programmes.']];
+  put('tiles',T.map(function(t){return '<div class="tile"><div class="n">'+t[0]+'</div>'+
+    '<div class="k">'+t[1]+'</div><div class="s">'+t[2]+'</div></div>';}).join(''));}
+
+function verdicts(){
+  var V=[
+    ['no','Rejected','<strong>“The middle cannot fold back onto the VHH in a substantial way.”</strong> '+
+     'It does, routinely. FR2 touches the central part of the loop in 82% of all 721 domains, and the '+
+     'framework contact curve for long loops rises back to 79% at two-thirds along. Widen the window to the '+
+     'middle third and only 3.8% of long loops escape framework contact entirely.'],
+    ['no','Reversed','<strong>“Up until length x the scaffold has to support it, then it is almost unrelated.”</strong> '+
+     'The sign runs the other way. Midpoint framework contact goes 23% → 38% → 69% across the length bands '+
+     'before easing to 41% at ≥21 residues. There is no length at which the domain drops out.'],
+    ['yes','Supported','<strong>“It has to be relatively self-supporting.”</strong> This part holds. '+
+     'Intra-loop contacts at the midpoint rise monotonically with length, 44% → 50% → 63% → 73%. '+
+     'Long loops are substantially held by themselves — in addition to the scaffold, not instead of it.'],
+    ['part','Partly — but not as support','<strong>“Compare extended CDR3s against those that fold back.”</strong> '+
+     'Both forms are real and separable. But the detached, protruding form is only 10% of long loops, '+
+     'and its loops average 21.1 residues against 19.8 for the folded-back ones — 1.3 residues apart. '+
+     'Length barely separates the two architectures; geometry does.']];
+  put('verdicts',V.map(function(v){return '<div class="verdict"><span class="b '+v[0]+'">'+v[1]+
+    '</span><p>'+v[2]+'</p></div>';}).join(''));}
+
+function funnel(){
+  var c=D.cohort;
+  var F=[[c.attempted.toLocaleString(),'camelid single-domain structures attempted'],
+    [c.accepted.toLocaleString(),'accepted after numbering and atom–sequence checks'],
+    [c.unique_sequences.toLocaleString(),'unique domain sequences'],
+    [c.complete.toLocaleString(),'with complete CDR Cα coverage'],
+    [c.primary.toLocaleString(),'in the primary set, CDR3 ≥ 9 residues'],
+    [c.publications.toLocaleString(),'distinct publications']];
+  put('funnel',F.map(function(f){return '<div class="fs"><div class="fn">'+f[0]+'</div><div class="fk">'+f[1]+'</div></div>';}).join(''));}
+
+function examples(id,list){
+  put(id,list.map(function(e){
+    var L=e.L,i,seq='';
+    for(i=0;i<e.cdr3.length;i++){
+      var inw=Math.abs(i-(L-1)/2)<=2;
+      seq+=(inw?'<b>':'')+e.cdr3.charAt(i)+(inw?'</b>':'');}
+    return '<div class="ex"><div class="eh"><span class="pid">'+e.pdb+'</span>'+
+      '<span class="meta">chain '+e.ch+' · '+e.L+' res · '+e.res.toFixed(2)+' Å · reach '+e.reach+' Å · '+
+      e.cmp.toFixed(2)+' res/Å</span></div>'+
+      '<div class="seq">'+seq+'</div>'+
+      '<div class="kvs"><div class="kv"><div class="kvk">bond</div><div class="kvv" style="font-size:12px">'+
+      esc(e.top)+'</div></div>'+
+      '<div class="kv"><div class="kvk">midpoint → framework</div><div class="kvv">'+pct(e.fw,0)+'</div></div>'+
+      '<div class="kv"><div class="kvk">midpoint → loop</div><div class="kvv">'+pct(e.slf,0)+'</div></div></div></div>';
+  }).join(''));}
+
+function legends(){
+  var L=function(items,cls){return items.map(function(i){
+    return '<span><i class="'+(cls||'')+'" style="background:'+i[1]+'"></i>'+i[0]+'</span>';}).join('');};
+  put('leg-bins','<span style="color:var(--ink-3);font-weight:600">CDR3 length</span>'+
+    L(BINS.map(function(b,i){return [b+' residues',BINC[i]];}),'ln'));
+  put('leg-class',L(CLS.map(function(c){return [c[1]+' midpoint',c[2]];})));
+  put('leg-class2',L(CLS.map(function(c){return [c[1]+' midpoint',c[2]];})));
+  put('leg-reg',L(REG.map(function(r){return [r[1],r[2]];})));
+  put('leg-bed',L([['CDR1','var(--c1)'],['FR2','var(--fw)'],['CDR2','var(--c2)'],['other framework','var(--neu)']]));}
+
+// ---- tooltip ------------------------------------------------------------
+var TIP=document.getElementById('tip');
+function show(e){
+  var t=e.target.closest?e.target.closest('[data-tip]'):null;
+  if(!t){TIP.classList.remove('on');return;}
+  TIP.textContent=t.getAttribute('data-tip');
+  TIP.style.whiteSpace='pre-line';
+  TIP.classList.add('on');
+  var r=TIP.getBoundingClientRect(),x=e.clientX+14,y=e.clientY-r.height-10;
+  if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;
+  if(y<8)y=e.clientY+18;
+  TIP.style.left=Math.max(8,x)+'px';TIP.style.top=y+'px';}
+document.addEventListener('mousemove',show,{passive:true});
+document.addEventListener('mouseleave',function(){TIP.classList.remove('on');},{passive:true});
+document.addEventListener('touchstart',function(e){
+  var t=e.target.closest?e.target.closest('[data-tip]'):null;
+  if(t){TIP.textContent=t.getAttribute('data-tip');TIP.style.whiteSpace='pre-line';TIP.classList.add('on');
+    var r=TIP.getBoundingClientRect();
+    TIP.style.left=Math.max(8,Math.min(innerWidth-r.width-8,e.touches[0].clientX-r.width/2))+'px';
+    TIP.style.top=Math.max(8,e.touches[0].clientY-r.height-14)+'px';}
+  else TIP.classList.remove('on');},{passive:true});
+
+// ---- render -------------------------------------------------------------
+tiles();verdicts();funnel();legends();
+reachChart();cmpChart();histChart();
+profChart('c-prof-fw','framework',700,300,true);
+profChart('c-prof-c1','CDR1',330,230,true);
+profChart('c-prof-c2','CDR2',330,230,true);
+profChart('c-prof-slf','self_nonlocal',330,230,true);
+classChart();handoffChart();scatterChart();bedChart();bondsChart();benchChart();
+sensTable();archTable();topTable();matchedTable();
+examples('ex-det',D.ex_detached);examples('ex-fold',D.ex_folded);
+})();
+</script>

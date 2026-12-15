@@ -1,0 +1,911 @@
+{
+  "status": "Follow-up chosen after observing rule validation; descriptive and retrospective. Within each study require >=50 condition and >=50 complement representatives per hallmark stratum.",
+  "results": [
+    {
+      "family": "F_C4",
+      "condition": "cdr3[-1]=S",
+      "position": "IMGT120",
+      "suggested_aa": "Q",
+      "summary": {
+        "tier": "cross-study supported",
+        "eligible_studies": 7,
+        "positive_studies": 6,
+        "positive_interval_studies": 6,
+        "median_frequency": 0.8442105263157895,
+        "median_lift": 1.1579712634702484,
+        "flags": []
+      },
+      "by_study": {
+        "PRJNA642677": {
+          "n_family": 14622,
+          "eligible_strata": 7,
+          "covered_n": 11219,
+          "mantel_haenszel_OR": 2.0225396955453725,
+          "strata": [
+            {
+              "hallmark": "FARG",
+              "table": [
+                60,
+                9,
+                181,
+                119
+              ],
+              "odds_ratio_proxy": 4.192982456140351
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                129,
+                30,
+                410,
+                150
+              ],
+              "odds_ratio_proxy": 1.556658213693816
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                102,
+                5,
+                334,
+                107
+              ],
+              "odds_ratio_proxy": 5.989264845767088
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                1328,
+                237,
+                4866,
+                1618
+              ],
+              "odds_ratio_proxy": 1.8603468395637197
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                53,
+                11,
+                352,
+                146
+              ],
+              "odds_ratio_proxy": 1.9334566759173604
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                54,
+                18,
+                183,
+                82
+              ],
+              "odds_ratio_proxy": 1.3244716105751528
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                127,
+                11,
+                367,
+                130
+              ],
+              "odds_ratio_proxy": 3.9370008873114464
+            }
+          ]
+        },
+        "PRJEB7678": {
+          "n_family": 3698,
+          "eligible_strata": 1,
+          "covered_n": 2351,
+          "mantel_haenszel_OR": 2.362775565698747,
+          "strata": [
+            {
+              "hallmark": "FERG",
+              "table": [
+                247,
+                42,
+                1471,
+                591
+              ],
+              "odds_ratio_proxy": 2.3408886490375966
+            }
+          ]
+        },
+        "PRJNA321369": {
+          "n_family": 14596,
+          "eligible_strata": 2,
+          "covered_n": 8436,
+          "mantel_haenszel_OR": 0.8237566171868218,
+          "strata": [
+            {
+              "hallmark": "FERA",
+              "table": [
+                51,
+                15,
+                875,
+                147
+              ],
+              "odds_ratio_proxy": 0.5597722960151803
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                328,
+                54,
+                6074,
+                892
+              ],
+              "odds_ratio_proxy": 0.8855978632288232
+            }
+          ]
+        },
+        "PRJDB7792": {
+          "n_family": 11695,
+          "eligible_strata": 7,
+          "covered_n": 8832,
+          "mantel_haenszel_OR": 2.7518654292285905,
+          "strata": [
+            {
+              "hallmark": "FERA",
+              "table": [
+                206,
+                77,
+                587,
+                291
+              ],
+              "odds_ratio_proxy": 1.3220535346602609
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                51,
+                17,
+                154,
+                97
+              ],
+              "odds_ratio_proxy": 1.8571428571428572
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                1264,
+                193,
+                2522,
+                1432
+              ],
+              "odds_ratio_proxy": 3.7110885749187545
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                75,
+                24,
+                122,
+                59
+              ],
+              "odds_ratio_proxy": 1.496793002915452
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                136,
+                17,
+                290,
+                143
+              ],
+              "odds_ratio_proxy": 3.853012048192771
+            },
+            {
+              "hallmark": "FKRG",
+              "table": [
+                132,
+                27,
+                427,
+                152
+              ],
+              "odds_ratio_proxy": 1.7187666135034556
+            },
+            {
+              "hallmark": "FQRG",
+              "table": [
+                74,
+                16,
+                171,
+                76
+              ],
+              "odds_ratio_proxy": 2.0140471773124835
+            }
+          ]
+        },
+        "PRJNA638614": {
+          "n_family": 25987,
+          "eligible_strata": 7,
+          "covered_n": 20355,
+          "mantel_haenszel_OR": 1.4884863913660542,
+          "strata": [
+            {
+              "hallmark": "FARG",
+              "table": [
+                103,
+                23,
+                806,
+                311
+              ],
+              "odds_ratio_proxy": 1.7010855944388017
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                170,
+                32,
+                1964,
+                334
+              ],
+              "odds_ratio_proxy": 0.893274859525814
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                84,
+                18,
+                570,
+                253
+              ],
+              "odds_ratio_proxy": 2.0295852381741954
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                1247,
+                416,
+                7691,
+                4432
+              ],
+              "odds_ratio_proxy": 1.7260892525768026
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                110,
+                12,
+                428,
+                87
+              ],
+              "odds_ratio_proxy": 1.8051341890315054
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                30,
+                30,
+                230,
+                95
+              ],
+              "odds_ratio_proxy": 0.41431670281995664
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                73,
+                67,
+                488,
+                251
+              ],
+              "odds_ratio_proxy": 0.5606050267258046
+            }
+          ]
+        },
+        "PRJDB2382": {
+          "n_family": 945,
+          "eligible_strata": 1,
+          "covered_n": 523,
+          "mantel_haenszel_OR": 5.268327067669173,
+          "strata": [
+            {
+              "hallmark": "FERG",
+              "table": [
+                101,
+                7,
+                304,
+                111
+              ],
+              "odds_ratio_proxy": 4.955555555555556
+            }
+          ]
+        },
+        "PRJEB25673": {
+          "n_family": 13118,
+          "eligible_strata": 5,
+          "covered_n": 10421,
+          "mantel_haenszel_OR": 2.0422585516023606,
+          "strata": [
+            {
+              "hallmark": "FERA",
+              "table": [
+                58,
+                148,
+                323,
+                774
+              ],
+              "odds_ratio_proxy": 0.9431408364947778
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                38,
+                14,
+                77,
+                255
+              ],
+              "odds_ratio_proxy": 8.753503893214683
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                432,
+                658,
+                1666,
+                5393
+              ],
+              "odds_ratio_proxy": 2.1256692867464424
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                34,
+                25,
+                87,
+                104
+              ],
+              "odds_ratio_proxy": 1.615798319327731
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                36,
+                40,
+                41,
+                218
+              ],
+              "odds_ratio_proxy": 4.74505429123903
+            }
+          ]
+        }
+      },
+      "eligible_studies": 7,
+      "positive_adjusted_studies": 6,
+      "interpretation": "Exploratory within-hallmark adjustment; controls these four scaffold residues only, not germline, donor, clone, J gene or study protocols."
+    },
+    {
+      "family": "VHH_W52",
+      "condition": "cdr3_len=medium",
+      "position": "IMGT39",
+      "suggested_aa": "M",
+      "summary": {
+        "tier": "cross-study supported",
+        "eligible_studies": 7,
+        "positive_studies": 7,
+        "positive_interval_studies": 6,
+        "median_frequency": 0.8136915077989602,
+        "median_lift": 1.1032218187437224,
+        "flags": []
+      },
+      "by_study": {
+        "PRJNA642677": {
+          "n_family": 2638,
+          "eligible_strata": 5,
+          "covered_n": 1565,
+          "mantel_haenszel_OR": 1.4933793067570893,
+          "strata": [
+            {
+              "hallmark": "FERW",
+              "table": [
+                24,
+                56,
+                57,
+                394
+              ],
+              "odds_ratio_proxy": 2.975067333589842
+            },
+            {
+              "hallmark": "VGFW",
+              "table": [
+                71,
+                1,
+                118,
+                9
+              ],
+              "odds_ratio_proxy": 3.821378340365682
+            },
+            {
+              "hallmark": "VGPW",
+              "table": [
+                122,
+                25,
+                201,
+                40
+              ],
+              "odds_ratio_proxy": 0.9655524740913736
+            },
+            {
+              "hallmark": "VGRW",
+              "table": [
+                56,
+                3,
+                78,
+                17
+              ],
+              "odds_ratio_proxy": 3.5987261146496814
+            },
+            {
+              "hallmark": "YQRW",
+              "table": [
+                73,
+                18,
+                172,
+                30
+              ],
+              "odds_ratio_proxy": 0.7024676850763807
+            }
+          ]
+        },
+        "PRJEB7678": {
+          "n_family": 2250,
+          "eligible_strata": 3,
+          "covered_n": 1523,
+          "mantel_haenszel_OR": 1.064381697003287,
+          "strata": [
+            {
+              "hallmark": "FERW",
+              "table": [
+                36,
+                108,
+                102,
+                279
+              ],
+              "odds_ratio_proxy": 0.9173204450938519
+            },
+            {
+              "hallmark": "VGPW",
+              "table": [
+                247,
+                8,
+                377,
+                23
+              ],
+              "odds_ratio_proxy": 1.8126217374366966
+            },
+            {
+              "hallmark": "YQRW",
+              "table": [
+                121,
+                16,
+                182,
+                24
+              ],
+              "odds_ratio_proxy": 0.9885429638854296
+            }
+          ]
+        },
+        "PRJNA321369": {
+          "n_family": 2397,
+          "eligible_strata": 5,
+          "covered_n": 1356,
+          "mantel_haenszel_OR": 1.0051475064783055,
+          "strata": [
+            {
+              "hallmark": "FERW",
+              "table": [
+                61,
+                36,
+                345,
+                155
+              ],
+              "odds_ratio_proxy": 0.7583410978728465
+            },
+            {
+              "hallmark": "VEVW",
+              "table": [
+                48,
+                2,
+                139,
+                2
+              ],
+              "odds_ratio_proxy": 0.34767025089605735
+            },
+            {
+              "hallmark": "VGFW",
+              "table": [
+                82,
+                5,
+                114,
+                14
+              ],
+              "odds_ratio_proxy": 1.8995633187772927
+            },
+            {
+              "hallmark": "VGPW",
+              "table": [
+                76,
+                4,
+                111,
+                11
+              ],
+              "odds_ratio_proxy": 1.7533632286995515
+            },
+            {
+              "hallmark": "YQRW",
+              "table": [
+                46,
+                11,
+                72,
+                22
+              ],
+              "odds_ratio_proxy": 1.2548725637181408
+            }
+          ]
+        },
+        "PRJDB7792": {
+          "n_family": 498,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJNA638614": {
+          "n_family": 3687,
+          "eligible_strata": 2,
+          "covered_n": 720,
+          "mantel_haenszel_OR": 3.4711045657676807,
+          "strata": [
+            {
+              "hallmark": "VGPW",
+              "table": [
+                335,
+                28,
+                128,
+                17
+              ],
+              "odds_ratio_proxy": 1.6031811045122535
+            },
+            {
+              "hallmark": "VGRW",
+              "table": [
+                84,
+                8,
+                65,
+                55
+              ],
+              "odds_ratio_proxy": 8.423439604849573
+            }
+          ]
+        },
+        "PRJDB2382": {
+          "n_family": 1923,
+          "eligible_strata": 2,
+          "covered_n": 582,
+          "mantel_haenszel_OR": 2.315591000126301,
+          "strata": [
+            {
+              "hallmark": "YERW",
+              "table": [
+                68,
+                19,
+                44,
+                21
+              ],
+              "odds_ratio_proxy": 1.69720541630654
+            },
+            {
+              "hallmark": "YQRW",
+              "table": [
+                169,
+                62,
+                103,
+                96
+              ],
+              "odds_ratio_proxy": 2.5285797101449274
+            }
+          ]
+        },
+        "PRJEB25673": {
+          "n_family": 1853,
+          "eligible_strata": 3,
+          "covered_n": 1127,
+          "mantel_haenszel_OR": 2.3961439382381577,
+          "strata": [
+            {
+              "hallmark": "FERW",
+              "table": [
+                28,
+                25,
+                72,
+                138
+              ],
+              "odds_ratio_proxy": 2.1350912778904667
+            },
+            {
+              "hallmark": "VGPW",
+              "table": [
+                108,
+                7,
+                336,
+                64
+              ],
+              "odds_ratio_proxy": 2.7729569093610698
+            },
+            {
+              "hallmark": "VGRW",
+              "table": [
+                117,
+                5,
+                208,
+                19
+              ],
+              "odds_ratio_proxy": 1.9980379332897318
+            }
+          ]
+        }
+      },
+      "eligible_studies": 6,
+      "positive_adjusted_studies": 6,
+      "interpretation": "Exploratory within-hallmark adjustment; controls these four scaffold residues only, not germline, donor, clone, J gene or study protocols."
+    },
+    {
+      "family": "VH_like",
+      "condition": "cdr3_cys=one_cys",
+      "position": "IMGT96",
+      "suggested_aa": "P",
+      "summary": {
+        "tier": "cross-study supported",
+        "eligible_studies": 6,
+        "positive_studies": 5,
+        "positive_interval_studies": 5,
+        "median_frequency": 0.8206935666828715,
+        "median_lift": 1.1015004751467905,
+        "flags": []
+      },
+      "by_study": {
+        "PRJNA642677": {
+          "n_family": 4877,
+          "eligible_strata": 3,
+          "covered_n": 3295,
+          "mantel_haenszel_OR": 2.0227699059867557,
+          "strata": [
+            {
+              "hallmark": "AGLW",
+              "table": [
+                173,
+                10,
+                314,
+                33
+              ],
+              "odds_ratio_proxy": 1.7600878189113482
+            },
+            {
+              "hallmark": "LGLW",
+              "table": [
+                52,
+                7,
+                101,
+                6
+              ],
+              "odds_ratio_proxy": 0.4482758620689655
+            },
+            {
+              "hallmark": "VGLW",
+              "table": [
+                548,
+                68,
+                1555,
+                428
+              ],
+              "odds_ratio_proxy": 2.2058037526366294
+            }
+          ]
+        },
+        "PRJEB7678": {
+          "n_family": 4847,
+          "eligible_strata": 3,
+          "covered_n": 4065,
+          "mantel_haenszel_OR": 2.057130900623873,
+          "strata": [
+            {
+              "hallmark": "FGLW",
+              "table": [
+                53,
+                7,
+                248,
+                100
+              ],
+              "odds_ratio_proxy": 2.8849094567404427
+            },
+            {
+              "hallmark": "VGLW",
+              "table": [
+                370,
+                81,
+                1966,
+                896
+              ],
+              "odds_ratio_proxy": 2.072463768115942
+            },
+            {
+              "hallmark": "YGLW",
+              "table": [
+                51,
+                12,
+                214,
+                67
+              ],
+              "odds_ratio_proxy": 1.2965034965034965
+            }
+          ]
+        },
+        "PRJNA321369": {
+          "n_family": 10754,
+          "eligible_strata": 4,
+          "covered_n": 8941,
+          "mantel_haenszel_OR": 5.6231310319246655,
+          "strata": [
+            {
+              "hallmark": "FGLW",
+              "table": [
+                128,
+                45,
+                199,
+                412
+              ],
+              "odds_ratio_proxy": 5.83946129058911
+            },
+            {
+              "hallmark": "IGLW",
+              "table": [
+                103,
+                26,
+                169,
+                261
+              ],
+              "odds_ratio_proxy": 6.025546835865754
+            },
+            {
+              "hallmark": "VELW",
+              "table": [
+                37,
+                19,
+                41,
+                94
+              ],
+              "odds_ratio_proxy": 4.379054680259499
+            },
+            {
+              "hallmark": "VGLW",
+              "table": [
+                1425,
+                562,
+                1688,
+                3732
+              ],
+              "odds_ratio_proxy": 5.602004408909947
+            }
+          ]
+        },
+        "PRJDB7792": {
+          "n_family": 1035,
+          "eligible_strata": 1,
+          "covered_n": 334,
+          "mantel_haenszel_OR": 2.5316964285714283,
+          "strata": [
+            {
+              "hallmark": "VGLW",
+              "table": [
+                53,
+                14,
+                160,
+                107
+              ],
+              "odds_ratio_proxy": 2.471264367816092
+            }
+          ]
+        },
+        "PRJNA638614": {
+          "n_family": 5132,
+          "eligible_strata": 3,
+          "covered_n": 2946,
+          "mantel_haenszel_OR": 1.2166190057300863,
+          "strata": [
+            {
+              "hallmark": "FELG",
+              "table": [
+                208,
+                37,
+                74,
+                29
+              ],
+              "odds_ratio_proxy": 2.2016107382550336
+            },
+            {
+              "hallmark": "FGLG",
+              "table": [
+                51,
+                12,
+                47,
+                9
+              ],
+              "odds_ratio_proxy": 0.824
+            },
+            {
+              "hallmark": "VGLW",
+              "table": [
+                306,
+                64,
+                1719,
+                390
+              ],
+              "odds_ratio_proxy": 1.0791693997939729
+            }
+          ]
+        },
+        "PRJDB2382": {
+          "n_family": 3201,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJEB25673": {
+          "n_family": 9053,
+          "eligible_strata": 4,
+          "covered_n": 7624,
+          "mantel_haenszel_OR": 1.3076105216056828,
+          "strata": [
+            {
+              "hallmark": "AGLW",
+              "table": [
+                313,
+                72,
+                638,
+                64
+              ],
+              "odds_ratio_proxy": 0.43681581292360866
+            },
+            {
+              "hallmark": "FGLW",
+              "table": [
+                78,
+                7,
+                227,
+                32
+              ],
+              "odds_ratio_proxy": 1.4952380952380953
+            },
+            {
+              "hallmark": "VGLG",
+              "table": [
+                84,
+                8,
+                131,
+                26
+              ],
+              "odds_ratio_proxy": 2.00335495414896
+            },
+            {
+              "hallmark": "VGLW",
+              "table": [
+                1730,
+                204,
+                3378,
+                632
+              ],
+              "odds_ratio_proxy": 1.5842178336836599
+            }
+          ]
+        }
+      },
+      "eligible_studies": 6,
+      "positive_adjusted_studies": 6,
+      "interpretation": "Exploratory within-hallmark adjustment; controls these four scaffold residues only, not germline, donor, clone, J gene or study protocols."
+    }
+  ]
+}

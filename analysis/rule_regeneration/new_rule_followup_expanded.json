@@ -1,0 +1,2097 @@
+{
+  "status": "Follow-up chosen after observing rule validation; descriptive and retrospective. Within each study require >=50 condition and >=50 complement representatives per hallmark stratum.",
+  "results": [
+    {
+      "family": "F_C2",
+      "condition": "family=F_C2 AND cdr3_end=MEY",
+      "position": "TRIPLET:cdr3_fr4",
+      "suggested_aa": "WGK",
+      "summary": {
+        "tier": "cross-study supported",
+        "eligible_studies": 4,
+        "positive_studies": 4,
+        "positive_interval_studies": 4,
+        "median_frequency": 0.7243063701064477,
+        "median_lift": 7.768734280127593,
+        "flags": []
+      },
+      "by_study": {
+        "PRJNA642677": {
+          "n_family": 266103,
+          "eligible_strata": 2,
+          "covered_n": 149162,
+          "mantel_haenszel_OR": 22.9732223729154,
+          "strata": [
+            {
+              "hallmark": "FERF",
+              "table": [
+                167,
+                117,
+                5358,
+                80936
+              ],
+              "odds_ratio_proxy": 21.531690553286783
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                124,
+                51,
+                5479,
+                56930
+              ],
+              "odds_ratio_proxy": 25.11690883141666
+            }
+          ]
+        },
+        "PRJEB7678": {
+          "n_family": 481706,
+          "eligible_strata": 4,
+          "covered_n": 366089,
+          "mantel_haenszel_OR": 48.86257436273489,
+          "strata": [
+            {
+              "hallmark": "FERF",
+              "table": [
+                363,
+                81,
+                11808,
+                165697
+              ],
+              "odds_ratio_proxy": 62.58467891617014
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                221,
+                60,
+                10195,
+                117750
+              ],
+              "odds_ratio_proxy": 42.28366144357157
+            },
+            {
+              "hallmark": "FERL",
+              "table": [
+                43,
+                13,
+                2176,
+                22083
+              ],
+              "odds_ratio_proxy": 32.69374888327335
+            },
+            {
+              "hallmark": "FQRL",
+              "table": [
+                63,
+                19,
+                3242,
+                32275
+              ],
+              "odds_ratio_proxy": 32.413961212264994
+            }
+          ]
+        },
+        "PRJNA321369": {
+          "n_family": 153327,
+          "eligible_strata": 1,
+          "covered_n": 84297,
+          "mantel_haenszel_OR": 50.29581873394066,
+          "strata": [
+            {
+              "hallmark": "FERG",
+              "table": [
+                26,
+                30,
+                1427,
+                82814
+              ],
+              "odds_ratio_proxy": 50.405311360569605
+            }
+          ]
+        },
+        "PRJDB7792": {
+          "n_family": 7294,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJNA638614": {
+          "n_family": 112538,
+          "eligible_strata": 1,
+          "covered_n": 55682,
+          "mantel_haenszel_OR": 10.067827769714562,
+          "strata": [
+            {
+              "hallmark": "FERG",
+              "table": [
+                134,
+                165,
+                4134,
+                51249
+              ],
+              "odds_ratio_proxy": 10.073744290819386
+            }
+          ]
+        },
+        "PRJDB2382": {
+          "n_family": 2888,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJEB25673": {
+          "n_family": 44167,
+          "eligible_strata": 2,
+          "covered_n": 32590,
+          "mantel_haenszel_OR": 5.755936049644557,
+          "strata": [
+            {
+              "hallmark": "FERA",
+              "table": [
+                37,
+                27,
+                1049,
+                817
+              ],
+              "odds_ratio_proxy": 1.0621941184113648
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                105,
+                13,
+                6102,
+                24440
+              ],
+              "odds_ratio_proxy": 31.29831732592896
+            }
+          ]
+        }
+      },
+      "eligible_studies": 5,
+      "positive_adjusted_studies": 5,
+      "interpretation": "Exploratory within-hallmark adjustment; controls these four scaffold residues only, not germline, donor, clone, J gene or study protocols."
+    },
+    {
+      "family": "F_C4",
+      "condition": "cdr3[-1]=S",
+      "position": "IMGT120",
+      "suggested_aa": "Q",
+      "summary": {
+        "tier": "cross-study supported",
+        "eligible_studies": 7,
+        "positive_studies": 6,
+        "positive_interval_studies": 6,
+        "median_frequency": 0.8460648148148148,
+        "median_lift": 1.1743103398061419,
+        "flags": []
+      },
+      "by_study": {
+        "PRJNA642677": {
+          "n_family": 260037,
+          "eligible_strata": 49,
+          "covered_n": 247430,
+          "mantel_haenszel_OR": 2.144464202692941,
+          "strata": [
+            {
+              "hallmark": "FARG",
+              "table": [
+                853,
+                129,
+                3201,
+                1828
+              ],
+              "odds_ratio_proxy": 3.7642218868206685
+            },
+            {
+              "hallmark": "FDHG",
+              "table": [
+                70,
+                9,
+                396,
+                92
+              ],
+              "odds_ratio_proxy": 1.7312670073670937
+            },
+            {
+              "hallmark": "FDQG",
+              "table": [
+                113,
+                9,
+                529,
+                129
+              ],
+              "odds_ratio_proxy": 2.921972068982655
+            },
+            {
+              "hallmark": "FDRA",
+              "table": [
+                67,
+                12,
+                497,
+                112
+              ],
+              "odds_ratio_proxy": 1.221105527638191
+            },
+            {
+              "hallmark": "FDRE",
+              "table": [
+                119,
+                15,
+                608,
+                230
+              ],
+              "odds_ratio_proxy": 2.9204283404458344
+            },
+            {
+              "hallmark": "FDRG",
+              "table": [
+                598,
+                179,
+                2654,
+                1161
+              ],
+              "odds_ratio_proxy": 1.458935816669124
+            },
+            {
+              "hallmark": "FECG",
+              "table": [
+                165,
+                21,
+                656,
+                211
+              ],
+              "odds_ratio_proxy": 2.4799057723303637
+            },
+            {
+              "hallmark": "FECL",
+              "table": [
+                111,
+                26,
+                427,
+                619
+              ],
+              "odds_ratio_proxy": 6.097252565375704
+            },
+            {
+              "hallmark": "FEGG",
+              "table": [
+                337,
+                45,
+                1137,
+                373
+              ],
+              "odds_ratio_proxy": 2.4355754135973915
+            },
+            {
+              "hallmark": "FEHA",
+              "table": [
+                106,
+                7,
+                225,
+                135
+              ],
+              "odds_ratio_proxy": 8.53259423503326
+            },
+            {
+              "hallmark": "FEHE",
+              "table": [
+                561,
+                31,
+                422,
+                134
+              ],
+              "odds_ratio_proxy": 5.67459378228609
+            },
+            {
+              "hallmark": "FEHG",
+              "table": [
+                291,
+                30,
+                1112,
+                286
+              ],
+              "odds_ratio_proxy": 2.4612930558113835
+            },
+            {
+              "hallmark": "FEPG",
+              "table": [
+                236,
+                75,
+                1105,
+                329
+              ],
+              "odds_ratio_proxy": 0.9336430430628315
+            },
+            {
+              "hallmark": "FEQG",
+              "table": [
+                77,
+                6,
+                532,
+                131
+              ],
+              "odds_ratio_proxy": 2.9443842542434093
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                2316,
+                435,
+                7528,
+                3050
+              ],
+              "odds_ratio_proxy": 2.155294991927728
+            },
+            {
+              "hallmark": "FERC",
+              "table": [
+                82,
+                17,
+                521,
+                111
+              ],
+              "odds_ratio_proxy": 1.0079441172442132
+            },
+            {
+              "hallmark": "FERD",
+              "table": [
+                224,
+                31,
+                1040,
+                287
+              ],
+              "odds_ratio_proxy": 1.9692531826121447
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                1651,
+                169,
+                6379,
+                1683
+              ],
+              "odds_ratio_proxy": 2.5711970103352346
+            },
+            {
+              "hallmark": "FERF",
+              "table": [
+                328,
+                92,
+                2197,
+                428
+              ],
+              "odds_ratio_proxy": 0.6924933124250531
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                24631,
+                4126,
+                84907,
+                29721
+              ],
+              "odds_ratio_proxy": 2.089458167923305
+            },
+            {
+              "hallmark": "FERI",
+              "table": [
+                110,
+                61,
+                566,
+                147
+              ],
+              "odds_ratio_proxy": 0.46782052110018013
+            },
+            {
+              "hallmark": "FERK",
+              "table": [
+                292,
+                74,
+                871,
+                433
+              ],
+              "odds_ratio_proxy": 1.9529508253531864
+            },
+            {
+              "hallmark": "FERL",
+              "table": [
+                257,
+                14,
+                579,
+                205
+              ],
+              "odds_ratio_proxy": 6.297491892535182
+            },
+            {
+              "hallmark": "FERM",
+              "table": [
+                83,
+                20,
+                179,
+                214
+              ],
+              "odds_ratio_proxy": 4.867382294992867
+            },
+            {
+              "hallmark": "FERP",
+              "table": [
+                443,
+                29,
+                654,
+                451
+              ],
+              "odds_ratio_proxy": 10.370977975165413
+            },
+            {
+              "hallmark": "FERQ",
+              "table": [
+                216,
+                20,
+                896,
+                186
+              ],
+              "odds_ratio_proxy": 2.1970127732509894
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                1121,
+                221,
+                6181,
+                2741
+              ],
+              "odds_ratio_proxy": 2.2455354933867513
+            },
+            {
+              "hallmark": "FERS",
+              "table": [
+                128,
+                56,
+                519,
+                159
+              ],
+              "odds_ratio_proxy": 0.6982803410358838
+            },
+            {
+              "hallmark": "FERT",
+              "table": [
+                70,
+                11,
+                439,
+                137
+              ],
+              "odds_ratio_proxy": 1.9179403472325272
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                803,
+                269,
+                3271,
+                1372
+              ],
+              "odds_ratio_proxy": 1.2508134427961506
+            },
+            {
+              "hallmark": "FESG",
+              "table": [
+                107,
+                14,
+                473,
+                149
+              ],
+              "odds_ratio_proxy": 2.340785784510068
+            },
+            {
+              "hallmark": "FEYG",
+              "table": [
+                80,
+                10,
+                587,
+                98
+              ],
+              "odds_ratio_proxy": 1.2853900709219859
+            },
+            {
+              "hallmark": "FGGG",
+              "table": [
+                180,
+                25,
+                710,
+                216
+              ],
+              "odds_ratio_proxy": 2.1569041409667316
+            },
+            {
+              "hallmark": "FGHG",
+              "table": [
+                57,
+                9,
+                243,
+                81
+              ],
+              "odds_ratio_proxy": 2.0258294607154435
+            },
+            {
+              "hallmark": "FGQG",
+              "table": [
+                63,
+                7,
+                70,
+                63
+              ],
+              "odds_ratio_proxy": 7.626004728132387
+            },
+            {
+              "hallmark": "FGRA",
+              "table": [
+                187,
+                31,
+                857,
+                203
+              ],
+              "odds_ratio_proxy": 1.4126058586699985
+            },
+            {
+              "hallmark": "FGRE",
+              "table": [
+                143,
+                14,
+                623,
+                229
+              ],
+              "odds_ratio_proxy": 3.6427564084838093
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                1841,
+                292,
+                6654,
+                2620
+              ],
+              "odds_ratio_proxy": 2.479217263814153
+            },
+            {
+              "hallmark": "FGRR",
+              "table": [
+                57,
+                8,
+                228,
+                90
+              ],
+              "odds_ratio_proxy": 2.6792379971682325
+            },
+            {
+              "hallmark": "FGRV",
+              "table": [
+                54,
+                14,
+                335,
+                108
+              ],
+              "odds_ratio_proxy": 1.215530088904877
+            },
+            {
+              "hallmark": "FKRG",
+              "table": [
+                402,
+                45,
+                1842,
+                474
+              ],
+              "odds_ratio_proxy": 2.278154681139756
+            },
+            {
+              "hallmark": "FLRG",
+              "table": [
+                128,
+                5,
+                186,
+                52
+              ],
+              "odds_ratio_proxy": 6.57689495491104
+            },
+            {
+              "hallmark": "FNRG",
+              "table": [
+                48,
+                11,
+                275,
+                279
+              ],
+              "odds_ratio_proxy": 4.278623845971751
+            },
+            {
+              "hallmark": "FQRG",
+              "table": [
+                152,
+                23,
+                758,
+                199
+              ],
+              "odds_ratio_proxy": 1.7068261826954094
+            },
+            {
+              "hallmark": "FRRG",
+              "table": [
+                58,
+                10,
+                388,
+                144
+              ],
+              "odds_ratio_proxy": 2.0722559293987866
+            },
+            {
+              "hallmark": "FSRG",
+              "table": [
+                72,
+                14,
+                262,
+                310
+              ],
+              "odds_ratio_proxy": 5.914285714285715
+            },
+            {
+              "hallmark": "FTRG",
+              "table": [
+                73,
+                19,
+                366,
+                380
+              ],
+              "odds_ratio_proxy": 3.9132122992968834
+            },
+            {
+              "hallmark": "FVRG",
+              "table": [
+                375,
+                49,
+                1075,
+                828
+              ],
+              "odds_ratio_proxy": 5.843685577297851
+            },
+            {
+              "hallmark": "FWRG",
+              "table": [
+                40,
+                41,
+                138,
+                58
+              ],
+              "odds_ratio_proxy": 0.4122047757818277
+            }
+          ]
+        },
+        "PRJEB7678": {
+          "n_family": 98180,
+          "eligible_strata": 21,
+          "covered_n": 90183,
+          "mantel_haenszel_OR": 2.563956260249576,
+          "strata": [
+            {
+              "hallmark": "FARG",
+              "table": [
+                181,
+                32,
+                842,
+                349
+              ],
+              "odds_ratio_proxy": 2.316703948870121
+            },
+            {
+              "hallmark": "FDRG",
+              "table": [
+                123,
+                19,
+                587,
+                267
+              ],
+              "odds_ratio_proxy": 2.8836879432624114
+            },
+            {
+              "hallmark": "FECG",
+              "table": [
+                51,
+                6,
+                451,
+                140
+              ],
+              "odds_ratio_proxy": 2.465542209728256
+            },
+            {
+              "hallmark": "FEGG",
+              "table": [
+                85,
+                9,
+                296,
+                85
+              ],
+              "odds_ratio_proxy": 2.5952782462057336
+            },
+            {
+              "hallmark": "FEHG",
+              "table": [
+                84,
+                10,
+                427,
+                187
+              ],
+              "odds_ratio_proxy": 3.529657477025898
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                541,
+                80,
+                2858,
+                1347
+              ],
+              "odds_ratio_proxy": 3.170977481348533
+            },
+            {
+              "hallmark": "FERC",
+              "table": [
+                41,
+                10,
+                232,
+                70
+              ],
+              "odds_ratio_proxy": 1.198463901689708
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                306,
+                57,
+                1416,
+                692
+              ],
+              "odds_ratio_proxy": 2.6059485259135347
+            },
+            {
+              "hallmark": "FERF",
+              "table": [
+                411,
+                60,
+                2742,
+                690
+              ],
+              "odds_ratio_proxy": 1.7125036726760436
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                7207,
+                1069,
+                38750,
+                15261
+              ],
+              "odds_ratio_proxy": 2.654139666080045
+            },
+            {
+              "hallmark": "FERK",
+              "table": [
+                92,
+                25,
+                370,
+                143
+              ],
+              "odds_ratio_proxy": 1.4049641449022254
+            },
+            {
+              "hallmark": "FERL",
+              "table": [
+                109,
+                9,
+                681,
+                173
+              ],
+              "odds_ratio_proxy": 2.9344325597559564
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                254,
+                36,
+                1318,
+                650
+              ],
+              "odds_ratio_proxy": 3.4400288829668417
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                207,
+                42,
+                1095,
+                437
+              ],
+              "odds_ratio_proxy": 1.9498214621311782
+            },
+            {
+              "hallmark": "FGRA",
+              "table": [
+                48,
+                6,
+                215,
+                86
+              ],
+              "odds_ratio_proxy": 2.995002677137248
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                302,
+                48,
+                1425,
+                580
+              ],
+              "odds_ratio_proxy": 2.5399118413868167
+            },
+            {
+              "hallmark": "FGVC",
+              "table": [
+                54,
+                17,
+                240,
+                118
+              ],
+              "odds_ratio_proxy": 1.5344817344817345
+            },
+            {
+              "hallmark": "FKRG",
+              "table": [
+                105,
+                25,
+                492,
+                189
+              ],
+              "odds_ratio_proxy": 1.5918980790285657
+            },
+            {
+              "hallmark": "FQRG",
+              "table": [
+                134,
+                35,
+                692,
+                354
+              ],
+              "odds_ratio_proxy": 1.9395027202928763
+            },
+            {
+              "hallmark": "FQRL",
+              "table": [
+                100,
+                14,
+                536,
+                120
+              ],
+              "odds_ratio_proxy": 1.5567374746922904
+            },
+            {
+              "hallmark": "FVRG",
+              "table": [
+                81,
+                18,
+                291,
+                146
+              ],
+              "odds_ratio_proxy": 2.2140373649807614
+            }
+          ]
+        },
+        "PRJNA321369": {
+          "n_family": 184217,
+          "eligible_strata": 19,
+          "covered_n": 155122,
+          "mantel_haenszel_OR": 0.8267853209216329,
+          "strata": [
+            {
+              "hallmark": "FARG",
+              "table": [
+                189,
+                36,
+                3836,
+                667
+              ],
+              "odds_ratio_proxy": 0.9033008467692264
+            },
+            {
+              "hallmark": "FDRG",
+              "table": [
+                185,
+                23,
+                2679,
+                409
+              ],
+              "odds_ratio_proxy": 1.2063579661178452
+            },
+            {
+              "hallmark": "FECL",
+              "table": [
+                76,
+                14,
+                1510,
+                216
+              ],
+              "odds_ratio_proxy": 0.7561894325925419
+            },
+            {
+              "hallmark": "FEPG",
+              "table": [
+                33,
+                49,
+                676,
+                121
+              ],
+              "odds_ratio_proxy": 0.12154807498488208
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                610,
+                117,
+                11358,
+                1762
+              ],
+              "odds_ratio_proxy": 0.8062244134348726
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                244,
+                46,
+                5200,
+                780
+              ],
+              "odds_ratio_proxy": 0.7891393817591981
+            },
+            {
+              "hallmark": "FERF",
+              "table": [
+                53,
+                13,
+                934,
+                142
+              ],
+              "odds_ratio_proxy": 0.6043041436299863
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                3983,
+                692,
+                76383,
+                11129
+              ],
+              "odds_ratio_proxy": 0.8381488299859873
+            },
+            {
+              "hallmark": "FERK",
+              "table": [
+                55,
+                6,
+                979,
+                132
+              ],
+              "odds_ratio_proxy": 1.1550241488985746
+            },
+            {
+              "hallmark": "FERL",
+              "table": [
+                75,
+                9,
+                1683,
+                252
+              ],
+              "odds_ratio_proxy": 1.1919872446188235
+            },
+            {
+              "hallmark": "FERP",
+              "table": [
+                75,
+                20,
+                1396,
+                216
+              ],
+              "odds_ratio_proxy": 0.5709657418808345
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                279,
+                56,
+                5378,
+                759
+              ],
+              "odds_ratio_proxy": 0.6985539772002755
+            },
+            {
+              "hallmark": "FERT",
+              "table": [
+                39,
+                11,
+                448,
+                89
+              ],
+              "odds_ratio_proxy": 0.6854248461053754
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                165,
+                17,
+                3150,
+                466
+              ],
+              "odds_ratio_proxy": 1.4003355476454984
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                227,
+                34,
+                4242,
+                671
+              ],
+              "odds_ratio_proxy": 1.0437259272544046
+            },
+            {
+              "hallmark": "FKRG",
+              "table": [
+                142,
+                30,
+                2836,
+                449
+              ],
+              "odds_ratio_proxy": 0.7403923676431067
+            },
+            {
+              "hallmark": "FQRG",
+              "table": [
+                201,
+                46,
+                4166,
+                752
+              ],
+              "odds_ratio_proxy": 0.7826313052522101
+            },
+            {
+              "hallmark": "FQRT",
+              "table": [
+                73,
+                3,
+                236,
+                44
+              ],
+              "odds_ratio_proxy": 3.951374207188161
+            },
+            {
+              "hallmark": "FRRG",
+              "table": [
+                59,
+                10,
+                828,
+                153
+              ],
+              "odds_ratio_proxy": 1.0498893582780124
+            }
+          ]
+        },
+        "PRJDB7792": {
+          "n_family": 11636,
+          "eligible_strata": 7,
+          "covered_n": 8797,
+          "mantel_haenszel_OR": 2.7140168614265834,
+          "strata": [
+            {
+              "hallmark": "FERA",
+              "table": [
+                206,
+                78,
+                585,
+                288
+              ],
+              "odds_ratio_proxy": 1.2961919422128183
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                51,
+                17,
+                153,
+                96
+              ],
+              "odds_ratio_proxy": 1.8500697999069335
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                1261,
+                194,
+                2503,
+                1416
+              ],
+              "odds_ratio_proxy": 3.669751294203539
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                75,
+                24,
+                118,
+                59
+              ],
+              "odds_ratio_proxy": 1.5473176612417119
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                135,
+                19,
+                291,
+                143
+              ],
+              "odds_ratio_proxy": 3.4207239301578922
+            },
+            {
+              "hallmark": "FKRG",
+              "table": [
+                134,
+                27,
+                432,
+                156
+              ],
+              "odds_ratio_proxy": 1.769774040987914
+            },
+            {
+              "hallmark": "FQRG",
+              "table": [
+                73,
+                16,
+                171,
+                76
+              ],
+              "odds_ratio_proxy": 1.9870129870129871
+            }
+          ]
+        },
+        "PRJNA638614": {
+          "n_family": 356073,
+          "eligible_strata": 43,
+          "covered_n": 335144,
+          "mantel_haenszel_OR": 1.451105551197617,
+          "strata": [
+            {
+              "hallmark": "FARA",
+              "table": [
+                54,
+                19,
+                518,
+                279
+              ],
+              "odds_ratio_proxy": 1.5065895210543234
+            },
+            {
+              "hallmark": "FARG",
+              "table": [
+                1540,
+                306,
+                11011,
+                4239
+              ],
+              "odds_ratio_proxy": 1.935082031620657
+            },
+            {
+              "hallmark": "FDRA",
+              "table": [
+                192,
+                196,
+                768,
+                345
+              ],
+              "odds_ratio_proxy": 0.44042540158697835
+            },
+            {
+              "hallmark": "FDRE",
+              "table": [
+                65,
+                11,
+                342,
+                525
+              ],
+              "odds_ratio_proxy": 8.738876547127896
+            },
+            {
+              "hallmark": "FDRG",
+              "table": [
+                515,
+                160,
+                5316,
+                2052
+              ],
+              "odds_ratio_proxy": 1.2399694362434237
+            },
+            {
+              "hallmark": "FDRK",
+              "table": [
+                127,
+                6,
+                62,
+                11
+              ],
+              "odds_ratio_proxy": 3.609230769230769
+            },
+            {
+              "hallmark": "FDRR",
+              "table": [
+                82,
+                11,
+                1401,
+                168
+              ],
+              "odds_ratio_proxy": 0.8625075617738758
+            },
+            {
+              "hallmark": "FEAG",
+              "table": [
+                65,
+                6,
+                51,
+                145
+              ],
+              "odds_ratio_proxy": 28.46975354742345
+            },
+            {
+              "hallmark": "FECG",
+              "table": [
+                56,
+                10,
+                299,
+                159
+              ],
+              "odds_ratio_proxy": 2.86564909770252
+            },
+            {
+              "hallmark": "FEEE",
+              "table": [
+                121,
+                7,
+                63,
+                11
+              ],
+              "odds_ratio_proxy": 2.9338582677165355
+            },
+            {
+              "hallmark": "FEGG",
+              "table": [
+                119,
+                50,
+                1909,
+                411
+              ],
+              "odds_ratio_proxy": 0.509948952475766
+            },
+            {
+              "hallmark": "FEHA",
+              "table": [
+                82,
+                3,
+                115,
+                69
+              ],
+              "odds_ratio_proxy": 14.183673469387756
+            },
+            {
+              "hallmark": "FEHG",
+              "table": [
+                102,
+                24,
+                922,
+                320
+              ],
+              "odds_ratio_proxy": 1.4535147392290249
+            },
+            {
+              "hallmark": "FEPG",
+              "table": [
+                173,
+                124,
+                1112,
+                4528
+              ],
+              "odds_ratio_proxy": 5.672630296466766
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                2667,
+                442,
+                26294,
+                4591
+              ],
+              "odds_ratio_proxy": 1.0526423164475653
+            },
+            {
+              "hallmark": "FERC",
+              "table": [
+                94,
+                27,
+                923,
+                492
+              ],
+              "odds_ratio_proxy": 1.832603238667126
+            },
+            {
+              "hallmark": "FERD",
+              "table": [
+                60,
+                12,
+                528,
+                354
+              ],
+              "odds_ratio_proxy": 3.2465089877010405
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                1006,
+                186,
+                7456,
+                3203
+              ],
+              "odds_ratio_proxy": 2.3185936878938054
+            },
+            {
+              "hallmark": "FERF",
+              "table": [
+                154,
+                12,
+                1561,
+                252
+              ],
+              "odds_ratio_proxy": 1.998655139289145
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                17457,
+                5602,
+                107623,
+                57953
+              ],
+              "odds_ratio_proxy": 1.6779257677398178
+            },
+            {
+              "hallmark": "FERI",
+              "table": [
+                114,
+                7,
+                341,
+                103
+              ],
+              "odds_ratio_proxy": 4.626939970717423
+            },
+            {
+              "hallmark": "FERK",
+              "table": [
+                61,
+                15,
+                307,
+                453
+              ],
+              "odds_ratio_proxy": 5.851612903225806
+            },
+            {
+              "hallmark": "FERL",
+              "table": [
+                71,
+                91,
+                897,
+                322
+              ],
+              "odds_ratio_proxy": 0.28078907712680945
+            },
+            {
+              "hallmark": "FERM",
+              "table": [
+                68,
+                12,
+                118,
+                79
+              ],
+              "odds_ratio_proxy": 3.6764556962025314
+            },
+            {
+              "hallmark": "FERP",
+              "table": [
+                388,
+                46,
+                5091,
+                642
+              ],
+              "odds_ratio_proxy": 1.0543030287671102
+            },
+            {
+              "hallmark": "FERQ",
+              "table": [
+                60,
+                11,
+                1340,
+                176
+              ],
+              "odds_ratio_proxy": 0.6926844298850202
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                1450,
+                173,
+                5494,
+                1368
+              ],
+              "odds_ratio_proxy": 2.0822596240463676
+            },
+            {
+              "hallmark": "FERS",
+              "table": [
+                173,
+                14,
+                1302,
+                264
+              ],
+              "odds_ratio_proxy": 2.4298497584221326
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                414,
+                299,
+                3135,
+                1435
+              ],
+              "odds_ratio_proxy": 0.6336130301685502
+            },
+            {
+              "hallmark": "FESG",
+              "table": [
+                183,
+                30,
+                980,
+                276
+              ],
+              "odds_ratio_proxy": 1.6966168147733258
+            },
+            {
+              "hallmark": "FGKE",
+              "table": [
+                17,
+                1013,
+                106,
+                223
+              ],
+              "odds_ratio_proxy": 0.03623616390002571
+            },
+            {
+              "hallmark": "FGRA",
+              "table": [
+                99,
+                18,
+                1594,
+                319
+              ],
+              "odds_ratio_proxy": 1.0776995245480665
+            },
+            {
+              "hallmark": "FGRE",
+              "table": [
+                131,
+                66,
+                552,
+                155
+              ],
+              "odds_ratio_proxy": 0.5565474772905113
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                994,
+                846,
+                7174,
+                3614
+              ],
+              "odds_ratio_proxy": 0.5918810208284683
+            },
+            {
+              "hallmark": "FGRR",
+              "table": [
+                82,
+                11,
+                222,
+                56
+              ],
+              "odds_ratio_proxy": 1.8216902784562774
+            },
+            {
+              "hallmark": "FGRV",
+              "table": [
+                35,
+                22,
+                359,
+                123
+              ],
+              "odds_ratio_proxy": 0.5420182352032143
+            },
+            {
+              "hallmark": "FKEE",
+              "table": [
+                283,
+                24,
+                81,
+                31
+              ],
+              "odds_ratio_proxy": 4.47239263803681
+            },
+            {
+              "hallmark": "FKRG",
+              "table": [
+                124,
+                197,
+                1511,
+                764
+              ],
+              "odds_ratio_proxy": 0.31883911111855523
+            },
+            {
+              "hallmark": "FKRL",
+              "table": [
+                13,
+                339,
+                22,
+                60
+              ],
+              "odds_ratio_proxy": 0.10692194403534609
+            },
+            {
+              "hallmark": "FNRG",
+              "table": [
+                71,
+                9,
+                135,
+                185
+              ],
+              "odds_ratio_proxy": 10.303554088172461
+            },
+            {
+              "hallmark": "FQRG",
+              "table": [
+                176,
+                179,
+                1338,
+                833
+              ],
+              "odds_ratio_proxy": 0.6123045482876417
+            },
+            {
+              "hallmark": "FRRG",
+              "table": [
+                211,
+                122,
+                545,
+                754
+              ],
+              "odds_ratio_proxy": 2.3880244673488096
+            },
+            {
+              "hallmark": "FVRG",
+              "table": [
+                60,
+                33,
+                847,
+                237
+              ],
+              "odds_ratio_proxy": 0.5060978294368864
+            }
+          ]
+        },
+        "PRJDB2382": {
+          "n_family": 860,
+          "eligible_strata": 1,
+          "covered_n": 476,
+          "mantel_haenszel_OR": 4.427558257345491,
+          "strata": [
+            {
+              "hallmark": "FERG",
+              "table": [
+                92,
+                7,
+                282,
+                95
+              ],
+              "odds_ratio_proxy": 4.169321533923304
+            }
+          ]
+        },
+        "PRJEB25673": {
+          "n_family": 36940,
+          "eligible_strata": 9,
+          "covered_n": 30526,
+          "mantel_haenszel_OR": 2.1026009612994083,
+          "strata": [
+            {
+              "hallmark": "FDRR",
+              "table": [
+                51,
+                55,
+                49,
+                56
+              ],
+              "odds_ratio_proxy": 1.059150059150059
+            },
+            {
+              "hallmark": "FERA",
+              "table": [
+                179,
+                369,
+                799,
+                2097
+              ],
+              "odds_ratio_proxy": 1.2744814291069944
+            },
+            {
+              "hallmark": "FERE",
+              "table": [
+                99,
+                43,
+                224,
+                702
+              ],
+              "odds_ratio_proxy": 7.1575403834830915
+            },
+            {
+              "hallmark": "FERF",
+              "table": [
+                21,
+                33,
+                78,
+                195
+              ],
+              "odds_ratio_proxy": 1.5983458503660044
+            },
+            {
+              "hallmark": "FERG",
+              "table": [
+                1259,
+                1798,
+                4768,
+                15156
+              ],
+              "odds_ratio_proxy": 2.225895987268642
+            },
+            {
+              "hallmark": "FERR",
+              "table": [
+                72,
+                79,
+                216,
+                376
+              ],
+              "odds_ratio_proxy": 1.5859078826964137
+            },
+            {
+              "hallmark": "FERV",
+              "table": [
+                53,
+                80,
+                176,
+                289
+              ],
+              "odds_ratio_proxy": 1.0900885049179174
+            },
+            {
+              "hallmark": "FGRG",
+              "table": [
+                96,
+                109,
+                166,
+                654
+              ],
+              "odds_ratio_proxy": 3.464245066984793
+            },
+            {
+              "hallmark": "FPRG",
+              "table": [
+                58,
+                5,
+                41,
+                25
+              ],
+              "odds_ratio_proxy": 6.5355969331872945
+            }
+          ]
+        }
+      },
+      "eligible_studies": 7,
+      "positive_adjusted_studies": 6,
+      "interpretation": "Exploratory within-hallmark adjustment; controls these four scaffold residues only, not germline, donor, clone, J gene or study protocols."
+    },
+    {
+      "family": "Y_C4",
+      "condition": "cdr3_len=medium",
+      "position": "IMGT39",
+      "suggested_aa": "M",
+      "summary": {
+        "tier": "cross-study supported",
+        "eligible_studies": 4,
+        "positive_studies": 4,
+        "positive_interval_studies": 4,
+        "median_frequency": 0.7321808434522745,
+        "median_lift": 1.270266178851148,
+        "flags": []
+      },
+      "by_study": {
+        "PRJNA642677": {
+          "n_family": 16500,
+          "eligible_strata": 6,
+          "covered_n": 10484,
+          "mantel_haenszel_OR": 0.8213473391368747,
+          "strata": [
+            {
+              "hallmark": "YECK",
+              "table": [
+                68,
+                1,
+                102,
+                1
+              ],
+              "odds_ratio_proxy": 0.6682926829268293
+            },
+            {
+              "hallmark": "YECL",
+              "table": [
+                480,
+                16,
+                2015,
+                27
+              ],
+              "odds_ratio_proxy": 0.3973373025717357
+            },
+            {
+              "hallmark": "YERF",
+              "table": [
+                55,
+                3,
+                155,
+                17
+              ],
+              "odds_ratio_proxy": 1.7845659163987138
+            },
+            {
+              "hallmark": "YERG",
+              "table": [
+                18,
+                263,
+                543,
+                4719
+              ],
+              "odds_ratio_proxy": 0.6096597881815278
+            },
+            {
+              "hallmark": "YERL",
+              "table": [
+                65,
+                8,
+                487,
+                80
+              ],
+              "odds_ratio_proxy": 1.2724585218702866
+            },
+            {
+              "hallmark": "YQRL",
+              "table": [
+                259,
+                18,
+                997,
+                87
+              ],
+              "odds_ratio_proxy": 1.2304409672830725
+            }
+          ]
+        },
+        "PRJEB7678": {
+          "n_family": 15635,
+          "eligible_strata": 7,
+          "covered_n": 12146,
+          "mantel_haenszel_OR": 1.2759619905893016,
+          "strata": [
+            {
+              "hallmark": "YERA",
+              "table": [
+                32,
+                21,
+                144,
+                87
+              ],
+              "odds_ratio_proxy": 0.9153456184115233
+            },
+            {
+              "hallmark": "YERF",
+              "table": [
+                56,
+                11,
+                184,
+                35
+              ],
+              "odds_ratio_proxy": 0.9453281489336632
+            },
+            {
+              "hallmark": "YERG",
+              "table": [
+                581,
+                188,
+                3092,
+                1336
+              ],
+              "odds_ratio_proxy": 1.3332071045504548
+            },
+            {
+              "hallmark": "YERL",
+              "table": [
+                175,
+                18,
+                583,
+                58
+              ],
+              "odds_ratio_proxy": 0.9510873341207532
+            },
+            {
+              "hallmark": "YQRF",
+              "table": [
+                47,
+                5,
+                146,
+                22
+              ],
+              "odds_ratio_proxy": 1.326403971455166
+            },
+            {
+              "hallmark": "YQRG",
+              "table": [
+                110,
+                5,
+                555,
+                65
+              ],
+              "odds_ratio_proxy": 2.3689550773259143
+            },
+            {
+              "hallmark": "YQRL",
+              "table": [
+                922,
+                62,
+                3331,
+                275
+              ],
+              "odds_ratio_proxy": 1.22058532192706
+            }
+          ]
+        },
+        "PRJNA321369": {
+          "n_family": 33832,
+          "eligible_strata": 15,
+          "covered_n": 25146,
+          "mantel_haenszel_OR": 0.9548152993357336,
+          "strata": [
+            {
+              "hallmark": "YAPE",
+              "table": [
+                6,
+                224,
+                62,
+                2727
+              ],
+              "odds_ratio_proxy": 1.2635189309576838
+            },
+            {
+              "hallmark": "YDCL",
+              "table": [
+                71,
+                28,
+                383,
+                99
+              ],
+              "odds_ratio_proxy": 0.6509069283377936
+            },
+            {
+              "hallmark": "YECL",
+              "table": [
+                970,
+                229,
+                5152,
+                1326
+              ],
+              "odds_ratio_proxy": 1.0886846603431928
+            },
+            {
+              "hallmark": "YECM",
+              "table": [
+                78,
+                19,
+                492,
+                86
+              ],
+              "odds_ratio_proxy": 0.7070415202394897
+            },
+            {
+              "hallmark": "YECV",
+              "table": [
+                41,
+                10,
+                173,
+                41
+              ],
+              "odds_ratio_proxy": 0.9453821874571154
+            },
+            {
+              "hallmark": "YERA",
+              "table": [
+                49,
+                16,
+                630,
+                112
+              ],
+              "odds_ratio_proxy": 0.535289452815226
+            },
+            {
+              "hallmark": "YERF",
+              "table": [
+                400,
+                130,
+                1791,
+                530
+              ],
+              "odds_ratio_proxy": 0.9087838162972658
+            },
+            {
+              "hallmark": "YERG",
+              "table": [
+                238,
+                69,
+                2743,
+                647
+              ],
+              "odds_ratio_proxy": 0.8099130318489878
+            },
+            {
+              "hallmark": "YERL",
+              "table": [
+                626,
+                144,
+                2198,
+                450
+              ],
+              "odds_ratio_proxy": 0.8884266010247629
+            },
+            {
+              "hallmark": "YERM",
+              "table": [
+                62,
+                8,
+                160,
+                41
+              ],
+              "odds_ratio_proxy": 1.9012277808319589
+            },
+            {
+              "hallmark": "YERV",
+              "table": [
+                73,
+                10,
+                305,
+                68
+              ],
+              "odds_ratio_proxy": 1.5695581014729951
+            },
+            {
+              "hallmark": "YGCL",
+              "table": [
+                42,
+                15,
+                284,
+                50
+              ],
+              "odds_ratio_proxy": 0.48670559555530357
+            },
+            {
+              "hallmark": "YGRL",
+              "table": [
+                41,
+                30,
+                177,
+                140
+              ],
+              "odds_ratio_proxy": 1.077026090972062
+            },
+            {
+              "hallmark": "YKCL",
+              "table": [
+                55,
+                11,
+                239,
+                62
+              ],
+              "odds_ratio_proxy": 1.2594172642280113
+            },
+            {
+              "hallmark": "YQCL",
+              "table": [
+                56,
+                6,
+                199,
+                22
+              ],
+              "odds_ratio_proxy": 0.9803354540196646
+            }
+          ]
+        },
+        "PRJDB7792": {
+          "n_family": 731,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJNA638614": {
+          "n_family": 6495,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJDB2382": {
+          "n_family": 182,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        },
+        "PRJEB25673": {
+          "n_family": 766,
+          "eligible_strata": 0,
+          "covered_n": 0,
+          "mantel_haenszel_OR": null,
+          "strata": []
+        }
+      },
+      "eligible_studies": 3,
+      "positive_adjusted_studies": 1,
+      "interpretation": "Exploratory within-hallmark adjustment; controls these four scaffold residues only, not germline, donor, clone, J gene or study protocols."
+    }
+  ]
+}

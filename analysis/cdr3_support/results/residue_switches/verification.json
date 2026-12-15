@@ -1,0 +1,209 @@
+{
+  "passed": true,
+  "cases": 28,
+  "fold_files": 301,
+  "prediction_rows_checked": 1575132,
+  "checks": [
+    {
+      "case": "AGLW_55",
+      "rows": 543,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FARG_55",
+      "rows": 1591,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FDRG_55",
+      "rows": 1140,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FEHG_55",
+      "rows": 386,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FEPG_55",
+      "rows": 423,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FERA_55",
+      "rows": 4951,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FERG_55",
+      "rows": 28738,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FERK_55",
+      "rows": 296,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FERP_55",
+      "rows": 519,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FERS_55",
+      "rows": 303,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FERY_55",
+      "rows": 172,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FGLW_57",
+      "rows": 558,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FGRA_55",
+      "rows": 290,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FGRG_55",
+      "rows": 2224,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FKRG_55",
+      "rows": 879,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FQRG_55",
+      "rows": 848,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FQRL_57",
+      "rows": 1217,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "FVRG_55",
+      "rows": 282,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "IERG_55",
+      "rows": 300,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "LERF_55",
+      "rows": 238,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "LERG_55",
+      "rows": 705,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "SERG_55",
+      "rows": 235,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "VERG_55",
+      "rows": 963,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "YECL_57",
+      "rows": 653,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "YERG_55",
+      "rows": 1005,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "YQRS_57",
+      "rows": 257,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "YQRV_57",
+      "rows": 386,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    },
+    {
+      "case": "YRRL_57",
+      "rows": 312,
+      "target_mask_invariant": true,
+      "OOF_complete": true,
+      "score_recomputed": true
+    }
+  ],
+  "scope": "Target perturbation covers target-masked features only. Provider nucleotide gene calls include the target and are explicitly a conditioning sensitivity.",
+  "remaining_limits": [
+    "No experimentally verified germline genotypes or clone identities.",
+    "Stored models use programme-held-out folds, not an untouched external discovery cohort."
+  ]
+}

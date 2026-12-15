@@ -1,0 +1,346 @@
+{
+  "n": 499,
+  "contacting_n": 325,
+  "groups": 339,
+  "original_publications": 363,
+  "group_weighted_positive_prevalence": 0.6398148148148147,
+  "scores": {
+    "length": {
+      "auc": 0.7517166286109421,
+      "average_precision": 0.7782407214099571,
+      "balanced_accuracy": 0.682442060286057,
+      "brier": 0.1908508182202081,
+      "log_loss": 0.5771637387403661
+    },
+    "length_outside": {
+      "auc": 0.777903255626283,
+      "average_precision": 0.8346702149523891,
+      "balanced_accuracy": 0.7234000587404734,
+      "brier": 0.17828922481156526,
+      "log_loss": 0.5531483200572388
+    },
+    "length_midpoint": {
+      "auc": 0.7329535932477578,
+      "average_precision": 0.8144091604837882,
+      "balanced_accuracy": 0.6762840885779474,
+      "brier": 0.1977100021321128,
+      "log_loss": 0.5857227525647309
+    },
+    "length_outside_midpoint": {
+      "auc": 0.7915076041197264,
+      "average_precision": 0.8615776490226619,
+      "balanced_accuracy": 0.704752164223641,
+      "brier": 0.17920010603074749,
+      "log_loss": 0.549744657604448
+    },
+    "length_midpoint_positions": {
+      "auc": 0.7496104718645578,
+      "average_precision": 0.8199654439996926,
+      "balanced_accuracy": 0.6896494887270934,
+      "brier": 0.18837729573922718,
+      "log_loss": 0.5644401684595655
+    },
+    "length_stems": {
+      "auc": 0.8159079682320617,
+      "average_precision": 0.8282102165028082,
+      "balanced_accuracy": 0.773144041208276,
+      "brier": 0.15347881622245316,
+      "log_loss": 0.4892317759653887
+    },
+    "length_outside_midpoint_positions": {
+      "auc": 0.8084549732582584,
+      "average_precision": 0.8707736889887445,
+      "balanced_accuracy": 0.7252378302740077,
+      "brier": 0.16974967182350217,
+      "log_loss": 0.5256060433117369
+    },
+    "length_outside_stems_midpoint": {
+      "auc": 0.824480955033946,
+      "average_precision": 0.8787328998593398,
+      "balanced_accuracy": 0.719863086827355,
+      "brier": 0.16018377269046585,
+      "log_loss": 0.4983666636282407
+    }
+  },
+  "comparisons": [
+    {
+      "from": "length",
+      "to": "length_outside",
+      "brier_improvement": 0.012561593408642864,
+      "interval": [
+        -0.007466215459569576,
+        0.0320877035006357
+      ]
+    },
+    {
+      "from": "length",
+      "to": "length_midpoint",
+      "brier_improvement": -0.006859183911904667,
+      "interval": [
+        -0.019288906762581003,
+        0.005329742750889739
+      ]
+    },
+    {
+      "from": "length_outside",
+      "to": "length_outside_midpoint",
+      "brier_improvement": -0.0009108812191822246,
+      "interval": [
+        -0.013117123603336518,
+        0.011323402974758305
+      ]
+    },
+    {
+      "from": "length",
+      "to": "length_midpoint_positions",
+      "brier_improvement": 0.002473522480980914,
+      "interval": [
+        -0.012264943194819673,
+        0.01716334232778544
+      ]
+    },
+    {
+      "from": "length",
+      "to": "length_stems",
+      "brier_improvement": 0.03737200199775496,
+      "interval": [
+        0.024582506273477238,
+        0.04959113786143794
+      ]
+    },
+    {
+      "from": "length_outside",
+      "to": "length_stems",
+      "brier_improvement": 0.02481040858911209,
+      "interval": [
+        0.007018799018092617,
+        0.043666278367478904
+      ]
+    },
+    {
+      "from": "length_midpoint_positions",
+      "to": "length_stems",
+      "brier_improvement": 0.03489847951677404,
+      "interval": [
+        0.01636837166514696,
+        0.05359335869575098
+      ]
+    },
+    {
+      "from": "length_outside",
+      "to": "length_outside_midpoint_positions",
+      "brier_improvement": 0.00853955298806308,
+      "interval": [
+        -0.004089300497050116,
+        0.021351150231801834
+      ]
+    },
+    {
+      "from": "length_outside_midpoint_positions",
+      "to": "length_outside_stems_midpoint",
+      "brier_improvement": 0.009565899133036324,
+      "interval": [
+        0.004117466712523657,
+        0.014927577897623188
+      ]
+    }
+  ],
+  "long_loop_effects": {
+    "framework_mid_fraction_mean": {
+      "difference_longest_minus_17to20": -0.15198863636363652,
+      "cluster_interval": [
+        -0.2177118945994722,
+        -0.08330196930304669
+      ]
+    },
+    "framework_mid_fraction_majority": {
+      "difference_longest_minus_17to20": -0.2784090909090909,
+      "cluster_interval": [
+        -0.40312914502788294,
+        -0.1510209437298286
+      ]
+    },
+    "nonCDR3_mid_fraction_mean": {
+      "difference_longest_minus_17to20": -0.1263703208556154,
+      "cluster_interval": [
+        -0.198697412317166,
+        -0.05405235131636756
+      ]
+    },
+    "nonCDR3_mid_fraction_majority": {
+      "difference_longest_minus_17to20": -0.15374331550802145,
+      "cluster_interval": [
+        -0.27203696686455303,
+        -0.03809122764936245
+      ]
+    },
+    "self_nonlocal_mid_fraction_mean": {
+      "difference_longest_minus_17to20": 0.1052139037433153,
+      "cluster_interval": [
+        0.04045080162687912,
+        0.16762271509984006
+      ]
+    }
+  },
+  "species_tetrad_long_loop_contrasts": [
+    {
+      "feature": "framework_mid_fraction",
+      "strata": [
+        {
+          "stratum": "camelus bactrianus / FERG",
+          "short_n": 4,
+          "long_n": 3,
+          "delta": -0.21249999999999997
+        },
+        {
+          "stratum": "camelus dromedarius / FERG",
+          "short_n": 8,
+          "long_n": 9,
+          "delta": -0.04791666666666672
+        },
+        {
+          "stratum": "lama glama / FERF",
+          "short_n": 102,
+          "long_n": 11,
+          "delta": -0.2987076648841354
+        },
+        {
+          "stratum": "lama glama / FERG",
+          "short_n": 16,
+          "long_n": 11,
+          "delta": -0.06789772727272725
+        },
+        {
+          "stratum": "vicugna pacos / FERF",
+          "short_n": 26,
+          "long_n": 8,
+          "delta": -0.21971153846153846
+        },
+        {
+          "stratum": "vicugna pacos / FERG",
+          "short_n": 28,
+          "long_n": 20,
+          "delta": -0.24678571428571439
+        }
+      ],
+      "weighted_difference": -0.20404936125558562
+    },
+    {
+      "feature": "self_nonlocal_mid_fraction",
+      "strata": [
+        {
+          "stratum": "camelus bactrianus / FERG",
+          "short_n": 4,
+          "long_n": 3,
+          "delta": 0.01666666666666672
+        },
+        {
+          "stratum": "camelus dromedarius / FERG",
+          "short_n": 8,
+          "long_n": 9,
+          "delta": 0.26527777777777783
+        },
+        {
+          "stratum": "lama glama / FERF",
+          "short_n": 102,
+          "long_n": 11,
+          "delta": 0.20668449197860972
+        },
+        {
+          "stratum": "lama glama / FERG",
+          "short_n": 16,
+          "long_n": 11,
+          "delta": 0.07244318181818177
+        },
+        {
+          "stratum": "vicugna pacos / FERF",
+          "short_n": 26,
+          "long_n": 8,
+          "delta": 0.15480769230769242
+        },
+        {
+          "stratum": "vicugna pacos / FERG",
+          "short_n": 28,
+          "long_n": 20,
+          "delta": 0.13607142857142862
+        }
+      ],
+      "weighted_difference": 0.1545755236638991
+    }
+  ],
+  "window_sensitivity": [
+    {
+      "window": 1,
+      "cutoff": 4.0,
+      "contacting_17to20": 0.6360294117647058,
+      "contacting_21plus": 0.4318181818181818
+    },
+    {
+      "window": 1,
+      "cutoff": 4.5,
+      "contacting_17to20": 0.6764705882352942,
+      "contacting_21plus": 0.45454545454545453
+    },
+    {
+      "window": 1,
+      "cutoff": 5.0,
+      "contacting_17to20": 0.6875,
+      "contacting_21plus": 0.4772727272727273
+    },
+    {
+      "window": 2,
+      "cutoff": 4.0,
+      "contacting_17to20": 0.5698529411764706,
+      "contacting_21plus": 0.36363636363636365
+    },
+    {
+      "window": 2,
+      "cutoff": 4.5,
+      "contacting_17to20": 0.6875,
+      "contacting_21plus": 0.4090909090909091
+    },
+    {
+      "window": 2,
+      "cutoff": 5.0,
+      "contacting_17to20": 0.7169117647058824,
+      "contacting_21plus": 0.4431818181818182
+    },
+    {
+      "window": 3,
+      "cutoff": 4.0,
+      "contacting_17to20": 0.4742647058823529,
+      "contacting_21plus": 0.3522727272727273
+    },
+    {
+      "window": 3,
+      "cutoff": 4.5,
+      "contacting_17to20": 0.6433823529411765,
+      "contacting_21plus": 0.42045454545454547
+    },
+    {
+      "window": 3,
+      "cutoff": 5.0,
+      "contacting_17to20": 0.7169117647058824,
+      "contacting_21plus": 0.48863636363636365
+    },
+    {
+      "window": "third",
+      "cutoff": 4.0,
+      "contacting_17to20": 0.5992647058823529,
+      "contacting_21plus": 0.32954545454545453
+    },
+    {
+      "window": "third",
+      "cutoff": 4.5,
+      "contacting_17to20": 0.7610294117647058,
+      "contacting_21plus": 0.3977272727272727
+    },
+    {
+      "window": "third",
+      "cutoff": 5.0,
+      "contacting_17to20": 0.8014705882352942,
+      "contacting_21plus": 0.5
+    }
+  ],
+  "qualification": "Exploratory midpoint contact classifier; CDR3 composition permitted because target is geometry, not length. Groups join publication or identical CDR3. No true germline adjustment; exclusions and antibody relatives limit generalization. Accuracy is not folding probability."
+}

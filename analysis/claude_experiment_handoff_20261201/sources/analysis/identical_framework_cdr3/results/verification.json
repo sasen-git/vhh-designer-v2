@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "check": "Independent IMGT annotation and four-segment reconstruction",
+      "status": "passed",
+      "details": 500
+    },
+    {
+      "check": "Exhaustive cdr2-fixed context count and independent edit/BLOSUM checks",
+      "status": "passed",
+      "details": {
+        "total": 12309518,
+        "sample": 500
+      }
+    },
+    {
+      "check": "Exhaustive cdr1-fixed context count and independent edit/BLOSUM checks",
+      "status": "passed",
+      "details": {
+        "total": 9829323,
+        "sample": 500
+      }
+    },
+    {
+      "check": "Independent BioPython framework superpositions and CDR3 RMSDs",
+      "status": "passed",
+      "details": {
+        "pairs": 46,
+        "same_length": 41,
+        "max_error": 1.6542323066914832e-14
+      }
+    },
+    {
+      "check": "Every predicted shape bucket obeys its maximum pairwise RMSD bound",
+      "status": "passed",
+      "details": 462
+    },
+    {
+      "check": "All predictions have four members, one selected model, and consistent class labels",
+      "status": "passed",
+      "details": 158
+    },
+    {
+      "check": "Full-catalogue programme averaging and multiple-testing adjustment",
+      "status": "passed",
+      "details": 14
+    },
+    {
+      "check": "SQL moment estimates agree with independent within-stratum regression",
+      "status": "passed",
+      "details": 176
+    }
+  ],
+  "all_passed": true
+}

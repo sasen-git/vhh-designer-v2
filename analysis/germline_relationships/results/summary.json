@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-26",
+  "original_selected_cohort": 91705,
+  "consistent_call_rows": 74376,
+  "matching_V_reference_species_rows": 31720,
+  "matching_species": [
+    "alpaca"
+  ],
+  "matching_studies": 6,
+  "matching_V_calls": 39,
+  "matching_tetrads": 34,
+  "reference_alleles_checked": 5,
+  "vernier_positions": [
+    2,
+    4,
+    41,
+    47,
+    52,
+    66,
+    67,
+    68,
+    69,
+    71,
+    76,
+    78,
+    82,
+    87,
+    89,
+    91,
+    94
+  ],
+  "reference_source": "https://www.imgt.org/download/V-QUEST/IMGT_V-QUEST_reference_directory/Vicugna_pacos/IG/IGHV.fasta",
+  "reference_download_date": "2026-11-21",
+  "reference_file_sha256": "48df35d48390492cb039b779eb475c4e2cff00a0a3322cd3eeee3552f9509042",
+  "nature": "Descriptive crosswalk. No hypothesis tests, causal claims, genotype validation, or estimates of impossible CDR lengths.",
+  "limitations": [
+    "Selected residue-switch tetrads, not the full repertoire; common unselected tetrads including FERF/YQRL are absent.",
+    "Provider V/J calls include target residues and can be ambiguous or wrong. Matching species does not verify donor genotype.",
+    "Near-CDR3 representatives are not verified clones; study groups are not independent animals.",
+    "Observed CDR-length percentiles describe this selected cohort, not natural species distributions or physical limits.",
+    "Vernier groups use this project\u2019s operational 17-position definition."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "control_states": 12,
+  "states": [
+    {
+      "width": 780,
+      "view": "models",
+      "note": "The full sequence model reduces average error from 3.85 to 3.02 amino acids. CDR1/2 add only 0.04 AA beyond the framework; extra loop summaries add no clear benefit.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 780,
+      "view": "subsets",
+      "note": "Position 52 ranked first in all five training-only searches. The remaining selected positions vary by fold; no single universal two- or eight-position recipe was established.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 780,
+      "view": "studies",
+      "note": "The synthetic CeVICA library is the weakest transfer case. Natural repertoire preferences should not be treated as constraints on engineered VHHs.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 780,
+      "view": "signals",
+      "note": "G52 and F42 retain smaller associations. L52 and C55 no longer show clear independent length effects here. A55 is a consistent follow-up candidate, not a confirmed new mechanism.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 390,
+      "view": "models",
+      "note": "The full sequence model reduces average error from 3.85 to 3.02 amino acids. CDR1/2 add only 0.04 AA beyond the framework; extra loop summaries add no clear benefit.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 390,
+      "view": "subsets",
+      "note": "Position 52 ranked first in all five training-only searches. The remaining selected positions vary by fold; no single universal two- or eight-position recipe was established.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 390,
+      "view": "studies",
+      "note": "The synthetic CeVICA library is the weakest transfer case. Natural repertoire preferences should not be treated as constraints on engineered VHHs.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 390,
+      "view": "signals",
+      "note": "G52 and F42 retain smaller associations. L52 and C55 no longer show clear independent length effects here. A55 is a consistent follow-up candidate, not a confirmed new mechanism.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 320,
+      "view": "models",
+      "note": "The full sequence model reduces average error from 3.85 to 3.02 amino acids. CDR1/2 add only 0.04 AA beyond the framework; extra loop summaries add no clear benefit.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 320,
+      "view": "subsets",
+      "note": "Position 52 ranked first in all five training-only searches. The remaining selected positions vary by fold; no single universal two- or eight-position recipe was established.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 320,
+      "view": "studies",
+      "note": "The synthetic CeVICA library is the weakest transfer case. Natural repertoire preferences should not be treated as constraints on engineered VHHs.",
+      "overflow": false,
+      "chart": ""
+    },
+    {
+      "width": 320,
+      "view": "signals",
+      "note": "G52 and F42 retain smaller associations. L52 and C55 no longer show clear independent length effects here. A55 is a consistent follow-up candidate, not a confirmed new mechanism.",
+      "overflow": false,
+      "chart": ""
+    }
+  ],
+  "page_errors": [],
+  "restoration": true
+}

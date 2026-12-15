@@ -1,0 +1,14 @@
+name: vhh-nbb
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.18
+  - anarci=2024.05.21
+  - hmmer=3.4
+  - openmm=8.6.1
+  - pdbfixer=1.12
+  - pip
+  - pip:
+      - ImmuneBuilder==1.2
+      - torch==2.12.1

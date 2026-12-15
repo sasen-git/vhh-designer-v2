@@ -1,0 +1,1912 @@
+[
+  {
+    "id": "batch1:PROTOCOL.md",
+    "path": "sources/analysis/germline_batch1/PROTOCOL.md",
+    "bytes": 6422,
+    "original": "analysis/germline_batch1/PROTOCOL.md"
+  },
+  {
+    "id": "batch1:README.md",
+    "path": "sources/analysis/germline_batch1/README.md",
+    "bytes": 2673,
+    "original": "analysis/germline_batch1/README.md"
+  },
+  {
+    "id": "batch1:REPORT.md",
+    "path": "sources/analysis/germline_batch1/results/REPORT.md",
+    "bytes": 13085,
+    "original": "analysis/germline_batch1/results/REPORT.md"
+  },
+  {
+    "id": "batch1:all_results_with_sensitivity_q.csv",
+    "path": "sources/analysis/germline_batch1/results/all_results_with_sensitivity_q.csv",
+    "bytes": 80616,
+    "original": "analysis/germline_batch1/results/all_results_with_sensitivity_q.csv"
+  },
+  {
+    "id": "batch1:assignment_by_species.csv",
+    "path": "sources/analysis/germline_batch1/results/assignment_by_species.csv",
+    "bytes": 350,
+    "original": "analysis/germline_batch1/results/assignment_by_species.csv"
+  },
+  {
+    "id": "batch1:associations.csv",
+    "path": "sources/analysis/germline_batch1/results/associations.csv",
+    "bytes": 61647,
+    "original": "analysis/germline_batch1/results/associations.csv"
+  },
+  {
+    "id": "batch1:audit_sensitivity.csv",
+    "path": "sources/analysis/germline_batch1/results/audit_sensitivity.csv",
+    "bytes": 17787,
+    "original": "analysis/germline_batch1/results/audit_sensitivity.csv"
+  },
+  {
+    "id": "batch1:cohort_audit.json",
+    "path": "sources/analysis/germline_batch1/results/cohort_audit.json",
+    "bytes": 277,
+    "original": "analysis/germline_batch1/results/cohort_audit.json"
+  },
+  {
+    "id": "batch1:experimental_structure_overlap.csv",
+    "path": "sources/analysis/germline_batch1/results/experimental_structure_overlap.csv",
+    "bytes": 8318,
+    "original": "analysis/germline_batch1/results/experimental_structure_overlap.csv"
+  },
+  {
+    "id": "batch1:architecture_support.png",
+    "path": "sources/analysis/germline_batch1/results/figures/architecture_support.png",
+    "bytes": 216569,
+    "original": "analysis/germline_batch1/results/figures/architecture_support.png"
+  },
+  {
+    "id": "batch1:architecture_support.svg",
+    "path": "sources/analysis/germline_batch1/results/figures/architecture_support.svg",
+    "bytes": 27921,
+    "original": "analysis/germline_batch1/results/figures/architecture_support.svg"
+  },
+  {
+    "id": "batch1:assignment_audit.png",
+    "path": "sources/analysis/germline_batch1/results/figures/assignment_audit.png",
+    "bytes": 185423,
+    "original": "analysis/germline_batch1/results/figures/assignment_audit.png"
+  },
+  {
+    "id": "batch1:assignment_audit.svg",
+    "path": "sources/analysis/germline_batch1/results/figures/assignment_audit.svg",
+    "bytes": 16893,
+    "original": "analysis/germline_batch1/results/figures/assignment_audit.svg"
+  },
+  {
+    "id": "batch1:g52_sensitivity.png",
+    "path": "sources/analysis/germline_batch1/results/figures/g52_sensitivity.png",
+    "bytes": 198038,
+    "original": "analysis/germline_batch1/results/figures/g52_sensitivity.png"
+  },
+  {
+    "id": "batch1:g52_sensitivity.svg",
+    "path": "sources/analysis/germline_batch1/results/figures/g52_sensitivity.svg",
+    "bytes": 20944,
+    "original": "analysis/germline_batch1/results/figures/g52_sensitivity.svg"
+  },
+  {
+    "id": "batch1:length_associations.png",
+    "path": "sources/analysis/germline_batch1/results/figures/length_associations.png",
+    "bytes": 224116,
+    "original": "analysis/germline_batch1/results/figures/length_associations.png"
+  },
+  {
+    "id": "batch1:length_associations.svg",
+    "path": "sources/analysis/germline_batch1/results/figures/length_associations.svg",
+    "bytes": 36517,
+    "original": "analysis/germline_batch1/results/figures/length_associations.svg"
+  },
+  {
+    "id": "batch1:same_rows_controls.png",
+    "path": "sources/analysis/germline_batch1/results/figures/same_rows_controls.png",
+    "bytes": 171562,
+    "original": "analysis/germline_batch1/results/figures/same_rows_controls.png"
+  },
+  {
+    "id": "batch1:same_rows_controls.svg",
+    "path": "sources/analysis/germline_batch1/results/figures/same_rows_controls.svg",
+    "bytes": 27613,
+    "original": "analysis/germline_batch1/results/figures/same_rows_controls.svg"
+  },
+  {
+    "id": "batch1:gene_site_state_counts.csv",
+    "path": "sources/analysis/germline_batch1/results/gene_site_state_counts.csv",
+    "bytes": 164180,
+    "original": "analysis/germline_batch1/results/gene_site_state_counts.csv"
+  },
+  {
+    "id": "batch1:leave_one_study_out.csv",
+    "path": "sources/analysis/germline_batch1/results/leave_one_study_out.csv",
+    "bytes": 649192,
+    "original": "analysis/germline_batch1/results/leave_one_study_out.csv"
+  },
+  {
+    "id": "batch1:per_study.csv",
+    "path": "sources/analysis/germline_batch1/results/per_study.csv",
+    "bytes": 564496,
+    "original": "analysis/germline_batch1/results/per_study.csv"
+  },
+  {
+    "id": "batch1:primary_results.csv",
+    "path": "sources/analysis/germline_batch1/results/primary_results.csv",
+    "bytes": 7054,
+    "original": "analysis/germline_batch1/results/primary_results.csv"
+  },
+  {
+    "id": "batch1:reader_summary.csv",
+    "path": "sources/analysis/germline_batch1/results/reader_summary.csv",
+    "bytes": 1010,
+    "original": "analysis/germline_batch1/results/reader_summary.csv"
+  },
+  {
+    "id": "batch1:reference_profile_collisions.csv",
+    "path": "sources/analysis/germline_batch1/results/reference_profile_collisions.csv",
+    "bytes": 14137,
+    "original": "analysis/germline_batch1/results/reference_profile_collisions.csv"
+  },
+  {
+    "id": "batch1:sequence_study_audit.csv",
+    "path": "sources/analysis/germline_batch1/results/sequence_study_audit.csv",
+    "bytes": 655,
+    "original": "analysis/germline_batch1/results/sequence_study_audit.csv"
+  },
+  {
+    "id": "batch1:site_state_counts.csv",
+    "path": "sources/analysis/germline_batch1/results/site_state_counts.csv",
+    "bytes": 8037,
+    "original": "analysis/germline_batch1/results/site_state_counts.csv"
+  },
+  {
+    "id": "batch1:verification.json",
+    "path": "sources/analysis/germline_batch1/results/verification.json",
+    "bytes": 852,
+    "original": "analysis/germline_batch1/results/verification.json"
+  },
+  {
+    "id": "neighbours:PROTOCOL.md",
+    "path": "sources/analysis/cdr3_neighbourhoods/PROTOCOL.md",
+    "bytes": 6774,
+    "original": "analysis/cdr3_neighbourhoods/PROTOCOL.md"
+  },
+  {
+    "id": "neighbours:README.md",
+    "path": "sources/analysis/cdr3_neighbourhoods/README.md",
+    "bytes": 7215,
+    "original": "analysis/cdr3_neighbourhoods/README.md"
+  },
+  {
+    "id": "neighbours:cdr3_alignment_audit.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/cdr3_alignment_audit.csv",
+    "bytes": 184,
+    "original": "analysis/cdr3_neighbourhoods/results/cdr3_alignment_audit.csv"
+  },
+  {
+    "id": "neighbours:conservative_vs_dissimilar_descriptive.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/conservative_vs_dissimilar_descriptive.csv",
+    "bytes": 3043,
+    "original": "analysis/cdr3_neighbourhoods/results/conservative_vs_dissimilar_descriptive.csv"
+  },
+  {
+    "id": "neighbours:context_associations.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/context_associations.csv",
+    "bytes": 119404,
+    "original": "analysis/cdr3_neighbourhoods/results/context_associations.csv"
+  },
+  {
+    "id": "neighbours:context_by_exact_length.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/context_by_exact_length.csv",
+    "bytes": 30525,
+    "original": "analysis/cdr3_neighbourhoods/results/context_by_exact_length.csv"
+  },
+  {
+    "id": "neighbours:context_by_exact_length_and_programme.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/context_by_exact_length_and_programme.csv",
+    "bytes": 388002,
+    "original": "analysis/cdr3_neighbourhoods/results/context_by_exact_length_and_programme.csv"
+  },
+  {
+    "id": "neighbours:context_by_programme.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/context_by_programme.csv",
+    "bytes": 1184291,
+    "original": "analysis/cdr3_neighbourhoods/results/context_by_programme.csv"
+  },
+  {
+    "id": "neighbours:exact_residue_screen_summary.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/exact_residue_screen_summary.csv",
+    "bytes": 104,
+    "original": "analysis/cdr3_neighbourhoods/results/exact_residue_screen_summary.csv"
+  },
+  {
+    "id": "neighbours:exchange_support.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/exchange_support.csv",
+    "bytes": 244925,
+    "original": "analysis/cdr3_neighbourhoods/results/exchange_support.csv"
+  },
+  {
+    "id": "neighbours:catalogue.png",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/catalogue.png",
+    "bytes": 238494,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/catalogue.png"
+  },
+  {
+    "id": "neighbours:catalogue.svg",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/catalogue.svg",
+    "bytes": 38940,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/catalogue.svg"
+  },
+  {
+    "id": "neighbours:context_summary.png",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/context_summary.png",
+    "bytes": 252478,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/context_summary.png"
+  },
+  {
+    "id": "neighbours:context_summary.svg",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/context_summary.svg",
+    "bytes": 28593,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/context_summary.svg"
+  },
+  {
+    "id": "neighbours:exact_lengths.png",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/exact_lengths.png",
+    "bytes": 263058,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/exact_lengths.png"
+  },
+  {
+    "id": "neighbours:exact_lengths.svg",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/exact_lengths.svg",
+    "bytes": 74428,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/exact_lengths.svg"
+  },
+  {
+    "id": "neighbours:loop_lengths.png",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/loop_lengths.png",
+    "bytes": 154703,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/loop_lengths.png"
+  },
+  {
+    "id": "neighbours:loop_lengths.svg",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/loop_lengths.svg",
+    "bytes": 21911,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/loop_lengths.svg"
+  },
+  {
+    "id": "neighbours:position_map.png",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/position_map.png",
+    "bytes": 122476,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/position_map.png"
+  },
+  {
+    "id": "neighbours:position_map.svg",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/position_map.svg",
+    "bytes": 23710,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/position_map.svg"
+  },
+  {
+    "id": "neighbours:substitution_tests.png",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/substitution_tests.png",
+    "bytes": 123785,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/substitution_tests.png"
+  },
+  {
+    "id": "neighbours:substitution_tests.svg",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/figures/substitution_tests.svg",
+    "bytes": 18332,
+    "original": "analysis/cdr3_neighbourhoods/results/figures/substitution_tests.svg"
+  },
+  {
+    "id": "neighbours:full_bucket_counts_by_length.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/full_bucket_counts_by_length.csv",
+    "bytes": 1604,
+    "original": "analysis/cdr3_neighbourhoods/results/full_bucket_counts_by_length.csv"
+  },
+  {
+    "id": "neighbours:full_cdr3_replication_by_length.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/full_cdr3_replication_by_length.csv",
+    "bytes": 863,
+    "original": "analysis/cdr3_neighbourhoods/results/full_cdr3_replication_by_length.csv"
+  },
+  {
+    "id": "neighbours:full_length_buckets.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/full_length_buckets.csv",
+    "bytes": 1709,
+    "original": "analysis/cdr3_neighbourhoods/results/full_length_buckets.csv"
+  },
+  {
+    "id": "neighbours:length_map_with_support.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/length_map_with_support.csv",
+    "bytes": 32209,
+    "original": "analysis/cdr3_neighbourhoods/results/length_map_with_support.csv"
+  },
+  {
+    "id": "neighbours:length_standardised_context.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/length_standardised_context.csv",
+    "bytes": 6088,
+    "original": "analysis/cdr3_neighbourhoods/results/length_standardised_context.csv"
+  },
+  {
+    "id": "neighbours:negative_controls.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/negative_controls.csv",
+    "bytes": 1352,
+    "original": "analysis/cdr3_neighbourhoods/results/negative_controls.csv"
+  },
+  {
+    "id": "neighbours:pair_support.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/pair_support.csv",
+    "bytes": 535,
+    "original": "analysis/cdr3_neighbourhoods/results/pair_support.csv"
+  },
+  {
+    "id": "neighbours:position_conservation.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/position_conservation.csv",
+    "bytes": 105014,
+    "original": "analysis/cdr3_neighbourhoods/results/position_conservation.csv"
+  },
+  {
+    "id": "neighbours:report.md",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/report.md",
+    "bytes": 10552,
+    "original": "analysis/cdr3_neighbourhoods/results/report.md"
+  },
+  {
+    "id": "neighbours:restricted_context_associations.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/restricted_context_associations.csv",
+    "bytes": 34935,
+    "original": "analysis/cdr3_neighbourhoods/results/restricted_context_associations.csv"
+  },
+  {
+    "id": "neighbours:severity_associations.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/severity_associations.csv",
+    "bytes": 4984,
+    "original": "analysis/cdr3_neighbourhoods/results/severity_associations.csv"
+  },
+  {
+    "id": "neighbours:severity_by_programme.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/severity_by_programme.csv",
+    "bytes": 17558,
+    "original": "analysis/cdr3_neighbourhoods/results/severity_by_programme.csv"
+  },
+  {
+    "id": "neighbours:specific_exchange_associations.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/specific_exchange_associations.csv",
+    "bytes": 669954,
+    "original": "analysis/cdr3_neighbourhoods/results/specific_exchange_associations.csv"
+  },
+  {
+    "id": "neighbours:specific_exchange_by_programme.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/specific_exchange_by_programme.csv",
+    "bytes": 1664711,
+    "original": "analysis/cdr3_neighbourhoods/results/specific_exchange_by_programme.csv"
+  },
+  {
+    "id": "neighbours:substitution_property_associations.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/substitution_property_associations.csv",
+    "bytes": 39764,
+    "original": "analysis/cdr3_neighbourhoods/results/substitution_property_associations.csv"
+  },
+  {
+    "id": "neighbours:substitution_slopes_by_programme.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/substitution_slopes_by_programme.csv",
+    "bytes": 126931,
+    "original": "analysis/cdr3_neighbourhoods/results/substitution_slopes_by_programme.csv"
+  },
+  {
+    "id": "neighbours:top_exact_residue_associations.csv",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/top_exact_residue_associations.csv",
+    "bytes": 42398,
+    "original": "analysis/cdr3_neighbourhoods/results/top_exact_residue_associations.csv"
+  },
+  {
+    "id": "neighbours:verification.json",
+    "path": "sources/analysis/cdr3_neighbourhoods/results/verification.json",
+    "bytes": 1143,
+    "original": "analysis/cdr3_neighbourhoods/results/verification.json"
+  },
+  {
+    "id": "drivers:PROTOCOL.md",
+    "path": "sources/analysis/cdr3_coupling_drivers/PROTOCOL.md",
+    "bytes": 3029,
+    "original": "analysis/cdr3_coupling_drivers/PROTOCOL.md"
+  },
+  {
+    "id": "drivers:README.md",
+    "path": "sources/analysis/cdr3_coupling_drivers/README.md",
+    "bytes": 4593,
+    "original": "analysis/cdr3_coupling_drivers/README.md"
+  },
+  {
+    "id": "drivers:REPORT.md",
+    "path": "sources/analysis/cdr3_coupling_drivers/REPORT.md",
+    "bytes": 12653,
+    "original": "analysis/cdr3_coupling_drivers/REPORT.md"
+  },
+  {
+    "id": "drivers:contact_predictor_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/contact_predictor_by_programme.csv",
+    "bytes": 8919,
+    "original": "analysis/cdr3_coupling_drivers/results/contact_predictor_by_programme.csv"
+  },
+  {
+    "id": "drivers:contact_predictor_tests.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/contact_predictor_tests.csv",
+    "bytes": 1930,
+    "original": "analysis/cdr3_coupling_drivers/results/contact_predictor_tests.csv"
+  },
+  {
+    "id": "drivers:cysteine_state_associations.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/cysteine_state_associations.csv",
+    "bytes": 3841,
+    "original": "analysis/cdr3_coupling_drivers/results/cysteine_state_associations.csv"
+  },
+  {
+    "id": "drivers:cysteine_states_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/cysteine_states_by_programme.csv",
+    "bytes": 14683,
+    "original": "analysis/cdr3_coupling_drivers/results/cysteine_states_by_programme.csv"
+  },
+  {
+    "id": "drivers:driver_associations.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/driver_associations.csv",
+    "bytes": 35573,
+    "original": "analysis/cdr3_coupling_drivers/results/driver_associations.csv"
+  },
+  {
+    "id": "drivers:driver_coefficients_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/driver_coefficients_by_programme.csv",
+    "bytes": 164219,
+    "original": "analysis/cdr3_coupling_drivers/results/driver_coefficients_by_programme.csv"
+  },
+  {
+    "id": "drivers:exact_exchange_associations.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/exact_exchange_associations.csv",
+    "bytes": 69897,
+    "original": "analysis/cdr3_coupling_drivers/results/exact_exchange_associations.csv"
+  },
+  {
+    "id": "drivers:exchange_coefficients_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/exchange_coefficients_by_programme.csv",
+    "bytes": 195348,
+    "original": "analysis/cdr3_coupling_drivers/results/exchange_coefficients_by_programme.csv"
+  },
+  {
+    "id": "drivers:experimental_cdr3_contact_positions.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_cdr3_contact_positions.csv",
+    "bytes": 19726,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_cdr3_contact_positions.csv"
+  },
+  {
+    "id": "drivers:experimental_contact_types.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_contact_types.csv",
+    "bytes": 263,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_contact_types.csv"
+  },
+  {
+    "id": "drivers:experimental_exact_partner_positions.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_exact_partner_positions.csv",
+    "bytes": 108020,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_exact_partner_positions.csv"
+  },
+  {
+    "id": "drivers:experimental_loop_disulfides.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_loop_disulfides.csv",
+    "bytes": 218,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_loop_disulfides.csv"
+  },
+  {
+    "id": "drivers:experimental_partner_amino_acids.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_partner_amino_acids.csv",
+    "bytes": 113724,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_partner_amino_acids.csv"
+  },
+  {
+    "id": "drivers:experimental_site_atom_types.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_site_atom_types.csv",
+    "bytes": 2144,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_site_atom_types.csv"
+  },
+  {
+    "id": "drivers:experimental_site_contacts.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_site_contacts.csv",
+    "bytes": 2464,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_site_contacts.csv"
+  },
+  {
+    "id": "drivers:experimental_site_contacts_by_length.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_site_contacts_by_length.csv",
+    "bytes": 7773,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_site_contacts_by_length.csv"
+  },
+  {
+    "id": "drivers:experimental_zone_contact_fractions.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_zone_contact_fractions.csv",
+    "bytes": 1174,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_zone_contact_fractions.csv"
+  },
+  {
+    "id": "drivers:experimental_zone_site_contacts.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/experimental_zone_site_contacts.csv",
+    "bytes": 7522,
+    "original": "analysis/cdr3_coupling_drivers/results/experimental_zone_site_contacts.csv"
+  },
+  {
+    "id": "drivers:conservation.png",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/conservation.png",
+    "bytes": 365603,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/conservation.png"
+  },
+  {
+    "id": "drivers:conservation.svg",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/conservation.svg",
+    "bytes": 167795,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/conservation.svg"
+  },
+  {
+    "id": "drivers:drivers_summary.png",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/drivers_summary.png",
+    "bytes": 154386,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/drivers_summary.png"
+  },
+  {
+    "id": "drivers:drivers_summary.svg",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/drivers_summary.svg",
+    "bytes": 21575,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/drivers_summary.svg"
+  },
+  {
+    "id": "drivers:length_tradeoff.png",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/length_tradeoff.png",
+    "bytes": 157332,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/length_tradeoff.png"
+  },
+  {
+    "id": "drivers:length_tradeoff.svg",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/length_tradeoff.svg",
+    "bytes": 23213,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/length_tradeoff.svg"
+  },
+  {
+    "id": "drivers:metal_switch.png",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/metal_switch.png",
+    "bytes": 198041,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/metal_switch.png"
+  },
+  {
+    "id": "drivers:metal_switch.svg",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/metal_switch.svg",
+    "bytes": 59332,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/metal_switch.svg"
+  },
+  {
+    "id": "drivers:mutation_effects.png",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/mutation_effects.png",
+    "bytes": 179205,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/mutation_effects.png"
+  },
+  {
+    "id": "drivers:mutation_effects.svg",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/mutation_effects.svg",
+    "bytes": 39880,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/mutation_effects.svg"
+  },
+  {
+    "id": "drivers:structural_contacts.png",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/structural_contacts.png",
+    "bytes": 152568,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/structural_contacts.png"
+  },
+  {
+    "id": "drivers:structural_contacts.svg",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/figures/structural_contacts.svg",
+    "bytes": 29089,
+    "original": "analysis/cdr3_coupling_drivers/results/figures/structural_contacts.svg"
+  },
+  {
+    "id": "drivers:fixed_length_site_conservation.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/fixed_length_site_conservation.csv",
+    "bytes": 78715,
+    "original": "analysis/cdr3_coupling_drivers/results/fixed_length_site_conservation.csv"
+  },
+  {
+    "id": "drivers:fixed_length_site_excess.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/fixed_length_site_excess.csv",
+    "bytes": 197778,
+    "original": "analysis/cdr3_coupling_drivers/results/fixed_length_site_excess.csv"
+  },
+  {
+    "id": "drivers:framework_attenuation_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/framework_attenuation_by_programme.csv",
+    "bytes": 5930,
+    "original": "analysis/cdr3_coupling_drivers/results/framework_attenuation_by_programme.csv"
+  },
+  {
+    "id": "drivers:framework_attenuation_tests.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/framework_attenuation_tests.csv",
+    "bytes": 1192,
+    "original": "analysis/cdr3_coupling_drivers/results/framework_attenuation_tests.csv"
+  },
+  {
+    "id": "drivers:framework_control_support.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/framework_control_support.csv",
+    "bytes": 356,
+    "original": "analysis/cdr3_coupling_drivers/results/framework_control_support.csv"
+  },
+  {
+    "id": "drivers:framework_matched_context.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/framework_matched_context.csv",
+    "bytes": 8661,
+    "original": "analysis/cdr3_coupling_drivers/results/framework_matched_context.csv"
+  },
+  {
+    "id": "drivers:length_compensation_tests.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/length_compensation_tests.csv",
+    "bytes": 1287,
+    "original": "analysis/cdr3_coupling_drivers/results/length_compensation_tests.csv"
+  },
+  {
+    "id": "drivers:length_slopes_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/length_slopes_by_programme.csv",
+    "bytes": 2492,
+    "original": "analysis/cdr3_coupling_drivers/results/length_slopes_by_programme.csv"
+  },
+  {
+    "id": "drivers:matched_experimental_structure_pairs.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/matched_experimental_structure_pairs.csv",
+    "bytes": 11077,
+    "original": "analysis/cdr3_coupling_drivers/results/matched_experimental_structure_pairs.csv"
+  },
+  {
+    "id": "drivers:mutation_position_by_length.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/mutation_position_by_length.csv",
+    "bytes": 21172,
+    "original": "analysis/cdr3_coupling_drivers/results/mutation_position_by_length.csv"
+  },
+  {
+    "id": "drivers:mutation_position_by_length_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/mutation_position_by_length_programme.csv",
+    "bytes": 172054,
+    "original": "analysis/cdr3_coupling_drivers/results/mutation_position_by_length_programme.csv"
+  },
+  {
+    "id": "drivers:paired_length_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/paired_length_by_programme.csv",
+    "bytes": 20068,
+    "original": "analysis/cdr3_coupling_drivers/results/paired_length_by_programme.csv"
+  },
+  {
+    "id": "drivers:paired_length_change_heatmap.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/paired_length_change_heatmap.csv",
+    "bytes": 23697,
+    "original": "analysis/cdr3_coupling_drivers/results/paired_length_change_heatmap.csv"
+  },
+  {
+    "id": "drivers:paired_length_summary.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/paired_length_summary.csv",
+    "bytes": 20796,
+    "original": "analysis/cdr3_coupling_drivers/results/paired_length_summary.csv"
+  },
+  {
+    "id": "drivers:prediction_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/prediction_by_programme.csv",
+    "bytes": 8686,
+    "original": "analysis/cdr3_coupling_drivers/results/prediction_by_programme.csv"
+  },
+  {
+    "id": "drivers:prediction_improvements.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/prediction_improvements.csv",
+    "bytes": 1268,
+    "original": "analysis/cdr3_coupling_drivers/results/prediction_improvements.csv"
+  },
+  {
+    "id": "drivers:prediction_summary.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/prediction_summary.csv",
+    "bytes": 522,
+    "original": "analysis/cdr3_coupling_drivers/results/prediction_summary.csv"
+  },
+  {
+    "id": "drivers:site_conservation_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/site_conservation_by_programme.csv",
+    "bytes": 381047,
+    "original": "analysis/cdr3_coupling_drivers/results/site_conservation_by_programme.csv"
+  },
+  {
+    "id": "drivers:site_driver_associations.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/site_driver_associations.csv",
+    "bytes": 56551,
+    "original": "analysis/cdr3_coupling_drivers/results/site_driver_associations.csv"
+  },
+  {
+    "id": "drivers:site_driver_by_programme.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/site_driver_by_programme.csv",
+    "bytes": 201043,
+    "original": "analysis/cdr3_coupling_drivers/results/site_driver_by_programme.csv"
+  },
+  {
+    "id": "drivers:total_lengths_by_cdr3_length.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/total_lengths_by_cdr3_length.csv",
+    "bytes": 2180,
+    "original": "analysis/cdr3_coupling_drivers/results/total_lengths_by_cdr3_length.csv"
+  },
+  {
+    "id": "drivers:verification.json",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/verification.json",
+    "bytes": 44281,
+    "original": "analysis/cdr3_coupling_drivers/results/verification.json"
+  },
+  {
+    "id": "drivers:within_exact_cdr3_fixed_sites.csv",
+    "path": "sources/analysis/cdr3_coupling_drivers/results/within_exact_cdr3_fixed_sites.csv",
+    "bytes": 25476,
+    "original": "analysis/cdr3_coupling_drivers/results/within_exact_cdr3_fixed_sites.csv"
+  },
+  {
+    "id": "identical:PROTOCOL.md",
+    "path": "sources/analysis/identical_framework_cdr3/PROTOCOL.md",
+    "bytes": 4427,
+    "original": "analysis/identical_framework_cdr3/PROTOCOL.md"
+  },
+  {
+    "id": "identical:README.md",
+    "path": "sources/analysis/identical_framework_cdr3/README.md",
+    "bytes": 4177,
+    "original": "analysis/identical_framework_cdr3/README.md"
+  },
+  {
+    "id": "identical:associations_by_programme.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/associations_by_programme.csv",
+    "bytes": 184817,
+    "original": "analysis/identical_framework_cdr3/results/associations_by_programme.csv"
+  },
+  {
+    "id": "identical:biochemical_associations.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/biochemical_associations.csv",
+    "bytes": 4250,
+    "original": "analysis/identical_framework_cdr3/results/biochemical_associations.csv"
+  },
+  {
+    "id": "identical:biochemistry_by_programme.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/biochemistry_by_programme.csv",
+    "bytes": 14493,
+    "original": "analysis/identical_framework_cdr3/results/biochemistry_by_programme.csv"
+  },
+  {
+    "id": "identical:biochemistry_support.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/biochemistry_support.csv",
+    "bytes": 17217,
+    "original": "analysis/identical_framework_cdr3/results/biochemistry_support.csv"
+  },
+  {
+    "id": "identical:catalogue_summary.json",
+    "path": "sources/analysis/identical_framework_cdr3/results/catalogue_summary.json",
+    "bytes": 892,
+    "original": "analysis/identical_framework_cdr3/results/catalogue_summary.json"
+  },
+  {
+    "id": "identical:categorical_associations.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/categorical_associations.csv",
+    "bytes": 44369,
+    "original": "analysis/identical_framework_cdr3/results/categorical_associations.csv"
+  },
+  {
+    "id": "identical:categorical_by_programme.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/categorical_by_programme.csv",
+    "bytes": 148558,
+    "original": "analysis/identical_framework_cdr3/results/categorical_by_programme.csv"
+  },
+  {
+    "id": "identical:cdr3_similarity_by_other_loop_shell.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/cdr3_similarity_by_other_loop_shell.csv",
+    "bytes": 19799,
+    "original": "analysis/identical_framework_cdr3/results/cdr3_similarity_by_other_loop_shell.csv"
+  },
+  {
+    "id": "identical:clone_overlap_by_shell.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/clone_overlap_by_shell.csv",
+    "bytes": 522,
+    "original": "analysis/identical_framework_cdr3/results/clone_overlap_by_shell.csv"
+  },
+  {
+    "id": "identical:controlled_associations.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/controlled_associations.csv",
+    "bytes": 38152,
+    "original": "analysis/identical_framework_cdr3/results/controlled_associations.csv"
+  },
+  {
+    "id": "identical:experimental_contact_conservation.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/experimental_contact_conservation.csv",
+    "bytes": 156228,
+    "original": "analysis/identical_framework_cdr3/results/experimental_contact_conservation.csv"
+  },
+  {
+    "id": "identical:experimental_contact_sites.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/experimental_contact_sites.csv",
+    "bytes": 646,
+    "original": "analysis/identical_framework_cdr3/results/experimental_contact_sites.csv"
+  },
+  {
+    "id": "identical:experimental_exact_framework_pairs.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/experimental_exact_framework_pairs.csv",
+    "bytes": 14403,
+    "original": "analysis/identical_framework_cdr3/results/experimental_exact_framework_pairs.csv"
+  },
+  {
+    "id": "identical:experimental_shape_buckets.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/experimental_shape_buckets.csv",
+    "bytes": 12679,
+    "original": "analysis/identical_framework_cdr3/results/experimental_shape_buckets.csv"
+  },
+  {
+    "id": "identical:experimental_structure_flags.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/experimental_structure_flags.csv",
+    "bytes": 320,
+    "original": "analysis/identical_framework_cdr3/results/experimental_structure_flags.csv"
+  },
+  {
+    "id": "identical:catalogue.png",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/catalogue.png",
+    "bytes": 105479,
+    "original": "analysis/identical_framework_cdr3/results/figures/catalogue.png"
+  },
+  {
+    "id": "identical:catalogue.svg",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/catalogue.svg",
+    "bytes": 72018,
+    "original": "analysis/identical_framework_cdr3/results/figures/catalogue.svg"
+  },
+  {
+    "id": "identical:experimental_shapes.png",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/experimental_shapes.png",
+    "bytes": 127243,
+    "original": "analysis/identical_framework_cdr3/results/figures/experimental_shapes.png"
+  },
+  {
+    "id": "identical:experimental_shapes.svg",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/experimental_shapes.svg",
+    "bytes": 84697,
+    "original": "analysis/identical_framework_cdr3/results/figures/experimental_shapes.svg"
+  },
+  {
+    "id": "identical:model_pilot.png",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/model_pilot.png",
+    "bytes": 115436,
+    "original": "analysis/identical_framework_cdr3/results/figures/model_pilot.png"
+  },
+  {
+    "id": "identical:model_pilot.svg",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/model_pilot.svg",
+    "bytes": 69726,
+    "original": "analysis/identical_framework_cdr3/results/figures/model_pilot.svg"
+  },
+  {
+    "id": "identical:sequence_controls.png",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/sequence_controls.png",
+    "bytes": 136889,
+    "original": "analysis/identical_framework_cdr3/results/figures/sequence_controls.png"
+  },
+  {
+    "id": "identical:sequence_controls.svg",
+    "path": "sources/analysis/identical_framework_cdr3/results/figures/sequence_controls.svg",
+    "bytes": 82076,
+    "original": "analysis/identical_framework_cdr3/results/figures/sequence_controls.svg"
+  },
+  {
+    "id": "identical:findings_summary.json",
+    "path": "sources/analysis/identical_framework_cdr3/results/findings_summary.json",
+    "bytes": 2042,
+    "original": "analysis/identical_framework_cdr3/results/findings_summary.json"
+  },
+  {
+    "id": "identical:full_biochemical_associations.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/full_biochemical_associations.csv",
+    "bytes": 2791,
+    "original": "analysis/identical_framework_cdr3/results/full_biochemical_associations.csv"
+  },
+  {
+    "id": "identical:full_biochemistry_by_programme.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/full_biochemistry_by_programme.csv",
+    "bytes": 11024,
+    "original": "analysis/identical_framework_cdr3/results/full_biochemistry_by_programme.csv"
+  },
+  {
+    "id": "identical:full_biochemistry_support.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/full_biochemistry_support.csv",
+    "bytes": 22639,
+    "original": "analysis/identical_framework_cdr3/results/full_biochemistry_support.csv"
+  },
+  {
+    "id": "identical:identical_outside_cdr3_groups.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/identical_outside_cdr3_groups.csv",
+    "bytes": 1374157,
+    "original": "analysis/identical_framework_cdr3/results/identical_outside_cdr3_groups.csv"
+  },
+  {
+    "id": "identical:inference_support.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/inference_support.csv",
+    "bytes": 4918,
+    "original": "analysis/identical_framework_cdr3/results/inference_support.csv"
+  },
+  {
+    "id": "identical:largest_both_bins.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/largest_both_bins.csv",
+    "bytes": 19889,
+    "original": "analysis/identical_framework_cdr3/results/largest_both_bins.csv"
+  },
+  {
+    "id": "identical:largest_cdr1_bins.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/largest_cdr1_bins.csv",
+    "bytes": 19300,
+    "original": "analysis/identical_framework_cdr3/results/largest_cdr1_bins.csv"
+  },
+  {
+    "id": "identical:largest_cdr2_bins.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/largest_cdr2_bins.csv",
+    "bytes": 19246,
+    "original": "analysis/identical_framework_cdr3/results/largest_cdr2_bins.csv"
+  },
+  {
+    "id": "identical:largest_framework_bins.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/largest_framework_bins.csv",
+    "bytes": 18785,
+    "original": "analysis/identical_framework_cdr3/results/largest_framework_bins.csv"
+  },
+  {
+    "id": "identical:length_diversity_by_observation_depth.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/length_diversity_by_observation_depth.csv",
+    "bytes": 661,
+    "original": "analysis/identical_framework_cdr3/results/length_diversity_by_observation_depth.csv"
+  },
+  {
+    "id": "identical:predicted_contacts.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/predicted_contacts.csv",
+    "bytes": 1164973,
+    "original": "analysis/identical_framework_cdr3/results/predicted_contacts.csv"
+  },
+  {
+    "id": "identical:predicted_domain_summary.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/predicted_domain_summary.csv",
+    "bytes": 92940,
+    "original": "analysis/identical_framework_cdr3/results/predicted_domain_summary.csv"
+  },
+  {
+    "id": "identical:predicted_ensemble_geometry.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/predicted_ensemble_geometry.csv",
+    "bytes": 166445,
+    "original": "analysis/identical_framework_cdr3/results/predicted_ensemble_geometry.csv"
+  },
+  {
+    "id": "identical:predicted_exact_framework_pairs.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/predicted_exact_framework_pairs.csv",
+    "bytes": 116646,
+    "original": "analysis/identical_framework_cdr3/results/predicted_exact_framework_pairs.csv"
+  },
+  {
+    "id": "identical:predicted_shape_buckets.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/predicted_shape_buckets.csv",
+    "bytes": 78434,
+    "original": "analysis/identical_framework_cdr3/results/predicted_shape_buckets.csv"
+  },
+  {
+    "id": "identical:prediction_selection.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/prediction_selection.csv",
+    "bytes": 20315,
+    "original": "analysis/identical_framework_cdr3/results/prediction_selection.csv"
+  },
+  {
+    "id": "identical:report.md",
+    "path": "sources/analysis/identical_framework_cdr3/results/report.md",
+    "bytes": 11861,
+    "original": "analysis/identical_framework_cdr3/results/report.md"
+  },
+  {
+    "id": "identical:shape_bucket_properties.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/shape_bucket_properties.csv",
+    "bytes": 35083,
+    "original": "analysis/identical_framework_cdr3/results/shape_bucket_properties.csv"
+  },
+  {
+    "id": "identical:structure_calibration.csv",
+    "path": "sources/analysis/identical_framework_cdr3/results/structure_calibration.csv",
+    "bytes": 12966,
+    "original": "analysis/identical_framework_cdr3/results/structure_calibration.csv"
+  },
+  {
+    "id": "identical:verification.json",
+    "path": "sources/analysis/identical_framework_cdr3/results/verification.json",
+    "bytes": 1423,
+    "original": "analysis/identical_framework_cdr3/results/verification.json"
+  },
+  {
+    "id": "independent:PROTOCOL.md",
+    "path": "sources/analysis/independent_structure_validation/PROTOCOL.md",
+    "bytes": 2031,
+    "original": "analysis/independent_structure_validation/PROTOCOL.md"
+  },
+  {
+    "id": "independent:README.md",
+    "path": "sources/analysis/independent_structure_validation/README.md",
+    "bytes": 3815,
+    "original": "analysis/independent_structure_validation/README.md"
+  },
+  {
+    "id": "independent:EXPERIMENTAL_PLAN.md",
+    "path": "sources/analysis/independent_structure_validation/results/EXPERIMENTAL_PLAN.md",
+    "bytes": 9028,
+    "original": "analysis/independent_structure_validation/results/EXPERIMENTAL_PLAN.md"
+  },
+  {
+    "id": "independent:calibration.csv",
+    "path": "sources/analysis/independent_structure_validation/results/calibration.csv",
+    "bytes": 35705,
+    "original": "analysis/independent_structure_validation/results/calibration.csv"
+  },
+  {
+    "id": "independent:calibration_audited.csv",
+    "path": "sources/analysis/independent_structure_validation/results/calibration_audited.csv",
+    "bytes": 43607,
+    "original": "analysis/independent_structure_validation/results/calibration_audited.csv"
+  },
+  {
+    "id": "independent:ensemble_geometry.csv",
+    "path": "sources/analysis/independent_structure_validation/results/ensemble_geometry.csv",
+    "bytes": 183963,
+    "original": "analysis/independent_structure_validation/results/ensemble_geometry.csv"
+  },
+  {
+    "id": "independent:experimental_pairs.csv",
+    "path": "sources/analysis/independent_structure_validation/results/experimental_pairs.csv",
+    "bytes": 4170,
+    "original": "analysis/independent_structure_validation/results/experimental_pairs.csv"
+  },
+  {
+    "id": "independent:experimental_panel.csv",
+    "path": "sources/analysis/independent_structure_validation/results/experimental_panel.csv",
+    "bytes": 11408,
+    "original": "analysis/independent_structure_validation/results/experimental_panel.csv"
+  },
+  {
+    "id": "independent:repertoire_agreement.png",
+    "path": "sources/analysis/independent_structure_validation/results/figures/repertoire_agreement.png",
+    "bytes": 182562,
+    "original": "analysis/independent_structure_validation/results/figures/repertoire_agreement.png"
+  },
+  {
+    "id": "independent:repertoire_agreement.svg",
+    "path": "sources/analysis/independent_structure_validation/results/figures/repertoire_agreement.svg",
+    "bytes": 147790,
+    "original": "analysis/independent_structure_validation/results/figures/repertoire_agreement.svg"
+  },
+  {
+    "id": "independent:shape_validation.png",
+    "path": "sources/analysis/independent_structure_validation/results/figures/shape_validation.png",
+    "bytes": 138542,
+    "original": "analysis/independent_structure_validation/results/figures/shape_validation.png"
+  },
+  {
+    "id": "independent:shape_validation.svg",
+    "path": "sources/analysis/independent_structure_validation/results/figures/shape_validation.svg",
+    "bytes": 78499,
+    "original": "analysis/independent_structure_validation/results/figures/shape_validation.svg"
+  },
+  {
+    "id": "independent:training_audit.png",
+    "path": "sources/analysis/independent_structure_validation/results/figures/training_audit.png",
+    "bytes": 139146,
+    "original": "analysis/independent_structure_validation/results/figures/training_audit.png"
+  },
+  {
+    "id": "independent:training_audit.svg",
+    "path": "sources/analysis/independent_structure_validation/results/figures/training_audit.svg",
+    "bytes": 92455,
+    "original": "analysis/independent_structure_validation/results/figures/training_audit.svg"
+  },
+  {
+    "id": "independent:frozen_cases.csv",
+    "path": "sources/analysis/independent_structure_validation/results/frozen_cases.csv",
+    "bytes": 43146,
+    "original": "analysis/independent_structure_validation/results/frozen_cases.csv"
+  },
+  {
+    "id": "independent:matched_pairs.csv",
+    "path": "sources/analysis/independent_structure_validation/results/matched_pairs.csv",
+    "bytes": 118138,
+    "original": "analysis/independent_structure_validation/results/matched_pairs.csv"
+  },
+  {
+    "id": "independent:model_comparison.csv",
+    "path": "sources/analysis/independent_structure_validation/results/model_comparison.csv",
+    "bytes": 45995,
+    "original": "analysis/independent_structure_validation/results/model_comparison.csv"
+  },
+  {
+    "id": "independent:model_geometry.csv",
+    "path": "sources/analysis/independent_structure_validation/results/model_geometry.csv",
+    "bytes": 99784,
+    "original": "analysis/independent_structure_validation/results/model_geometry.csv"
+  },
+  {
+    "id": "independent:overlap_combined.csv",
+    "path": "sources/analysis/independent_structure_validation/results/overlap_combined.csv",
+    "bytes": 20880,
+    "original": "analysis/independent_structure_validation/results/overlap_combined.csv"
+  },
+  {
+    "id": "independent:reference_dates.csv",
+    "path": "sources/analysis/independent_structure_validation/results/reference_dates.csv",
+    "bytes": 5981,
+    "original": "analysis/independent_structure_validation/results/reference_dates.csv"
+  },
+  {
+    "id": "independent:report.md",
+    "path": "sources/analysis/independent_structure_validation/results/report.md",
+    "bytes": 7632,
+    "original": "analysis/independent_structure_validation/results/report.md"
+  },
+  {
+    "id": "independent:shape_bucket_agreement.csv",
+    "path": "sources/analysis/independent_structure_validation/results/shape_bucket_agreement.csv",
+    "bytes": 4916,
+    "original": "analysis/independent_structure_validation/results/shape_bucket_agreement.csv"
+  },
+  {
+    "id": "independent:summary.json",
+    "path": "sources/analysis/independent_structure_validation/results/summary.json",
+    "bytes": 8493,
+    "original": "analysis/independent_structure_validation/results/summary.json"
+  },
+  {
+    "id": "independent:training_overlap.csv",
+    "path": "sources/analysis/independent_structure_validation/results/training_overlap.csv",
+    "bytes": 133560,
+    "original": "analysis/independent_structure_validation/results/training_overlap.csv"
+  },
+  {
+    "id": "independent:training_unannotated_sequences.csv",
+    "path": "sources/analysis/independent_structure_validation/results/training_unannotated_sequences.csv",
+    "bytes": 11276,
+    "original": "analysis/independent_structure_validation/results/training_unannotated_sequences.csv"
+  },
+  {
+    "id": "independent:verification.json",
+    "path": "sources/analysis/independent_structure_validation/results/verification.json",
+    "bytes": 568,
+    "original": "analysis/independent_structure_validation/results/verification.json"
+  },
+  {
+    "id": "scaffold:PROTOCOL.md",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/PROTOCOL.md",
+    "bytes": 8790,
+    "original": "analysis/scaffold_conditioned_cdr3/PROTOCOL.md"
+  },
+  {
+    "id": "scaffold:README.md",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/README.md",
+    "bytes": 2407,
+    "original": "analysis/scaffold_conditioned_cdr3/README.md"
+  },
+  {
+    "id": "scaffold:PROTOCOL.md",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/PROTOCOL.md",
+    "bytes": 8790,
+    "original": "analysis/scaffold_conditioned_cdr3/results/PROTOCOL.md"
+  },
+  {
+    "id": "scaffold:extra_bond_effects.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/extra_bond_effects.csv",
+    "bytes": 2991,
+    "original": "analysis/scaffold_conditioned_cdr3/results/extra_bond_effects.csv"
+  },
+  {
+    "id": "scaffold:disulfide_sensitivity.png",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/disulfide_sensitivity.png",
+    "bytes": 109585,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/disulfide_sensitivity.png"
+  },
+  {
+    "id": "scaffold:disulfide_sensitivity.svg",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/disulfide_sensitivity.svg",
+    "bytes": 80268,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/disulfide_sensitivity.svg"
+  },
+  {
+    "id": "scaffold:fixed_vs_local.png",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/fixed_vs_local.png",
+    "bytes": 159735,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/fixed_vs_local.png"
+  },
+  {
+    "id": "scaffold:fixed_vs_local.svg",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/fixed_vs_local.svg",
+    "bytes": 101404,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/fixed_vs_local.svg"
+  },
+  {
+    "id": "scaffold:loop_position_errors.png",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/loop_position_errors.png",
+    "bytes": 249379,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/loop_position_errors.png"
+  },
+  {
+    "id": "scaffold:loop_position_errors.svg",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/loop_position_errors.svg",
+    "bytes": 101092,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/loop_position_errors.svg"
+  },
+  {
+    "id": "scaffold:placement_vs_shape.png",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/placement_vs_shape.png",
+    "bytes": 99500,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/placement_vs_shape.png"
+  },
+  {
+    "id": "scaffold:placement_vs_shape.svg",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/placement_vs_shape.svg",
+    "bytes": 68776,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/placement_vs_shape.svg"
+  },
+  {
+    "id": "scaffold:template_effect.png",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/template_effect.png",
+    "bytes": 161802,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/template_effect.png"
+  },
+  {
+    "id": "scaffold:template_effect.svg",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/figures/template_effect.svg",
+    "bytes": 109985,
+    "original": "analysis/scaffold_conditioned_cdr3/results/figures/template_effect.svg"
+  },
+  {
+    "id": "scaffold:interaction_verification.json",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/interaction_verification.json",
+    "bytes": 286,
+    "original": "analysis/scaffold_conditioned_cdr3/results/interaction_verification.json"
+  },
+  {
+    "id": "scaffold:loop_position_errors.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/loop_position_errors.csv",
+    "bytes": 9663,
+    "original": "analysis/scaffold_conditioned_cdr3/results/loop_position_errors.csv"
+  },
+  {
+    "id": "scaffold:native_comparison.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/native_comparison.csv",
+    "bytes": 65850,
+    "original": "analysis/scaffold_conditioned_cdr3/results/native_comparison.csv"
+  },
+  {
+    "id": "scaffold:native_members.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/native_members.csv",
+    "bytes": 248577,
+    "original": "analysis/scaffold_conditioned_cdr3/results/native_members.csv"
+  },
+  {
+    "id": "scaffold:paired_effects.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/paired_effects.csv",
+    "bytes": 457,
+    "original": "analysis/scaffold_conditioned_cdr3/results/paired_effects.csv"
+  },
+  {
+    "id": "scaffold:refined_comparison.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/refined_comparison.csv",
+    "bytes": 86407,
+    "original": "analysis/scaffold_conditioned_cdr3/results/refined_comparison.csv"
+  },
+  {
+    "id": "scaffold:report.md",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/report.md",
+    "bytes": 10864,
+    "original": "analysis/scaffold_conditioned_cdr3/results/report.md"
+  },
+  {
+    "id": "scaffold:summary.json",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/summary.json",
+    "bytes": 14761,
+    "original": "analysis/scaffold_conditioned_cdr3/results/summary.json"
+  },
+  {
+    "id": "scaffold:template_selection.csv",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/template_selection.csv",
+    "bytes": 51358,
+    "original": "analysis/scaffold_conditioned_cdr3/results/template_selection.csv"
+  },
+  {
+    "id": "scaffold:verification.json",
+    "path": "sources/analysis/scaffold_conditioned_cdr3/results/verification.json",
+    "bytes": 32999,
+    "original": "analysis/scaffold_conditioned_cdr3/results/verification.json"
+  },
+  {
+    "id": "benchmark:AMENDMENTS.md",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/AMENDMENTS.md",
+    "bytes": 1559,
+    "original": "analysis/vhh_model_benchmark_20261128/AMENDMENTS.md"
+  },
+  {
+    "id": "benchmark:PROTOCOL.md",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/PROTOCOL.md",
+    "bytes": 7132,
+    "original": "analysis/vhh_model_benchmark_20261128/PROTOCOL.md"
+  },
+  {
+    "id": "benchmark:REPORT.md",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/REPORT.md",
+    "bytes": 3597,
+    "original": "analysis/vhh_model_benchmark_20261128/results/REPORT.md"
+  },
+  {
+    "id": "benchmark:all_sample_metrics.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/all_sample_metrics.csv",
+    "bytes": 74357,
+    "original": "analysis/vhh_model_benchmark_20261128/results/all_sample_metrics.csv"
+  },
+  {
+    "id": "benchmark:boltz_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/boltz_nearest.csv",
+    "bytes": 7876,
+    "original": "analysis/vhh_model_benchmark_20261128/results/boltz_nearest.csv"
+  },
+  {
+    "id": "benchmark:candidate_boltz_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/candidate_boltz_nearest.csv",
+    "bytes": 34452,
+    "original": "analysis/vhh_model_benchmark_20261128/results/candidate_boltz_nearest.csv"
+  },
+  {
+    "id": "benchmark:candidate_nbforge_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/candidate_nbforge_nearest.csv",
+    "bytes": 34718,
+    "original": "analysis/vhh_model_benchmark_20261128/results/candidate_nbforge_nearest.csv"
+  },
+  {
+    "id": "benchmark:candidate_nbframe_train_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/candidate_nbframe_train_nearest.csv",
+    "bytes": 35509,
+    "original": "analysis/vhh_model_benchmark_20261128/results/candidate_nbframe_train_nearest.csv"
+  },
+  {
+    "id": "benchmark:candidate_protenix_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/candidate_protenix_nearest.csv",
+    "bytes": 34801,
+    "original": "analysis/vhh_model_benchmark_20261128/results/candidate_protenix_nearest.csv"
+  },
+  {
+    "id": "benchmark:candidate_screen.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/candidate_screen.csv",
+    "bytes": 55059,
+    "original": "analysis/vhh_model_benchmark_20261128/results/candidate_screen.csv"
+  },
+  {
+    "id": "benchmark:accuracy.png",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/accuracy.png",
+    "bytes": 125688,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/accuracy.png"
+  },
+  {
+    "id": "benchmark:accuracy.svg",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/accuracy.svg",
+    "bytes": 27468,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/accuracy.svg"
+  },
+  {
+    "id": "benchmark:contacts-disulfides.png",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/contacts-disulfides.png",
+    "bytes": 129619,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/contacts-disulfides.png"
+  },
+  {
+    "id": "benchmark:contacts-disulfides.svg",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/contacts-disulfides.svg",
+    "bytes": 27302,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/contacts-disulfides.svg"
+  },
+  {
+    "id": "benchmark:flexibility.png",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/flexibility.png",
+    "bytes": 89213,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/flexibility.png"
+  },
+  {
+    "id": "benchmark:flexibility.svg",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/flexibility.svg",
+    "bytes": 23061,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/flexibility.svg"
+  },
+  {
+    "id": "benchmark:per-residue-error.png",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/per-residue-error.png",
+    "bytes": 201183,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/per-residue-error.png"
+  },
+  {
+    "id": "benchmark:per-residue-error.svg",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/figures/per-residue-error.svg",
+    "bytes": 39328,
+    "original": "analysis/vhh_model_benchmark_20261128/results/figures/per-residue-error.svg"
+  },
+  {
+    "id": "benchmark:interaction_verification.json",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/interaction_verification.json",
+    "bytes": 526,
+    "original": "analysis/vhh_model_benchmark_20261128/results/interaction_verification.json"
+  },
+  {
+    "id": "benchmark:its_anchors_test_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/its_anchors_test_nearest.csv",
+    "bytes": 5555,
+    "original": "analysis/vhh_model_benchmark_20261128/results/its_anchors_test_nearest.csv"
+  },
+  {
+    "id": "benchmark:its_anchors_train_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/its_anchors_train_nearest.csv",
+    "bytes": 5687,
+    "original": "analysis/vhh_model_benchmark_20261128/results/its_anchors_train_nearest.csv"
+  },
+  {
+    "id": "benchmark:its_anchors_val_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/its_anchors_val_nearest.csv",
+    "bytes": 5493,
+    "original": "analysis/vhh_model_benchmark_20261128/results/its_anchors_val_nearest.csv"
+  },
+  {
+    "id": "benchmark:its_loop_test_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/its_loop_test_nearest.csv",
+    "bytes": 5263,
+    "original": "analysis/vhh_model_benchmark_20261128/results/its_loop_test_nearest.csv"
+  },
+  {
+    "id": "benchmark:its_loop_train_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/its_loop_train_nearest.csv",
+    "bytes": 5323,
+    "original": "analysis/vhh_model_benchmark_20261128/results/its_loop_train_nearest.csv"
+  },
+  {
+    "id": "benchmark:its_loop_val_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/its_loop_val_nearest.csv",
+    "bytes": 5203,
+    "original": "analysis/vhh_model_benchmark_20261128/results/its_loop_val_nearest.csv"
+  },
+  {
+    "id": "benchmark:itsflexible_anchors.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/itsflexible_anchors.csv",
+    "bytes": 6480,
+    "original": "analysis/vhh_model_benchmark_20261128/results/itsflexible_anchors.csv"
+  },
+  {
+    "id": "benchmark:itsflexible_loop.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/itsflexible_loop.csv",
+    "bytes": 6361,
+    "original": "analysis/vhh_model_benchmark_20261128/results/itsflexible_loop.csv"
+  },
+  {
+    "id": "benchmark:nbforge_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/nbforge_nearest.csv",
+    "bytes": 7856,
+    "original": "analysis/vhh_model_benchmark_20261128/results/nbforge_nearest.csv"
+  },
+  {
+    "id": "benchmark:nbframe_test_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/nbframe_test_nearest.csv",
+    "bytes": 8086,
+    "original": "analysis/vhh_model_benchmark_20261128/results/nbframe_test_nearest.csv"
+  },
+  {
+    "id": "benchmark:nbframe_train_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/nbframe_train_nearest.csv",
+    "bytes": 8080,
+    "original": "analysis/vhh_model_benchmark_20261128/results/nbframe_train_nearest.csv"
+  },
+  {
+    "id": "benchmark:protenix_nearest.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/protenix_nearest.csv",
+    "bytes": 8010,
+    "original": "analysis/vhh_model_benchmark_20261128/results/protenix_nearest.csv"
+  },
+  {
+    "id": "benchmark:reference_quality.json",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/reference_quality.json",
+    "bytes": 6332,
+    "original": "analysis/vhh_model_benchmark_20261128/results/reference_quality.json"
+  },
+  {
+    "id": "benchmark:summary.json",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/summary.json",
+    "bytes": 1069,
+    "original": "analysis/vhh_model_benchmark_20261128/results/summary.json"
+  },
+  {
+    "id": "benchmark:top_ranked_metrics.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/top_ranked_metrics.csv",
+    "bytes": 4571,
+    "original": "analysis/vhh_model_benchmark_20261128/results/top_ranked_metrics.csv"
+  },
+  {
+    "id": "benchmark:training_audit.csv",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/training_audit.csv",
+    "bytes": 10099,
+    "original": "analysis/vhh_model_benchmark_20261128/results/training_audit.csv"
+  },
+  {
+    "id": "benchmark:verification.json",
+    "path": "sources/analysis/vhh_model_benchmark_20261128/results/verification.json",
+    "bytes": 1038,
+    "original": "analysis/vhh_model_benchmark_20261128/results/verification.json"
+  },
+  {
+    "id": "followup:AMENDMENTS.md",
+    "path": "sources/analysis/compatibility_followup_20261130/AMENDMENTS.md",
+    "bytes": 2942,
+    "original": "analysis/compatibility_followup_20261130/AMENDMENTS.md"
+  },
+  {
+    "id": "followup:PROTOCOL.md",
+    "path": "sources/analysis/compatibility_followup_20261130/PROTOCOL.md",
+    "bytes": 7033,
+    "original": "analysis/compatibility_followup_20261130/PROTOCOL.md"
+  },
+  {
+    "id": "followup:REPORT.md",
+    "path": "sources/analysis/compatibility_followup_20261130/REPORT.md",
+    "bytes": 1456,
+    "original": "analysis/compatibility_followup_20261130/REPORT.md"
+  },
+  {
+    "id": "followup:RESEARCH_AND_METHODS.md",
+    "path": "sources/analysis/compatibility_followup_20261130/RESEARCH_AND_METHODS.md",
+    "bytes": 17028,
+    "original": "analysis/compatibility_followup_20261130/RESEARCH_AND_METHODS.md"
+  },
+  {
+    "id": "followup:FERG_CDR1_cysteine_positions.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/FERG_CDR1_cysteine_positions.csv",
+    "bytes": 1131356,
+    "original": "analysis/compatibility_followup_20261130/results/FERG_CDR1_cysteine_positions.csv"
+  },
+  {
+    "id": "followup:FERG_cysteine_position_summary.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/FERG_cysteine_position_summary.csv",
+    "bytes": 4102,
+    "original": "analysis/compatibility_followup_20261130/results/FERG_cysteine_position_summary.csv"
+  },
+  {
+    "id": "followup:FERG_species_cysteines.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/FERG_species_cysteines.csv",
+    "bytes": 900,
+    "original": "analysis/compatibility_followup_20261130/results/FERG_species_cysteines.csv"
+  },
+  {
+    "id": "followup:all_results.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/all_results.csv",
+    "bytes": 31409,
+    "original": "analysis/compatibility_followup_20261130/results/all_results.csv"
+  },
+  {
+    "id": "followup:base_vs_midpoint_geometry.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/base_vs_midpoint_geometry.csv",
+    "bytes": 105,
+    "original": "analysis/compatibility_followup_20261130/results/base_vs_midpoint_geometry.csv"
+  },
+  {
+    "id": "followup:candidate_panel.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/candidate_panel.csv",
+    "bytes": 7189,
+    "original": "analysis/compatibility_followup_20261130/results/candidate_panel.csv"
+  },
+  {
+    "id": "followup:candidate_panel.fasta",
+    "path": "sources/analysis/compatibility_followup_20261130/results/candidate_panel.fasta",
+    "bytes": 3682,
+    "original": "analysis/compatibility_followup_20261130/results/candidate_panel.fasta"
+  },
+  {
+    "id": "followup:candidate_parent_annotations.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/candidate_parent_annotations.csv",
+    "bytes": 33987,
+    "original": "analysis/compatibility_followup_20261130/results/candidate_parent_annotations.csv"
+  },
+  {
+    "id": "followup:cohort_audit.json",
+    "path": "sources/analysis/compatibility_followup_20261130/results/cohort_audit.json",
+    "bytes": 334,
+    "original": "analysis/compatibility_followup_20261130/results/cohort_audit.json"
+  },
+  {
+    "id": "followup:contact_coordinate_recheck.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/contact_coordinate_recheck.csv",
+    "bytes": 190,
+    "original": "analysis/compatibility_followup_20261130/results/contact_coordinate_recheck.csv"
+  },
+  {
+    "id": "followup:contact_length_bins.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/contact_length_bins.csv",
+    "bytes": 3867,
+    "original": "analysis/compatibility_followup_20261130/results/contact_length_bins.csv"
+  },
+  {
+    "id": "followup:contact_partner_records.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/contact_partner_records.csv",
+    "bytes": 1104442,
+    "original": "analysis/compatibility_followup_20261130/results/contact_partner_records.csv"
+  },
+  {
+    "id": "followup:cysteine_joint_cells.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/cysteine_joint_cells.csv",
+    "bytes": 2212,
+    "original": "analysis/compatibility_followup_20261130/results/cysteine_joint_cells.csv"
+  },
+  {
+    "id": "followup:delivery_verification.json",
+    "path": "sources/analysis/compatibility_followup_20261130/results/delivery_verification.json",
+    "bytes": 2096,
+    "original": "analysis/compatibility_followup_20261130/results/delivery_verification.json"
+  },
+  {
+    "id": "followup:engineering_exclusion_results.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/engineering_exclusion_results.csv",
+    "bytes": 2488,
+    "original": "analysis/compatibility_followup_20261130/results/engineering_exclusion_results.csv"
+  },
+  {
+    "id": "followup:experimental_geometry.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/experimental_geometry.csv",
+    "bytes": 108127,
+    "original": "analysis/compatibility_followup_20261130/results/experimental_geometry.csv"
+  },
+  {
+    "id": "followup:experimental_matched_pairs.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/experimental_matched_pairs.csv",
+    "bytes": 2061,
+    "original": "analysis/compatibility_followup_20261130/results/experimental_matched_pairs.csv"
+  },
+  {
+    "id": "followup:01_contact_effects.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/01_contact_effects.png",
+    "bytes": 138888,
+    "original": "analysis/compatibility_followup_20261130/results/figures/01_contact_effects.png"
+  },
+  {
+    "id": "followup:01_contact_effects.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/01_contact_effects.svg",
+    "bytes": 27492,
+    "original": "analysis/compatibility_followup_20261130/results/figures/01_contact_effects.svg"
+  },
+  {
+    "id": "followup:02_contact_sensitivity.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/02_contact_sensitivity.png",
+    "bytes": 113972,
+    "original": "analysis/compatibility_followup_20261130/results/figures/02_contact_sensitivity.png"
+  },
+  {
+    "id": "followup:02_contact_sensitivity.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/02_contact_sensitivity.svg",
+    "bytes": 26397,
+    "original": "analysis/compatibility_followup_20261130/results/figures/02_contact_sensitivity.svg"
+  },
+  {
+    "id": "followup:03_g52.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/03_g52.png",
+    "bytes": 164995,
+    "original": "analysis/compatibility_followup_20261130/results/figures/03_g52.png"
+  },
+  {
+    "id": "followup:03_g52.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/03_g52.svg",
+    "bytes": 25706,
+    "original": "analysis/compatibility_followup_20261130/results/figures/03_g52.svg"
+  },
+  {
+    "id": "followup:04_cysteine_species.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/04_cysteine_species.png",
+    "bytes": 137747,
+    "original": "analysis/compatibility_followup_20261130/results/figures/04_cysteine_species.png"
+  },
+  {
+    "id": "followup:04_cysteine_species.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/04_cysteine_species.svg",
+    "bytes": 13541,
+    "original": "analysis/compatibility_followup_20261130/results/figures/04_cysteine_species.svg"
+  },
+  {
+    "id": "followup:05_cysteine_positions.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/05_cysteine_positions.png",
+    "bytes": 124704,
+    "original": "analysis/compatibility_followup_20261130/results/figures/05_cysteine_positions.png"
+  },
+  {
+    "id": "followup:05_cysteine_positions.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/05_cysteine_positions.svg",
+    "bytes": 36118,
+    "original": "analysis/compatibility_followup_20261130/results/figures/05_cysteine_positions.svg"
+  },
+  {
+    "id": "followup:06_independent_support.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/06_independent_support.png",
+    "bytes": 98830,
+    "original": "analysis/compatibility_followup_20261130/results/figures/06_independent_support.png"
+  },
+  {
+    "id": "followup:06_independent_support.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/06_independent_support.svg",
+    "bytes": 9956,
+    "original": "analysis/compatibility_followup_20261130/results/figures/06_independent_support.svg"
+  },
+  {
+    "id": "followup:07_geometry.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/07_geometry.png",
+    "bytes": 188526,
+    "original": "analysis/compatibility_followup_20261130/results/figures/07_geometry.png"
+  },
+  {
+    "id": "followup:07_geometry.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/07_geometry.svg",
+    "bytes": 106693,
+    "original": "analysis/compatibility_followup_20261130/results/figures/07_geometry.svg"
+  },
+  {
+    "id": "followup:08_contact_structures.png",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/08_contact_structures.png",
+    "bytes": 248663,
+    "original": "analysis/compatibility_followup_20261130/results/figures/08_contact_structures.png"
+  },
+  {
+    "id": "followup:08_contact_structures.svg",
+    "path": "sources/analysis/compatibility_followup_20261130/results/figures/08_contact_structures.svg",
+    "bytes": 62784,
+    "original": "analysis/compatibility_followup_20261130/results/figures/08_contact_structures.svg"
+  },
+  {
+    "id": "followup:g52_gene_state_counts.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/g52_gene_state_counts.csv",
+    "bytes": 2723,
+    "original": "analysis/compatibility_followup_20261130/results/g52_gene_state_counts.csv"
+  },
+  {
+    "id": "followup:g52_matched_framework_sequences.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/g52_matched_framework_sequences.csv",
+    "bytes": 1511,
+    "original": "analysis/compatibility_followup_20261130/results/g52_matched_framework_sequences.csv"
+  },
+  {
+    "id": "followup:g52_matched_outside_sequences.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/g52_matched_outside_sequences.csv",
+    "bytes": 105,
+    "original": "analysis/compatibility_followup_20261130/results/g52_matched_outside_sequences.csv"
+  },
+  {
+    "id": "followup:g52_per_gene.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/g52_per_gene.csv",
+    "bytes": 7384,
+    "original": "analysis/compatibility_followup_20261130/results/g52_per_gene.csv"
+  },
+  {
+    "id": "followup:geometry_results.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/geometry_results.csv",
+    "bytes": 3399,
+    "original": "analysis/compatibility_followup_20261130/results/geometry_results.csv"
+  },
+  {
+    "id": "followup:nucleotide_audit.json",
+    "path": "sources/analysis/compatibility_followup_20261130/results/nucleotide_audit.json",
+    "bytes": 535,
+    "original": "analysis/compatibility_followup_20261130/results/nucleotide_audit.json"
+  },
+  {
+    "id": "followup:nucleotide_results.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/nucleotide_results.csv",
+    "bytes": 6889,
+    "original": "analysis/compatibility_followup_20261130/results/nucleotide_results.csv"
+  },
+  {
+    "id": "followup:observed_disulfide_pairs.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/observed_disulfide_pairs.csv",
+    "bytes": 9832,
+    "original": "analysis/compatibility_followup_20261130/results/observed_disulfide_pairs.csv"
+  },
+  {
+    "id": "followup:primary_results.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/primary_results.csv",
+    "bytes": 5684,
+    "original": "analysis/compatibility_followup_20261130/results/primary_results.csv"
+  },
+  {
+    "id": "followup:sequence_anchor_states.csv",
+    "path": "sources/analysis/compatibility_followup_20261130/results/sequence_anchor_states.csv",
+    "bytes": 80840,
+    "original": "analysis/compatibility_followup_20261130/results/sequence_anchor_states.csv"
+  },
+  {
+    "id": "followup:verification.json",
+    "path": "sources/analysis/compatibility_followup_20261130/results/verification.json",
+    "bytes": 3102,
+    "original": "analysis/compatibility_followup_20261130/results/verification.json"
+  },
+  {
+    "id": "pilot:EXPERIMENT_PLAN.md",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/EXPERIMENT_PLAN.md",
+    "bytes": 10180,
+    "original": "analysis/contact_cycle_57_110_20261130/EXPERIMENT_PLAN.md"
+  },
+  {
+    "id": "pilot:antigen_contact_audit.csv",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/antigen_contact_audit.csv",
+    "bytes": 575,
+    "original": "analysis/contact_cycle_57_110_20261130/results/antigen_contact_audit.csv"
+  },
+  {
+    "id": "pilot:experiment_overview.svg",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/experiment_overview.svg",
+    "bytes": 17751,
+    "original": "analysis/contact_cycle_57_110_20261130/results/experiment_overview.svg"
+  },
+  {
+    "id": "pilot:four_variant_panel.csv",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/four_variant_panel.csv",
+    "bytes": 1606,
+    "original": "analysis/contact_cycle_57_110_20261130/results/four_variant_panel.csv"
+  },
+  {
+    "id": "pilot:four_variant_panel.fasta",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/four_variant_panel.fasta",
+    "bytes": 620,
+    "original": "analysis/contact_cycle_57_110_20261130/results/four_variant_panel.fasta"
+  },
+  {
+    "id": "pilot:internal_contact_audit.csv",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/internal_contact_audit.csv",
+    "bytes": 1412,
+    "original": "analysis/contact_cycle_57_110_20261130/results/internal_contact_audit.csv"
+  },
+  {
+    "id": "pilot:local_validation.json",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/local_validation.json",
+    "bytes": 447,
+    "original": "analysis/contact_cycle_57_110_20261130/results/local_validation.json"
+  },
+  {
+    "id": "pilot:parent_numbering.csv",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/parent_numbering.csv",
+    "bytes": 2912,
+    "original": "analysis/contact_cycle_57_110_20261130/results/parent_numbering.csv"
+  },
+  {
+    "id": "pilot:pilot_result_template.csv",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/pilot_result_template.csv",
+    "bytes": 1413,
+    "original": "analysis/contact_cycle_57_110_20261130/results/pilot_result_template.csv"
+  },
+  {
+    "id": "pilot:sequence_validation.csv",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/sequence_validation.csv",
+    "bytes": 290,
+    "original": "analysis/contact_cycle_57_110_20261130/results/sequence_validation.csv"
+  },
+  {
+    "id": "pilot:status.json",
+    "path": "sources/analysis/contact_cycle_57_110_20261130/results/status.json",
+    "bytes": 619,
+    "original": "analysis/contact_cycle_57_110_20261130/results/status.json"
+  },
+  {
+    "id": "germline_cdr3_review:ARTIFACT_REVIEW.md",
+    "path": "sources/analysis/germline_cdr3_review/ARTIFACT_REVIEW.md",
+    "original": "analysis/germline_cdr3_review/ARTIFACT_REVIEW.md"
+  },
+  {
+    "id": "germline_cdr3_review:COHESIVE_RESEARCH_PLAN.md",
+    "path": "sources/analysis/germline_cdr3_review/COHESIVE_RESEARCH_PLAN.md",
+    "original": "analysis/germline_cdr3_review/COHESIVE_RESEARCH_PLAN.md"
+  },
+  {
+    "id": "germline_cdr3_review:RESEARCH_REVIEW.md",
+    "path": "sources/analysis/germline_cdr3_review/RESEARCH_REVIEW.md",
+    "original": "analysis/germline_cdr3_review/RESEARCH_REVIEW.md"
+  },
+  {
+    "id": "cdr3_method_review_20261128:REPORT.md",
+    "path": "sources/analysis/cdr3_method_review_20261128/REPORT.md",
+    "original": "analysis/cdr3_method_review_20261128/REPORT.md"
+  }
+]

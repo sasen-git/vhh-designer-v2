@@ -1,0 +1,2235 @@
+{
+  "date": "2026-11-28",
+  "specs": {
+    "nbforge": {
+      "type": "nbforge",
+      "batchName": "vhh-20261128-nbforge-pilot",
+      "jobNames": [
+        "nbforge-7tjc-A",
+        "nbforge-9y3i-F",
+        "nbforge-8u3s-B",
+        "nbforge-9ezh-B",
+        "nbforge-9y3j-C",
+        "nbforge-9ezi-B",
+        "nbforge-9jd0-E",
+        "nbforge-9u8g-E",
+        "nbforge-9en2-B"
+      ],
+      "settings": [
+        {
+          "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRSFSTYAMGWFRQAPGKEREFVAAISWSHGITYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADSIPYGDSRYRNPGYWGQGTQVTVSS",
+          "noMinimize": false
+        },
+        {
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRLTTDRTQCVAFPGVSWGRGTQVTVSS",
+          "noMinimize": false
+        },
+        {
+          "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGTTSRHYDMGWFRQAPGKEREFVSAISSDHSRIPYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAYSDPYQPMSYWGQGTQVTVSS",
+          "noMinimize": false
+        },
+        {
+          "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGHTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFYDQDNYDYWGQGTQVT",
+          "noMinimize": false
+        },
+        {
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRATTDRTQCVAFPGVSWGRGTQVTVSS",
+          "noMinimize": false
+        },
+        {
+          "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFEDQDNFDYWGQGTQVT",
+          "noMinimize": false
+        },
+        {
+          "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDVQARWYWGQGTQVTVSS",
+          "noMinimize": false
+        },
+        {
+          "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDRDDRWYWGQGTQVTVSS",
+          "noMinimize": false
+        },
+        {
+          "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGFTSEISNMGWFRQAPGKEREFVSAISGTHTTQTYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAAEQDMSDLWLGSYWGQGTQVTVSS",
+          "noMinimize": false
+        }
+      ],
+      "maxRuntimeSeconds": 7200
+    },
+    "boltz": {
+      "type": "boltz",
+      "batchName": "vhh-20261128-boltz-pilot",
+      "jobNames": [
+        "boltz-7tjc-A",
+        "boltz-9y3i-F",
+        "boltz-8u3s-B",
+        "boltz-9ezh-B",
+        "boltz-9y3j-C",
+        "boltz-9ezi-B",
+        "boltz-9jd0-E",
+        "boltz-9u8g-E",
+        "boltz-9en2-B"
+      ],
+      "settings": [
+        {
+          "inputFormat": "sequence",
+          "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRSFSTYAMGWFRQAPGKEREFVAAISWSHGITYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADSIPYGDSRYRNPGYWGQGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRLTTDRTQCVAFPGVSWGRGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGTTSRHYDMGWFRQAPGKEREFVSAISSDHSRIPYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAYSDPYQPMSYWGQGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGHTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFYDQDNYDYWGQGTQVT",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRATTDRTQCVAFPGVSWGRGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFEDQDNFDYWGQGTQVT",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDVQARWYWGQGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDRDDRWYWGQGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGFTSEISNMGWFRQAPGKEREFVSAISGTHTTQTYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAAEQDMSDLWLGSYWGQGTQVTVSS",
+          "version": "2.2.1",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 3,
+          "useMSA": true,
+          "usePotentials": true,
+          "useBoltzServer": false,
+          "predictAffinity": false,
+          "runIpsae": false,
+          "outputType": "pdb",
+          "claude_inference_optimization": "off"
+        }
+      ],
+      "maxRuntimeSeconds": 7200
+    },
+    "protenix": {
+      "type": "protenix",
+      "batchName": "vhh-20261128-protenix-pilot",
+      "jobNames": [
+        "protenix-7tjc-A",
+        "protenix-9y3i-F",
+        "protenix-8u3s-B",
+        "protenix-9ezh-B",
+        "protenix-9y3j-C",
+        "protenix-9ezi-B",
+        "protenix-9jd0-E",
+        "protenix-9u8g-E",
+        "protenix-9en2-B"
+      ],
+      "settings": [
+        {
+          "inputFormat": "sequence",
+          "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRSFSTYAMGWFRQAPGKEREFVAAISWSHGITYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADSIPYGDSRYRNPGYWGQGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRLTTDRTQCVAFPGVSWGRGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGTTSRHYDMGWFRQAPGKEREFVSAISSDHSRIPYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAYSDPYQPMSYWGQGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGHTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFYDQDNYDYWGQGTQVT",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRATTDRTQCVAFPGVSWGRGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFEDQDNFDYWGQGTQVT",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDVQARWYWGQGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDRDDRWYWGQGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        },
+        {
+          "inputFormat": "sequence",
+          "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGFTSEISNMGWFRQAPGKEREFVSAISGTHTTQTYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAAEQDMSDLWLGSYWGQGTQVTVSS",
+          "model": "protenix_base_default_v1.0.0",
+          "numSamples": 5,
+          "numSeeds": 5,
+          "seed": 20261128,
+          "numRecycles": 10,
+          "useTemplate": false,
+          "useGuidance": false,
+          "runIpsae": false,
+          "claude_inference_optimization": "off"
+        }
+      ],
+      "maxRuntimeSeconds": 7200
+    }
+  },
+  "validation": {
+    "nbforge": {
+      "valid": true,
+      "count": 9,
+      "valid_count": 9,
+      "results": [
+        {
+          "index": 0,
+          "valid": true,
+          "normalized": {
+            "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRSFSTYAMGWFRQAPGKEREFVAAISWSHGITYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADSIPYGDSRYRNPGYWGQGTQVTVSS",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "normalized": {
+            "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRLTTDRTQCVAFPGVSWGRGTQVTVSS",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "normalized": {
+            "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGTTSRHYDMGWFRQAPGKEREFVSAISSDHSRIPYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAYSDPYQPMSYWGQGTQVTVSS",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "normalized": {
+            "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGHTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFYDQDNYDYWGQGTQVT",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "normalized": {
+            "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRATTDRTQCVAFPGVSWGRGTQVTVSS",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "normalized": {
+            "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFEDQDNFDYWGQGTQVT",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "normalized": {
+            "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDVQARWYWGQGTQVTVSS",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "normalized": {
+            "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDRDDRWYWGQGTQVTVSS",
+            "noMinimize": false
+          }
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "normalized": {
+            "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGFTSEISNMGWFRQAPGKEREFVSAISGTHTTQTYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAAEQDMSDLWLGSYWGQGTQVTVSS",
+            "noMinimize": false
+          }
+        }
+      ]
+    },
+    "boltz": {
+      "valid": true,
+      "count": 9,
+      "valid_count": 9,
+      "results": [
+        {
+          "index": 0,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRSFSTYAMGWFRQAPGKEREFVAAISWSHGITYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADSIPYGDSRYRNPGYWGQGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRLTTDRTQCVAFPGVSWGRGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGTTSRHYDMGWFRQAPGKEREFVSAISSDHSRIPYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAYSDPYQPMSYWGQGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGHTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFYDQDNYDYWGQGTQVT",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRATTDRTQCVAFPGVSWGRGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFEDQDNFDYWGQGTQVT",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDVQARWYWGQGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDRDDRWYWGQGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGFTSEISNMGWFRQAPGKEREFVSAISGTHTTQTYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAAEQDMSDLWLGSYWGQGTQVTVSS",
+            "version": "2.2.1",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 3,
+            "useMSA": true,
+            "usePotentials": true,
+            "useBoltzServer": false,
+            "predictAffinity": false,
+            "runIpsae": false,
+            "outputType": "pdb",
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "addDNA": false,
+            "addRNA": false,
+            "numBatches": 1,
+            "predictProteinAffinity": false,
+            "bonds": [],
+            "pocketRestraints": [],
+            "modifications": [],
+            "contactRestraints": [],
+            "cyclicPeptide": false,
+            "chooseBest": true,
+            "msaDatabase": "uniref",
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        }
+      ]
+    },
+    "protenix": {
+      "valid": true,
+      "count": 9,
+      "valid_count": 9,
+      "results": [
+        {
+          "index": 0,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRSFSTYAMGWFRQAPGKEREFVAAISWSHGITYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAADSIPYGDSRYRNPGYWGQGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 1,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRLTTDRTQCVAFPGVSWGRGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 2,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGTTSRHYDMGWFRQAPGKEREFVSAISSDHSRIPYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAYSDPYQPMSYWGQGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 3,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGHTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFYDQDNYDYWGQGTQVT",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 4,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLVESGGGLVQPGGSLRLSCEATGNFDDRGIGWFRQAPGKEREGIACITTRGRTHYAESVEGRFTISTDIANNAVYLQMNSLKPEDTAVYYCAKAIRATTDRTQCVAFPGVSWGRGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 5,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "VQLVESGGGLVQAGGSLRLSCAASGRTFSSYGMGWFRQAPGKEREFVAAIGPFGGSTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCAAGRWNRYGFEDQDNFDYWGQGTQVT",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 6,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDVQARWYWGQGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 7,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "AVQLQASGGGFVQPGGSLRLSCAASGKVVEQGLMGWFRQAPGKEREFVSAIQYDTKLEYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCATPQMWVQRDRDDRWYWGQGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        },
+        {
+          "index": 8,
+          "valid": true,
+          "normalized": {
+            "inputFormat": "sequence",
+            "sequence": "EVQLQASGGGFVQPGGSLRLSCAASGFTSEISNMGWFRQAPGKEREFVSAISGTHTTQTYYADSVKGRFTISRDNSKNTVYLQMNSLRAEDTATYYCAAEQDMSDLWLGSYWGQGTQVTVSS",
+            "model": "protenix_base_default_v1.0.0",
+            "numSamples": 5,
+            "numSeeds": 5,
+            "seed": 20261128,
+            "numRecycles": 10,
+            "useTemplate": false,
+            "useGuidance": false,
+            "runIpsae": false,
+            "claude_inference_optimization": "off",
+            "addLigands": false,
+            "numBatches": 1,
+            "pocketRestraints": [],
+            "bonds": [],
+            "pae_cutoff": 10,
+            "dist_cutoff": 10,
+            "ipsaeInterface": false,
+            "targetChains": ""
+          }
+        }
+      ]
+    }
+  },
+  "estimates": {
+    "nbforge": {
+      "status": "fulfilled",
+      "value": {
+        "type": "nbforge",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"jobType\": \"nbforge\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 60, \"perJobRuntimeHuman\": \"1 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+            }
+          ],
+          "structuredContent": {
+            "result": "{\"jobType\": \"nbforge\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 60, \"perJobRuntimeHuman\": \"1 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+          },
+          "isError": false
+        }
+      }
+    },
+    "boltz": {
+      "status": "fulfilled",
+      "value": {
+        "type": "boltz",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"jobType\": \"boltz\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 157, \"perJobRuntimeHuman\": \"3 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+            }
+          ],
+          "structuredContent": {
+            "result": "{\"jobType\": \"boltz\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 157, \"perJobRuntimeHuman\": \"3 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+          },
+          "isError": false
+        }
+      }
+    },
+    "protenix": {
+      "status": "fulfilled",
+      "value": {
+        "type": "protenix",
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"jobType\": \"protenix\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 209, \"perJobRuntimeHuman\": \"3 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+            }
+          ],
+          "structuredContent": {
+            "result": "{\"jobType\": \"protenix\", \"numJobs\": 1, \"perJobRuntimeSeconds\": 209, \"perJobRuntimeHuman\": \"3 min\", \"tier\": \"Free\", \"note\": \"weightedHours (compute-hour cost) is available to Premium users.\"}"
+          },
+          "isError": false
+        }
+      }
+    }
+  },
+  "schemas": {
+    "nbforge": {
+      "jobType": "nbforge",
+      "displayName": "NbForge",
+      "description": "Nanobody structure prediction with HCDR3 blueprint and disulphide priors",
+      "parameters": [
+        {
+          "name": "sequence",
+          "type": "sequence",
+          "required": true,
+          "displayName": "VHH Sequence",
+          "constraintsText": "Required. Letters ACDEFGHIKLMNPQRSTVWY (either case). Length at most 150 residues. This tool expects a single nanobody variable domain (VHH). Submit just the variable region, not a VHH fused to a constant region (Fc/HCAb).",
+          "descr": "Nanobody (VHH) amino acid sequence"
+        },
+        {
+          "name": "noMinimize",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Skip Minimization",
+          "descr": "Skip OpenMM energy minimization of the predicted structure"
+        }
+      ],
+      "categories": [
+        "protein",
+        "antibody"
+      ],
+      "tags": [
+        "structure-prediction"
+      ],
+      "hint": "For file parameters, you can use s3Path values from listJobFiles() to chain jobs without downloading/uploading",
+      "outputTypes": [
+        "pdb"
+      ],
+      "outputs": {
+        "produces": [
+          "pdb"
+        ],
+        "columns": [
+          {
+            "name": "cdr3_length",
+            "type": "number"
+          },
+          {
+            "name": "length",
+            "type": "number"
+          },
+          {
+            "name": "nbframe_seq",
+            "type": "number"
+          },
+          {
+            "name": "nbframe_struct",
+            "type": "number"
+          },
+          {
+            "name": "pdb_id",
+            "type": "string"
+          },
+          {
+            "name": "pdb_path",
+            "type": "pdb"
+          },
+          {
+            "name": "plddt_hcdr3_mean",
+            "type": "number"
+          },
+          {
+            "name": "plddt_mean",
+            "type": "number"
+          }
+        ],
+        "taskType": "structure-prediction",
+        "mainCSV": "summary.csv"
+      },
+      "exampleJob": {
+        "jobName": "nbforge-example",
+        "type": "nbforge",
+        "settings": {
+          "sequence": "QVKLEESGGGLVQPGGSLRLSCAGTGWTLEFYAIAWYRQAPGKERELVSCISSSSESNTYEDSVKGRFAMSRDKSRNTAWLQMNNLKPADSGVYYCAALPNMNCIREVMQYVDEWGQGTPVTVSS"
+        }
+      },
+      "exampleJobNote": "Illustrative example built from each parameter's example/default. Inputs are sequence/text, so this is directly runnable via submitJob. Use validateJob to check settings before submitting.",
+      "detail": "Parameters are summarized (descriptions shortened; conditionals, option descriptions and machine-readable constraints left out) and output columns list name/type only. Call getJobSchema(jobType, full=true) for everything, or fields=[\"name\", ...] for full definitions of specific parameters."
+    },
+    "boltz": {
+      "jobType": "boltz",
+      "displayName": "Boltz-2",
+      "description": "AlphaFold3 reproduction, predict protein/nucleic acid/small molecule complexes",
+      "parameters": [
+        {
+          "name": "inputFormat",
+          "type": "task",
+          "required": true,
+          "default": "sequence",
+          "displayName": "Input Format",
+          "options": [
+            "sequence",
+            "list",
+            "molecules",
+            "yaml"
+          ]
+        },
+        {
+          "name": "yamlFile",
+          "type": "file",
+          "required": true,
+          "displayName": "YAML Configuration File",
+          "extension": [
+            "yaml",
+            "yml"
+          ],
+          "constraintsText": "Required when used. File type: .yaml, .yml. Only used when inputFormat is yaml.",
+          "descr": "Boltz YAML input file (see https://github.com/jwohlwend/boltz/blob/main/docs/prediction.md)"
+        },
+        {
+          "name": "sequence",
+          "type": "sequence",
+          "required": true,
+          "displayName": "Protein Sequence",
+          "constraintsText": "Required when used. Letters ACDEFGHIKLMNPQRSTVWYX (either case). ':' separates chains. Length at most 2,900 residues. Boltz currently can't predict complexes above ~2,900 residues. Trim chains to the domains involved in the interaction. Only used when inputFormat is sequence.",
+          "descr": "Protein sequence (use : to specify chainbreaks for multimers)"
+        },
+        {
+          "name": "molecules",
+          "type": "molecules",
+          "required": true,
+          "displayName": "Molecules",
+          "list": true,
+          "constraintsText": "Required when used. Only used when inputFormat is molecules.",
+          "subfields": [
+            "type",
+            "sequence",
+            "chain"
+          ]
+        },
+        {
+          "name": "proteins",
+          "type": "string",
+          "displayName": "Protein Sequences",
+          "list": true,
+          "constraintsText": "Only used when inputFormat is list.",
+          "descr": "List of protein sequences you want included in your complex"
+        },
+        {
+          "name": "rnas",
+          "type": "string",
+          "displayName": "RNA Sequences",
+          "list": true,
+          "tasks": [
+            "list"
+          ],
+          "descr": "List of RNA sequences you want included in your complex"
+        },
+        {
+          "name": "dnas",
+          "type": "string",
+          "displayName": "DNA sequences",
+          "list": true,
+          "tasks": [
+            "list"
+          ],
+          "descr": "List of DNA sequences you want included in your complex"
+        },
+        {
+          "name": "addLigands",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Add ligands to your complex",
+          "descr": "Add small molecule ligands to your structure prediction"
+        },
+        {
+          "name": "ligands",
+          "type": "string",
+          "displayName": "Ligands (CCD or smiles)",
+          "list": true,
+          "constraintsText": "Only used when inputFormat is one of list, sequence and addLigands is true.",
+          "descr": "Specify your ligands (CCD code or smiles), use : to separate multiple ligands in one structure prediction (ex. CC:CC). <ui>Each new line is a separate set of l…"
+        },
+        {
+          "name": "addDNA",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Add DNA to your complex",
+          "descr": "Add DNA to your structure prediction"
+        },
+        {
+          "name": "dna",
+          "type": "string",
+          "displayName": "DNA",
+          "constraintsText": "Only used when addDNA is true.",
+          "descr": "DNA to include in your complex (use : to separate multiple DNA sequences)"
+        },
+        {
+          "name": "addRNA",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Add RNA to your complex",
+          "descr": "Add RNA to your structure prediction"
+        },
+        {
+          "name": "rna",
+          "type": "string",
+          "displayName": "RNA",
+          "constraintsText": "Only used when addRNA is true.",
+          "descr": "RNA to include in your complex (use : to separate multiple RNA sequences)"
+        },
+        {
+          "name": "numSamples",
+          "type": "number",
+          "default": 5,
+          "displayName": "Number of samples",
+          "constraintsText": "Whole number, at most 200.",
+          "descr": "Diffusion samples per seed. Total predictions = seeds x samples."
+        },
+        {
+          "name": "numSeeds",
+          "type": "number",
+          "default": 1,
+          "displayName": "Number of seeds",
+          "constraintsText": "Whole number from 1 to 25.",
+          "descr": "Independent seeds. Each seed runs the model again and draws its own samples. Total predictions = seeds x samples, all ranked together by confidence."
+        },
+        {
+          "name": "numBatches",
+          "type": "numDesigns",
+          "default": 1,
+          "displayName": "Number of batches",
+          "hidden": true,
+          "constraintsText": "Whole number, at most 1,000.",
+          "descr": "Will submit multiple parallel batches with numSamples designs each"
+        },
+        {
+          "name": "numRecycles",
+          "type": "number",
+          "default": 3,
+          "displayName": "Number of recycles",
+          "constraintsText": "Whole number.",
+          "descr": "Number of recycles to perform during inference"
+        },
+        {
+          "name": "useBoltzServer",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Use Boltz-2 Server",
+          "constraintsText": "Only used when version is 2.2.1 and usePotentials is not true.",
+          "descr": "Run on the Boltz-2 hosted server instead of the Tamarind-hosted model. Enables protein-protein binding affinity."
+        },
+        {
+          "name": "predictAffinity",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Predict binding affinity",
+          "constraintsText": "Only used when version is 2.2.1.",
+          "descr": "Calculate binding affinity for each design (only available for small molecule binders)"
+        },
+        {
+          "name": "binderChain",
+          "type": "string",
+          "displayName": "Small Molecule Binder Chain",
+          "constraintsText": "Only used when predictAffinity is true and version is 2.2.1.",
+          "descr": "Optional - defaults to your ligand's chain. Only set this to override which chain affinity is computed for (e.g. a complex with more than one ligand). Chains a…"
+        },
+        {
+          "name": "predictProteinAffinity",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Predict protein-protein binding affinity",
+          "constraintsText": "Only used when useBoltzServer is true.",
+          "descr": "Calculate protein-protein binding affinity (Boltz-2 Server only). Uses the last protein chain as the binder."
+        },
+        {
+          "name": "stepScale",
+          "type": "number",
+          "displayName": "Step scale",
+          "descr": "Lower step scale means more diversity (recommended between 1 and 2). Left unset, the model uses its version default (Boltz-2 1.5, Boltz-1 1.638)."
+        },
+        {
+          "name": "seed",
+          "type": "number",
+          "displayName": "Seed",
+          "constraintsText": "Whole number.",
+          "descr": "Seed for inference"
+        },
+        {
+          "name": "bonds",
+          "type": "object",
+          "displayName": "Covalent Bonds",
+          "list": true,
+          "subfields": [
+            "atom1Chain",
+            "atom1Idx",
+            "atom1Atom",
+            "atom2Chain",
+            "atom2Idx",
+            "atom2Atom"
+          ]
+        },
+        {
+          "name": "pocketRestraints",
+          "type": "object",
+          "displayName": "Pocket Restraints",
+          "list": true,
+          "subfields": [
+            "binderChain",
+            "pocketChain",
+            "pocketContacts",
+            "max_distance_angstrom",
+            "force"
+          ]
+        },
+        {
+          "name": "modifications",
+          "type": "object",
+          "displayName": "Modifications",
+          "list": true,
+          "descr": "Post-translational modifications to apply to the protein. A modification can use a PDB CCD code, or a custom residue defined by SMILES.",
+          "subfields": [
+            "chain",
+            "ptmPosition",
+            "ptmResidue",
+            "customSmiles"
+          ]
+        },
+        {
+          "name": "contactRestraints",
+          "type": "object",
+          "displayName": "Contact Restraints",
+          "list": true,
+          "subfields": [
+            "chainA",
+            "res_idxA",
+            "chainB",
+            "res_idxB",
+            "max_distance_angstrom",
+            "force"
+          ]
+        },
+        {
+          "name": "outputType",
+          "type": "dropdown",
+          "displayName": "Output Type",
+          "options": [
+            "pdb",
+            "mmcif"
+          ],
+          "descr": "Output type"
+        },
+        {
+          "name": "version",
+          "type": "dropdown",
+          "default": "2.2.1",
+          "displayName": "Version",
+          "options": [
+            "2.2.1",
+            "1.0.0",
+            "0.4.0"
+          ],
+          "constraintsText": "One of: 2.2.1, 1.0.0, 0.4.0.",
+          "descr": "Version of boltz code to use (https://github.com/jwohlwend/boltz/releases)"
+        },
+        {
+          "name": "cyclicPeptide",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Cyclic Peptide",
+          "descr": "Automatically set the shortest protein chain to be cyclic for cyclic peptide prediction"
+        },
+        {
+          "name": "templateFiles",
+          "type": "cif",
+          "displayName": "Custom Template Files",
+          "list": true,
+          "extension": [
+            "cif",
+            "pdb"
+          ],
+          "constraintsText": "File type: .cif, .pdb (one or more files). Only used when version is 2.2.1.",
+          "descr": "Use custom structural templates in your prediction. Accepts .cif or .pdb."
+        },
+        {
+          "name": "customCcdFiles",
+          "type": "cif",
+          "displayName": "Custom CCD Definitions",
+          "list": true,
+          "extension": [
+            "cif"
+          ],
+          "constraintsText": "File type: .cif (one or more files). Only used when version is 2.2.1 and useBoltzServer is not true.",
+          "descr": "For ligands or residues not in the PDB Chemical Component Dictionary, such as a custom covalent linker: one chem_comp mmCIF per component. Use its _chem_comp.i…"
+        },
+        {
+          "name": "templateMapping",
+          "type": "templateMapping",
+          "displayName": "Template Chain Mappings",
+          "list": true,
+          "constraintsText": "Only used when version is 2.2.1.",
+          "descr": "Specify which chains in the template files should be used for which chains in the target. Note: In batch jobs, all protein sequences will use the same template…"
+        },
+        {
+          "name": "templateDistanceThreshold",
+          "type": "number",
+          "displayName": "Template Distance Threshold",
+          "descr": "Distance threshold for template files"
+        },
+        {
+          "name": "a3mFiles",
+          "type": "a3m",
+          "displayName": "Custom A3M Files",
+          "list": true,
+          "extension": [
+            "a3m"
+          ],
+          "constraintsText": "File type: .a3m (one or more files). Only used when version is 2.2.1.",
+          "descr": "Upload your own a3m MSAs instead of generating them. The first sequence in each a3m must be exactly the sequence of the protein chain it is for, in uppercase.…"
+        },
+        {
+          "name": "a3mMapping",
+          "type": "object",
+          "displayName": "A3M Chain Mappings",
+          "list": true,
+          "constraintsText": "Only used when version is 2.2.1.",
+          "descr": "Optional: which chain each a3m file is for (chain IDs in input order: A, B, C...). Chains you map skip MSA generation; unmapped files are still matched to thei…",
+          "subfields": [
+            "a3mName",
+            "chainId"
+          ]
+        },
+        {
+          "name": "chooseBest",
+          "type": "boolean",
+          "default": true,
+          "displayName": "Pipe only best model downstream",
+          "descr": "In a pipeline, pass only the top-confidence model to the next step. Scores for all models are still reported."
+        },
+        {
+          "name": "maxMsaSeqs",
+          "type": "number",
+          "displayName": "Max MSA Sequences",
+          "constraintsText": "Only used when useMSA is true and useBoltzServer is not true.",
+          "descr": "Max number of sequences to use for MSA, use less for a more shallow MSA, which may result in prediction closer to your template"
+        },
+        {
+          "name": "usePotentials",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Use Potentials",
+          "descr": "Whether to run the original Boltz-2 model using inference time potentials (significantly improve the physical quality of the poses)"
+        },
+        {
+          "name": "useMSA",
+          "type": "boolean",
+          "default": true,
+          "displayName": "Use Multiple Sequence Alignment",
+          "descr": "When MSAs are disabled, Boltz will not use MSA data for prediction."
+        },
+        {
+          "name": "msaDatabase",
+          "type": "dropdown",
+          "default": "uniref",
+          "displayName": "MSA Database",
+          "options": [
+            "uniref",
+            "swissprot",
+            "uniref+swissprot"
+          ],
+          "hidden": true,
+          "constraintsText": "Only used when useMSA is true.",
+          "descr": "Retired. MSAs are always built against UniRef30 plus the ColabFold environmental database."
+        },
+        {
+          "name": "method",
+          "type": "dropdown",
+          "displayName": "Method",
+          "options": [
+            "md",
+            "x-ray diffraction",
+            "electron microscopy",
+            "solution nmr",
+            "solid-state nmr",
+            "neutron diffraction",
+            "electron crystallography",
+            "fiber diffraction",
+            "powder diffraction",
+            "infrared spectroscopy",
+            "fluorescence transfer",
+            "epr",
+            "theoretical model",
+            "solution scattering",
+            "other",
+            "afdb",
+            "boltz-1"
+          ],
+          "constraintsText": "Only used when useBoltzServer is not true. Only used when useBoltzServer is not true.",
+          "descr": "Method to condition on for structure prediction"
+        },
+        {
+          "name": "runIpsae",
+          "type": "boolean",
+          "default": true,
+          "displayName": "Generate IPSAE metrics",
+          "descr": "Generate IPSAE metrics for protein-protein complex interfaces"
+        },
+        {
+          "name": "ipsaeInterface",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Compute ipSAE at a binder/target interface",
+          "constraintsText": "Only used when runIpsae is true.",
+          "descr": "Used for ipSAE calculation for binders, e.g. antibody heavy and light chains against an antigen. Adds ipSAE_interface (plus pDockQ_interface and pDockQ2_interf…"
+        },
+        {
+          "name": "targetChains",
+          "type": "string",
+          "displayName": "Target Chains",
+          "constraintsText": "Only used when runIpsae is true and ipsaeInterface is true.",
+          "descr": "Comma-separated target chain letters, e.g. C. Chains are lettered A, B, C... in input order (a chain with N copies takes N letters). Every other chain is a bin…"
+        },
+        {
+          "name": "claude_inference_optimization",
+          "type": "dropdown",
+          "default": "off",
+          "displayName": "Inference Optimization",
+          "options": [
+            "off",
+            "fast",
+            "big"
+          ],
+          "descr": "Runs a faster AI-optimized build of this tool, with results within normal run-to-run variation. Big also lets larger complexes fit."
+        }
+      ],
+      "categories": [
+        "protein",
+        "antibody",
+        "peptide",
+        "enzyme",
+        "small-molecule",
+        "small-molecule-binding-protein",
+        "nucleic-acid"
+      ],
+      "tags": [
+        "structure-prediction",
+        "protein-protein-docking",
+        "protein-ligand-docking",
+        "binding-affinity"
+      ],
+      "hint": "For file parameters, you can use s3Path values from listJobFiles() to chain jobs without downloading/uploading",
+      "outputTypes": [
+        "pdb"
+      ],
+      "outputs": {
+        "produces": [
+          "pdb",
+          "sequence"
+        ],
+        "columns": [
+          {
+            "name": "ligand_iptm",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_*",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_*",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_*",
+            "type": "number"
+          },
+          {
+            "name": "complex_plddt",
+            "type": "number"
+          },
+          {
+            "name": "pIC50 Binding Affinity",
+            "type": "number"
+          },
+          {
+            "name": "ptm",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_interface",
+            "type": "number"
+          },
+          {
+            "name": "protein_iptm",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_interface",
+            "type": "number"
+          },
+          {
+            "name": "complex_ipde",
+            "type": "number"
+          },
+          {
+            "name": "complex_pde",
+            "type": "number"
+          },
+          {
+            "name": "sequence",
+            "type": "sequence"
+          },
+          {
+            "name": "iptm",
+            "type": "number"
+          },
+          {
+            "name": "filename",
+            "type": "file"
+          },
+          {
+            "name": "pIC50 Binding Affinity (kcal/mol)",
+            "type": "number"
+          },
+          {
+            "name": "Binding Probability",
+            "type": "number"
+          },
+          {
+            "name": "pdb_filepath",
+            "type": "pdb"
+          },
+          {
+            "name": "confidence_score",
+            "type": "number"
+          },
+          {
+            "name": "model",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_interface",
+            "type": "number"
+          }
+        ],
+        "taskType": "structure-prediction",
+        "mainCSV": "metrics.csv"
+      },
+      "exampleJob": {
+        "jobName": "boltz-example",
+        "type": "boltz",
+        "settings": {
+          "inputFormat": "sequence",
+          "sequence": "TRPNHTIYINNLNEKIKKDELKKSLHAIFSRFGQILDILVSRSLK:MRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSDIIAKM",
+          "ligands": [
+            "SAH",
+            "N[C@@H](Cc1ccc(O)cc1)C(=O)O"
+          ],
+          "dna": "GAGAGAGAAGTCAACCAGAGAAACACACCAACCCATTGCACTCCGGG",
+          "rna": "GGGAGAGAAGUCAACCAGAGAAACACACCAACCCAUUGCACUCCGGG",
+          "binderChain": "C",
+          "bonds": [
+            {
+              "atom2Atom": "N",
+              "atom2Idx": "1",
+              "atom1Idx": "32",
+              "atom2Chain": "B",
+              "atom1Atom": "C",
+              "atom1Chain": "A"
+            }
+          ],
+          "pocketRestraints": [
+            {
+              "binderChain": "A",
+              "pocketChain": "B",
+              "pocketContacts": "5 6 7"
+            }
+          ],
+          "modifications": [
+            {
+              "ptmResidue": "PTM",
+              "chain": "A",
+              "ptmPosition": "15"
+            }
+          ],
+          "contactRestraints": [
+            {
+              "res_idxB": 1,
+              "force": false,
+              "chainB": "B",
+              "max_distance_angstrom": 5,
+              "chainA": "A",
+              "res_idxA": 1
+            }
+          ],
+          "templateMapping": [
+            {
+              "templateName": "input.cif",
+              "mappings": [
+                {
+                  "boltzChainID": "A",
+                  "templateChainID": "B"
+                }
+              ]
+            }
+          ],
+          "a3mMapping": [
+            {
+              "chainId": "A",
+              "a3mName": "protein_chain_a.a3m"
+            }
+          ],
+          "msaDatabase": "uniref",
+          "targetChains": "C"
+        }
+      },
+      "exampleJobNote": "Illustrative example built from each parameter's example/default. Inputs are sequence/text, so this is directly runnable via submitJob. Use validateJob to check settings before submitting.",
+      "detail": "Parameters are summarized (descriptions shortened; conditionals, option descriptions and machine-readable constraints left out) and output columns list name/type only. Call getJobSchema(jobType, full=true) for everything, or fields=[\"name\", ...] for full definitions of specific parameters."
+    },
+    "protenix": {
+      "jobType": "protenix",
+      "displayName": "Protenix-v2",
+      "description": "Predict protein/nucleic acid/small molecule complexes. Outperforms AlphaFold3 with major gains on antibody-antigen interfaces.",
+      "parameters": [
+        {
+          "name": "inputFormat",
+          "type": "task",
+          "required": true,
+          "default": "sequence",
+          "displayName": "Input Format",
+          "options": [
+            "sequence",
+            "list",
+            "molecules"
+          ]
+        },
+        {
+          "name": "sequence",
+          "type": "sequence",
+          "required": true,
+          "displayName": "Protein Sequence",
+          "constraintsText": "Required when used. Letters ACDEFGHIKLMNPQRSTVWYX (either case). ':' separates chains. Length at most 2,048 residues. At most 3,400 residues with Big inference optimization. Only used when inputFormat is sequence.",
+          "descr": "Protein sequence (use : to specify chainbreaks for multimers)"
+        },
+        {
+          "name": "molecules",
+          "type": "molecules",
+          "required": true,
+          "displayName": "Molecules",
+          "list": true,
+          "constraintsText": "Required when used. Only used when inputFormat is molecules.",
+          "subfields": [
+            "type",
+            "sequence",
+            "chain"
+          ]
+        },
+        {
+          "name": "proteins",
+          "type": "string",
+          "displayName": "Protein Sequences",
+          "list": true,
+          "constraintsText": "Only used when inputFormat is list.",
+          "descr": "List of protein sequences you want included in your complex"
+        },
+        {
+          "name": "rnas",
+          "type": "string",
+          "displayName": "RNA Sequences",
+          "list": true,
+          "constraintsText": "Only used when inputFormat is one of list, sequence.",
+          "descr": "List of RNA sequences you want included in your complex"
+        },
+        {
+          "name": "dnas",
+          "type": "string",
+          "displayName": "DNA sequences",
+          "list": true,
+          "constraintsText": "Only used when inputFormat is one of list, sequence.",
+          "descr": "List of DNA sequences you want included in your complex"
+        },
+        {
+          "name": "addLigands",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Add ligands to your complex",
+          "descr": "Add small molecule ligands to your structure prediction"
+        },
+        {
+          "name": "ligands",
+          "type": "string",
+          "displayName": "Ligands (CCD or SMILES)",
+          "list": true,
+          "constraintsText": "Only used when inputFormat is one of list, sequence and addLigands is true.",
+          "descr": "Specify your ligands (CCD_XXX for CCD codes or SMILES strings), use : to separate multiple ligands in one structure prediction (ex. CCD_ATP:CCD_MG). <ui>Each n…"
+        },
+        {
+          "name": "numSamples",
+          "type": "number",
+          "default": 5,
+          "displayName": "Number of samples",
+          "constraintsText": "Whole number, at most 100.",
+          "descr": "Number of samples"
+        },
+        {
+          "name": "numSeeds",
+          "type": "number",
+          "default": 1,
+          "displayName": "Number of seeds",
+          "constraintsText": "Whole number from 1 to 25.",
+          "descr": "Run inference for this many consecutive seeds in a single job (MSA computed once). Total predictions = numSeeds x numSamples. Leave at 1 for the default single…"
+        },
+        {
+          "name": "numBatches",
+          "type": "numDesigns",
+          "default": 1,
+          "displayName": "Number of batches",
+          "hidden": true,
+          "constraintsText": "Whole number, at most 1,000.",
+          "descr": "Will submit multiple parallel batches with numSamples designs each"
+        },
+        {
+          "name": "seed",
+          "type": "number",
+          "displayName": "Seed",
+          "constraintsText": "Whole number.",
+          "descr": "Random seed to use with inference"
+        },
+        {
+          "name": "numRecycles",
+          "type": "number",
+          "default": 10,
+          "displayName": "Number of Trunk Recycles",
+          "constraintsText": "Whole number."
+        },
+        {
+          "name": "useTemplate",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Use Templates",
+          "constraintsText": "Only used when model is not protenix_base_constraint_v0.5.0 and model is not protenix_base_default_v0.5.0.",
+          "descr": "Searches PDB"
+        },
+        {
+          "name": "useGuidance",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Training-Free Guidance (TFG)",
+          "descr": "Physics-aware guidance for improved ligand plausibility (chirality, planarity, stereochemistry). Increases compute time. Most beneficial for ligand-containing…"
+        },
+        {
+          "name": "pocketRestraints",
+          "type": "object",
+          "displayName": "Pocket Restraints",
+          "list": true,
+          "subfields": [
+            "binderChain",
+            "pocketChain",
+            "pocketContacts"
+          ]
+        },
+        {
+          "name": "contactRestraints",
+          "type": "object",
+          "displayName": "Contact Restraints",
+          "list": true,
+          "descr": "Restrain a specific residue on chain A to chain B",
+          "subfields": [
+            "chainA",
+            "res_idxA",
+            "chainB",
+            "res_idxB"
+          ]
+        },
+        {
+          "name": "restraintsMinDistance",
+          "type": "number",
+          "displayName": "Restraints Minimum Distance (A)",
+          "descr": "Minimum distance for restraints"
+        },
+        {
+          "name": "restraintsMaxDistance",
+          "type": "number",
+          "displayName": "Restraints Maximum Distance (A)",
+          "descr": "Maximum distance for restraints"
+        },
+        {
+          "name": "bonds",
+          "type": "object",
+          "displayName": "Covalent Bonds",
+          "list": true,
+          "subfields": [
+            "atom1Chain",
+            "atom1Idx",
+            "atom1Atom",
+            "atom2Chain",
+            "atom2Idx",
+            "atom2Atom"
+          ]
+        },
+        {
+          "name": "model",
+          "type": "dropdown",
+          "default": "protenix-v2",
+          "displayName": "Model",
+          "options": [
+            "protenix-v2",
+            "protenix_base_20250630_v1.0.0",
+            "protenix_base_constraint_v0.5.0",
+            "protenix_base_default_v1.0.0",
+            "protenix_base_default_v0.5.0"
+          ],
+          "constraintsText": "One of: protenix-v2, protenix_base_20250630_v1.0.0, protenix_base_constraint_v0.5.0, protenix_base_default_v1.0.0, protenix_base_default_v0.5.0.",
+          "descr": "Select Protenix model. Use constraint model for pocket/contact restraints."
+        },
+        {
+          "name": "runIpsae",
+          "type": "boolean",
+          "default": true,
+          "displayName": "Generate IPSAE metrics",
+          "descr": "Generate IPSAE metrics for protein-protein complex interfaces"
+        },
+        {
+          "name": "pae_cutoff",
+          "type": "number",
+          "default": 10,
+          "displayName": "PAE Cutoff",
+          "constraintsText": "Only used when runIpsae is true.",
+          "descr": "Cutoff for PAE in IPSAE scoring"
+        },
+        {
+          "name": "dist_cutoff",
+          "type": "number",
+          "default": 10,
+          "displayName": "Distance Cutoff",
+          "constraintsText": "Only used when runIpsae is true.",
+          "descr": "Cutoff for distance in IPSAE scoring"
+        },
+        {
+          "name": "ipsaeInterface",
+          "type": "boolean",
+          "default": false,
+          "displayName": "Compute ipSAE at a binder/target interface",
+          "constraintsText": "Only used when runIpsae is true.",
+          "descr": "Used for ipSAE calculation for binders, e.g. antibody heavy and light chains against an antigen. Adds ipSAE_interface (plus pDockQ_interface and pDockQ2_interf…"
+        },
+        {
+          "name": "targetChains",
+          "type": "string",
+          "displayName": "Target Chains",
+          "constraintsText": "Only used when runIpsae is true and ipsaeInterface is true.",
+          "descr": "Comma-separated target chain letters, e.g. C. Chains are lettered A, B, C... in input order (a chain with N copies takes N letters). Every other chain is a bin…"
+        },
+        {
+          "name": "claude_inference_optimization",
+          "type": "dropdown",
+          "default": "off",
+          "displayName": "Inference Optimization",
+          "options": [
+            "off",
+            "fast",
+            "big"
+          ],
+          "descr": "Runs a faster AI-optimized build of this tool, with results within normal run-to-run variation. Big also lets larger complexes fit."
+        },
+        {
+          "name": "msaFile",
+          "type": "file",
+          "displayName": "MSA File (a3m)",
+          "extension": [
+            "a3m"
+          ],
+          "constraintsText": "File type: .a3m.",
+          "descr": "Optional MSA in a3m format. When set, it replaces the generated MSA and the MSA step is skipped. For several protein chains, upload the a3m the MSA tool writes…"
+        },
+        {
+          "name": "a3mFiles",
+          "type": "a3m",
+          "displayName": "Custom A3M Files",
+          "list": true,
+          "extension": [
+            "a3m"
+          ],
+          "constraintsText": "File type: .a3m (one or more files).",
+          "descr": "Upload your own a3m MSAs instead of generating them. The first sequence in each a3m must be exactly the sequence of the protein chain it is for, in uppercase.…"
+        },
+        {
+          "name": "a3mMapping",
+          "type": "object",
+          "displayName": "A3M Chain Mappings",
+          "list": true,
+          "descr": "Optional: which chain each a3m file is for (chain IDs in input order: A, B, C...). Chains you map skip MSA generation; unmapped files are still matched to thei…",
+          "subfields": [
+            "a3mName",
+            "chainId"
+          ]
+        },
+        {
+          "name": "customCcdFiles",
+          "type": "cif",
+          "displayName": "Custom CCD Definitions",
+          "list": true,
+          "extension": [
+            "cif"
+          ],
+          "constraintsText": "File type: .cif (one or more files).",
+          "descr": "For ligands or residues not in the PDB Chemical Component Dictionary, such as a non-canonical amino acid: one chem_comp mmCIF per component. Use its _chem_comp…"
+        }
+      ],
+      "categories": [
+        "protein",
+        "antibody",
+        "peptide",
+        "enzyme",
+        "small-molecule-binding-protein",
+        "nucleic-acid"
+      ],
+      "tags": [
+        "structure-prediction",
+        "protein-protein-docking",
+        "protein-ligand-docking"
+      ],
+      "hint": "For file parameters, you can use s3Path values from listJobFiles() to chain jobs without downloading/uploading",
+      "outputTypes": [
+        "pdb",
+        "cif"
+      ],
+      "outputs": {
+        "produces": [
+          "pdb"
+        ],
+        "columns": [
+          {
+            "name": "ipSAE_AB_max",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_BA",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_BA",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_AB_min",
+            "type": "number"
+          },
+          {
+            "name": "has_clash",
+            "type": "string"
+          },
+          {
+            "name": "iptm",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_AB_min",
+            "type": "number"
+          },
+          {
+            "name": "pdb_filepath",
+            "type": "pdb"
+          },
+          {
+            "name": "gpde",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_AB",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_interface",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_AB_max",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_*",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_AB",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_*",
+            "type": "number"
+          },
+          {
+            "name": "plddt",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_*",
+            "type": "number"
+          },
+          {
+            "name": "ptm",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_interface",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_AB_max",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ2_interface",
+            "type": "number"
+          },
+          {
+            "name": "disorder",
+            "type": "number"
+          },
+          {
+            "name": "filename",
+            "type": "file"
+          },
+          {
+            "name": "ranking_score",
+            "type": "number"
+          },
+          {
+            "name": "ipSAE_AB",
+            "type": "number"
+          },
+          {
+            "name": "num_recycles",
+            "type": "number"
+          },
+          {
+            "name": "pDockQ_BA",
+            "type": "number"
+          }
+        ],
+        "taskType": "structure-prediction",
+        "mainCSV": "metrics.csv"
+      },
+      "exampleJob": {
+        "jobName": "protenix-example",
+        "type": "protenix",
+        "settings": {
+          "inputFormat": "sequence",
+          "sequence": "TRPNHTIYINNLNEKIKKDELKKSLHAIFSRFGQILDILVSRSLK:MRGQAFVIFKEVSSATNALRSMQGFPFYDKPMRIQYAKTDSDIIAKM",
+          "rnas": [
+            "GAGAGAGAAGTCAACCAGAGAAACACACCAACCCATTGCACTCCGGG",
+            "TTGGTGGTATATTACCTGGTACGGGGGAAACTTCGTGGTGGCCGGCCACCTGACA"
+          ],
+          "dnas": [
+            "GAGAGAGAAGTCAACCAGAGAAACACACCAACCCATTGCACTCCGGG",
+            "TTGGTGGTATATTACCTGGTACGGGGGAAACTTCGTGGTGGCCGGCCACCTGACA"
+          ],
+          "ligands": [
+            "CCD_SAH",
+            "N[C@@H](Cc1ccc(O)cc1)C(=O)O"
+          ],
+          "pocketRestraints": [
+            {
+              "binderChain": "A",
+              "pocketChain": "B",
+              "pocketContacts": "5 6 7"
+            }
+          ],
+          "contactRestraints": [
+            {
+              "res_idxB": 1,
+              "chainB": "B",
+              "chainA": "A",
+              "res_idxA": 1
+            }
+          ],
+          "restraintsMinDistance": 0,
+          "restraintsMaxDistance": 5,
+          "bonds": [
+            {
+              "atom2Atom": "N",
+              "atom2Idx": "1",
+              "atom1Idx": "32",
+              "atom2Chain": "B",
+              "atom1Atom": "C",
+              "atom1Chain": "A"
+            }
+          ],
+          "targetChains": "C",
+          "a3mMapping": [
+            {
+              "chainId": "A",
+              "a3mName": "protein_chain_a.a3m"
+            }
+          ]
+        }
+      },
+      "exampleJobNote": "Illustrative example built from each parameter's example/default. Inputs are sequence/text, so this is directly runnable via submitJob. Use validateJob to check settings before submitting.",
+      "detail": "Parameters are summarized (descriptions shortened; conditionals, option descriptions and machine-readable constraints left out) and output columns list name/type only. Call getJobSchema(jobType, full=true) for everything, or fields=[\"name\", ...] for full definitions of specific parameters."
+    }
+  }
+}

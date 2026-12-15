@@ -1,0 +1,13 @@
+{
+  "metadata_eligible": 2460,
+  "stats": {
+    "attempted": 2460,
+    "accepted": 2068,
+    "atom_sequence_mismatch": 366,
+    "numbering_quality": 26
+  },
+  "unique_sequences": 752,
+  "source_archive": "/Users/sasenefrem/Documents/ChatGPT/VHH Designer/data_library/raw/sabdab2/2026-11-22/single_domain_heavy_structures.tar",
+  "gemmi": "0.7.5",
+  "antpack": "0.3.8.6.2"
+}

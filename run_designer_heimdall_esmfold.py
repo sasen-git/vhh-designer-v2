@@ -25,6 +25,7 @@ Extra knobs (via env var):
 from __future__ import annotations
 
 import hashlib
+import json
 import importlib.util
 import os
 import sys
@@ -38,7 +39,23 @@ import esmfold_heimdall as EH  # noqa: E402
 
 MODEL = os.environ.get("HEIMDALL_ESMFOLD_MODEL", "esmfold")
 CACHE_DIR = os.environ.get("HEIMDALL_PDB_CACHE", os.path.join(ROOT, "results", "heimdall_pdb_cache"))
-os.makedirs(CACHE_DIR, exist_ok=True)
+ENV = os.environ.get('HEIMDALL_ENV', 'prod')
+_RESOLVED_VERSIONS = {}
+
+def cache_config():
+    endpoint = EH._base_url(ENV)
+    version = os.environ.get('HEIMDALL_ESMFOLD_VERSION')
+    if not version:
+        key = (MODEL, ENV, endpoint)
+        if key not in _RESOLVED_VERSIONS:
+            _RESOLVED_VERSIONS[key] = EH.resolve_worker_version(f'protein.structure.{MODEL}', ENV)
+        version = _RESOLVED_VERSIONS[key]
+    return {'backend': 'heimdall', 'model': MODEL, 'version': version,
+            'environment': ENV, 'endpoint': endpoint, 'settings': {}, 'seed': None}
+
+def cache_key(sequence):
+    return hashlib.sha256(json.dumps({'sequence': sequence, **cache_config()}, sort_keys=True).encode()).hexdigest()
+
 EH.POLL_INTERVAL_SEC = int(os.environ.get("HEIMDALL_POLL_SEC", EH.POLL_INTERVAL_SEC))
 
 # in-memory {sequence: pdb_text or None}
@@ -56,7 +73,7 @@ def _load_designer():
 
 
 def _cache_path(seq: str) -> str:
-    h = hashlib.sha1(seq.encode()).hexdigest()[:16]
+    h = cache_key(seq)
     return os.path.join(CACHE_DIR, f"{h}.pdb")
 
 
@@ -73,12 +90,12 @@ def prime_cache(sequences: list[str]) -> None:
 
     todo = []
     for s in uniq:
-        if s in _PDB_CACHE:
+        if cache_key(s) in _PDB_CACHE:
             continue
         p = _cache_path(s)
         if os.path.exists(p):
             with open(p) as fh:
-                _PDB_CACHE[s] = fh.read() or None
+                _PDB_CACHE[cache_key(s)] = fh.read() or None
         else:
             todo.append(s)
 
@@ -87,7 +104,7 @@ def prime_cache(sequences: list[str]) -> None:
 
     print(f"[heimdall] folding {len(todo)} sequence(s) via {MODEL} "
           f"({len(uniq) - len(todo)} already cached)...", file=sys.stderr)
-    results = EH.fold(todo, model=MODEL, verbose=True)
+    results = EH.fold(todo, model=MODEL, env=ENV, job_version=cache_config()['version'], verbose=True)
     if not isinstance(results, dict):  # single-input shape guard
         results = {todo[0]: results}
 
@@ -97,16 +114,21 @@ def prime_cache(sequences: list[str]) -> None:
         if not url or (isinstance(res, dict) and "error" in res):
             print(f"[heimdall] no structure for {seq[:24]}...: "
                   f"{res.get('error') if isinstance(res, dict) else res}", file=sys.stderr)
-            _PDB_CACHE[seq] = None
+            _PDB_CACHE[cache_key(seq)] = None
             continue
         try:
             pdb = _download_pdb(url)
-            _PDB_CACHE[seq] = pdb
+            if not any(line.startswith('ATOM  ') for line in pdb.splitlines()):
+                raise ValueError('Downloaded response contains no structure atoms')
+            os.makedirs(CACHE_DIR, exist_ok=True)
+            with open(_cache_path(seq) + '.json', 'w') as provenance:
+                json.dump(cache_config(), provenance, indent=2)
+            _PDB_CACHE[cache_key(seq)] = pdb
             with open(_cache_path(seq), "w") as fh:
                 fh.write(pdb)
         except Exception as e:  # noqa: BLE001
             print(f"[heimdall] PDB download failed for {seq[:24]}...: {e}", file=sys.stderr)
-            _PDB_CACHE[seq] = None
+            _PDB_CACHE[cache_key(seq)] = None
 
 
 def install(designer):
@@ -115,13 +137,17 @@ def install(designer):
     class HeimdallESMFold(designer.ESMFoldPredictor):
         """Same interface as the local predictor; PDBs come from Heimdall."""
 
+        @classmethod
+        def available(cls):
+            return True
+
         def load(self):  # no local model to load
             return True
 
         def fold(self, sequence):
-            if sequence not in _PDB_CACHE:
+            if cache_key(sequence) not in _PDB_CACHE:
                 prime_cache([sequence])  # fallback for anything not pre-primed
-            return _PDB_CACHE.get(sequence)
+            return _PDB_CACHE.get(cache_key(sequence))
 
     designer.ESMFoldPredictor = HeimdallESMFold
 
@@ -137,26 +163,6 @@ def install(designer):
 
     designer.CombinedScorer.score_candidates = score_candidates
 
-    # Focused single-hallmark panels can yield fewer candidates than --n-select.
-    # The stock selector raises in that case, discarding the whole scored panel
-    # (and the _all.csv). Degrade gracefully: retry with a smaller target.
-    _orig_select = designer.select_with_track_quotas
-
-    def select_with_track_quotas(candidates, n_select_total, *a, **k):
-        n = n_select_total
-        last = None
-        while n >= 1:
-            try:
-                return _orig_select(candidates, n, *a, **k)
-            except RuntimeError as e:
-                last = e
-                if n == n_select_total:
-                    print(f"[heimdall] selection can't reach n_select={n_select_total}; "
-                          f"reducing to fit available candidates...", file=sys.stderr)
-                n -= 1
-        raise last
-
-    designer.select_with_track_quotas = select_with_track_quotas
     return designer
 
 

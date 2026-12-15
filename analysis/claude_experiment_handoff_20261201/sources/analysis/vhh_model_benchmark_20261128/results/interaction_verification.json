@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "cases": 5,
+  "case_model_threshold_interactions": 60,
+  "residue_clicks": 620,
+  "molecular_style_checks": 60,
+  "structure_render_calls": 1368,
+  "all_navigation_targets_exist": true,
+  "aligned_downloads_exist": true,
+  "template_entry_points_to_built_report": true,
+  "local_viewer_library_exists": true,
+  "scope": "Entry-page redirect and report assets checked; real 3Dmol PDB parsing, atom selection and molecular styles, with simulated DOM/viewer; actual browser/WebGL rendering not exercised."
+}

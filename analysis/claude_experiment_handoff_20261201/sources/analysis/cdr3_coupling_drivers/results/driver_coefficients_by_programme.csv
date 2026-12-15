@@ -1,0 +1,1827 @@
+variant,programme,predictor,outcome,effect,components,informative_components,pairs
+ancestry_only,Hanke,zone_N1,cdr1_difference,-1.3253719606963965,1675,303,25072
+ancestry_only,Hanke,zone_N1,cdr2_difference,-1.5504412114348523,1675,303,25072
+ancestry_only,Hanke,zone_N2,cdr1_difference,-2.679179733802259,1675,289,25072
+ancestry_only,Hanke,zone_N2,cdr2_difference,-4.082188237999459,1675,289,25072
+ancestry_only,Hanke,zone_N3,cdr1_difference,-2.116122208513715,1675,327,25072
+ancestry_only,Hanke,zone_N3,cdr2_difference,-2.000083238531485,1675,327,25072
+ancestry_only,Hanke,zone_inner N,cdr1_difference,-1.1356797910024305,1675,838,25072
+ancestry_only,Hanke,zone_inner N,cdr2_difference,-2.7547862073042775,1675,838,25072
+ancestry_only,Hanke,zone_inner C,cdr1_difference,0.9816432541732933,1675,726,25072
+ancestry_only,Hanke,zone_inner C,cdr2_difference,-1.0238758179283247,1675,726,25072
+ancestry_only,Hanke,zone_C3,cdr1_difference,-1.2543317561240732,1675,288,25072
+ancestry_only,Hanke,zone_C3,cdr2_difference,-1.9815328082442785,1675,288,25072
+ancestry_only,Hanke,zone_C2,cdr1_difference,-2.8880012553336467,1675,317,25072
+ancestry_only,Hanke,zone_C2,cdr2_difference,-4.344046851248512,1675,317,25072
+ancestry_only,Hanke,zone_C1,cdr1_difference,0.7170865122681507,1675,324,25072
+ancestry_only,Hanke,zone_C1,cdr2_difference,0.5266775157414948,1675,324,25072
+ancestry_only,Hanke,severity,cdr1_difference,-0.18127632813132852,1675,1675,25072
+ancestry_only,Hanke,severity,cdr2_difference,-0.7098982718520875,1675,1675,25072
+ancestry_only,Hanke,abs_charge,cdr1_difference,0.03715649811646832,1675,1009,25072
+ancestry_only,Hanke,abs_charge,cdr2_difference,-0.27974233809030774,1675,1009,25072
+ancestry_only,Hanke,abs_cysteine,cdr1_difference,2.309752275746434,1675,353,25072
+ancestry_only,Hanke,abs_cysteine,cdr2_difference,2.880561837350145,1675,353,25072
+ancestry_only,Hanke,abs_proline,cdr1_difference,-2.113918166924607,1675,403,25072
+ancestry_only,Hanke,abs_proline,cdr2_difference,-0.5109170664166509,1675,403,25072
+ancestry_only,Hanke,abs_glycine,cdr1_difference,0.8822642549993396,1675,598,25072
+ancestry_only,Hanke,abs_glycine,cdr2_difference,0.9793605719007493,1675,598,25072
+ancestry_only,Hanke,abs_aromatic,cdr1_difference,0.011395892952956472,1675,701,25072
+ancestry_only,Hanke,abs_aromatic,cdr2_difference,0.9235895331211331,1675,701,25072
+ancestry_only,Hanke,abs_hydrophobic,cdr1_difference,0.4407691808328962,1675,1136,25072
+ancestry_only,Hanke,abs_hydrophobic,cdr2_difference,0.3081081504634093,1675,1136,25072
+ancestry_only,PRJDB11899,zone_N1,cdr1_difference,-1.3904182874880409,2634,400,8800
+ancestry_only,PRJDB11899,zone_N1,cdr2_difference,-2.3302590238137437,2634,400,8800
+ancestry_only,PRJDB11899,zone_N2,cdr1_difference,2.1067986117990958,2634,386,8800
+ancestry_only,PRJDB11899,zone_N2,cdr2_difference,-1.0767561205530267,2634,386,8800
+ancestry_only,PRJDB11899,zone_N3,cdr1_difference,0.4751940931309418,2634,392,8800
+ancestry_only,PRJDB11899,zone_N3,cdr2_difference,-1.1343670901992118,2634,392,8800
+ancestry_only,PRJDB11899,zone_inner N,cdr1_difference,0.45726967138919206,2634,855,8800
+ancestry_only,PRJDB11899,zone_inner N,cdr2_difference,-1.9218691534825971,2634,855,8800
+ancestry_only,PRJDB11899,zone_inner C,cdr1_difference,0.18174904237325212,2634,1013,8800
+ancestry_only,PRJDB11899,zone_inner C,cdr2_difference,-0.43842781824608223,2634,1013,8800
+ancestry_only,PRJDB11899,zone_C3,cdr1_difference,1.2220960254417685,2634,338,8800
+ancestry_only,PRJDB11899,zone_C3,cdr2_difference,-0.166761046388423,2634,338,8800
+ancestry_only,PRJDB11899,zone_C2,cdr1_difference,2.788645988172495,2634,283,8800
+ancestry_only,PRJDB11899,zone_C2,cdr2_difference,-0.4811407765087262,2634,283,8800
+ancestry_only,PRJDB11899,zone_C1,cdr1_difference,3.6288064134512568,2634,225,8800
+ancestry_only,PRJDB11899,zone_C1,cdr2_difference,4.276118714898745,2634,225,8800
+ancestry_only,PRJDB11899,severity,cdr1_difference,-0.03248821054911537,2634,2634,8800
+ancestry_only,PRJDB11899,severity,cdr2_difference,0.16279819610526527,2634,2634,8800
+ancestry_only,PRJDB11899,abs_charge,cdr1_difference,-0.5163251815641057,2634,1327,8800
+ancestry_only,PRJDB11899,abs_charge,cdr2_difference,-1.403119421109351,2634,1327,8800
+ancestry_only,PRJDB11899,abs_cysteine,cdr1_difference,-1.1260337552957256,2634,317,8800
+ancestry_only,PRJDB11899,abs_cysteine,cdr2_difference,-2.8220535291416717,2634,317,8800
+ancestry_only,PRJDB11899,abs_proline,cdr1_difference,-0.5288959161892668,2634,532,8800
+ancestry_only,PRJDB11899,abs_proline,cdr2_difference,-2.0903799910939482,2634,532,8800
+ancestry_only,PRJDB11899,abs_glycine,cdr1_difference,-0.41121309607973777,2634,666,8800
+ancestry_only,PRJDB11899,abs_glycine,cdr2_difference,-1.9613071276489344,2634,666,8800
+ancestry_only,PRJDB11899,abs_aromatic,cdr1_difference,-1.451299401874274,2634,854,8800
+ancestry_only,PRJDB11899,abs_aromatic,cdr2_difference,-2.1853887227998725,2634,854,8800
+ancestry_only,PRJDB11899,abs_hydrophobic,cdr1_difference,0.05235973330177422,2634,1422,8800
+ancestry_only,PRJDB11899,abs_hydrophobic,cdr2_difference,-0.7469762180543349,2634,1422,8800
+ancestry_only,PRJDB13473,zone_N1,cdr1_difference,3.3993713058892343,490,86,10610
+ancestry_only,PRJDB13473,zone_N1,cdr2_difference,8.283664883331689,490,86,10610
+ancestry_only,PRJDB13473,zone_N2,cdr1_difference,-1.9653438304187523,490,113,10610
+ancestry_only,PRJDB13473,zone_N2,cdr2_difference,-6.042637237604351,490,113,10610
+ancestry_only,PRJDB13473,zone_N3,cdr1_difference,3.8071659829437965,490,103,10610
+ancestry_only,PRJDB13473,zone_N3,cdr2_difference,2.89707894639218,490,103,10610
+ancestry_only,PRJDB13473,zone_inner N,cdr1_difference,-3.237342524088805,490,174,10610
+ancestry_only,PRJDB13473,zone_inner N,cdr2_difference,-2.7469248509258253,490,174,10610
+ancestry_only,PRJDB13473,zone_inner C,cdr1_difference,-1.0555283331182632,490,219,10610
+ancestry_only,PRJDB13473,zone_inner C,cdr2_difference,-0.044036209431808956,490,219,10610
+ancestry_only,PRJDB13473,zone_C3,cdr1_difference,-0.5867740610416281,490,109,10610
+ancestry_only,PRJDB13473,zone_C3,cdr2_difference,-0.21683862323228198,490,109,10610
+ancestry_only,PRJDB13473,zone_C2,cdr1_difference,-9.272699621926728,490,104,10610
+ancestry_only,PRJDB13473,zone_C2,cdr2_difference,-4.108007333718322,490,104,10610
+ancestry_only,PRJDB13473,zone_C1,cdr1_difference,4.370949707443152,490,106,10610
+ancestry_only,PRJDB13473,zone_C1,cdr2_difference,3.731546779469615,490,106,10610
+ancestry_only,PRJDB13473,severity,cdr1_difference,0.4637889315179628,490,490,10610
+ancestry_only,PRJDB13473,severity,cdr2_difference,0.7654490587270252,490,490,10610
+ancestry_only,PRJDB13473,abs_charge,cdr1_difference,-1.4075967103302558,490,256,10610
+ancestry_only,PRJDB13473,abs_charge,cdr2_difference,-2.437183348365082,490,256,10610
+ancestry_only,PRJDB13473,abs_cysteine,cdr1_difference,-3.905404318034007,490,74,10610
+ancestry_only,PRJDB13473,abs_cysteine,cdr2_difference,-4.175706087220318,490,74,10610
+ancestry_only,PRJDB13473,abs_proline,cdr1_difference,-0.7085261204124949,490,106,10610
+ancestry_only,PRJDB13473,abs_proline,cdr2_difference,-3.1188232103899787,490,106,10610
+ancestry_only,PRJDB13473,abs_glycine,cdr1_difference,-1.0697615718903806,490,155,10610
+ancestry_only,PRJDB13473,abs_glycine,cdr2_difference,0.15063679831696206,490,155,10610
+ancestry_only,PRJDB13473,abs_aromatic,cdr1_difference,2.3638880295703806,490,183,10610
+ancestry_only,PRJDB13473,abs_aromatic,cdr2_difference,1.9009241016153462,490,183,10610
+ancestry_only,PRJDB13473,abs_hydrophobic,cdr1_difference,-2.4538118716612174,490,299,10610
+ancestry_only,PRJDB13473,abs_hydrophobic,cdr2_difference,-2.595503672647625,490,299,10610
+ancestry_only,PRJEB25673,zone_N1,cdr1_difference,-2.6314219491025104,510,230,12611
+ancestry_only,PRJEB25673,zone_N1,cdr2_difference,0.8509277286772144,510,230,12611
+ancestry_only,PRJEB25673,zone_N2,cdr1_difference,-3.0494215705615586,510,254,12611
+ancestry_only,PRJEB25673,zone_N2,cdr2_difference,0.7936697615024751,510,254,12611
+ancestry_only,PRJEB25673,zone_N3,cdr1_difference,-1.1511298413511382,510,243,12611
+ancestry_only,PRJEB25673,zone_N3,cdr2_difference,3.1152147768361518,510,243,12611
+ancestry_only,PRJEB25673,zone_inner N,cdr1_difference,-0.1944976573406545,510,332,12611
+ancestry_only,PRJEB25673,zone_inner N,cdr2_difference,3.310556342040383,510,332,12611
+ancestry_only,PRJEB25673,zone_inner C,cdr1_difference,-0.2030805353538284,510,310,12611
+ancestry_only,PRJEB25673,zone_inner C,cdr2_difference,1.178327110761616,510,310,12611
+ancestry_only,PRJEB25673,zone_C3,cdr1_difference,0.5059101143022352,510,230,12611
+ancestry_only,PRJEB25673,zone_C3,cdr2_difference,1.8706105256338372,510,230,12611
+ancestry_only,PRJEB25673,zone_C2,cdr1_difference,-1.2938063534956425,510,253,12611
+ancestry_only,PRJEB25673,zone_C2,cdr2_difference,1.0264102591749569,510,253,12611
+ancestry_only,PRJEB25673,zone_C1,cdr1_difference,-0.6912661697133371,510,266,12611
+ancestry_only,PRJEB25673,zone_C1,cdr2_difference,1.5325226648601407,510,266,12611
+ancestry_only,PRJEB25673,severity,cdr1_difference,0.37940682806660236,510,510,12611
+ancestry_only,PRJEB25673,severity,cdr2_difference,0.24152532602521612,510,510,12611
+ancestry_only,PRJEB25673,abs_charge,cdr1_difference,1.1163634715584703,510,394,12611
+ancestry_only,PRJEB25673,abs_charge,cdr2_difference,-0.021887007175560507,510,394,12611
+ancestry_only,PRJEB25673,abs_cysteine,cdr1_difference,-2.106102680793063,510,222,12611
+ancestry_only,PRJEB25673,abs_cysteine,cdr2_difference,-0.6816331488308544,510,222,12611
+ancestry_only,PRJEB25673,abs_proline,cdr1_difference,-3.0341335252758634,510,253,12611
+ancestry_only,PRJEB25673,abs_proline,cdr2_difference,-2.565552708710079,510,253,12611
+ancestry_only,PRJEB25673,abs_glycine,cdr1_difference,-0.8779887965987706,510,301,12611
+ancestry_only,PRJEB25673,abs_glycine,cdr2_difference,-1.4435952565155528,510,301,12611
+ancestry_only,PRJEB25673,abs_aromatic,cdr1_difference,-0.6926345352439505,510,332,12611
+ancestry_only,PRJEB25673,abs_aromatic,cdr2_difference,1.658428079378966,510,332,12611
+ancestry_only,PRJEB25673,abs_hydrophobic,cdr1_difference,0.10271782927873367,510,419,12611
+ancestry_only,PRJEB25673,abs_hydrophobic,cdr2_difference,-0.021267233059815184,510,419,12611
+ancestry_only,PRJEB7678,zone_N1,cdr1_difference,2.243038310260707,1133,165,3040
+ancestry_only,PRJEB7678,zone_N1,cdr2_difference,-4.813177214177958,1133,165,3040
+ancestry_only,PRJEB7678,zone_N2,cdr1_difference,-0.9403503943455391,1133,140,3040
+ancestry_only,PRJEB7678,zone_N2,cdr2_difference,0.4267395641944935,1133,140,3040
+ancestry_only,PRJEB7678,zone_N3,cdr1_difference,0.5172820160847784,1133,125,3040
+ancestry_only,PRJEB7678,zone_N3,cdr2_difference,-1.4755246173122587,1133,125,3040
+ancestry_only,PRJEB7678,zone_inner N,cdr1_difference,-1.6696287260396296,1133,362,3040
+ancestry_only,PRJEB7678,zone_inner N,cdr2_difference,-2.2321804837988273,1133,362,3040
+ancestry_only,PRJEB7678,zone_inner C,cdr1_difference,-3.9819686610845975,1133,318,3040
+ancestry_only,PRJEB7678,zone_inner C,cdr2_difference,-1.8720753971524644,1133,318,3040
+ancestry_only,PRJEB7678,zone_C3,cdr1_difference,0.21069519736175407,1133,121,3040
+ancestry_only,PRJEB7678,zone_C3,cdr2_difference,2.912579745035797,1133,121,3040
+ancestry_only,PRJEB7678,zone_C2,cdr1_difference,4.658719428789871,1133,127,3040
+ancestry_only,PRJEB7678,zone_C2,cdr2_difference,1.4771387941596648,1133,127,3040
+ancestry_only,PRJEB7678,zone_C1,cdr1_difference,0.02185725818854339,1133,120,3040
+ancestry_only,PRJEB7678,zone_C1,cdr2_difference,0.5071228917758221,1133,120,3040
+ancestry_only,PRJEB7678,severity,cdr1_difference,-0.8107536230346944,1133,1133,3040
+ancestry_only,PRJEB7678,severity,cdr2_difference,-0.23160387259208262,1133,1133,3040
+ancestry_only,PRJEB7678,abs_charge,cdr1_difference,2.366679367468543,1133,474,3040
+ancestry_only,PRJEB7678,abs_charge,cdr2_difference,-1.513784772183804,1133,474,3040
+ancestry_only,PRJEB7678,abs_cysteine,cdr1_difference,-5.6012166808815556,1133,87,3040
+ancestry_only,PRJEB7678,abs_cysteine,cdr2_difference,-5.676698826924626,1133,87,3040
+ancestry_only,PRJEB7678,abs_proline,cdr1_difference,-3.54109496880601,1133,114,3040
+ancestry_only,PRJEB7678,abs_proline,cdr2_difference,-2.9008715747260694,1133,114,3040
+ancestry_only,PRJEB7678,abs_glycine,cdr1_difference,-2.664484288957229,1133,266,3040
+ancestry_only,PRJEB7678,abs_glycine,cdr2_difference,-5.05103379111087,1133,266,3040
+ancestry_only,PRJEB7678,abs_aromatic,cdr1_difference,2.527652091415271,1133,313,3040
+ancestry_only,PRJEB7678,abs_aromatic,cdr2_difference,-2.3843492495361214,1133,313,3040
+ancestry_only,PRJEB7678,abs_hydrophobic,cdr1_difference,-2.5805773268914383,1133,635,3040
+ancestry_only,PRJEB7678,abs_hydrophobic,cdr2_difference,-2.5768101409695703,1133,635,3040
+ancestry_only,PRJNA1066481,zone_N1,cdr1_difference,-2.9079261490790635,844,71,5165
+ancestry_only,PRJNA1066481,zone_N1,cdr2_difference,-0.7213729518076297,844,71,5165
+ancestry_only,PRJNA1066481,zone_N2,cdr1_difference,0.8596198084737724,844,98,5165
+ancestry_only,PRJNA1066481,zone_N2,cdr2_difference,5.538480153918266,844,98,5165
+ancestry_only,PRJNA1066481,zone_N3,cdr1_difference,-0.37488443916261244,844,115,5165
+ancestry_only,PRJNA1066481,zone_N3,cdr2_difference,-10.811396106318888,844,115,5165
+ancestry_only,PRJNA1066481,zone_inner N,cdr1_difference,0.002907560166377361,844,311,5165
+ancestry_only,PRJNA1066481,zone_inner N,cdr2_difference,-3.734869489458626,844,311,5165
+ancestry_only,PRJNA1066481,zone_inner C,cdr1_difference,-3.3742583652313876,844,331,5165
+ancestry_only,PRJNA1066481,zone_inner C,cdr2_difference,-4.067877974125248,844,331,5165
+ancestry_only,PRJNA1066481,zone_C3,cdr1_difference,-5.6538539473244285,844,93,5165
+ancestry_only,PRJNA1066481,zone_C3,cdr2_difference,-6.765978446295934,844,93,5165
+ancestry_only,PRJNA1066481,zone_C2,cdr1_difference,2.709811312319972,844,112,5165
+ancestry_only,PRJNA1066481,zone_C2,cdr2_difference,1.43039610377443,844,112,5165
+ancestry_only,PRJNA1066481,zone_C1,cdr1_difference,6.520160249151719,844,109,5165
+ancestry_only,PRJNA1066481,zone_C1,cdr2_difference,2.846388809019324,844,109,5165
+ancestry_only,PRJNA1066481,severity,cdr1_difference,0.6424210075978688,844,844,5165
+ancestry_only,PRJNA1066481,severity,cdr2_difference,0.41431112629574435,844,844,5165
+ancestry_only,PRJNA1066481,abs_charge,cdr1_difference,-3.6845361242811743,844,373,5165
+ancestry_only,PRJNA1066481,abs_charge,cdr2_difference,-3.619259755667729,844,373,5165
+ancestry_only,PRJNA1066481,abs_cysteine,cdr1_difference,-0.9437292776249775,844,151,5165
+ancestry_only,PRJNA1066481,abs_cysteine,cdr2_difference,-4.811917531255146,844,151,5165
+ancestry_only,PRJNA1066481,abs_proline,cdr1_difference,-6.992172278182266,844,152,5165
+ancestry_only,PRJNA1066481,abs_proline,cdr2_difference,-4.539957588393836,844,152,5165
+ancestry_only,PRJNA1066481,abs_glycine,cdr1_difference,-4.178482020344484,844,251,5165
+ancestry_only,PRJNA1066481,abs_glycine,cdr2_difference,1.1816776070266635,844,251,5165
+ancestry_only,PRJNA1066481,abs_aromatic,cdr1_difference,-7.1477285494068195,844,285,5165
+ancestry_only,PRJNA1066481,abs_aromatic,cdr2_difference,-3.640562022329282,844,285,5165
+ancestry_only,PRJNA1066481,abs_hydrophobic,cdr1_difference,-1.1147494088192023,844,463,5165
+ancestry_only,PRJNA1066481,abs_hydrophobic,cdr2_difference,-0.8268010485701568,844,463,5165
+ancestry_only,PRJNA321369,zone_N1,cdr1_difference,-6.502634370077877,886,75,2763
+ancestry_only,PRJNA321369,zone_N1,cdr2_difference,-4.33748938955647,886,75,2763
+ancestry_only,PRJNA321369,zone_N2,cdr1_difference,-3.959036087623703,886,81,2763
+ancestry_only,PRJNA321369,zone_N2,cdr2_difference,-8.200528358720753,886,81,2763
+ancestry_only,PRJNA321369,zone_N3,cdr1_difference,1.5030462745961255,886,70,2763
+ancestry_only,PRJNA321369,zone_N3,cdr2_difference,-0.29827663291176054,886,70,2763
+ancestry_only,PRJNA321369,zone_inner N,cdr1_difference,-3.4525214207650974,886,250,2763
+ancestry_only,PRJNA321369,zone_inner N,cdr2_difference,-3.671158852550353,886,250,2763
+ancestry_only,PRJNA321369,zone_inner C,cdr1_difference,-2.618975604723578,886,315,2763
+ancestry_only,PRJNA321369,zone_inner C,cdr2_difference,-4.925443288734198,886,315,2763
+ancestry_only,PRJNA321369,zone_C3,cdr1_difference,-5.671401369958614,886,104,2763
+ancestry_only,PRJNA321369,zone_C3,cdr2_difference,-0.10485941578486009,886,104,2763
+ancestry_only,PRJNA321369,zone_C2,cdr1_difference,-6.663345823965618,886,120,2763
+ancestry_only,PRJNA321369,zone_C2,cdr2_difference,-5.174840443536587,886,120,2763
+ancestry_only,PRJNA321369,zone_C1,cdr1_difference,-1.2960864490728863,886,111,2763
+ancestry_only,PRJNA321369,zone_C1,cdr2_difference,-5.6256343173842405,886,111,2763
+ancestry_only,PRJNA321369,severity,cdr1_difference,0.07773864282757288,886,886,2763
+ancestry_only,PRJNA321369,severity,cdr2_difference,-0.6919011163321339,886,886,2763
+ancestry_only,PRJNA321369,abs_charge,cdr1_difference,-0.8062698649553066,886,372,2763
+ancestry_only,PRJNA321369,abs_charge,cdr2_difference,0.8485690687482516,886,372,2763
+ancestry_only,PRJNA321369,abs_cysteine,cdr1_difference,-1.5350755991834697,886,116,2763
+ancestry_only,PRJNA321369,abs_cysteine,cdr2_difference,1.9273996684802899,886,116,2763
+ancestry_only,PRJNA321369,abs_proline,cdr1_difference,-3.0015400751851007,886,123,2763
+ancestry_only,PRJNA321369,abs_proline,cdr2_difference,-0.47634948610510447,886,123,2763
+ancestry_only,PRJNA321369,abs_glycine,cdr1_difference,-0.15781582190235532,886,191,2763
+ancestry_only,PRJNA321369,abs_glycine,cdr2_difference,5.697180306311148,886,191,2763
+ancestry_only,PRJNA321369,abs_aromatic,cdr1_difference,-0.40788897088871656,886,250,2763
+ancestry_only,PRJNA321369,abs_aromatic,cdr2_difference,1.0016514350502042,886,250,2763
+ancestry_only,PRJNA321369,abs_hydrophobic,cdr1_difference,-0.6715441572718265,886,454,2763
+ancestry_only,PRJNA321369,abs_hydrophobic,cdr2_difference,0.6460298925526987,886,454,2763
+ancestry_only,PRJNA642677,zone_N1,cdr1_difference,-1.125864812249524,2422,357,6168
+ancestry_only,PRJNA642677,zone_N1,cdr2_difference,-0.7536582538375329,2422,357,6168
+ancestry_only,PRJNA642677,zone_N2,cdr1_difference,-4.77612864296603,2422,302,6168
+ancestry_only,PRJNA642677,zone_N2,cdr2_difference,-1.3776503935204063,2422,302,6168
+ancestry_only,PRJNA642677,zone_N3,cdr1_difference,-0.3069570114216453,2422,333,6168
+ancestry_only,PRJNA642677,zone_N3,cdr2_difference,-2.7923309047554077,2422,333,6168
+ancestry_only,PRJNA642677,zone_inner N,cdr1_difference,-1.685987437395395,2422,952,6168
+ancestry_only,PRJNA642677,zone_inner N,cdr2_difference,-1.5477925226721836,2422,952,6168
+ancestry_only,PRJNA642677,zone_inner C,cdr1_difference,-0.09160908634361874,2422,791,6168
+ancestry_only,PRJNA642677,zone_inner C,cdr2_difference,-0.6390094196230006,2422,791,6168
+ancestry_only,PRJNA642677,zone_C3,cdr1_difference,-3.4793789133570825,2422,216,6168
+ancestry_only,PRJNA642677,zone_C3,cdr2_difference,-1.077724641932136,2422,216,6168
+ancestry_only,PRJNA642677,zone_C2,cdr1_difference,-1.6606967535609007,2422,251,6168
+ancestry_only,PRJNA642677,zone_C2,cdr2_difference,-1.375412089295807,2422,251,6168
+ancestry_only,PRJNA642677,zone_C1,cdr1_difference,-3.175986623700852,2422,279,6168
+ancestry_only,PRJNA642677,zone_C1,cdr2_difference,-2.825506705566555,2422,279,6168
+ancestry_only,PRJNA642677,severity,cdr1_difference,-0.298412194778757,2422,2422,6168
+ancestry_only,PRJNA642677,severity,cdr2_difference,-0.41968455391259313,2422,2422,6168
+ancestry_only,PRJNA642677,abs_charge,cdr1_difference,0.391782809868323,2422,1184,6168
+ancestry_only,PRJNA642677,abs_charge,cdr2_difference,-0.6803041374159314,2422,1184,6168
+ancestry_only,PRJNA642677,abs_cysteine,cdr1_difference,-0.370380036426704,2422,319,6168
+ancestry_only,PRJNA642677,abs_cysteine,cdr2_difference,1.4835701864791164,2422,319,6168
+ancestry_only,PRJNA642677,abs_proline,cdr1_difference,-1.6612067889109474,2422,588,6168
+ancestry_only,PRJNA642677,abs_proline,cdr2_difference,0.16060542367491104,2422,588,6168
+ancestry_only,PRJNA642677,abs_glycine,cdr1_difference,0.9959531260247355,2422,676,6168
+ancestry_only,PRJNA642677,abs_glycine,cdr2_difference,3.977964565041216,2422,676,6168
+ancestry_only,PRJNA642677,abs_aromatic,cdr1_difference,-1.543552648316693,2422,835,6168
+ancestry_only,PRJNA642677,abs_aromatic,cdr2_difference,0.3866031063191388,2422,835,6168
+ancestry_only,PRJNA642677,abs_hydrophobic,cdr1_difference,0.98386210088972,2422,1526,6168
+ancestry_only,PRJNA642677,abs_hydrophobic,cdr2_difference,-1.5432010429458483,2422,1526,6168
+ancestry_only,PRJNA756264,zone_N1,cdr1_difference,1.9099612535513073,366,53,1974
+ancestry_only,PRJNA756264,zone_N1,cdr2_difference,-0.20395421769482952,366,53,1974
+ancestry_only,PRJNA756264,zone_N2,cdr1_difference,-3.0241506919025047,366,52,1974
+ancestry_only,PRJNA756264,zone_N2,cdr2_difference,-2.71281926423901,366,52,1974
+ancestry_only,PRJNA756264,zone_N3,cdr1_difference,14.088103107655018,366,39,1974
+ancestry_only,PRJNA756264,zone_N3,cdr2_difference,14.595802991664787,366,39,1974
+ancestry_only,PRJNA756264,zone_inner N,cdr1_difference,3.6375907691805,366,64,1974
+ancestry_only,PRJNA756264,zone_inner N,cdr2_difference,4.1919072299561995,366,64,1974
+ancestry_only,PRJNA756264,zone_inner C,cdr1_difference,1.0013914919138365,366,69,1974
+ancestry_only,PRJNA756264,zone_inner C,cdr2_difference,-1.9385642732131738,366,69,1974
+ancestry_only,PRJNA756264,zone_C3,cdr1_difference,-12.10683494739538,366,40,1974
+ancestry_only,PRJNA756264,zone_C3,cdr2_difference,-8.30173240121768,366,40,1974
+ancestry_only,PRJNA756264,zone_C2,cdr1_difference,-6.7886256533143206,366,201,1974
+ancestry_only,PRJNA756264,zone_C2,cdr2_difference,-7.746093364058167,366,201,1974
+ancestry_only,PRJNA756264,zone_C1,cdr1_difference,-5.26920309889278,366,50,1974
+ancestry_only,PRJNA756264,zone_C1,cdr2_difference,-5.336619880658999,366,50,1974
+ancestry_only,PRJNA756264,severity,cdr1_difference,2.3613771616392403,366,366,1974
+ancestry_only,PRJNA756264,severity,cdr2_difference,1.737445783374069,366,366,1974
+ancestry_only,PRJNA756264,abs_charge,cdr1_difference,-3.0852435191072622,366,195,1974
+ancestry_only,PRJNA756264,abs_charge,cdr2_difference,-1.9794568968840844,366,195,1974
+ancestry_only,PRJNA756264,abs_cysteine,cdr1_difference,-17.22158708803473,366,39,1974
+ancestry_only,PRJNA756264,abs_cysteine,cdr2_difference,-14.272701550318118,366,39,1974
+ancestry_only,PRJNA756264,abs_proline,cdr1_difference,-3.2063456635702083,366,34,1974
+ancestry_only,PRJNA756264,abs_proline,cdr2_difference,-5.831239644687723,366,34,1974
+ancestry_only,PRJNA756264,abs_glycine,cdr1_difference,-1.8235368802308107,366,39,1974
+ancestry_only,PRJNA756264,abs_glycine,cdr2_difference,-1.0962493285585764,366,39,1974
+ancestry_only,PRJNA756264,abs_aromatic,cdr1_difference,-2.117985298824198,366,83,1974
+ancestry_only,PRJNA756264,abs_aromatic,cdr2_difference,-1.1823631040321287,366,83,1974
+ancestry_only,PRJNA756264,abs_hydrophobic,cdr1_difference,-1.5585876139390116,366,241,1974
+ancestry_only,PRJNA756264,abs_hydrophobic,cdr2_difference,-1.2222080937993367,366,241,1974
+ancestry_only,PRJNA830746,zone_N1,cdr1_difference,-1.3947831543846672,531,78,1481
+ancestry_only,PRJNA830746,zone_N1,cdr2_difference,-0.07451460070187406,531,78,1481
+ancestry_only,PRJNA830746,zone_N2,cdr1_difference,-5.248497986477749,531,84,1481
+ancestry_only,PRJNA830746,zone_N2,cdr2_difference,-5.065399184119825,531,84,1481
+ancestry_only,PRJNA830746,zone_N3,cdr1_difference,2.674532431091254,531,70,1481
+ancestry_only,PRJNA830746,zone_N3,cdr2_difference,5.516031387031251,531,70,1481
+ancestry_only,PRJNA830746,zone_inner N,cdr1_difference,-2.5513669826552916,531,170,1481
+ancestry_only,PRJNA830746,zone_inner N,cdr2_difference,-1.955729327187485,531,170,1481
+ancestry_only,PRJNA830746,zone_inner C,cdr1_difference,-2.3522581879312825,531,159,1481
+ancestry_only,PRJNA830746,zone_inner C,cdr2_difference,0.28477121219066776,531,159,1481
+ancestry_only,PRJNA830746,zone_C3,cdr1_difference,7.241420280427013,531,60,1481
+ancestry_only,PRJNA830746,zone_C3,cdr2_difference,3.1790751189151867,531,60,1481
+ancestry_only,PRJNA830746,zone_C2,cdr1_difference,-1.1386402697186928,531,98,1481
+ancestry_only,PRJNA830746,zone_C2,cdr2_difference,0.07926097636852325,531,98,1481
+ancestry_only,PRJNA830746,zone_C1,cdr1_difference,-10.261965483120939,531,132,1481
+ancestry_only,PRJNA830746,zone_C1,cdr2_difference,-8.874451258788874,531,132,1481
+ancestry_only,PRJNA830746,severity,cdr1_difference,0.287432914226167,531,531,1481
+ancestry_only,PRJNA830746,severity,cdr2_difference,0.6760428279774039,531,531,1481
+ancestry_only,PRJNA830746,abs_charge,cdr1_difference,-2.8041511267362305,531,265,1481
+ancestry_only,PRJNA830746,abs_charge,cdr2_difference,-5.094932443688934,531,265,1481
+ancestry_only,PRJNA830746,abs_cysteine,cdr1_difference,2.031353806693733,531,56,1481
+ancestry_only,PRJNA830746,abs_cysteine,cdr2_difference,-4.135763322801996,531,56,1481
+ancestry_only,PRJNA830746,abs_proline,cdr1_difference,-8.135648222009117,531,78,1481
+ancestry_only,PRJNA830746,abs_proline,cdr2_difference,-11.138661173150986,531,78,1481
+ancestry_only,PRJNA830746,abs_glycine,cdr1_difference,-2.6408091646008236,531,125,1481
+ancestry_only,PRJNA830746,abs_glycine,cdr2_difference,-6.123019885929327,531,125,1481
+ancestry_only,PRJNA830746,abs_aromatic,cdr1_difference,2.6779935352556867,531,201,1481
+ancestry_only,PRJNA830746,abs_aromatic,cdr2_difference,-2.382705997209551,531,201,1481
+ancestry_only,PRJNA830746,abs_hydrophobic,cdr1_difference,-3.7334667308681513,531,323,1481
+ancestry_only,PRJNA830746,abs_hydrophobic,cdr2_difference,-3.2860586366452473,531,323,1481
+ancestry_only,PRJNA984324,zone_N1,cdr1_difference,2.733274768963618,258,59,748
+ancestry_only,PRJNA984324,zone_N1,cdr2_difference,0.20488255845134756,258,59,748
+ancestry_only,PRJNA984324,zone_N2,cdr1_difference,-1.708295109702937,258,42,748
+ancestry_only,PRJNA984324,zone_N2,cdr2_difference,-3.0776183917968014,258,42,748
+ancestry_only,PRJNA984324,zone_N3,cdr1_difference,1.9152034191860696,258,44,748
+ancestry_only,PRJNA984324,zone_N3,cdr2_difference,1.7533430571589654,258,44,748
+ancestry_only,PRJNA984324,zone_inner N,cdr1_difference,-0.08930385171177671,258,116,748
+ancestry_only,PRJNA984324,zone_inner N,cdr2_difference,0.49568322285615635,258,116,748
+ancestry_only,PRJNA984324,zone_inner C,cdr1_difference,8.936055921911786,258,54,748
+ancestry_only,PRJNA984324,zone_inner C,cdr2_difference,8.053690296604389,258,54,748
+ancestry_only,PRJNA984324,severity,cdr1_difference,-0.3105637191086036,258,258,748
+ancestry_only,PRJNA984324,severity,cdr2_difference,-0.2882518828656741,258,258,748
+ancestry_only,PRJNA984324,abs_charge,cdr1_difference,-0.4449912089039174,258,142,748
+ancestry_only,PRJNA984324,abs_charge,cdr2_difference,1.6437310500301585,258,142,748
+ancestry_only,PRJNA984324,abs_cysteine,cdr1_difference,-1.9477920322996798,258,48,748
+ancestry_only,PRJNA984324,abs_cysteine,cdr2_difference,-1.6329355564660002,258,48,748
+ancestry_only,PRJNA984324,abs_proline,cdr1_difference,-1.014426721803415,258,55,748
+ancestry_only,PRJNA984324,abs_proline,cdr2_difference,-1.7619092807131036,258,55,748
+ancestry_only,PRJNA984324,abs_glycine,cdr1_difference,1.6264395703117212,258,71,748
+ancestry_only,PRJNA984324,abs_glycine,cdr2_difference,-0.39321111275726534,258,71,748
+ancestry_only,PRJNA984324,abs_aromatic,cdr1_difference,-2.598118305535177,258,85,748
+ancestry_only,PRJNA984324,abs_aromatic,cdr2_difference,-5.517641832157773,258,85,748
+ancestry_only,PRJNA984324,abs_hydrophobic,cdr1_difference,-0.1481233037633739,258,163,748
+ancestry_only,PRJNA984324,abs_hydrophobic,cdr2_difference,0.4168439596755811,258,163,748
+ancestry_only,Wang_Zhang,zone_N1,cdr1_difference,-0.18277257571371366,3564,316,5718
+ancestry_only,Wang_Zhang,zone_N1,cdr2_difference,-3.2114169672575716,3564,316,5718
+ancestry_only,Wang_Zhang,zone_N2,cdr1_difference,2.0185669406338334,3564,304,5718
+ancestry_only,Wang_Zhang,zone_N2,cdr2_difference,-2.114989387044878,3564,304,5718
+ancestry_only,Wang_Zhang,zone_N3,cdr1_difference,-0.3788349387701471,3564,320,5718
+ancestry_only,Wang_Zhang,zone_N3,cdr2_difference,-2.3218833191106834,3564,320,5718
+ancestry_only,Wang_Zhang,zone_inner N,cdr1_difference,-0.6879765429490717,3564,976,5718
+ancestry_only,Wang_Zhang,zone_inner N,cdr2_difference,-2.040750817512191,3564,976,5718
+ancestry_only,Wang_Zhang,zone_inner C,cdr1_difference,1.4572065456974046,3564,1028,5718
+ancestry_only,Wang_Zhang,zone_inner C,cdr2_difference,-1.1139198905680379,3564,1028,5718
+ancestry_only,Wang_Zhang,zone_C3,cdr1_difference,-0.719460832539609,3564,285,5718
+ancestry_only,Wang_Zhang,zone_C3,cdr2_difference,-2.0550173359255335,3564,285,5718
+ancestry_only,Wang_Zhang,zone_C2,cdr1_difference,0.4158925365194856,3564,338,5718
+ancestry_only,Wang_Zhang,zone_C2,cdr2_difference,-0.3892981476077073,3564,338,5718
+ancestry_only,Wang_Zhang,zone_C1,cdr1_difference,2.5526036060611776,3564,357,5718
+ancestry_only,Wang_Zhang,zone_C1,cdr2_difference,-0.6451912504316235,3564,357,5718
+ancestry_only,Wang_Zhang,severity,cdr1_difference,0.16892177443579634,3564,3564,5718
+ancestry_only,Wang_Zhang,severity,cdr2_difference,-0.11079420957803218,3564,3564,5718
+ancestry_only,Wang_Zhang,abs_charge,cdr1_difference,-2.2075591550708773,3564,1575,5718
+ancestry_only,Wang_Zhang,abs_charge,cdr2_difference,-1.8706632156089331,3564,1575,5718
+ancestry_only,Wang_Zhang,abs_cysteine,cdr1_difference,-3.9767405534720464,3564,245,5718
+ancestry_only,Wang_Zhang,abs_cysteine,cdr2_difference,-6.969398284084437,3564,245,5718
+ancestry_only,Wang_Zhang,abs_proline,cdr1_difference,-3.4795801890928026,3564,413,5718
+ancestry_only,Wang_Zhang,abs_proline,cdr2_difference,-4.048882996618668,3564,413,5718
+ancestry_only,Wang_Zhang,abs_glycine,cdr1_difference,-3.3645856161405376,3564,759,5718
+ancestry_only,Wang_Zhang,abs_glycine,cdr2_difference,-1.8081020189806223,3564,759,5718
+ancestry_only,Wang_Zhang,abs_aromatic,cdr1_difference,-2.6126335516486137,3564,757,5718
+ancestry_only,Wang_Zhang,abs_aromatic,cdr2_difference,-1.495682481977283,3564,757,5718
+ancestry_only,Wang_Zhang,abs_hydrophobic,cdr1_difference,0.3419728499471253,3564,1646,5718
+ancestry_only,Wang_Zhang,abs_hydrophobic,cdr2_difference,0.7425335911965907,3564,1646,5718
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr1_difference,-1.9914729345480195,1471,168,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr2_difference,-4.4728219427633595,1471,168,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr1_difference,-1.4617050737187165,1471,136,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr2_difference,-0.3289156506977341,1471,136,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr1_difference,-3.7870763443268403,1471,141,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr2_difference,-6.740709146312368,1471,141,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr1_difference,0.8823512932386867,1471,486,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr2_difference,0.985478095127347,1471,486,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr1_difference,0.8322339029394774,1471,533,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr2_difference,0.5091405699804643,1471,533,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr1_difference,-1.8300548637815675,1471,162,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr2_difference,-4.582146502331008,1471,162,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr1_difference,-0.45074422387591034,1471,278,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr2_difference,-2.1246535812234133,1471,278,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr1_difference,3.802124181400806,1471,186,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr2_difference,4.065957930543325,1471,186,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,severity,cdr1_difference,0.07568919545456342,1471,1471,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,severity,cdr2_difference,0.021618056755171026,1471,1471,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr1_difference,-0.3989442218484722,1471,756,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr2_difference,-2.123571427085342,1471,756,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr1_difference,-6.360364680579932,1471,191,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr2_difference,-8.376119644063575,1471,191,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr1_difference,-1.572657900497838,1471,198,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr2_difference,-4.192663015039753,1471,198,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr1_difference,-3.710197925931531,1471,380,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr2_difference,-3.6220981141335664,1471,380,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr1_difference,-1.3017701269932072,1471,465,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr2_difference,-1.6194095787676923,1471,465,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr1_difference,-0.531796975525913,1471,790,4911
+ancestry_only,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr2_difference,-0.8959396175321597,1471,790,4911
+framework_adjusted,Hanke,zone_N1,cdr1_difference,-0.31078938842048454,1675,303,25072
+framework_adjusted,Hanke,zone_N1,cdr2_difference,-0.559773056340571,1675,303,25072
+framework_adjusted,Hanke,zone_N2,cdr1_difference,0.22520449474307705,1675,289,25072
+framework_adjusted,Hanke,zone_N2,cdr2_difference,-1.370260009446472,1675,289,25072
+framework_adjusted,Hanke,zone_N3,cdr1_difference,-1.4251376510713785,1675,327,25072
+framework_adjusted,Hanke,zone_N3,cdr2_difference,-1.309589668028125,1675,327,25072
+framework_adjusted,Hanke,zone_inner N,cdr1_difference,-0.095230678984887,1675,838,25072
+framework_adjusted,Hanke,zone_inner N,cdr2_difference,-1.725506043150811,1675,838,25072
+framework_adjusted,Hanke,zone_inner C,cdr1_difference,1.2062634855855863,1675,726,25072
+framework_adjusted,Hanke,zone_inner C,cdr2_difference,-0.8722545077430794,1675,726,25072
+framework_adjusted,Hanke,zone_C3,cdr1_difference,-0.35808292569993183,1675,288,25072
+framework_adjusted,Hanke,zone_C3,cdr2_difference,-1.2642898384404184,1675,288,25072
+framework_adjusted,Hanke,zone_C2,cdr1_difference,-2.363356062705105,1675,317,25072
+framework_adjusted,Hanke,zone_C2,cdr2_difference,-3.867565776471015,1675,317,25072
+framework_adjusted,Hanke,zone_C1,cdr1_difference,-1.2946734843353471,1675,324,25072
+framework_adjusted,Hanke,zone_C1,cdr2_difference,-1.3211211484196148,1675,324,25072
+framework_adjusted,Hanke,severity,cdr1_difference,0.15844487571781524,1675,1675,25072
+framework_adjusted,Hanke,severity,cdr2_difference,-0.41080536263458045,1675,1675,25072
+framework_adjusted,Hanke,abs_charge,cdr1_difference,0.004285766206754501,1675,1009,25072
+framework_adjusted,Hanke,abs_charge,cdr2_difference,-0.32749303983421174,1675,1009,25072
+framework_adjusted,Hanke,abs_cysteine,cdr1_difference,1.1683520224146613,1675,353,25072
+framework_adjusted,Hanke,abs_cysteine,cdr2_difference,1.8196704191651938,1675,353,25072
+framework_adjusted,Hanke,abs_proline,cdr1_difference,-1.2367036716408377,1675,403,25072
+framework_adjusted,Hanke,abs_proline,cdr2_difference,0.42886586380844227,1675,403,25072
+framework_adjusted,Hanke,abs_glycine,cdr1_difference,0.44267248677883114,1675,598,25072
+framework_adjusted,Hanke,abs_glycine,cdr2_difference,0.692335954742393,1675,598,25072
+framework_adjusted,Hanke,abs_aromatic,cdr1_difference,1.0189150127220103,1675,701,25072
+framework_adjusted,Hanke,abs_aromatic,cdr2_difference,1.9221684624749547,1675,701,25072
+framework_adjusted,Hanke,abs_hydrophobic,cdr1_difference,0.20953744817250589,1675,1136,25072
+framework_adjusted,Hanke,abs_hydrophobic,cdr2_difference,0.1996913324323559,1675,1136,25072
+framework_adjusted,Hanke,framework_difference,cdr1_difference,2.398459825117276,1675,1654,25072
+framework_adjusted,Hanke,framework_difference,cdr2_difference,2.2445296474473095,1675,1654,25072
+framework_adjusted,Hanke,framework_gaps,cdr1_difference,-6.473472868574621,1675,41,25072
+framework_adjusted,Hanke,framework_gaps,cdr2_difference,-1.9525537930463863,1675,41,25072
+framework_adjusted,PRJDB11899,zone_N1,cdr1_difference,-0.7815689898822253,2634,400,8800
+framework_adjusted,PRJDB11899,zone_N1,cdr2_difference,-1.6635024044328763,2634,400,8800
+framework_adjusted,PRJDB11899,zone_N2,cdr1_difference,1.5804282915775978,2634,386,8800
+framework_adjusted,PRJDB11899,zone_N2,cdr2_difference,-1.687723053653761,2634,386,8800
+framework_adjusted,PRJDB11899,zone_N3,cdr1_difference,0.8231264590064056,2634,392,8800
+framework_adjusted,PRJDB11899,zone_N3,cdr2_difference,-0.7146137812958641,2634,392,8800
+framework_adjusted,PRJDB11899,zone_inner N,cdr1_difference,0.2538888339824737,2634,855,8800
+framework_adjusted,PRJDB11899,zone_inner N,cdr2_difference,-2.1750908029673095,2634,855,8800
+framework_adjusted,PRJDB11899,zone_inner C,cdr1_difference,-0.5520756453944515,2634,1013,8800
+framework_adjusted,PRJDB11899,zone_inner C,cdr2_difference,-1.3306320562617304,2634,1013,8800
+framework_adjusted,PRJDB11899,zone_C3,cdr1_difference,0.6643585827259056,2634,338,8800
+framework_adjusted,PRJDB11899,zone_C3,cdr2_difference,-0.8706128625859318,2634,338,8800
+framework_adjusted,PRJDB11899,zone_C2,cdr1_difference,1.8856606531400024,2634,283,8800
+framework_adjusted,PRJDB11899,zone_C2,cdr2_difference,-1.5492467912951198,2634,283,8800
+framework_adjusted,PRJDB11899,zone_C1,cdr1_difference,1.3015947365227845,2634,225,8800
+framework_adjusted,PRJDB11899,zone_C1,cdr2_difference,1.3728186794150083,2634,225,8800
+framework_adjusted,PRJDB11899,severity,cdr1_difference,-0.012726908561800625,2634,2634,8800
+framework_adjusted,PRJDB11899,severity,cdr2_difference,0.1868956041574469,2634,2634,8800
+framework_adjusted,PRJDB11899,abs_charge,cdr1_difference,0.04078163234644366,2634,1327,8800
+framework_adjusted,PRJDB11899,abs_charge,cdr2_difference,-0.7712416104888967,2634,1327,8800
+framework_adjusted,PRJDB11899,abs_cysteine,cdr1_difference,0.10204702818023058,2634,317,8800
+framework_adjusted,PRJDB11899,abs_cysteine,cdr2_difference,-1.245402020685691,2634,317,8800
+framework_adjusted,PRJDB11899,abs_proline,cdr1_difference,0.7151306126841271,2634,532,8800
+framework_adjusted,PRJDB11899,abs_proline,cdr2_difference,-0.5124556424244683,2634,532,8800
+framework_adjusted,PRJDB11899,abs_glycine,cdr1_difference,-0.22322786335174977,2634,666,8800
+framework_adjusted,PRJDB11899,abs_glycine,cdr2_difference,-1.689368414082976,2634,666,8800
+framework_adjusted,PRJDB11899,abs_aromatic,cdr1_difference,-0.9257860871001861,2634,854,8800
+framework_adjusted,PRJDB11899,abs_aromatic,cdr2_difference,-1.487048014816158,2634,854,8800
+framework_adjusted,PRJDB11899,abs_hydrophobic,cdr1_difference,0.25615346338643313,2634,1422,8800
+framework_adjusted,PRJDB11899,abs_hydrophobic,cdr2_difference,-0.5170781278419143,2634,1422,8800
+framework_adjusted,PRJDB11899,framework_difference,cdr1_difference,1.1713369909423517,2634,2546,8800
+framework_adjusted,PRJDB11899,framework_difference,cdr2_difference,1.4646990730108622,2634,2546,8800
+framework_adjusted,PRJDB11899,framework_gaps,cdr1_difference,-3.0291624741928107,2634,50,8800
+framework_adjusted,PRJDB11899,framework_gaps,cdr2_difference,0.07808754625003002,2634,50,8800
+framework_adjusted,PRJDB13473,zone_N1,cdr1_difference,-1.9287586027165162,490,86,10610
+framework_adjusted,PRJDB13473,zone_N1,cdr2_difference,4.48239358209202,490,86,10610
+framework_adjusted,PRJDB13473,zone_N2,cdr1_difference,2.6486970569699837,490,113,10610
+framework_adjusted,PRJDB13473,zone_N2,cdr2_difference,-2.3383682494181794,490,113,10610
+framework_adjusted,PRJDB13473,zone_N3,cdr1_difference,5.531391984797985,490,103,10610
+framework_adjusted,PRJDB13473,zone_N3,cdr2_difference,4.296995655920719,490,103,10610
+framework_adjusted,PRJDB13473,zone_inner N,cdr1_difference,-1.3132304658771288,490,174,10610
+framework_adjusted,PRJDB13473,zone_inner N,cdr2_difference,-1.1031177023817071,490,174,10610
+framework_adjusted,PRJDB13473,zone_inner C,cdr1_difference,-1.5277910450685204,490,219,10610
+framework_adjusted,PRJDB13473,zone_inner C,cdr2_difference,-0.3812239372209881,490,219,10610
+framework_adjusted,PRJDB13473,zone_C3,cdr1_difference,0.5387103175199078,490,109,10610
+framework_adjusted,PRJDB13473,zone_C3,cdr2_difference,0.9403545001357114,490,109,10610
+framework_adjusted,PRJDB13473,zone_C2,cdr1_difference,-5.962843261227552,490,104,10610
+framework_adjusted,PRJDB13473,zone_C2,cdr2_difference,-1.6753004501096949,490,104,10610
+framework_adjusted,PRJDB13473,zone_C1,cdr1_difference,0.8319358466940524,490,106,10610
+framework_adjusted,PRJDB13473,zone_C1,cdr2_difference,0.6716566245537681,490,106,10610
+framework_adjusted,PRJDB13473,severity,cdr1_difference,0.11741598409223593,490,490,10610
+framework_adjusted,PRJDB13473,severity,cdr2_difference,0.5295534544009783,490,490,10610
+framework_adjusted,PRJDB13473,abs_charge,cdr1_difference,0.3051416570307747,490,256,10610
+framework_adjusted,PRJDB13473,abs_charge,cdr2_difference,-1.278415803145591,490,256,10610
+framework_adjusted,PRJDB13473,abs_cysteine,cdr1_difference,-4.042429837477682,490,74,10610
+framework_adjusted,PRJDB13473,abs_cysteine,cdr2_difference,-3.940723769436592,490,74,10610
+framework_adjusted,PRJDB13473,abs_proline,cdr1_difference,0.053081889493897805,490,106,10610
+framework_adjusted,PRJDB13473,abs_proline,cdr2_difference,-2.674823504527783,490,106,10610
+framework_adjusted,PRJDB13473,abs_glycine,cdr1_difference,0.7048813040800023,490,155,10610
+framework_adjusted,PRJDB13473,abs_glycine,cdr2_difference,1.424772543636617,490,155,10610
+framework_adjusted,PRJDB13473,abs_aromatic,cdr1_difference,3.315939902812202,490,183,10610
+framework_adjusted,PRJDB13473,abs_aromatic,cdr2_difference,2.6905867244255295,490,183,10610
+framework_adjusted,PRJDB13473,abs_hydrophobic,cdr1_difference,-1.749225254347839,490,299,10610
+framework_adjusted,PRJDB13473,abs_hydrophobic,cdr2_difference,-1.9261468325434241,490,299,10610
+framework_adjusted,PRJDB13473,framework_difference,cdr1_difference,2.8688743552573346,490,474,10610
+framework_adjusted,PRJDB13473,framework_difference,cdr2_difference,2.2196970454778056,490,474,10610
+framework_adjusted,PRJEB25673,zone_N1,cdr1_difference,-1.955848784649304,510,230,12611
+framework_adjusted,PRJEB25673,zone_N1,cdr2_difference,1.4769179280892664,510,230,12611
+framework_adjusted,PRJEB25673,zone_N2,cdr1_difference,-2.4569817481362115,510,254,12611
+framework_adjusted,PRJEB25673,zone_N2,cdr2_difference,1.3027652279006205,510,254,12611
+framework_adjusted,PRJEB25673,zone_N3,cdr1_difference,-0.751602801249687,510,243,12611
+framework_adjusted,PRJEB25673,zone_N3,cdr2_difference,3.2801772898187966,510,243,12611
+framework_adjusted,PRJEB25673,zone_inner N,cdr1_difference,-0.7136545037096157,510,332,12611
+framework_adjusted,PRJEB25673,zone_inner N,cdr2_difference,2.8470497926677236,510,332,12611
+framework_adjusted,PRJEB25673,zone_inner C,cdr1_difference,0.9447722613478609,510,310,12611
+framework_adjusted,PRJEB25673,zone_inner C,cdr2_difference,2.1099487128612573,510,310,12611
+framework_adjusted,PRJEB25673,zone_C3,cdr1_difference,2.042632619929466,510,230,12611
+framework_adjusted,PRJEB25673,zone_C3,cdr2_difference,2.9521246126842553,510,230,12611
+framework_adjusted,PRJEB25673,zone_C2,cdr1_difference,0.11870301060979366,510,253,12611
+framework_adjusted,PRJEB25673,zone_C2,cdr2_difference,2.0846308529663573,510,253,12611
+framework_adjusted,PRJEB25673,zone_C1,cdr1_difference,-0.011881601307506063,510,266,12611
+framework_adjusted,PRJEB25673,zone_C1,cdr2_difference,1.9672226241936004,510,266,12611
+framework_adjusted,PRJEB25673,severity,cdr1_difference,0.29127777838626806,510,510,12611
+framework_adjusted,PRJEB25673,severity,cdr2_difference,0.16765463926739185,510,510,12611
+framework_adjusted,PRJEB25673,abs_charge,cdr1_difference,1.1479446586070083,510,394,12611
+framework_adjusted,PRJEB25673,abs_charge,cdr2_difference,-0.020376950062311206,510,394,12611
+framework_adjusted,PRJEB25673,abs_cysteine,cdr1_difference,-2.500493876172439,510,222,12611
+framework_adjusted,PRJEB25673,abs_cysteine,cdr2_difference,-1.2352379163973608,510,222,12611
+framework_adjusted,PRJEB25673,abs_proline,cdr1_difference,-1.5205397528996518,510,253,12611
+framework_adjusted,PRJEB25673,abs_proline,cdr2_difference,-1.3424296663250777,510,253,12611
+framework_adjusted,PRJEB25673,abs_glycine,cdr1_difference,-0.3791506517571369,510,301,12611
+framework_adjusted,PRJEB25673,abs_glycine,cdr2_difference,-1.0184382599860997,510,301,12611
+framework_adjusted,PRJEB25673,abs_aromatic,cdr1_difference,-1.0112263652703797,510,332,12611
+framework_adjusted,PRJEB25673,abs_aromatic,cdr2_difference,1.3393653210673724,510,332,12611
+framework_adjusted,PRJEB25673,abs_hydrophobic,cdr1_difference,-0.020896902346673754,510,419,12611
+framework_adjusted,PRJEB25673,abs_hydrophobic,cdr2_difference,-0.07350364645202102,510,419,12611
+framework_adjusted,PRJEB25673,framework_difference,cdr1_difference,2.5793519566044747,510,486,12611
+framework_adjusted,PRJEB25673,framework_difference,cdr2_difference,2.3162500986841748,510,486,12611
+framework_adjusted,PRJEB25673,framework_gaps,cdr1_difference,6.3242618900694465,510,30,12611
+framework_adjusted,PRJEB25673,framework_gaps,cdr2_difference,0.4961378032271272,510,30,12611
+framework_adjusted,PRJEB7678,zone_N1,cdr1_difference,4.481604890374345,1133,165,3040
+framework_adjusted,PRJEB7678,zone_N1,cdr2_difference,-2.394666598761974,1133,165,3040
+framework_adjusted,PRJEB7678,zone_N2,cdr1_difference,-0.18733769176088116,1133,140,3040
+framework_adjusted,PRJEB7678,zone_N2,cdr2_difference,1.375335865227099,1133,140,3040
+framework_adjusted,PRJEB7678,zone_N3,cdr1_difference,4.019353632619913,1133,125,3040
+framework_adjusted,PRJEB7678,zone_N3,cdr2_difference,2.3896110506525337,1133,125,3040
+framework_adjusted,PRJEB7678,zone_inner N,cdr1_difference,0.35918013795533243,1133,362,3040
+framework_adjusted,PRJEB7678,zone_inner N,cdr2_difference,-0.21876451882190928,1133,362,3040
+framework_adjusted,PRJEB7678,zone_inner C,cdr1_difference,-2.786692367148167,1133,318,3040
+framework_adjusted,PRJEB7678,zone_inner C,cdr2_difference,-0.6434102991202325,1133,318,3040
+framework_adjusted,PRJEB7678,zone_C3,cdr1_difference,0.36093349020413606,1133,121,3040
+framework_adjusted,PRJEB7678,zone_C3,cdr2_difference,2.990370052297428,1133,121,3040
+framework_adjusted,PRJEB7678,zone_C2,cdr1_difference,5.135597244154552,1133,127,3040
+framework_adjusted,PRJEB7678,zone_C2,cdr2_difference,1.911004816170657,1133,127,3040
+framework_adjusted,PRJEB7678,zone_C1,cdr1_difference,-0.4977234436853701,1133,120,3040
+framework_adjusted,PRJEB7678,zone_C1,cdr2_difference,0.001442404951693653,1133,120,3040
+framework_adjusted,PRJEB7678,severity,cdr1_difference,-0.6836175199987711,1133,1133,3040
+framework_adjusted,PRJEB7678,severity,cdr2_difference,-0.12086028412342015,1133,1133,3040
+framework_adjusted,PRJEB7678,abs_charge,cdr1_difference,2.35006531462693,1133,474,3040
+framework_adjusted,PRJEB7678,abs_charge,cdr2_difference,-1.4825745494225562,1133,474,3040
+framework_adjusted,PRJEB7678,abs_cysteine,cdr1_difference,-2.5159926297352295,1133,87,3040
+framework_adjusted,PRJEB7678,abs_cysteine,cdr2_difference,-2.1687726367594964,1133,87,3040
+framework_adjusted,PRJEB7678,abs_proline,cdr1_difference,-3.1142564930362484,1133,114,3040
+framework_adjusted,PRJEB7678,abs_proline,cdr2_difference,-2.181117504637597,1133,114,3040
+framework_adjusted,PRJEB7678,abs_glycine,cdr1_difference,-0.9056917594618622,1133,266,3040
+framework_adjusted,PRJEB7678,abs_glycine,cdr2_difference,-3.243337729686558,1133,266,3040
+framework_adjusted,PRJEB7678,abs_aromatic,cdr1_difference,2.956022419930132,1133,313,3040
+framework_adjusted,PRJEB7678,abs_aromatic,cdr2_difference,-1.8846536547891197,1133,313,3040
+framework_adjusted,PRJEB7678,abs_hydrophobic,cdr1_difference,-1.2550733581600315,1133,635,3040
+framework_adjusted,PRJEB7678,abs_hydrophobic,cdr2_difference,-0.9347851247018742,1133,635,3040
+framework_adjusted,PRJEB7678,framework_difference,cdr1_difference,2.359596923407465,1133,1123,3040
+framework_adjusted,PRJEB7678,framework_difference,cdr2_difference,2.6089931516939733,1133,1123,3040
+framework_adjusted,PRJEB7678,framework_gaps,cdr1_difference,-14.605404308645317,1133,31,3040
+framework_adjusted,PRJEB7678,framework_gaps,cdr2_difference,-6.556629625172519,1133,31,3040
+framework_adjusted,PRJNA1066481,zone_N1,cdr1_difference,-3.581464465248257,844,71,5165
+framework_adjusted,PRJNA1066481,zone_N1,cdr2_difference,-0.7707906126080235,844,71,5165
+framework_adjusted,PRJNA1066481,zone_N2,cdr1_difference,-2.3987055435415243,844,98,5165
+framework_adjusted,PRJNA1066481,zone_N2,cdr2_difference,2.989299299561312,844,98,5165
+framework_adjusted,PRJNA1066481,zone_N3,cdr1_difference,5.085189948968337,844,115,5165
+framework_adjusted,PRJNA1066481,zone_N3,cdr2_difference,-4.424362672605237,844,115,5165
+framework_adjusted,PRJNA1066481,zone_inner N,cdr1_difference,1.4137037747857326,844,311,5165
+framework_adjusted,PRJNA1066481,zone_inner N,cdr2_difference,-2.0341023232184616,844,311,5165
+framework_adjusted,PRJNA1066481,zone_inner C,cdr1_difference,-3.685366833753962,844,331,5165
+framework_adjusted,PRJNA1066481,zone_inner C,cdr2_difference,-4.2400220501258685,844,331,5165
+framework_adjusted,PRJNA1066481,zone_C3,cdr1_difference,-2.4577959129887326,844,93,5165
+framework_adjusted,PRJNA1066481,zone_C3,cdr2_difference,-3.112617485004795,844,93,5165
+framework_adjusted,PRJNA1066481,zone_C2,cdr1_difference,-4.127810116166215,844,112,5165
+framework_adjusted,PRJNA1066481,zone_C2,cdr2_difference,-4.986954785301958,844,112,5165
+framework_adjusted,PRJNA1066481,zone_C1,cdr1_difference,2.576646663879701,844,109,5165
+framework_adjusted,PRJNA1066481,zone_C1,cdr2_difference,-0.5296623497188029,844,109,5165
+framework_adjusted,PRJNA1066481,severity,cdr1_difference,-0.2622414084312228,844,844,5165
+framework_adjusted,PRJNA1066481,severity,cdr2_difference,-0.5456847486377089,844,844,5165
+framework_adjusted,PRJNA1066481,abs_charge,cdr1_difference,-0.6164195860055799,844,373,5165
+framework_adjusted,PRJNA1066481,abs_charge,cdr2_difference,-0.43639580286358826,844,373,5165
+framework_adjusted,PRJNA1066481,abs_cysteine,cdr1_difference,5.238783114650837,844,151,5165
+framework_adjusted,PRJNA1066481,abs_cysteine,cdr2_difference,2.310236492118422,844,151,5165
+framework_adjusted,PRJNA1066481,abs_proline,cdr1_difference,-0.5414675594570147,844,152,5165
+framework_adjusted,PRJNA1066481,abs_proline,cdr2_difference,2.4078371534693823,844,152,5165
+framework_adjusted,PRJNA1066481,abs_glycine,cdr1_difference,-1.1156085096989259,844,251,5165
+framework_adjusted,PRJNA1066481,abs_glycine,cdr2_difference,4.5001707551517125,844,251,5165
+framework_adjusted,PRJNA1066481,abs_aromatic,cdr1_difference,-0.9140475213160443,844,285,5165
+framework_adjusted,PRJNA1066481,abs_aromatic,cdr2_difference,2.8714806439029013,844,285,5165
+framework_adjusted,PRJNA1066481,abs_hydrophobic,cdr1_difference,0.189219072487587,844,463,5165
+framework_adjusted,PRJNA1066481,abs_hydrophobic,cdr2_difference,0.7307016645083457,844,463,5165
+framework_adjusted,PRJNA1066481,framework_difference,cdr1_difference,3.3223330034583114,844,747,5165
+framework_adjusted,PRJNA1066481,framework_difference,cdr2_difference,3.339184322468352,844,747,5165
+framework_adjusted,PRJNA1066481,framework_gaps,cdr1_difference,-7.18901291130181,844,23,5165
+framework_adjusted,PRJNA1066481,framework_gaps,cdr2_difference,7.782569117857245,844,23,5165
+framework_adjusted,PRJNA321369,zone_N1,cdr1_difference,-5.395314782088593,886,75,2763
+framework_adjusted,PRJNA321369,zone_N1,cdr2_difference,-1.9673521136629308,886,75,2763
+framework_adjusted,PRJNA321369,zone_N2,cdr1_difference,-2.5784488229788276,886,81,2763
+framework_adjusted,PRJNA321369,zone_N2,cdr2_difference,-5.197313658230719,886,81,2763
+framework_adjusted,PRJNA321369,zone_N3,cdr1_difference,2.0183494044702996,886,70,2763
+framework_adjusted,PRJNA321369,zone_N3,cdr2_difference,0.7172597713429881,886,70,2763
+framework_adjusted,PRJNA321369,zone_inner N,cdr1_difference,-2.413532938152592,886,250,2763
+framework_adjusted,PRJNA321369,zone_inner N,cdr2_difference,-1.4045988146815123,886,250,2763
+framework_adjusted,PRJNA321369,zone_inner C,cdr1_difference,-2.0927069956019833,886,315,2763
+framework_adjusted,PRJNA321369,zone_inner C,cdr2_difference,-3.822239574754838,886,315,2763
+framework_adjusted,PRJNA321369,zone_C3,cdr1_difference,-4.419542607750082,886,104,2763
+framework_adjusted,PRJNA321369,zone_C3,cdr2_difference,2.446236314071088,886,104,2763
+framework_adjusted,PRJNA321369,zone_C2,cdr1_difference,-5.810156029756884,886,120,2763
+framework_adjusted,PRJNA321369,zone_C2,cdr2_difference,-3.360155938100533,886,120,2763
+framework_adjusted,PRJNA321369,zone_C1,cdr1_difference,0.14445082386764962,886,111,2763
+framework_adjusted,PRJNA321369,zone_C1,cdr2_difference,-2.563725063328871,886,111,2763
+framework_adjusted,PRJNA321369,severity,cdr1_difference,0.17323301788619425,886,886,2763
+framework_adjusted,PRJNA321369,severity,cdr2_difference,-0.49703888165813664,886,886,2763
+framework_adjusted,PRJNA321369,abs_charge,cdr1_difference,-0.624105427948243,886,372,2763
+framework_adjusted,PRJNA321369,abs_charge,cdr2_difference,1.1931573066647758,886,372,2763
+framework_adjusted,PRJNA321369,abs_cysteine,cdr1_difference,-0.8248258701879446,886,116,2763
+framework_adjusted,PRJNA321369,abs_cysteine,cdr2_difference,3.446810787069179,886,116,2763
+framework_adjusted,PRJNA321369,abs_proline,cdr1_difference,-0.9768343849267007,886,123,2763
+framework_adjusted,PRJNA321369,abs_proline,cdr2_difference,3.7835729768566857,886,123,2763
+framework_adjusted,PRJNA321369,abs_glycine,cdr1_difference,0.32167352483730227,886,191,2763
+framework_adjusted,PRJNA321369,abs_glycine,cdr2_difference,6.7357095517101335,886,191,2763
+framework_adjusted,PRJNA321369,abs_aromatic,cdr1_difference,-0.8619755903326067,886,250,2763
+framework_adjusted,PRJNA321369,abs_aromatic,cdr2_difference,0.12162006234680507,886,250,2763
+framework_adjusted,PRJNA321369,abs_hydrophobic,cdr1_difference,0.21921355228818606,886,454,2763
+framework_adjusted,PRJNA321369,abs_hydrophobic,cdr2_difference,2.5177103054736456,886,454,2763
+framework_adjusted,PRJNA321369,framework_difference,cdr1_difference,0.9860216428142319,886,886,2763
+framework_adjusted,PRJNA321369,framework_difference,cdr2_difference,2.092822742112384,886,886,2763
+framework_adjusted,PRJNA321369,framework_gaps,cdr1_difference,-1.782938646115281,886,43,2763
+framework_adjusted,PRJNA321369,framework_gaps,cdr2_difference,-5.567474904979163,886,43,2763
+framework_adjusted,PRJNA642677,zone_N1,cdr1_difference,-0.6279794267536881,2422,357,6168
+framework_adjusted,PRJNA642677,zone_N1,cdr2_difference,-0.19226410469109848,2422,357,6168
+framework_adjusted,PRJNA642677,zone_N2,cdr1_difference,-4.679759786733594,2422,302,6168
+framework_adjusted,PRJNA642677,zone_N2,cdr2_difference,-1.2701444594633828,2422,302,6168
+framework_adjusted,PRJNA642677,zone_N3,cdr1_difference,-0.37606172625196294,2422,333,6168
+framework_adjusted,PRJNA642677,zone_N3,cdr2_difference,-2.881239465982329,2422,333,6168
+framework_adjusted,PRJNA642677,zone_inner N,cdr1_difference,-0.9826224516572437,2422,952,6168
+framework_adjusted,PRJNA642677,zone_inner N,cdr2_difference,-0.7509744682201968,2422,952,6168
+framework_adjusted,PRJNA642677,zone_inner C,cdr1_difference,0.9121288918630839,2422,791,6168
+framework_adjusted,PRJNA642677,zone_inner C,cdr2_difference,0.4998509309067871,2422,791,6168
+framework_adjusted,PRJNA642677,zone_C3,cdr1_difference,-2.179136861687407,2422,216,6168
+framework_adjusted,PRJNA642677,zone_C3,cdr2_difference,0.3853164986098304,2422,216,6168
+framework_adjusted,PRJNA642677,zone_C2,cdr1_difference,-0.7381674355250117,2422,251,6168
+framework_adjusted,PRJNA642677,zone_C2,cdr2_difference,-0.342230200102017,2422,251,6168
+framework_adjusted,PRJNA642677,zone_C1,cdr1_difference,-0.5109347957773225,2422,279,6168
+framework_adjusted,PRJNA642677,zone_C1,cdr2_difference,0.17887503459806642,2422,279,6168
+framework_adjusted,PRJNA642677,severity,cdr1_difference,-0.6287870774192946,2422,2422,6168
+framework_adjusted,PRJNA642677,severity,cdr2_difference,-0.7941523510307661,2422,2422,6168
+framework_adjusted,PRJNA642677,abs_charge,cdr1_difference,1.0143950728154418,2422,1184,6168
+framework_adjusted,PRJNA642677,abs_charge,cdr2_difference,0.02593647200824023,2422,1184,6168
+framework_adjusted,PRJNA642677,abs_cysteine,cdr1_difference,1.0433088573367,2422,319,6168
+framework_adjusted,PRJNA642677,abs_cysteine,cdr2_difference,3.073470551650901,2422,319,6168
+framework_adjusted,PRJNA642677,abs_proline,cdr1_difference,-2.08011171751446,2422,588,6168
+framework_adjusted,PRJNA642677,abs_proline,cdr2_difference,-0.31589183719505165,2422,588,6168
+framework_adjusted,PRJNA642677,abs_glycine,cdr1_difference,0.8829615500008632,2422,676,6168
+framework_adjusted,PRJNA642677,abs_glycine,cdr2_difference,3.8489995421722094,2422,676,6168
+framework_adjusted,PRJNA642677,abs_aromatic,cdr1_difference,-1.4952462346160156,2422,835,6168
+framework_adjusted,PRJNA642677,abs_aromatic,cdr2_difference,0.439598209756166,2422,835,6168
+framework_adjusted,PRJNA642677,abs_hydrophobic,cdr1_difference,1.8425224985622262,2422,1526,6168
+framework_adjusted,PRJNA642677,abs_hydrophobic,cdr2_difference,-0.5692659811814723,2422,1526,6168
+framework_adjusted,PRJNA642677,framework_difference,cdr1_difference,2.4634140523590813,2422,2399,6168
+framework_adjusted,PRJNA642677,framework_difference,cdr2_difference,2.784929030641406,2422,2399,6168
+framework_adjusted,PRJNA642677,framework_gaps,cdr1_difference,-5.520234139668047,2422,39,6168
+framework_adjusted,PRJNA642677,framework_gaps,cdr2_difference,-6.935545644501573,2422,39,6168
+framework_adjusted,PRJNA756264,zone_N1,cdr1_difference,-0.3207482667470381,366,53,1974
+framework_adjusted,PRJNA756264,zone_N1,cdr2_difference,-1.8831662867228476,366,53,1974
+framework_adjusted,PRJNA756264,zone_N2,cdr1_difference,-1.4085566216101806,366,52,1974
+framework_adjusted,PRJNA756264,zone_N2,cdr2_difference,-1.5371086497231756,366,52,1974
+framework_adjusted,PRJNA756264,zone_N3,cdr1_difference,4.662874196002427,366,39,1974
+framework_adjusted,PRJNA756264,zone_N3,cdr2_difference,7.455906279901098,366,39,1974
+framework_adjusted,PRJNA756264,zone_inner N,cdr1_difference,-3.4156620793184738,366,64,1974
+framework_adjusted,PRJNA756264,zone_inner N,cdr2_difference,-1.139968717647318,366,64,1974
+framework_adjusted,PRJNA756264,zone_inner C,cdr1_difference,-2.7987637667816108,366,69,1974
+framework_adjusted,PRJNA756264,zone_inner C,cdr2_difference,-4.634111594194677,366,69,1974
+framework_adjusted,PRJNA756264,zone_C3,cdr1_difference,-6.99215753651336,366,40,1974
+framework_adjusted,PRJNA756264,zone_C3,cdr2_difference,-4.431910223204861,366,40,1974
+framework_adjusted,PRJNA756264,zone_C2,cdr1_difference,-5.556124636945535,366,201,1974
+framework_adjusted,PRJNA756264,zone_C2,cdr2_difference,-6.792099189546486,366,201,1974
+framework_adjusted,PRJNA756264,zone_C1,cdr1_difference,-7.198902553072725,366,50,1974
+framework_adjusted,PRJNA756264,zone_C1,cdr2_difference,-6.781259710870903,366,50,1974
+framework_adjusted,PRJNA756264,severity,cdr1_difference,2.083864560567159,366,366,1974
+framework_adjusted,PRJNA756264,severity,cdr2_difference,1.508290724534272,366,366,1974
+framework_adjusted,PRJNA756264,abs_charge,cdr1_difference,-2.420870633172353,366,195,1974
+framework_adjusted,PRJNA756264,abs_charge,cdr2_difference,-1.5078414994391431,366,195,1974
+framework_adjusted,PRJNA756264,abs_cysteine,cdr1_difference,-15.129976216590522,366,39,1974
+framework_adjusted,PRJNA756264,abs_cysteine,cdr2_difference,-12.642643875858107,366,39,1974
+framework_adjusted,PRJNA756264,abs_proline,cdr1_difference,-5.03326349156612,366,34,1974
+framework_adjusted,PRJNA756264,abs_proline,cdr2_difference,-7.255745381835837,366,34,1974
+framework_adjusted,PRJNA756264,abs_glycine,cdr1_difference,-6.675999617335074,366,39,1974
+framework_adjusted,PRJNA756264,abs_glycine,cdr2_difference,-4.7689807148491745,366,39,1974
+framework_adjusted,PRJNA756264,abs_aromatic,cdr1_difference,1.7277983577413591,366,83,1974
+framework_adjusted,PRJNA756264,abs_aromatic,cdr2_difference,1.6951141844956277,366,83,1974
+framework_adjusted,PRJNA756264,abs_hydrophobic,cdr1_difference,-4.588462397524588,366,241,1974
+framework_adjusted,PRJNA756264,abs_hydrophobic,cdr2_difference,-3.4329043431849393,366,241,1974
+framework_adjusted,PRJNA756264,framework_difference,cdr1_difference,5.89879709797347,366,277,1974
+framework_adjusted,PRJNA756264,framework_difference,cdr2_difference,4.470161066185304,366,277,1974
+framework_adjusted,PRJNA830746,zone_N1,cdr1_difference,-1.185398528407384,531,78,1481
+framework_adjusted,PRJNA830746,zone_N1,cdr2_difference,-0.06289689102005988,531,78,1481
+framework_adjusted,PRJNA830746,zone_N2,cdr1_difference,-1.333727478497529,531,84,1481
+framework_adjusted,PRJNA830746,zone_N2,cdr2_difference,-1.8242161219924649,531,84,1481
+framework_adjusted,PRJNA830746,zone_N3,cdr1_difference,-1.1277024414391716,531,70,1481
+framework_adjusted,PRJNA830746,zone_N3,cdr2_difference,2.30986990605174,531,70,1481
+framework_adjusted,PRJNA830746,zone_inner N,cdr1_difference,-2.169454863442361,531,170,1481
+framework_adjusted,PRJNA830746,zone_inner N,cdr2_difference,-1.7109696234232878,531,170,1481
+framework_adjusted,PRJNA830746,zone_inner C,cdr1_difference,-4.719468423757653,531,159,1481
+framework_adjusted,PRJNA830746,zone_inner C,cdr2_difference,-1.8417533634222252,531,159,1481
+framework_adjusted,PRJNA830746,zone_C3,cdr1_difference,-1.5493339405626725,531,60,1481
+framework_adjusted,PRJNA830746,zone_C3,cdr2_difference,-4.4313033226762935,531,60,1481
+framework_adjusted,PRJNA830746,zone_C2,cdr1_difference,0.12343456637943113,531,98,1481
+framework_adjusted,PRJNA830746,zone_C2,cdr2_difference,1.3282852251337431,531,98,1481
+framework_adjusted,PRJNA830746,zone_C1,cdr1_difference,-2.4444542210259046,531,132,1481
+framework_adjusted,PRJNA830746,zone_C1,cdr2_difference,-2.148932442249938,531,132,1481
+framework_adjusted,PRJNA830746,severity,cdr1_difference,-0.06783674147939849,531,531,1481
+framework_adjusted,PRJNA830746,severity,cdr2_difference,0.4224901663394484,531,531,1481
+framework_adjusted,PRJNA830746,abs_charge,cdr1_difference,2.8046591692215923,531,265,1481
+framework_adjusted,PRJNA830746,abs_charge,cdr2_difference,-0.22880460731916866,531,265,1481
+framework_adjusted,PRJNA830746,abs_cysteine,cdr1_difference,5.346126720428949,531,56,1481
+framework_adjusted,PRJNA830746,abs_cysteine,cdr2_difference,-1.4888262808326886,531,56,1481
+framework_adjusted,PRJNA830746,abs_proline,cdr1_difference,-0.04259089288077154,531,78,1481
+framework_adjusted,PRJNA830746,abs_proline,cdr2_difference,-4.303284458427413,531,78,1481
+framework_adjusted,PRJNA830746,abs_glycine,cdr1_difference,3.2014749682831036,531,125,1481
+framework_adjusted,PRJNA830746,abs_glycine,cdr2_difference,-1.0909832116090978,531,125,1481
+framework_adjusted,PRJNA830746,abs_aromatic,cdr1_difference,3.5289671814204664,531,201,1481
+framework_adjusted,PRJNA830746,abs_aromatic,cdr2_difference,-1.6672482495136973,531,201,1481
+framework_adjusted,PRJNA830746,abs_hydrophobic,cdr1_difference,0.030141343883180037,531,323,1481
+framework_adjusted,PRJNA830746,abs_hydrophobic,cdr2_difference,-0.05156362421974235,531,323,1481
+framework_adjusted,PRJNA830746,framework_difference,cdr1_difference,3.101284487009412,531,505,1481
+framework_adjusted,PRJNA830746,framework_difference,cdr2_difference,2.7067559977686675,531,505,1481
+framework_adjusted,PRJNA984324,zone_N1,cdr1_difference,1.1837687523404843,258,59,748
+framework_adjusted,PRJNA984324,zone_N1,cdr2_difference,-2.3625240211285936,258,59,748
+framework_adjusted,PRJNA984324,zone_N2,cdr1_difference,2.3983924919590427,258,42,748
+framework_adjusted,PRJNA984324,zone_N2,cdr2_difference,2.4949525600786577,258,42,748
+framework_adjusted,PRJNA984324,zone_N3,cdr1_difference,2.870067944706648,258,44,748
+framework_adjusted,PRJNA984324,zone_N3,cdr2_difference,2.5398950966813922,258,44,748
+framework_adjusted,PRJNA984324,zone_inner N,cdr1_difference,-0.20215711583286716,258,116,748
+framework_adjusted,PRJNA984324,zone_inner N,cdr2_difference,0.5163836953534089,258,116,748
+framework_adjusted,PRJNA984324,zone_inner C,cdr1_difference,5.064441920106701,258,54,748
+framework_adjusted,PRJNA984324,zone_inner C,cdr2_difference,3.088049272873196,258,54,748
+framework_adjusted,PRJNA984324,severity,cdr1_difference,0.17819402069308873,258,258,748
+framework_adjusted,PRJNA984324,severity,cdr2_difference,0.42355018327889543,258,258,748
+framework_adjusted,PRJNA984324,abs_charge,cdr1_difference,-2.358346752051019,258,142,748
+framework_adjusted,PRJNA984324,abs_charge,cdr2_difference,-0.8132689706677763,258,142,748
+framework_adjusted,PRJNA984324,abs_cysteine,cdr1_difference,-3.0190801104250578,258,48,748
+framework_adjusted,PRJNA984324,abs_cysteine,cdr2_difference,-3.2416714772616086,258,48,748
+framework_adjusted,PRJNA984324,abs_proline,cdr1_difference,-0.5991639559615302,258,55,748
+framework_adjusted,PRJNA984324,abs_proline,cdr2_difference,-1.1655044482724517,258,55,748
+framework_adjusted,PRJNA984324,abs_glycine,cdr1_difference,-0.44554915203686396,258,71,748
+framework_adjusted,PRJNA984324,abs_glycine,cdr2_difference,-2.917592254034282,258,71,748
+framework_adjusted,PRJNA984324,abs_aromatic,cdr1_difference,-0.8677786959664355,258,85,748
+framework_adjusted,PRJNA984324,abs_aromatic,cdr2_difference,-2.9713205687601567,258,85,748
+framework_adjusted,PRJNA984324,abs_hydrophobic,cdr1_difference,0.0004138981164168978,258,163,748
+framework_adjusted,PRJNA984324,abs_hydrophobic,cdr2_difference,0.5653792023461476,258,163,748
+framework_adjusted,PRJNA984324,framework_difference,cdr1_difference,1.5075292441737091,258,219,748
+framework_adjusted,PRJNA984324,framework_difference,cdr2_difference,1.9790455992016196,258,219,748
+framework_adjusted,Wang_Zhang,zone_N1,cdr1_difference,0.8498473207146865,3564,316,5718
+framework_adjusted,Wang_Zhang,zone_N1,cdr2_difference,-2.199326307826217,3564,316,5718
+framework_adjusted,Wang_Zhang,zone_N2,cdr1_difference,1.5251475856640009,3564,304,5718
+framework_adjusted,Wang_Zhang,zone_N2,cdr2_difference,-2.5874584804563177,3564,304,5718
+framework_adjusted,Wang_Zhang,zone_N3,cdr1_difference,-0.47198625258300575,3564,320,5718
+framework_adjusted,Wang_Zhang,zone_N3,cdr2_difference,-2.358790182893287,3564,320,5718
+framework_adjusted,Wang_Zhang,zone_inner N,cdr1_difference,-0.4797166801637498,3564,976,5718
+framework_adjusted,Wang_Zhang,zone_inner N,cdr2_difference,-1.831478964714284,3564,976,5718
+framework_adjusted,Wang_Zhang,zone_inner C,cdr1_difference,0.2734920077793703,3564,1028,5718
+framework_adjusted,Wang_Zhang,zone_inner C,cdr2_difference,-2.2895756003665797,3564,1028,5718
+framework_adjusted,Wang_Zhang,zone_C3,cdr1_difference,-0.4041189100089531,3564,285,5718
+framework_adjusted,Wang_Zhang,zone_C3,cdr2_difference,-1.7809202285325751,3564,285,5718
+framework_adjusted,Wang_Zhang,zone_C2,cdr1_difference,0.12472805014374722,3564,338,5718
+framework_adjusted,Wang_Zhang,zone_C2,cdr2_difference,-0.7283908447061294,3564,338,5718
+framework_adjusted,Wang_Zhang,zone_C1,cdr1_difference,0.42630925292332644,3564,357,5718
+framework_adjusted,Wang_Zhang,zone_C1,cdr2_difference,-2.663328851253514,3564,357,5718
+framework_adjusted,Wang_Zhang,severity,cdr1_difference,0.5786134694986118,3564,3564,5718
+framework_adjusted,Wang_Zhang,severity,cdr2_difference,0.2859573793369638,3564,3564,5718
+framework_adjusted,Wang_Zhang,abs_charge,cdr1_difference,-1.612888944925118,3564,1575,5718
+framework_adjusted,Wang_Zhang,abs_charge,cdr2_difference,-1.3219320500706726,3564,1575,5718
+framework_adjusted,Wang_Zhang,abs_cysteine,cdr1_difference,-0.7241331298171989,3564,245,5718
+framework_adjusted,Wang_Zhang,abs_cysteine,cdr2_difference,-3.7141176010956816,3564,245,5718
+framework_adjusted,Wang_Zhang,abs_proline,cdr1_difference,-1.778596026478175,3564,413,5718
+framework_adjusted,Wang_Zhang,abs_proline,cdr2_difference,-2.3416641095831645,3564,413,5718
+framework_adjusted,Wang_Zhang,abs_glycine,cdr1_difference,-2.5350026352651436,3564,759,5718
+framework_adjusted,Wang_Zhang,abs_glycine,cdr2_difference,-0.955281716752398,3564,759,5718
+framework_adjusted,Wang_Zhang,abs_aromatic,cdr1_difference,-2.799067823354417,3564,757,5718
+framework_adjusted,Wang_Zhang,abs_aromatic,cdr2_difference,-1.7707712447031392,3564,757,5718
+framework_adjusted,Wang_Zhang,abs_hydrophobic,cdr1_difference,0.24031518799043097,3564,1646,5718
+framework_adjusted,Wang_Zhang,abs_hydrophobic,cdr2_difference,0.6916020226442657,3564,1646,5718
+framework_adjusted,Wang_Zhang,framework_difference,cdr1_difference,2.14573968175693,3564,3480,5718
+framework_adjusted,Wang_Zhang,framework_difference,cdr2_difference,2.0776128254083237,3564,3480,5718
+framework_adjusted,Wang_Zhang,framework_gaps,cdr1_difference,-9.647827267693144,3564,53,5718
+framework_adjusted,Wang_Zhang,framework_gaps,cdr2_difference,-2.1911050622528556,3564,53,5718
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr1_difference,0.8154538761316664,1471,168,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr2_difference,-1.1845321853812025,1471,168,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr1_difference,-0.17094586563864334,1471,136,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr2_difference,0.9765111272814486,1471,136,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr1_difference,-1.1310672735491045,1471,141,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr2_difference,-3.598385101217591,1471,141,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr1_difference,0.4336142237740851,1471,486,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr2_difference,0.31830830382117875,1471,486,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr1_difference,0.766443453409593,1471,533,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr2_difference,0.3717190853082616,1471,533,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr1_difference,1.0104835077077536,1471,162,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr2_difference,-1.390960716011799,1471,162,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr1_difference,-0.0012742430823932073,1471,278,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr2_difference,-1.728962330662624,1471,278,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr1_difference,0.8676263886286872,1471,186,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr2_difference,0.3442259833453455,1471,186,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,severity,cdr1_difference,0.10363441033972492,1471,1471,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,severity,cdr2_difference,0.033211802882735855,1471,1471,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr1_difference,0.3578489369411435,1471,756,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr2_difference,-1.1948743824292791,1471,756,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr1_difference,-2.4952529095693787,1471,191,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr2_difference,-3.7775291111088567,1471,191,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr1_difference,-0.7535062480747797,1471,198,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr2_difference,-2.9563637891369825,1471,198,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr1_difference,-2.422571380519302,1471,380,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr2_difference,-2.0390581842633675,1471,380,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr1_difference,-0.19548500910138947,1471,465,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr2_difference,-0.17757704465766103,1471,465,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr1_difference,-1.1457714384751647,1471,790,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr2_difference,-1.5643322282643404,1471,790,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,framework_difference,cdr1_difference,1.5231908873284403,1471,1442,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,framework_difference,cdr2_difference,1.8190960635311726,1471,1442,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,framework_gaps,cdr1_difference,-5.519529778624448,1471,287,4911
+framework_adjusted,https://doi.org/10.5281/zenodo.18679417,framework_gaps,cdr2_difference,-4.132260022403683,1471,287,4911
+same_loop_lengths,Hanke,zone_N1,cdr1_difference,-0.8900864705952871,1629,293,24061
+same_loop_lengths,Hanke,zone_N1,cdr2_difference,-0.6580666307663886,1629,293,24061
+same_loop_lengths,Hanke,zone_N2,cdr1_difference,0.6350487546880919,1629,284,24061
+same_loop_lengths,Hanke,zone_N2,cdr2_difference,-0.9515917541658195,1629,284,24061
+same_loop_lengths,Hanke,zone_N3,cdr1_difference,-0.9979523761774078,1629,317,24061
+same_loop_lengths,Hanke,zone_N3,cdr2_difference,-1.2739735581154747,1629,317,24061
+same_loop_lengths,Hanke,zone_inner N,cdr1_difference,1.041967603244599,1629,814,24061
+same_loop_lengths,Hanke,zone_inner N,cdr2_difference,-0.8581793348091045,1629,814,24061
+same_loop_lengths,Hanke,zone_inner C,cdr1_difference,1.053610501684999,1629,698,24061
+same_loop_lengths,Hanke,zone_inner C,cdr2_difference,-1.2851941189009561,1629,698,24061
+same_loop_lengths,Hanke,zone_C3,cdr1_difference,0.08066181199744568,1629,283,24061
+same_loop_lengths,Hanke,zone_C3,cdr2_difference,-0.19183099051625213,1629,283,24061
+same_loop_lengths,Hanke,zone_C2,cdr1_difference,-2.31243597965592,1629,305,24061
+same_loop_lengths,Hanke,zone_C2,cdr2_difference,-3.1707455438342285,1629,305,24061
+same_loop_lengths,Hanke,zone_C1,cdr1_difference,-0.5464619364664614,1629,311,24061
+same_loop_lengths,Hanke,zone_C1,cdr2_difference,-1.0261531389235563,1629,311,24061
+same_loop_lengths,Hanke,severity,cdr1_difference,0.267042194335605,1629,1629,24061
+same_loop_lengths,Hanke,severity,cdr2_difference,-0.24204614052190215,1629,1629,24061
+same_loop_lengths,Hanke,abs_charge,cdr1_difference,0.014610797144684695,1629,986,24061
+same_loop_lengths,Hanke,abs_charge,cdr2_difference,-0.2070657310189939,1629,986,24061
+same_loop_lengths,Hanke,abs_cysteine,cdr1_difference,0.5725363929299179,1629,338,24061
+same_loop_lengths,Hanke,abs_cysteine,cdr2_difference,0.5614167135950963,1629,338,24061
+same_loop_lengths,Hanke,abs_proline,cdr1_difference,-2.6661369905659043,1629,391,24061
+same_loop_lengths,Hanke,abs_proline,cdr2_difference,0.08431850164479333,1629,391,24061
+same_loop_lengths,Hanke,abs_glycine,cdr1_difference,0.38151558936863084,1629,582,24061
+same_loop_lengths,Hanke,abs_glycine,cdr2_difference,0.6932536216222683,1629,582,24061
+same_loop_lengths,Hanke,abs_aromatic,cdr1_difference,-0.2821403347584104,1629,677,24061
+same_loop_lengths,Hanke,abs_aromatic,cdr2_difference,0.697833263629822,1629,677,24061
+same_loop_lengths,Hanke,abs_hydrophobic,cdr1_difference,-0.16254240076075177,1629,1100,24061
+same_loop_lengths,Hanke,abs_hydrophobic,cdr2_difference,-0.2144831458539234,1629,1100,24061
+same_loop_lengths,Hanke,framework_difference,cdr1_difference,2.183019186493614,1629,1608,24061
+same_loop_lengths,Hanke,framework_difference,cdr2_difference,1.95475088434064,1629,1608,24061
+same_loop_lengths,Hanke,framework_gaps,cdr1_difference,-4.111608859859494,1629,26,24061
+same_loop_lengths,Hanke,framework_gaps,cdr2_difference,-1.7069389222738103,1629,26,24061
+same_loop_lengths,PRJDB11899,zone_N1,cdr1_difference,-1.0326899605558957,2608,393,8643
+same_loop_lengths,PRJDB11899,zone_N1,cdr2_difference,-2.0163371534235104,2608,393,8643
+same_loop_lengths,PRJDB11899,zone_N2,cdr1_difference,1.2170894518514501,2608,379,8643
+same_loop_lengths,PRJDB11899,zone_N2,cdr2_difference,-1.361853025384088,2608,379,8643
+same_loop_lengths,PRJDB11899,zone_N3,cdr1_difference,0.5324511645913093,2608,387,8643
+same_loop_lengths,PRJDB11899,zone_N3,cdr2_difference,-0.9810885758365543,2608,387,8643
+same_loop_lengths,PRJDB11899,zone_inner N,cdr1_difference,0.32436131411267877,2608,847,8643
+same_loop_lengths,PRJDB11899,zone_inner N,cdr2_difference,-2.111706507203374,2608,847,8643
+same_loop_lengths,PRJDB11899,zone_inner C,cdr1_difference,-0.7282965877013574,2608,994,8643
+same_loop_lengths,PRJDB11899,zone_inner C,cdr2_difference,-1.4589990460729703,2608,994,8643
+same_loop_lengths,PRJDB11899,zone_C3,cdr1_difference,0.5191558537419241,2608,333,8643
+same_loop_lengths,PRJDB11899,zone_C3,cdr2_difference,-0.6173588564345048,2608,333,8643
+same_loop_lengths,PRJDB11899,zone_C2,cdr1_difference,2.1753344632759655,2608,280,8643
+same_loop_lengths,PRJDB11899,zone_C2,cdr2_difference,-1.3782002202774597,2608,280,8643
+same_loop_lengths,PRJDB11899,zone_C1,cdr1_difference,1.4773919905249844,2608,221,8643
+same_loop_lengths,PRJDB11899,zone_C1,cdr2_difference,1.8346545830872456,2608,221,8643
+same_loop_lengths,PRJDB11899,severity,cdr1_difference,0.07071166587285463,2608,2608,8643
+same_loop_lengths,PRJDB11899,severity,cdr2_difference,0.17344548881917152,2608,2608,8643
+same_loop_lengths,PRJDB11899,abs_charge,cdr1_difference,-0.1993088487501904,2608,1312,8643
+same_loop_lengths,PRJDB11899,abs_charge,cdr2_difference,-0.7217770866712552,2608,1312,8643
+same_loop_lengths,PRJDB11899,abs_cysteine,cdr1_difference,-0.2459891549474243,2608,311,8643
+same_loop_lengths,PRJDB11899,abs_cysteine,cdr2_difference,-1.1515385844100676,2608,311,8643
+same_loop_lengths,PRJDB11899,abs_proline,cdr1_difference,0.2397800851845999,2608,525,8643
+same_loop_lengths,PRJDB11899,abs_proline,cdr2_difference,-0.6080745501419734,2608,525,8643
+same_loop_lengths,PRJDB11899,abs_glycine,cdr1_difference,-0.45458329138591447,2608,654,8643
+same_loop_lengths,PRJDB11899,abs_glycine,cdr2_difference,-1.5708486680257072,2608,654,8643
+same_loop_lengths,PRJDB11899,abs_aromatic,cdr1_difference,-1.2326256322426474,2608,839,8643
+same_loop_lengths,PRJDB11899,abs_aromatic,cdr2_difference,-1.6018394493422912,2608,839,8643
+same_loop_lengths,PRJDB11899,abs_hydrophobic,cdr1_difference,0.23764782296725126,2608,1406,8643
+same_loop_lengths,PRJDB11899,abs_hydrophobic,cdr2_difference,-0.43096096976978876,2608,1406,8643
+same_loop_lengths,PRJDB11899,framework_difference,cdr1_difference,1.1245021745015786,2608,2518,8643
+same_loop_lengths,PRJDB11899,framework_difference,cdr2_difference,1.3305890732554633,2608,2518,8643
+same_loop_lengths,PRJDB11899,framework_gaps,cdr1_difference,-1.31626725672512,2608,32,8643
+same_loop_lengths,PRJDB11899,framework_gaps,cdr2_difference,-1.1165295864609248,2608,32,8643
+same_loop_lengths,PRJDB13473,zone_N1,cdr1_difference,-0.23256535082009758,474,83,10296
+same_loop_lengths,PRJDB13473,zone_N1,cdr2_difference,5.312590005843562,474,83,10296
+same_loop_lengths,PRJDB13473,zone_N2,cdr1_difference,2.2352454074658175,474,111,10296
+same_loop_lengths,PRJDB13473,zone_N2,cdr2_difference,-2.8251503211275306,474,111,10296
+same_loop_lengths,PRJDB13473,zone_N3,cdr1_difference,3.316477489053585,474,97,10296
+same_loop_lengths,PRJDB13473,zone_N3,cdr2_difference,2.4210141909468814,474,97,10296
+same_loop_lengths,PRJDB13473,zone_inner N,cdr1_difference,-1.172366516277516,474,169,10296
+same_loop_lengths,PRJDB13473,zone_inner N,cdr2_difference,-1.681813126071861,474,169,10296
+same_loop_lengths,PRJDB13473,zone_inner C,cdr1_difference,-1.765861946010359,474,216,10296
+same_loop_lengths,PRJDB13473,zone_inner C,cdr2_difference,-0.4274313621228923,474,216,10296
+same_loop_lengths,PRJDB13473,zone_C3,cdr1_difference,0.4101545384941831,474,103,10296
+same_loop_lengths,PRJDB13473,zone_C3,cdr2_difference,0.21470503532778418,474,103,10296
+same_loop_lengths,PRJDB13473,zone_C2,cdr1_difference,-4.634687362951013,474,101,10296
+same_loop_lengths,PRJDB13473,zone_C2,cdr2_difference,-2.031022965354263,474,101,10296
+same_loop_lengths,PRJDB13473,zone_C1,cdr1_difference,1.682663641610689,474,100,10296
+same_loop_lengths,PRJDB13473,zone_C1,cdr2_difference,1.1552213792736512,474,100,10296
+same_loop_lengths,PRJDB13473,severity,cdr1_difference,0.15458958557776525,474,474,10296
+same_loop_lengths,PRJDB13473,severity,cdr2_difference,0.5475476355874996,474,474,10296
+same_loop_lengths,PRJDB13473,abs_charge,cdr1_difference,0.3292071848942347,474,250,10296
+same_loop_lengths,PRJDB13473,abs_charge,cdr2_difference,-0.4173218885557016,474,250,10296
+same_loop_lengths,PRJDB13473,abs_cysteine,cdr1_difference,-3.0195174967009724,474,73,10296
+same_loop_lengths,PRJDB13473,abs_cysteine,cdr2_difference,-2.9800470369243515,474,73,10296
+same_loop_lengths,PRJDB13473,abs_proline,cdr1_difference,-0.954365375981306,474,99,10296
+same_loop_lengths,PRJDB13473,abs_proline,cdr2_difference,-4.793697485829195,474,99,10296
+same_loop_lengths,PRJDB13473,abs_glycine,cdr1_difference,0.5353024318020154,474,150,10296
+same_loop_lengths,PRJDB13473,abs_glycine,cdr2_difference,1.0084453759755068,474,150,10296
+same_loop_lengths,PRJDB13473,abs_aromatic,cdr1_difference,1.4158205648202773,474,175,10296
+same_loop_lengths,PRJDB13473,abs_aromatic,cdr2_difference,1.6039560799075507,474,175,10296
+same_loop_lengths,PRJDB13473,abs_hydrophobic,cdr1_difference,-0.8398214333707025,474,291,10296
+same_loop_lengths,PRJDB13473,abs_hydrophobic,cdr2_difference,-1.3068105204197085,474,291,10296
+same_loop_lengths,PRJDB13473,framework_difference,cdr1_difference,2.736002226399725,474,458,10296
+same_loop_lengths,PRJDB13473,framework_difference,cdr2_difference,2.049492793051494,474,458,10296
+same_loop_lengths,PRJEB25673,zone_N1,cdr1_difference,-2.0922581938106037,510,229,12468
+same_loop_lengths,PRJEB25673,zone_N1,cdr2_difference,1.4897652785048299,510,229,12468
+same_loop_lengths,PRJEB25673,zone_N2,cdr1_difference,-2.428630738253305,510,254,12468
+same_loop_lengths,PRJEB25673,zone_N2,cdr2_difference,1.1656679343405218,510,254,12468
+same_loop_lengths,PRJEB25673,zone_N3,cdr1_difference,-0.8229662470624305,510,243,12468
+same_loop_lengths,PRJEB25673,zone_N3,cdr2_difference,3.204331062454524,510,243,12468
+same_loop_lengths,PRJEB25673,zone_inner N,cdr1_difference,-0.7135638599182405,510,332,12468
+same_loop_lengths,PRJEB25673,zone_inner N,cdr2_difference,2.8378598235036585,510,332,12468
+same_loop_lengths,PRJEB25673,zone_inner C,cdr1_difference,0.8958683795192091,510,310,12468
+same_loop_lengths,PRJEB25673,zone_inner C,cdr2_difference,2.045137891080421,510,310,12468
+same_loop_lengths,PRJEB25673,zone_C3,cdr1_difference,1.9516576950324493,510,230,12468
+same_loop_lengths,PRJEB25673,zone_C3,cdr2_difference,2.872555859977243,510,230,12468
+same_loop_lengths,PRJEB25673,zone_C2,cdr1_difference,0.07082480481050626,510,253,12468
+same_loop_lengths,PRJEB25673,zone_C2,cdr2_difference,2.0446780691731408,510,253,12468
+same_loop_lengths,PRJEB25673,zone_C1,cdr1_difference,-0.018978742322497497,510,266,12468
+same_loop_lengths,PRJEB25673,zone_C1,cdr2_difference,1.9971261376155016,510,266,12468
+same_loop_lengths,PRJEB25673,severity,cdr1_difference,0.2888176944565639,510,510,12468
+same_loop_lengths,PRJEB25673,severity,cdr2_difference,0.1781672068009605,510,510,12468
+same_loop_lengths,PRJEB25673,abs_charge,cdr1_difference,1.100957991214332,510,394,12468
+same_loop_lengths,PRJEB25673,abs_charge,cdr2_difference,-0.05398732507195844,510,394,12468
+same_loop_lengths,PRJEB25673,abs_cysteine,cdr1_difference,-2.5396652270262883,510,222,12468
+same_loop_lengths,PRJEB25673,abs_cysteine,cdr2_difference,-1.268643092926974,510,222,12468
+same_loop_lengths,PRJEB25673,abs_proline,cdr1_difference,-1.6191499502617943,510,253,12468
+same_loop_lengths,PRJEB25673,abs_proline,cdr2_difference,-1.523298208358087,510,253,12468
+same_loop_lengths,PRJEB25673,abs_glycine,cdr1_difference,-0.37314047818428603,510,301,12468
+same_loop_lengths,PRJEB25673,abs_glycine,cdr2_difference,-0.989909193281942,510,301,12468
+same_loop_lengths,PRJEB25673,abs_aromatic,cdr1_difference,-0.9913001437977137,510,332,12468
+same_loop_lengths,PRJEB25673,abs_aromatic,cdr2_difference,1.3558861223128453,510,332,12468
+same_loop_lengths,PRJEB25673,abs_hydrophobic,cdr1_difference,-0.00871097610141485,510,418,12468
+same_loop_lengths,PRJEB25673,abs_hydrophobic,cdr2_difference,-0.1028750878423867,510,418,12468
+same_loop_lengths,PRJEB25673,framework_difference,cdr1_difference,2.482629665553636,510,486,12468
+same_loop_lengths,PRJEB25673,framework_difference,cdr2_difference,2.1147001868937916,510,486,12468
+same_loop_lengths,PRJEB25673,framework_gaps,cdr1_difference,6.6838078012875926,510,26,12468
+same_loop_lengths,PRJEB25673,framework_gaps,cdr2_difference,1.604486403659193,510,26,12468
+same_loop_lengths,PRJEB7678,zone_N1,cdr1_difference,3.91339278265421,954,135,2356
+same_loop_lengths,PRJEB7678,zone_N1,cdr2_difference,-2.6867585850424907,954,135,2356
+same_loop_lengths,PRJEB7678,zone_N2,cdr1_difference,1.0318667284376106,954,111,2356
+same_loop_lengths,PRJEB7678,zone_N2,cdr2_difference,0.3131852051536626,954,111,2356
+same_loop_lengths,PRJEB7678,zone_N3,cdr1_difference,4.553697676119799,954,107,2356
+same_loop_lengths,PRJEB7678,zone_N3,cdr2_difference,4.279881286917331,954,107,2356
+same_loop_lengths,PRJEB7678,zone_inner N,cdr1_difference,0.6301338960469305,954,303,2356
+same_loop_lengths,PRJEB7678,zone_inner N,cdr2_difference,-1.2546609684551537,954,303,2356
+same_loop_lengths,PRJEB7678,zone_inner C,cdr1_difference,-2.3827015816264447,954,264,2356
+same_loop_lengths,PRJEB7678,zone_inner C,cdr2_difference,-2.0931796671542973,954,264,2356
+same_loop_lengths,PRJEB7678,zone_C3,cdr1_difference,1.3509908519368812,954,105,2356
+same_loop_lengths,PRJEB7678,zone_C3,cdr2_difference,2.59016728905241,954,105,2356
+same_loop_lengths,PRJEB7678,zone_C2,cdr1_difference,6.9006762050914405,954,101,2356
+same_loop_lengths,PRJEB7678,zone_C2,cdr2_difference,3.2950214927627783,954,101,2356
+same_loop_lengths,PRJEB7678,zone_C1,cdr1_difference,-0.14696556470285735,954,96,2356
+same_loop_lengths,PRJEB7678,zone_C1,cdr2_difference,-0.5030672325498957,954,96,2356
+same_loop_lengths,PRJEB7678,severity,cdr1_difference,-0.5453140597481018,954,954,2356
+same_loop_lengths,PRJEB7678,severity,cdr2_difference,-0.0450417576951547,954,954,2356
+same_loop_lengths,PRJEB7678,abs_charge,cdr1_difference,2.70406663361644,954,400,2356
+same_loop_lengths,PRJEB7678,abs_charge,cdr2_difference,-2.592739637538274,954,400,2356
+same_loop_lengths,PRJEB7678,abs_cysteine,cdr1_difference,0.6073792233392147,954,81,2356
+same_loop_lengths,PRJEB7678,abs_cysteine,cdr2_difference,-1.5877320664155234,954,81,2356
+same_loop_lengths,PRJEB7678,abs_proline,cdr1_difference,-2.850513617902466,954,95,2356
+same_loop_lengths,PRJEB7678,abs_proline,cdr2_difference,-2.6072640335375716,954,95,2356
+same_loop_lengths,PRJEB7678,abs_glycine,cdr1_difference,-1.9136167481552497,954,224,2356
+same_loop_lengths,PRJEB7678,abs_glycine,cdr2_difference,-3.1063714209051514,954,224,2356
+same_loop_lengths,PRJEB7678,abs_aromatic,cdr1_difference,2.520622820322936,954,264,2356
+same_loop_lengths,PRJEB7678,abs_aromatic,cdr2_difference,-2.298356693301244,954,264,2356
+same_loop_lengths,PRJEB7678,abs_hydrophobic,cdr1_difference,-1.2803251468830688,954,534,2356
+same_loop_lengths,PRJEB7678,abs_hydrophobic,cdr2_difference,-0.612492175370609,954,534,2356
+same_loop_lengths,PRJEB7678,framework_difference,cdr1_difference,2.6036416098375272,954,944,2356
+same_loop_lengths,PRJEB7678,framework_difference,cdr2_difference,2.7135578930822466,954,944,2356
+same_loop_lengths,PRJNA1066481,zone_N1,cdr1_difference,-0.23374563454899094,730,63,4776
+same_loop_lengths,PRJNA1066481,zone_N1,cdr2_difference,-2.089913821757796,730,63,4776
+same_loop_lengths,PRJNA1066481,zone_N2,cdr1_difference,2.0784158677340523,730,84,4776
+same_loop_lengths,PRJNA1066481,zone_N2,cdr2_difference,3.05078497967749,730,84,4776
+same_loop_lengths,PRJNA1066481,zone_N3,cdr1_difference,5.99546213248802,730,103,4776
+same_loop_lengths,PRJNA1066481,zone_N3,cdr2_difference,-2.2068847338920694,730,103,4776
+same_loop_lengths,PRJNA1066481,zone_inner N,cdr1_difference,0.7125701749004434,730,275,4776
+same_loop_lengths,PRJNA1066481,zone_inner N,cdr2_difference,-2.928206220106266,730,275,4776
+same_loop_lengths,PRJNA1066481,zone_inner C,cdr1_difference,-1.4406362871810563,730,289,4776
+same_loop_lengths,PRJNA1066481,zone_inner C,cdr2_difference,-2.3958230007166357,730,289,4776
+same_loop_lengths,PRJNA1066481,zone_C3,cdr1_difference,0.29219553869546555,730,86,4776
+same_loop_lengths,PRJNA1066481,zone_C3,cdr2_difference,-2.031230744214553,730,86,4776
+same_loop_lengths,PRJNA1066481,zone_C2,cdr1_difference,1.5756900373636407,730,100,4776
+same_loop_lengths,PRJNA1066481,zone_C2,cdr2_difference,-1.1411565499251946,730,100,4776
+same_loop_lengths,PRJNA1066481,zone_C1,cdr1_difference,-2.270386388303938,730,96,4776
+same_loop_lengths,PRJNA1066481,zone_C1,cdr2_difference,0.9296838058421235,730,96,4776
+same_loop_lengths,PRJNA1066481,severity,cdr1_difference,0.09635852532561757,730,730,4776
+same_loop_lengths,PRJNA1066481,severity,cdr2_difference,0.06178861512855622,730,730,4776
+same_loop_lengths,PRJNA1066481,abs_charge,cdr1_difference,-0.3135706209244967,730,332,4776
+same_loop_lengths,PRJNA1066481,abs_charge,cdr2_difference,-0.6094510154794502,730,332,4776
+same_loop_lengths,PRJNA1066481,abs_cysteine,cdr1_difference,4.431511200090724,730,137,4776
+same_loop_lengths,PRJNA1066481,abs_cysteine,cdr2_difference,-1.4847412939144695,730,137,4776
+same_loop_lengths,PRJNA1066481,abs_proline,cdr1_difference,1.9362192954650534,730,142,4776
+same_loop_lengths,PRJNA1066481,abs_proline,cdr2_difference,1.6194682859376022,730,142,4776
+same_loop_lengths,PRJNA1066481,abs_glycine,cdr1_difference,-0.8020157059472344,730,226,4776
+same_loop_lengths,PRJNA1066481,abs_glycine,cdr2_difference,2.159924404253693,730,226,4776
+same_loop_lengths,PRJNA1066481,abs_aromatic,cdr1_difference,-2.3202339268489665,730,248,4776
+same_loop_lengths,PRJNA1066481,abs_aromatic,cdr2_difference,0.8275127503909677,730,248,4776
+same_loop_lengths,PRJNA1066481,abs_hydrophobic,cdr1_difference,0.41212741410367865,730,398,4776
+same_loop_lengths,PRJNA1066481,abs_hydrophobic,cdr2_difference,-1.0099311767317434,730,398,4776
+same_loop_lengths,PRJNA1066481,framework_difference,cdr1_difference,3.011690252066592,730,631,4776
+same_loop_lengths,PRJNA1066481,framework_difference,cdr2_difference,2.641718655629934,730,631,4776
+same_loop_lengths,PRJNA321369,zone_N1,cdr1_difference,-0.2302196138844049,446,37,1261
+same_loop_lengths,PRJNA321369,zone_N1,cdr2_difference,-5.7009855427875955,446,37,1261
+same_loop_lengths,PRJNA321369,zone_N2,cdr1_difference,9.01731022153683,446,37,1261
+same_loop_lengths,PRJNA321369,zone_N2,cdr2_difference,-6.3215686972019824,446,37,1261
+same_loop_lengths,PRJNA321369,zone_N3,cdr1_difference,-6.122956381108976,446,30,1261
+same_loop_lengths,PRJNA321369,zone_N3,cdr2_difference,-0.09561351471843292,446,30,1261
+same_loop_lengths,PRJNA321369,zone_inner N,cdr1_difference,-4.939178526167424,446,131,1261
+same_loop_lengths,PRJNA321369,zone_inner N,cdr2_difference,-3.2305180038238572,446,131,1261
+same_loop_lengths,PRJNA321369,zone_inner C,cdr1_difference,-5.878397061395318,446,163,1261
+same_loop_lengths,PRJNA321369,zone_inner C,cdr2_difference,-4.4213390827468,446,163,1261
+same_loop_lengths,PRJNA321369,zone_C3,cdr1_difference,-9.481283124464346,446,51,1261
+same_loop_lengths,PRJNA321369,zone_C3,cdr2_difference,-8.743104213166749,446,51,1261
+same_loop_lengths,PRJNA321369,zone_C2,cdr1_difference,-11.15337667293129,446,50,1261
+same_loop_lengths,PRJNA321369,zone_C2,cdr2_difference,-1.2815191400816586,446,50,1261
+same_loop_lengths,PRJNA321369,zone_C1,cdr1_difference,0.5136437822871304,446,50,1261
+same_loop_lengths,PRJNA321369,zone_C1,cdr2_difference,-3.9580713598176143,446,50,1261
+same_loop_lengths,PRJNA321369,severity,cdr1_difference,1.1548182482549358,446,446,1261
+same_loop_lengths,PRJNA321369,severity,cdr2_difference,0.47043211871165685,446,446,1261
+same_loop_lengths,PRJNA321369,abs_charge,cdr1_difference,-1.0223434722685822,446,195,1261
+same_loop_lengths,PRJNA321369,abs_charge,cdr2_difference,-2.369840707697,446,195,1261
+same_loop_lengths,PRJNA321369,abs_cysteine,cdr1_difference,0.3659672037730597,446,56,1261
+same_loop_lengths,PRJNA321369,abs_cysteine,cdr2_difference,3.8481570943428056,446,56,1261
+same_loop_lengths,PRJNA321369,abs_proline,cdr1_difference,4.988938660097561,446,60,1261
+same_loop_lengths,PRJNA321369,abs_proline,cdr2_difference,2.0393973077683065,446,60,1261
+same_loop_lengths,PRJNA321369,abs_glycine,cdr1_difference,-4.128592897785048,446,93,1261
+same_loop_lengths,PRJNA321369,abs_glycine,cdr2_difference,0.684022970012759,446,93,1261
+same_loop_lengths,PRJNA321369,abs_aromatic,cdr1_difference,-2.597920433255692,446,118,1261
+same_loop_lengths,PRJNA321369,abs_aromatic,cdr2_difference,-0.9333076437946879,446,118,1261
+same_loop_lengths,PRJNA321369,abs_hydrophobic,cdr1_difference,-4.048463185340441,446,213,1261
+same_loop_lengths,PRJNA321369,abs_hydrophobic,cdr2_difference,-0.1682340273476829,446,213,1261
+same_loop_lengths,PRJNA321369,framework_difference,cdr1_difference,1.5867522374584078,446,446,1261
+same_loop_lengths,PRJNA321369,framework_difference,cdr2_difference,2.875147182721765,446,446,1261
+same_loop_lengths,PRJNA642677,zone_N1,cdr1_difference,-0.5623326262459446,2262,316,5535
+same_loop_lengths,PRJNA642677,zone_N1,cdr2_difference,-0.7443091180736084,2262,316,5535
+same_loop_lengths,PRJNA642677,zone_N2,cdr1_difference,-4.935031708538622,2262,270,5535
+same_loop_lengths,PRJNA642677,zone_N2,cdr2_difference,-1.3762880218398195,2262,270,5535
+same_loop_lengths,PRJNA642677,zone_N3,cdr1_difference,1.290313680647228,2262,315,5535
+same_loop_lengths,PRJNA642677,zone_N3,cdr2_difference,-2.718869113397655,2262,315,5535
+same_loop_lengths,PRJNA642677,zone_inner N,cdr1_difference,-0.9644470856332329,2262,886,5535
+same_loop_lengths,PRJNA642677,zone_inner N,cdr2_difference,-1.3097383373264877,2262,886,5535
+same_loop_lengths,PRJNA642677,zone_inner C,cdr1_difference,0.9615482792425051,2262,724,5535
+same_loop_lengths,PRJNA642677,zone_inner C,cdr2_difference,-0.517911394835329,2262,724,5535
+same_loop_lengths,PRJNA642677,zone_C3,cdr1_difference,-2.7643558997257065,2262,190,5535
+same_loop_lengths,PRJNA642677,zone_C3,cdr2_difference,-1.2173862404021998,2262,190,5535
+same_loop_lengths,PRJNA642677,zone_C2,cdr1_difference,-0.024144475566749847,2262,231,5535
+same_loop_lengths,PRJNA642677,zone_C2,cdr2_difference,-1.0339056718540514,2262,231,5535
+same_loop_lengths,PRJNA642677,zone_C1,cdr1_difference,-0.21735236732459465,2262,264,5535
+same_loop_lengths,PRJNA642677,zone_C1,cdr2_difference,-0.24302768511994838,2262,264,5535
+same_loop_lengths,PRJNA642677,severity,cdr1_difference,-0.8722963970118004,2262,2262,5535
+same_loop_lengths,PRJNA642677,severity,cdr2_difference,-0.7036509291948267,2262,2262,5535
+same_loop_lengths,PRJNA642677,abs_charge,cdr1_difference,1.011192774761566,2262,1092,5535
+same_loop_lengths,PRJNA642677,abs_charge,cdr2_difference,-0.07977311017703578,2262,1092,5535
+same_loop_lengths,PRJNA642677,abs_cysteine,cdr1_difference,2.1374744988435035,2262,292,5535
+same_loop_lengths,PRJNA642677,abs_cysteine,cdr2_difference,2.904454047625778,2262,292,5535
+same_loop_lengths,PRJNA642677,abs_proline,cdr1_difference,-1.8172602848017965,2262,541,5535
+same_loop_lengths,PRJNA642677,abs_proline,cdr2_difference,-1.490456790758839,2262,541,5535
+same_loop_lengths,PRJNA642677,abs_glycine,cdr1_difference,1.6322230250996477,2262,615,5535
+same_loop_lengths,PRJNA642677,abs_glycine,cdr2_difference,3.5339676321008873,2262,615,5535
+same_loop_lengths,PRJNA642677,abs_aromatic,cdr1_difference,-1.6616710980516967,2262,769,5535
+same_loop_lengths,PRJNA642677,abs_aromatic,cdr2_difference,-0.6764537416538301,2262,769,5535
+same_loop_lengths,PRJNA642677,abs_hydrophobic,cdr1_difference,2.3307773668487597,2262,1408,5535
+same_loop_lengths,PRJNA642677,abs_hydrophobic,cdr2_difference,-0.3792177411458059,2262,1408,5535
+same_loop_lengths,PRJNA642677,framework_difference,cdr1_difference,2.4097985554448496,2262,2237,5535
+same_loop_lengths,PRJNA642677,framework_difference,cdr2_difference,2.586255231821789,2262,2237,5535
+same_loop_lengths,PRJNA642677,framework_gaps,cdr1_difference,-0.7308112709062081,2262,23,5535
+same_loop_lengths,PRJNA642677,framework_gaps,cdr2_difference,-6.734036918829798,2262,23,5535
+same_loop_lengths,PRJNA756264,zone_N1,cdr1_difference,-1.0805550658868948,360,53,1965
+same_loop_lengths,PRJNA756264,zone_N1,cdr2_difference,-1.9452433171983965,360,53,1965
+same_loop_lengths,PRJNA756264,zone_N2,cdr1_difference,-3.068332440246098,360,51,1965
+same_loop_lengths,PRJNA756264,zone_N2,cdr2_difference,-2.3299894934555407,360,51,1965
+same_loop_lengths,PRJNA756264,zone_N3,cdr1_difference,5.536499276081516,360,37,1965
+same_loop_lengths,PRJNA756264,zone_N3,cdr2_difference,8.578260536784454,360,37,1965
+same_loop_lengths,PRJNA756264,zone_inner N,cdr1_difference,-3.6250429866011626,360,61,1965
+same_loop_lengths,PRJNA756264,zone_inner N,cdr2_difference,-1.7337552397743097,360,61,1965
+same_loop_lengths,PRJNA756264,zone_inner C,cdr1_difference,-3.9152045269016966,360,68,1965
+same_loop_lengths,PRJNA756264,zone_inner C,cdr2_difference,-4.485086903919507,360,68,1965
+same_loop_lengths,PRJNA756264,zone_C3,cdr1_difference,-6.440905209801429,360,40,1965
+same_loop_lengths,PRJNA756264,zone_C3,cdr2_difference,-3.7227495508488926,360,40,1965
+same_loop_lengths,PRJNA756264,zone_C2,cdr1_difference,-6.345487844184941,360,200,1965
+same_loop_lengths,PRJNA756264,zone_C2,cdr2_difference,-6.91732940353356,360,200,1965
+same_loop_lengths,PRJNA756264,zone_C1,cdr1_difference,-7.267390085970383,360,49,1965
+same_loop_lengths,PRJNA756264,zone_C1,cdr2_difference,-5.166216383269139,360,49,1965
+same_loop_lengths,PRJNA756264,severity,cdr1_difference,1.8032429297276742,360,360,1965
+same_loop_lengths,PRJNA756264,severity,cdr2_difference,1.3285801896448286,360,360,1965
+same_loop_lengths,PRJNA756264,abs_charge,cdr1_difference,-2.021856003378941,360,194,1965
+same_loop_lengths,PRJNA756264,abs_charge,cdr2_difference,-1.340728154512096,360,194,1965
+same_loop_lengths,PRJNA756264,abs_cysteine,cdr1_difference,-12.863462256961753,360,38,1965
+same_loop_lengths,PRJNA756264,abs_cysteine,cdr2_difference,-11.869570775823508,360,38,1965
+same_loop_lengths,PRJNA756264,abs_proline,cdr1_difference,-8.368484757020012,360,32,1965
+same_loop_lengths,PRJNA756264,abs_proline,cdr2_difference,-8.895825221225705,360,32,1965
+same_loop_lengths,PRJNA756264,abs_glycine,cdr1_difference,-6.212192874004759,360,38,1965
+same_loop_lengths,PRJNA756264,abs_glycine,cdr2_difference,-3.5811424900941145,360,38,1965
+same_loop_lengths,PRJNA756264,abs_aromatic,cdr1_difference,0.9146051949786679,360,81,1965
+same_loop_lengths,PRJNA756264,abs_aromatic,cdr2_difference,1.0148471794864602,360,81,1965
+same_loop_lengths,PRJNA756264,abs_hydrophobic,cdr1_difference,-4.085299683794945,360,236,1965
+same_loop_lengths,PRJNA756264,abs_hydrophobic,cdr2_difference,-3.0093327597760924,360,236,1965
+same_loop_lengths,PRJNA756264,framework_difference,cdr1_difference,5.724515901136433,360,271,1965
+same_loop_lengths,PRJNA756264,framework_difference,cdr2_difference,4.35961894388837,360,271,1965
+same_loop_lengths,PRJNA830746,zone_N1,cdr1_difference,-0.3477058362745219,517,72,1366
+same_loop_lengths,PRJNA830746,zone_N1,cdr2_difference,-0.14556433953673678,517,72,1366
+same_loop_lengths,PRJNA830746,zone_N2,cdr1_difference,1.7596191784412514,517,82,1366
+same_loop_lengths,PRJNA830746,zone_N2,cdr2_difference,-0.9452124448883988,517,82,1366
+same_loop_lengths,PRJNA830746,zone_N3,cdr1_difference,1.5675652993690932,517,63,1366
+same_loop_lengths,PRJNA830746,zone_N3,cdr2_difference,3.0224614404104955,517,63,1366
+same_loop_lengths,PRJNA830746,zone_inner N,cdr1_difference,-2.5373508229475736,517,163,1366
+same_loop_lengths,PRJNA830746,zone_inner N,cdr2_difference,-2.8267632010709587,517,163,1366
+same_loop_lengths,PRJNA830746,zone_inner C,cdr1_difference,-4.0814532082784325,517,153,1366
+same_loop_lengths,PRJNA830746,zone_inner C,cdr2_difference,-2.16753588779641,517,153,1366
+same_loop_lengths,PRJNA830746,zone_C3,cdr1_difference,-0.6276643664470162,517,56,1366
+same_loop_lengths,PRJNA830746,zone_C3,cdr2_difference,-5.88319730575236,517,56,1366
+same_loop_lengths,PRJNA830746,zone_C2,cdr1_difference,2.3983389998602074,517,94,1366
+same_loop_lengths,PRJNA830746,zone_C2,cdr2_difference,0.7833899701963433,517,94,1366
+same_loop_lengths,PRJNA830746,zone_C1,cdr1_difference,-1.767444113652695,517,127,1366
+same_loop_lengths,PRJNA830746,zone_C1,cdr2_difference,-1.6939248002052374,517,127,1366
+same_loop_lengths,PRJNA830746,severity,cdr1_difference,0.34913517300338465,517,517,1366
+same_loop_lengths,PRJNA830746,severity,cdr2_difference,0.6543207599493644,517,517,1366
+same_loop_lengths,PRJNA830746,abs_charge,cdr1_difference,1.1051597652068565,517,257,1366
+same_loop_lengths,PRJNA830746,abs_charge,cdr2_difference,-0.43065253933024344,517,257,1366
+same_loop_lengths,PRJNA830746,abs_cysteine,cdr1_difference,4.022139953536206,517,54,1366
+same_loop_lengths,PRJNA830746,abs_cysteine,cdr2_difference,-2.4206345359279386,517,54,1366
+same_loop_lengths,PRJNA830746,abs_proline,cdr1_difference,-0.8839040205505506,517,78,1366
+same_loop_lengths,PRJNA830746,abs_proline,cdr2_difference,-4.619652039627376,517,78,1366
+same_loop_lengths,PRJNA830746,abs_glycine,cdr1_difference,2.4865835012003927,517,115,1366
+same_loop_lengths,PRJNA830746,abs_glycine,cdr2_difference,-0.37099315416684814,517,115,1366
+same_loop_lengths,PRJNA830746,abs_aromatic,cdr1_difference,3.10100741849087,517,195,1366
+same_loop_lengths,PRJNA830746,abs_aromatic,cdr2_difference,-2.561351146050523,517,195,1366
+same_loop_lengths,PRJNA830746,abs_hydrophobic,cdr1_difference,-1.4979481818346148,517,313,1366
+same_loop_lengths,PRJNA830746,abs_hydrophobic,cdr2_difference,-0.5788632847015546,517,313,1366
+same_loop_lengths,PRJNA830746,framework_difference,cdr1_difference,3.098482608072474,517,491,1366
+same_loop_lengths,PRJNA830746,framework_difference,cdr2_difference,2.4877605532278264,517,491,1366
+same_loop_lengths,PRJNA984324,zone_N1,cdr1_difference,-1.1229681177089366,254,58,743
+same_loop_lengths,PRJNA984324,zone_N1,cdr2_difference,-2.8726861324354434,254,58,743
+same_loop_lengths,PRJNA984324,zone_N2,cdr1_difference,0.3116125732826899,254,42,743
+same_loop_lengths,PRJNA984324,zone_N2,cdr2_difference,1.5577620780466348,254,42,743
+same_loop_lengths,PRJNA984324,zone_N3,cdr1_difference,1.4914509740883188,254,43,743
+same_loop_lengths,PRJNA984324,zone_N3,cdr2_difference,1.2258762028551287,254,43,743
+same_loop_lengths,PRJNA984324,zone_inner N,cdr1_difference,-1.4129423473271607,254,115,743
+same_loop_lengths,PRJNA984324,zone_inner N,cdr2_difference,0.21642511784937146,254,115,743
+same_loop_lengths,PRJNA984324,zone_inner C,cdr1_difference,4.49520820297107,254,54,743
+same_loop_lengths,PRJNA984324,zone_inner C,cdr2_difference,3.815799133124633,254,54,743
+same_loop_lengths,PRJNA984324,severity,cdr1_difference,0.005575083000009386,254,254,743
+same_loop_lengths,PRJNA984324,severity,cdr2_difference,0.22761907224086023,254,254,743
+same_loop_lengths,PRJNA984324,abs_charge,cdr1_difference,-1.7703186486543523,254,140,743
+same_loop_lengths,PRJNA984324,abs_charge,cdr2_difference,-0.1843093505975312,254,140,743
+same_loop_lengths,PRJNA984324,abs_cysteine,cdr1_difference,-2.6562592424509996,254,48,743
+same_loop_lengths,PRJNA984324,abs_cysteine,cdr2_difference,-2.9399284549736056,254,48,743
+same_loop_lengths,PRJNA984324,abs_proline,cdr1_difference,-0.13555238080805782,254,54,743
+same_loop_lengths,PRJNA984324,abs_proline,cdr2_difference,-1.9748058787202158,254,54,743
+same_loop_lengths,PRJNA984324,abs_glycine,cdr1_difference,-2.4855627146546393,254,70,743
+same_loop_lengths,PRJNA984324,abs_glycine,cdr2_difference,-3.490601972802808,254,70,743
+same_loop_lengths,PRJNA984324,abs_aromatic,cdr1_difference,-1.188366800432321,254,85,743
+same_loop_lengths,PRJNA984324,abs_aromatic,cdr2_difference,-2.357689319687296,254,85,743
+same_loop_lengths,PRJNA984324,abs_hydrophobic,cdr1_difference,0.9334864966445608,254,162,743
+same_loop_lengths,PRJNA984324,abs_hydrophobic,cdr2_difference,0.5794307604315658,254,162,743
+same_loop_lengths,PRJNA984324,framework_difference,cdr1_difference,1.4639503688123472,254,215,743
+same_loop_lengths,PRJNA984324,framework_difference,cdr2_difference,1.7749733541411294,254,215,743
+same_loop_lengths,Wang_Zhang,zone_N1,cdr1_difference,1.8865298326046596,3402,305,5382
+same_loop_lengths,Wang_Zhang,zone_N1,cdr2_difference,-1.0316609320336478,3402,305,5382
+same_loop_lengths,Wang_Zhang,zone_N2,cdr1_difference,-0.09259366523836801,3402,287,5382
+same_loop_lengths,Wang_Zhang,zone_N2,cdr2_difference,-3.0815842414855186,3402,287,5382
+same_loop_lengths,Wang_Zhang,zone_N3,cdr1_difference,-0.11342160885096214,3402,306,5382
+same_loop_lengths,Wang_Zhang,zone_N3,cdr2_difference,-1.4155676247950404,3402,306,5382
+same_loop_lengths,Wang_Zhang,zone_inner N,cdr1_difference,-0.6211402319938626,3402,930,5382
+same_loop_lengths,Wang_Zhang,zone_inner N,cdr2_difference,-1.0792706008168107,3402,930,5382
+same_loop_lengths,Wang_Zhang,zone_inner C,cdr1_difference,0.4989596091296623,3402,985,5382
+same_loop_lengths,Wang_Zhang,zone_inner C,cdr2_difference,-1.6446778551878005,3402,985,5382
+same_loop_lengths,Wang_Zhang,zone_C3,cdr1_difference,-0.8504287238532829,3402,268,5382
+same_loop_lengths,Wang_Zhang,zone_C3,cdr2_difference,-1.040048642882338,3402,268,5382
+same_loop_lengths,Wang_Zhang,zone_C2,cdr1_difference,0.09573231528672295,3402,313,5382
+same_loop_lengths,Wang_Zhang,zone_C2,cdr2_difference,-0.7946026326188559,3402,313,5382
+same_loop_lengths,Wang_Zhang,zone_C1,cdr1_difference,0.3597469777455146,3402,338,5382
+same_loop_lengths,Wang_Zhang,zone_C1,cdr2_difference,-1.7010352543489948,3402,338,5382
+same_loop_lengths,Wang_Zhang,severity,cdr1_difference,0.35941271421127446,3402,3402,5382
+same_loop_lengths,Wang_Zhang,severity,cdr2_difference,-0.03354026736155277,3402,3402,5382
+same_loop_lengths,Wang_Zhang,abs_charge,cdr1_difference,-1.1917099275229235,3402,1509,5382
+same_loop_lengths,Wang_Zhang,abs_charge,cdr2_difference,-1.0957330994051253,3402,1509,5382
+same_loop_lengths,Wang_Zhang,abs_cysteine,cdr1_difference,-0.29097136526735257,3402,236,5382
+same_loop_lengths,Wang_Zhang,abs_cysteine,cdr2_difference,-2.4234815571697506,3402,236,5382
+same_loop_lengths,Wang_Zhang,abs_proline,cdr1_difference,-0.9317991191460454,3402,398,5382
+same_loop_lengths,Wang_Zhang,abs_proline,cdr2_difference,-0.635850547220239,3402,398,5382
+same_loop_lengths,Wang_Zhang,abs_glycine,cdr1_difference,-2.129839447034953,3402,731,5382
+same_loop_lengths,Wang_Zhang,abs_glycine,cdr2_difference,-0.5310473782018909,3402,731,5382
+same_loop_lengths,Wang_Zhang,abs_aromatic,cdr1_difference,-1.7783300753963,3402,717,5382
+same_loop_lengths,Wang_Zhang,abs_aromatic,cdr2_difference,-0.8229583919714872,3402,717,5382
+same_loop_lengths,Wang_Zhang,abs_hydrophobic,cdr1_difference,0.3728843540983445,3402,1562,5382
+same_loop_lengths,Wang_Zhang,abs_hydrophobic,cdr2_difference,0.9819699019633241,3402,1562,5382
+same_loop_lengths,Wang_Zhang,framework_difference,cdr1_difference,1.9820760687420307,3402,3317,5382
+same_loop_lengths,Wang_Zhang,framework_difference,cdr2_difference,1.9032847009042142,3402,3317,5382
+same_loop_lengths,Wang_Zhang,framework_gaps,cdr1_difference,-5.384479401234057,3402,34,5382
+same_loop_lengths,Wang_Zhang,framework_gaps,cdr2_difference,-1.6599036012298671,3402,34,5382
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr1_difference,1.2076754091224136,1444,165,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr2_difference,-1.4525530658889787,1444,165,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr1_difference,0.3726173623532924,1444,130,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr2_difference,0.7877630191213177,1444,130,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr1_difference,-0.6896453598118462,1444,138,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr2_difference,-2.3402006900791386,1444,138,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr1_difference,0.4711580109423987,1444,472,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr2_difference,0.9597849271823066,1444,472,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr1_difference,1.1470140984408685,1444,526,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr2_difference,1.5188417405842969,1444,526,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr1_difference,1.1231338401384652,1444,159,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr2_difference,0.3433181097045654,1444,159,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr1_difference,0.6951274240583385,1444,274,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr2_difference,-0.5497632963674408,1444,274,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr1_difference,-0.15589024245813948,1444,173,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr2_difference,0.10277360312712372,1444,173,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,severity,cdr1_difference,-0.21100861739955037,1444,1444,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,severity,cdr2_difference,-0.08359268880612471,1444,1444,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr1_difference,1.3391528337987217,1444,746,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr2_difference,-0.7762796594232679,1444,746,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr1_difference,-0.6636116151128211,1444,190,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr2_difference,-2.7482928706475884,1444,190,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr1_difference,0.5248700717911481,1444,195,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr2_difference,-1.5670895217417562,1444,195,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr1_difference,-1.2700211496749663,1444,371,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr2_difference,-1.5899189891096692,1444,371,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr1_difference,0.7231245801499018,1444,453,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr2_difference,-0.6238180650521146,1444,453,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr1_difference,-0.8046044545364732,1444,772,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr2_difference,-1.0257011559488993,1444,772,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,framework_difference,cdr1_difference,1.4145864743798322,1444,1415,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,framework_difference,cdr2_difference,1.643963446988227,1444,1415,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,framework_gaps,cdr1_difference,-5.810980877012924,1444,275,4736
+same_loop_lengths,https://doi.org/10.5281/zenodo.18679417,framework_gaps,cdr2_difference,-4.491282341784722,1444,275,4736
+provider_labels,Hanke,zone_N1,cdr1_difference,-0.43464759742903025,1425,257,20647
+provider_labels,Hanke,zone_N1,cdr2_difference,0.06584334527572151,1425,257,20647
+provider_labels,Hanke,zone_N2,cdr1_difference,0.016760096794931765,1425,234,20647
+provider_labels,Hanke,zone_N2,cdr2_difference,-1.7278407704142031,1425,234,20647
+provider_labels,Hanke,zone_N3,cdr1_difference,-0.9422862074496656,1425,272,20647
+provider_labels,Hanke,zone_N3,cdr2_difference,-1.7347500421199162,1425,272,20647
+provider_labels,Hanke,zone_inner N,cdr1_difference,-0.06368240598238092,1425,692,20647
+provider_labels,Hanke,zone_inner N,cdr2_difference,-1.8091131459364924,1425,692,20647
+provider_labels,Hanke,zone_inner C,cdr1_difference,1.4751241290336852,1425,606,20647
+provider_labels,Hanke,zone_inner C,cdr2_difference,-1.2627109021939495,1425,606,20647
+provider_labels,Hanke,zone_C3,cdr1_difference,-1.199057291256197,1425,241,20647
+provider_labels,Hanke,zone_C3,cdr2_difference,-2.268459752047474,1425,241,20647
+provider_labels,Hanke,zone_C2,cdr1_difference,-3.001845445494912,1425,246,20647
+provider_labels,Hanke,zone_C2,cdr2_difference,-4.96355085038821,1425,246,20647
+provider_labels,Hanke,zone_C1,cdr1_difference,-0.3248329561433244,1425,258,20647
+provider_labels,Hanke,zone_C1,cdr2_difference,-0.21314873418016214,1425,258,20647
+provider_labels,Hanke,severity,cdr1_difference,0.1862443658464132,1425,1425,20647
+provider_labels,Hanke,severity,cdr2_difference,-0.4478853956054839,1425,1425,20647
+provider_labels,Hanke,abs_charge,cdr1_difference,0.557293572165498,1425,850,20647
+provider_labels,Hanke,abs_charge,cdr2_difference,-0.2547215346153281,1425,850,20647
+provider_labels,Hanke,abs_cysteine,cdr1_difference,0.5426629759275152,1425,300,20647
+provider_labels,Hanke,abs_cysteine,cdr2_difference,1.3174744638888265,1425,300,20647
+provider_labels,Hanke,abs_proline,cdr1_difference,-1.352293953921066,1425,328,20647
+provider_labels,Hanke,abs_proline,cdr2_difference,1.2352001724675554,1425,328,20647
+provider_labels,Hanke,abs_glycine,cdr1_difference,0.1314307067053285,1425,496,20647
+provider_labels,Hanke,abs_glycine,cdr2_difference,0.2900097636726695,1425,496,20647
+provider_labels,Hanke,abs_aromatic,cdr1_difference,0.5199367953123923,1425,589,20647
+provider_labels,Hanke,abs_aromatic,cdr2_difference,2.37003853204302,1425,589,20647
+provider_labels,Hanke,abs_hydrophobic,cdr1_difference,0.697048217294513,1425,947,20647
+provider_labels,Hanke,abs_hydrophobic,cdr2_difference,0.5276091827436947,1425,947,20647
+provider_labels,Hanke,framework_difference,cdr1_difference,2.593778342885841,1425,1408,20647
+provider_labels,Hanke,framework_difference,cdr2_difference,2.4269184467789304,1425,1408,20647
+provider_labels,Hanke,framework_gaps,cdr1_difference,-4.621659825411653,1425,23,20647
+provider_labels,Hanke,framework_gaps,cdr2_difference,-2.827613295313281,1425,23,20647
+provider_labels,PRJDB11899,zone_N1,cdr1_difference,-1.8603644799837709,1801,252,4903
+provider_labels,PRJDB11899,zone_N1,cdr2_difference,-1.244138774151984,1801,252,4903
+provider_labels,PRJDB11899,zone_N2,cdr1_difference,0.3608113210639082,1801,259,4903
+provider_labels,PRJDB11899,zone_N2,cdr2_difference,-1.824708367639959,1801,259,4903
+provider_labels,PRJDB11899,zone_N3,cdr1_difference,1.1177643032249551,1801,258,4903
+provider_labels,PRJDB11899,zone_N3,cdr2_difference,-0.39688473440127064,1801,258,4903
+provider_labels,PRJDB11899,zone_inner N,cdr1_difference,0.287627088820174,1801,547,4903
+provider_labels,PRJDB11899,zone_inner N,cdr2_difference,-2.8565881222509524,1801,547,4903
+provider_labels,PRJDB11899,zone_inner C,cdr1_difference,-0.7185683368183645,1801,622,4903
+provider_labels,PRJDB11899,zone_inner C,cdr2_difference,-1.4639390317695014,1801,622,4903
+provider_labels,PRJDB11899,zone_C3,cdr1_difference,0.5213991734423299,1801,205,4903
+provider_labels,PRJDB11899,zone_C3,cdr2_difference,-0.5036024603802806,1801,205,4903
+provider_labels,PRJDB11899,zone_C2,cdr1_difference,0.9719148898126482,1801,195,4903
+provider_labels,PRJDB11899,zone_C2,cdr2_difference,-1.537924339642836,1801,195,4903
+provider_labels,PRJDB11899,zone_C1,cdr1_difference,0.6816863924757829,1801,155,4903
+provider_labels,PRJDB11899,zone_C1,cdr2_difference,-0.16470120634936114,1801,155,4903
+provider_labels,PRJDB11899,severity,cdr1_difference,0.10459478216358706,1801,1801,4903
+provider_labels,PRJDB11899,severity,cdr2_difference,0.34168058317995603,1801,1801,4903
+provider_labels,PRJDB11899,abs_charge,cdr1_difference,-0.17558077073422348,1801,877,4903
+provider_labels,PRJDB11899,abs_charge,cdr2_difference,-1.2599008149682374,1801,877,4903
+provider_labels,PRJDB11899,abs_cysteine,cdr1_difference,-0.6318367049113682,1801,174,4903
+provider_labels,PRJDB11899,abs_cysteine,cdr2_difference,-2.139599632489248,1801,174,4903
+provider_labels,PRJDB11899,abs_proline,cdr1_difference,-0.5474333719294947,1801,327,4903
+provider_labels,PRJDB11899,abs_proline,cdr2_difference,-0.9743336014401576,1801,327,4903
+provider_labels,PRJDB11899,abs_glycine,cdr1_difference,-1.0290315109213437,1801,428,4903
+provider_labels,PRJDB11899,abs_glycine,cdr2_difference,-3.0303326956097134,1801,428,4903
+provider_labels,PRJDB11899,abs_aromatic,cdr1_difference,-1.6536766872671713,1801,528,4903
+provider_labels,PRJDB11899,abs_aromatic,cdr2_difference,-1.7629597316959664,1801,528,4903
+provider_labels,PRJDB11899,abs_hydrophobic,cdr1_difference,-0.005083864570086455,1801,937,4903
+provider_labels,PRJDB11899,abs_hydrophobic,cdr2_difference,-1.2611228713585956,1801,937,4903
+provider_labels,PRJDB11899,framework_difference,cdr1_difference,1.2785073328813943,1801,1737,4903
+provider_labels,PRJDB11899,framework_difference,cdr2_difference,1.5104123155661182,1801,1737,4903
+provider_labels,PRJDB11899,framework_gaps,cdr1_difference,-3.6454440413228957,1801,30,4903
+provider_labels,PRJDB11899,framework_gaps,cdr2_difference,0.5706640482444142,1801,30,4903
+provider_labels,PRJDB13473,zone_N1,cdr1_difference,0.08377850767777627,378,75,8713
+provider_labels,PRJDB13473,zone_N1,cdr2_difference,4.455956374197003,378,75,8713
+provider_labels,PRJDB13473,zone_N2,cdr1_difference,3.688020420822462,378,92,8713
+provider_labels,PRJDB13473,zone_N2,cdr2_difference,-1.531146818839539,378,92,8713
+provider_labels,PRJDB13473,zone_N3,cdr1_difference,6.905167361337915,378,90,8713
+provider_labels,PRJDB13473,zone_N3,cdr2_difference,5.220283841961924,378,90,8713
+provider_labels,PRJDB13473,zone_inner N,cdr1_difference,-2.167532333020916,378,135,8713
+provider_labels,PRJDB13473,zone_inner N,cdr2_difference,-0.31692614791752155,378,135,8713
+provider_labels,PRJDB13473,zone_inner C,cdr1_difference,-2.7871133228109946,378,172,8713
+provider_labels,PRJDB13473,zone_inner C,cdr2_difference,-1.0130963920294525,378,172,8713
+provider_labels,PRJDB13473,zone_C3,cdr1_difference,0.9150464484009943,378,89,8713
+provider_labels,PRJDB13473,zone_C3,cdr2_difference,-0.731879447608185,378,89,8713
+provider_labels,PRJDB13473,zone_C2,cdr1_difference,-5.254630344877088,378,84,8713
+provider_labels,PRJDB13473,zone_C2,cdr2_difference,-1.608284208887934,378,84,8713
+provider_labels,PRJDB13473,zone_C1,cdr1_difference,-0.5232131924750802,378,80,8713
+provider_labels,PRJDB13473,zone_C1,cdr2_difference,-1.8241567348942274,378,80,8713
+provider_labels,PRJDB13473,severity,cdr1_difference,0.11674059395286437,378,378,8713
+provider_labels,PRJDB13473,severity,cdr2_difference,0.5176664543278229,378,378,8713
+provider_labels,PRJDB13473,abs_charge,cdr1_difference,0.36110251141449473,378,200,8713
+provider_labels,PRJDB13473,abs_charge,cdr2_difference,-1.1678497181729521,378,200,8713
+provider_labels,PRJDB13473,abs_cysteine,cdr1_difference,-1.6348742385671684,378,62,8713
+provider_labels,PRJDB13473,abs_cysteine,cdr2_difference,-3.04305366270996,378,62,8713
+provider_labels,PRJDB13473,abs_proline,cdr1_difference,3.3471746966017943,378,84,8713
+provider_labels,PRJDB13473,abs_proline,cdr2_difference,-2.2504954174194065,378,84,8713
+provider_labels,PRJDB13473,abs_glycine,cdr1_difference,0.10170395333433876,378,119,8713
+provider_labels,PRJDB13473,abs_glycine,cdr2_difference,1.8778125004966677,378,119,8713
+provider_labels,PRJDB13473,abs_aromatic,cdr1_difference,2.315917367516733,378,142,8713
+provider_labels,PRJDB13473,abs_aromatic,cdr2_difference,1.0490414318683436,378,142,8713
+provider_labels,PRJDB13473,abs_hydrophobic,cdr1_difference,-1.5323273379134394,378,236,8713
+provider_labels,PRJDB13473,abs_hydrophobic,cdr2_difference,-1.7245894627605913,378,236,8713
+provider_labels,PRJDB13473,framework_difference,cdr1_difference,2.9701371551810754,378,366,8713
+provider_labels,PRJDB13473,framework_difference,cdr2_difference,2.35426965152024,378,366,8713
+provider_labels,PRJNA642677,zone_N1,cdr1_difference,-1.02548752964493,2273,329,5598
+provider_labels,PRJNA642677,zone_N1,cdr2_difference,-0.5118913145989071,2273,329,5598
+provider_labels,PRJNA642677,zone_N2,cdr1_difference,-4.155716078893151,2273,271,5598
+provider_labels,PRJNA642677,zone_N2,cdr2_difference,-1.126467052357843,2273,271,5598
+provider_labels,PRJNA642677,zone_N3,cdr1_difference,0.899980509745229,2273,315,5598
+provider_labels,PRJNA642677,zone_N3,cdr2_difference,-1.916358750891307,2273,315,5598
+provider_labels,PRJNA642677,zone_inner N,cdr1_difference,-0.38171437405532627,2273,879,5598
+provider_labels,PRJNA642677,zone_inner N,cdr2_difference,-0.5284496344901608,2273,879,5598
+provider_labels,PRJNA642677,zone_inner C,cdr1_difference,1.6198100973908647,2273,729,5598
+provider_labels,PRJNA642677,zone_inner C,cdr2_difference,0.7761263656999099,2273,729,5598
+provider_labels,PRJNA642677,zone_C3,cdr1_difference,-1.249943596052619,2273,190,5598
+provider_labels,PRJNA642677,zone_C3,cdr2_difference,1.4390688267410963,2273,190,5598
+provider_labels,PRJNA642677,zone_C2,cdr1_difference,-0.32135683750845173,2273,232,5598
+provider_labels,PRJNA642677,zone_C2,cdr2_difference,-0.5993240824186802,2273,232,5598
+provider_labels,PRJNA642677,zone_C1,cdr1_difference,1.1277226370955307,2273,245,5598
+provider_labels,PRJNA642677,zone_C1,cdr2_difference,0.8452159379575286,2273,245,5598
+provider_labels,PRJNA642677,severity,cdr1_difference,-0.5848380855940774,2273,2273,5598
+provider_labels,PRJNA642677,severity,cdr2_difference,-0.6711431834840696,2273,2273,5598
+provider_labels,PRJNA642677,abs_charge,cdr1_difference,0.6214671969071144,2273,1097,5598
+provider_labels,PRJNA642677,abs_charge,cdr2_difference,-0.30566676706405455,2273,1097,5598
+provider_labels,PRJNA642677,abs_cysteine,cdr1_difference,0.8989226598525291,2273,293,5598
+provider_labels,PRJNA642677,abs_cysteine,cdr2_difference,1.9155044203738791,2273,293,5598
+provider_labels,PRJNA642677,abs_proline,cdr1_difference,-2.3926047822426786,2273,532,5598
+provider_labels,PRJNA642677,abs_proline,cdr2_difference,-1.6593072581299602,2273,532,5598
+provider_labels,PRJNA642677,abs_glycine,cdr1_difference,0.9739024426359767,2273,625,5598
+provider_labels,PRJNA642677,abs_glycine,cdr2_difference,3.277635052056444,2273,625,5598
+provider_labels,PRJNA642677,abs_aromatic,cdr1_difference,-1.4311586556313007,2273,764,5598
+provider_labels,PRJNA642677,abs_aromatic,cdr2_difference,-0.26391055653542655,2273,764,5598
+provider_labels,PRJNA642677,abs_hydrophobic,cdr1_difference,2.0741396563340153,2273,1413,5598
+provider_labels,PRJNA642677,abs_hydrophobic,cdr2_difference,-0.21115950177343876,2273,1413,5598
+provider_labels,PRJNA642677,framework_difference,cdr1_difference,2.484178379007055,2273,2250,5598
+provider_labels,PRJNA642677,framework_difference,cdr2_difference,2.8628563959331768,2273,2250,5598
+provider_labels,PRJNA642677,framework_gaps,cdr1_difference,-3.0469058151353283,2273,29,5598
+provider_labels,PRJNA642677,framework_gaps,cdr2_difference,-5.508860450812413,2273,29,5598
+provider_labels,PRJNA830746,zone_N1,cdr1_difference,-6.906887652020178,262,28,449
+provider_labels,PRJNA830746,zone_N1,cdr2_difference,0.5425313363857575,262,28,449
+provider_labels,PRJNA830746,zone_N2,cdr1_difference,-3.357096283506679,262,29,449
+provider_labels,PRJNA830746,zone_N2,cdr2_difference,1.4239012569104064,262,29,449
+provider_labels,PRJNA830746,zone_N3,cdr1_difference,-3.8974260298000867,262,26,449
+provider_labels,PRJNA830746,zone_N3,cdr2_difference,2.9496435517191686,262,26,449
+provider_labels,PRJNA830746,zone_inner N,cdr1_difference,-0.8849004070095879,262,73,449
+provider_labels,PRJNA830746,zone_inner N,cdr2_difference,-1.1033260876353277,262,73,449
+provider_labels,PRJNA830746,zone_inner C,cdr1_difference,-1.0468979100751916,262,69,449
+provider_labels,PRJNA830746,zone_inner C,cdr2_difference,1.019011912298663,262,69,449
+provider_labels,PRJNA830746,zone_C3,cdr1_difference,-10.989967294872239,262,24,449
+provider_labels,PRJNA830746,zone_C3,cdr2_difference,-2.5737873756638656,262,24,449
+provider_labels,PRJNA830746,zone_C2,cdr1_difference,4.15183628078936,262,35,449
+provider_labels,PRJNA830746,zone_C2,cdr2_difference,5.919725578422999,262,35,449
+provider_labels,PRJNA830746,zone_C1,cdr1_difference,-2.799366904695745,262,48,449
+provider_labels,PRJNA830746,zone_C1,cdr2_difference,-0.7596860159370407,262,48,449
+provider_labels,PRJNA830746,severity,cdr1_difference,-0.37807999650775526,262,262,449
+provider_labels,PRJNA830746,severity,cdr2_difference,0.3257170698044079,262,262,449
+provider_labels,PRJNA830746,abs_charge,cdr1_difference,2.6276509632296796,262,108,449
+provider_labels,PRJNA830746,abs_charge,cdr2_difference,-0.8423390922112896,262,108,449
+provider_labels,PRJNA830746,abs_proline,cdr1_difference,4.5519187740673654,262,25,449
+provider_labels,PRJNA830746,abs_proline,cdr2_difference,3.2770028868229053,262,25,449
+provider_labels,PRJNA830746,abs_glycine,cdr1_difference,3.228736206699002,262,52,449
+provider_labels,PRJNA830746,abs_glycine,cdr2_difference,0.5949318141846438,262,52,449
+provider_labels,PRJNA830746,abs_aromatic,cdr1_difference,2.792255899371121,262,81,449
+provider_labels,PRJNA830746,abs_aromatic,cdr2_difference,1.2097933958651772,262,81,449
+provider_labels,PRJNA830746,abs_hydrophobic,cdr1_difference,1.3761336391834607,262,137,449
+provider_labels,PRJNA830746,abs_hydrophobic,cdr2_difference,0.3102798462896393,262,137,449
+provider_labels,PRJNA830746,framework_difference,cdr1_difference,3.151401002376985,262,246,449
+provider_labels,PRJNA830746,framework_difference,cdr2_difference,2.615881775912357,262,246,449
+provider_labels,Wang_Zhang,zone_N1,cdr1_difference,1.5617362044635161,1871,182,3177
+provider_labels,Wang_Zhang,zone_N1,cdr2_difference,-2.7387259127515304,1871,182,3177
+provider_labels,Wang_Zhang,zone_N2,cdr1_difference,-0.5884718535111756,1871,173,3177
+provider_labels,Wang_Zhang,zone_N2,cdr2_difference,-5.708565200728307,1871,173,3177
+provider_labels,Wang_Zhang,zone_N3,cdr1_difference,0.31836626132795925,1871,189,3177
+provider_labels,Wang_Zhang,zone_N3,cdr2_difference,-3.692610615734133,1871,189,3177
+provider_labels,Wang_Zhang,zone_inner N,cdr1_difference,-0.32316801257386224,1871,535,3177
+provider_labels,Wang_Zhang,zone_inner N,cdr2_difference,-2.610832031229836,1871,535,3177
+provider_labels,Wang_Zhang,zone_inner C,cdr1_difference,-0.7160368575168536,1871,560,3177
+provider_labels,Wang_Zhang,zone_inner C,cdr2_difference,-3.285697609821444,1871,560,3177
+provider_labels,Wang_Zhang,zone_C3,cdr1_difference,0.1635089771620845,1871,139,3177
+provider_labels,Wang_Zhang,zone_C3,cdr2_difference,-2.9408331200987687,1871,139,3177
+provider_labels,Wang_Zhang,zone_C2,cdr1_difference,-0.6615411519463973,1871,192,3177
+provider_labels,Wang_Zhang,zone_C2,cdr2_difference,-0.8251840562487499,1871,192,3177
+provider_labels,Wang_Zhang,zone_C1,cdr1_difference,0.18278821433532913,1871,188,3177
+provider_labels,Wang_Zhang,zone_C1,cdr2_difference,-3.8890036784926703,1871,188,3177
+provider_labels,Wang_Zhang,severity,cdr1_difference,0.5604216815298736,1871,1871,3177
+provider_labels,Wang_Zhang,severity,cdr2_difference,0.3137304920077167,1871,1871,3177
+provider_labels,Wang_Zhang,abs_charge,cdr1_difference,-1.9692356178844324,1871,844,3177
+provider_labels,Wang_Zhang,abs_charge,cdr2_difference,-1.678530100331219,1871,844,3177
+provider_labels,Wang_Zhang,abs_cysteine,cdr1_difference,0.8044464865327786,1871,140,3177
+provider_labels,Wang_Zhang,abs_cysteine,cdr2_difference,-4.952924978374768,1871,140,3177
+provider_labels,Wang_Zhang,abs_proline,cdr1_difference,-0.9792540581038061,1871,230,3177
+provider_labels,Wang_Zhang,abs_proline,cdr2_difference,-3.6634607750014947,1871,230,3177
+provider_labels,Wang_Zhang,abs_glycine,cdr1_difference,-1.1714058069135915,1871,430,3177
+provider_labels,Wang_Zhang,abs_glycine,cdr2_difference,-0.10214880469906851,1871,430,3177
+provider_labels,Wang_Zhang,abs_aromatic,cdr1_difference,-2.8584028076036443,1871,411,3177
+provider_labels,Wang_Zhang,abs_aromatic,cdr2_difference,-1.54480962686709,1871,411,3177
+provider_labels,Wang_Zhang,abs_hydrophobic,cdr1_difference,0.07378592683834002,1871,890,3177
+provider_labels,Wang_Zhang,abs_hydrophobic,cdr2_difference,0.8754781547458382,1871,890,3177
+provider_labels,Wang_Zhang,framework_difference,cdr1_difference,1.9988250904253428,1871,1827,3177
+provider_labels,Wang_Zhang,framework_difference,cdr2_difference,2.059903834156223,1871,1827,3177
+without_cevica,Hanke,zone_N1,cdr1_difference,-0.31078938842048454,1675,303,25072
+without_cevica,Hanke,zone_N1,cdr2_difference,-0.559773056340571,1675,303,25072
+without_cevica,Hanke,zone_N2,cdr1_difference,0.22520449474307705,1675,289,25072
+without_cevica,Hanke,zone_N2,cdr2_difference,-1.370260009446472,1675,289,25072
+without_cevica,Hanke,zone_N3,cdr1_difference,-1.4251376510713785,1675,327,25072
+without_cevica,Hanke,zone_N3,cdr2_difference,-1.309589668028125,1675,327,25072
+without_cevica,Hanke,zone_inner N,cdr1_difference,-0.095230678984887,1675,838,25072
+without_cevica,Hanke,zone_inner N,cdr2_difference,-1.725506043150811,1675,838,25072
+without_cevica,Hanke,zone_inner C,cdr1_difference,1.2062634855855863,1675,726,25072
+without_cevica,Hanke,zone_inner C,cdr2_difference,-0.8722545077430794,1675,726,25072
+without_cevica,Hanke,zone_C3,cdr1_difference,-0.35808292569993183,1675,288,25072
+without_cevica,Hanke,zone_C3,cdr2_difference,-1.2642898384404184,1675,288,25072
+without_cevica,Hanke,zone_C2,cdr1_difference,-2.363356062705105,1675,317,25072
+without_cevica,Hanke,zone_C2,cdr2_difference,-3.867565776471015,1675,317,25072
+without_cevica,Hanke,zone_C1,cdr1_difference,-1.2946734843353471,1675,324,25072
+without_cevica,Hanke,zone_C1,cdr2_difference,-1.3211211484196148,1675,324,25072
+without_cevica,Hanke,severity,cdr1_difference,0.15844487571781524,1675,1675,25072
+without_cevica,Hanke,severity,cdr2_difference,-0.41080536263458045,1675,1675,25072
+without_cevica,Hanke,abs_charge,cdr1_difference,0.004285766206754501,1675,1009,25072
+without_cevica,Hanke,abs_charge,cdr2_difference,-0.32749303983421174,1675,1009,25072
+without_cevica,Hanke,abs_cysteine,cdr1_difference,1.1683520224146613,1675,353,25072
+without_cevica,Hanke,abs_cysteine,cdr2_difference,1.8196704191651938,1675,353,25072
+without_cevica,Hanke,abs_proline,cdr1_difference,-1.2367036716408377,1675,403,25072
+without_cevica,Hanke,abs_proline,cdr2_difference,0.42886586380844227,1675,403,25072
+without_cevica,Hanke,abs_glycine,cdr1_difference,0.44267248677883114,1675,598,25072
+without_cevica,Hanke,abs_glycine,cdr2_difference,0.692335954742393,1675,598,25072
+without_cevica,Hanke,abs_aromatic,cdr1_difference,1.0189150127220103,1675,701,25072
+without_cevica,Hanke,abs_aromatic,cdr2_difference,1.9221684624749547,1675,701,25072
+without_cevica,Hanke,abs_hydrophobic,cdr1_difference,0.20953744817250589,1675,1136,25072
+without_cevica,Hanke,abs_hydrophobic,cdr2_difference,0.1996913324323559,1675,1136,25072
+without_cevica,Hanke,framework_difference,cdr1_difference,2.398459825117276,1675,1654,25072
+without_cevica,Hanke,framework_difference,cdr2_difference,2.2445296474473095,1675,1654,25072
+without_cevica,Hanke,framework_gaps,cdr1_difference,-6.473472868574621,1675,41,25072
+without_cevica,Hanke,framework_gaps,cdr2_difference,-1.9525537930463863,1675,41,25072
+without_cevica,PRJDB11899,zone_N1,cdr1_difference,-0.7815689898822253,2634,400,8800
+without_cevica,PRJDB11899,zone_N1,cdr2_difference,-1.6635024044328763,2634,400,8800
+without_cevica,PRJDB11899,zone_N2,cdr1_difference,1.5804282915775978,2634,386,8800
+without_cevica,PRJDB11899,zone_N2,cdr2_difference,-1.687723053653761,2634,386,8800
+without_cevica,PRJDB11899,zone_N3,cdr1_difference,0.8231264590064056,2634,392,8800
+without_cevica,PRJDB11899,zone_N3,cdr2_difference,-0.7146137812958641,2634,392,8800
+without_cevica,PRJDB11899,zone_inner N,cdr1_difference,0.2538888339824737,2634,855,8800
+without_cevica,PRJDB11899,zone_inner N,cdr2_difference,-2.1750908029673095,2634,855,8800
+without_cevica,PRJDB11899,zone_inner C,cdr1_difference,-0.5520756453944515,2634,1013,8800
+without_cevica,PRJDB11899,zone_inner C,cdr2_difference,-1.3306320562617304,2634,1013,8800
+without_cevica,PRJDB11899,zone_C3,cdr1_difference,0.6643585827259056,2634,338,8800
+without_cevica,PRJDB11899,zone_C3,cdr2_difference,-0.8706128625859318,2634,338,8800
+without_cevica,PRJDB11899,zone_C2,cdr1_difference,1.8856606531400024,2634,283,8800
+without_cevica,PRJDB11899,zone_C2,cdr2_difference,-1.5492467912951198,2634,283,8800
+without_cevica,PRJDB11899,zone_C1,cdr1_difference,1.3015947365227845,2634,225,8800
+without_cevica,PRJDB11899,zone_C1,cdr2_difference,1.3728186794150083,2634,225,8800
+without_cevica,PRJDB11899,severity,cdr1_difference,-0.012726908561800625,2634,2634,8800
+without_cevica,PRJDB11899,severity,cdr2_difference,0.1868956041574469,2634,2634,8800
+without_cevica,PRJDB11899,abs_charge,cdr1_difference,0.04078163234644366,2634,1327,8800
+without_cevica,PRJDB11899,abs_charge,cdr2_difference,-0.7712416104888967,2634,1327,8800
+without_cevica,PRJDB11899,abs_cysteine,cdr1_difference,0.10204702818023058,2634,317,8800
+without_cevica,PRJDB11899,abs_cysteine,cdr2_difference,-1.245402020685691,2634,317,8800
+without_cevica,PRJDB11899,abs_proline,cdr1_difference,0.7151306126841271,2634,532,8800
+without_cevica,PRJDB11899,abs_proline,cdr2_difference,-0.5124556424244683,2634,532,8800
+without_cevica,PRJDB11899,abs_glycine,cdr1_difference,-0.22322786335174977,2634,666,8800
+without_cevica,PRJDB11899,abs_glycine,cdr2_difference,-1.689368414082976,2634,666,8800
+without_cevica,PRJDB11899,abs_aromatic,cdr1_difference,-0.9257860871001861,2634,854,8800
+without_cevica,PRJDB11899,abs_aromatic,cdr2_difference,-1.487048014816158,2634,854,8800
+without_cevica,PRJDB11899,abs_hydrophobic,cdr1_difference,0.25615346338643313,2634,1422,8800
+without_cevica,PRJDB11899,abs_hydrophobic,cdr2_difference,-0.5170781278419143,2634,1422,8800
+without_cevica,PRJDB11899,framework_difference,cdr1_difference,1.1713369909423517,2634,2546,8800
+without_cevica,PRJDB11899,framework_difference,cdr2_difference,1.4646990730108622,2634,2546,8800
+without_cevica,PRJDB11899,framework_gaps,cdr1_difference,-3.0291624741928107,2634,50,8800
+without_cevica,PRJDB11899,framework_gaps,cdr2_difference,0.07808754625003002,2634,50,8800
+without_cevica,PRJDB13473,zone_N1,cdr1_difference,-1.9287586027165162,490,86,10610
+without_cevica,PRJDB13473,zone_N1,cdr2_difference,4.48239358209202,490,86,10610
+without_cevica,PRJDB13473,zone_N2,cdr1_difference,2.6486970569699837,490,113,10610
+without_cevica,PRJDB13473,zone_N2,cdr2_difference,-2.3383682494181794,490,113,10610
+without_cevica,PRJDB13473,zone_N3,cdr1_difference,5.531391984797985,490,103,10610
+without_cevica,PRJDB13473,zone_N3,cdr2_difference,4.296995655920719,490,103,10610
+without_cevica,PRJDB13473,zone_inner N,cdr1_difference,-1.3132304658771288,490,174,10610
+without_cevica,PRJDB13473,zone_inner N,cdr2_difference,-1.1031177023817071,490,174,10610
+without_cevica,PRJDB13473,zone_inner C,cdr1_difference,-1.5277910450685204,490,219,10610
+without_cevica,PRJDB13473,zone_inner C,cdr2_difference,-0.3812239372209881,490,219,10610
+without_cevica,PRJDB13473,zone_C3,cdr1_difference,0.5387103175199078,490,109,10610
+without_cevica,PRJDB13473,zone_C3,cdr2_difference,0.9403545001357114,490,109,10610
+without_cevica,PRJDB13473,zone_C2,cdr1_difference,-5.962843261227552,490,104,10610
+without_cevica,PRJDB13473,zone_C2,cdr2_difference,-1.6753004501096949,490,104,10610
+without_cevica,PRJDB13473,zone_C1,cdr1_difference,0.8319358466940524,490,106,10610
+without_cevica,PRJDB13473,zone_C1,cdr2_difference,0.6716566245537681,490,106,10610
+without_cevica,PRJDB13473,severity,cdr1_difference,0.11741598409223593,490,490,10610
+without_cevica,PRJDB13473,severity,cdr2_difference,0.5295534544009783,490,490,10610
+without_cevica,PRJDB13473,abs_charge,cdr1_difference,0.3051416570307747,490,256,10610
+without_cevica,PRJDB13473,abs_charge,cdr2_difference,-1.278415803145591,490,256,10610
+without_cevica,PRJDB13473,abs_cysteine,cdr1_difference,-4.042429837477682,490,74,10610
+without_cevica,PRJDB13473,abs_cysteine,cdr2_difference,-3.940723769436592,490,74,10610
+without_cevica,PRJDB13473,abs_proline,cdr1_difference,0.053081889493897805,490,106,10610
+without_cevica,PRJDB13473,abs_proline,cdr2_difference,-2.674823504527783,490,106,10610
+without_cevica,PRJDB13473,abs_glycine,cdr1_difference,0.7048813040800023,490,155,10610
+without_cevica,PRJDB13473,abs_glycine,cdr2_difference,1.424772543636617,490,155,10610
+without_cevica,PRJDB13473,abs_aromatic,cdr1_difference,3.315939902812202,490,183,10610
+without_cevica,PRJDB13473,abs_aromatic,cdr2_difference,2.6905867244255295,490,183,10610
+without_cevica,PRJDB13473,abs_hydrophobic,cdr1_difference,-1.749225254347839,490,299,10610
+without_cevica,PRJDB13473,abs_hydrophobic,cdr2_difference,-1.9261468325434241,490,299,10610
+without_cevica,PRJDB13473,framework_difference,cdr1_difference,2.8688743552573346,490,474,10610
+without_cevica,PRJDB13473,framework_difference,cdr2_difference,2.2196970454778056,490,474,10610
+without_cevica,PRJEB25673,zone_N1,cdr1_difference,-1.955848784649304,510,230,12611
+without_cevica,PRJEB25673,zone_N1,cdr2_difference,1.4769179280892664,510,230,12611
+without_cevica,PRJEB25673,zone_N2,cdr1_difference,-2.4569817481362115,510,254,12611
+without_cevica,PRJEB25673,zone_N2,cdr2_difference,1.3027652279006205,510,254,12611
+without_cevica,PRJEB25673,zone_N3,cdr1_difference,-0.751602801249687,510,243,12611
+without_cevica,PRJEB25673,zone_N3,cdr2_difference,3.2801772898187966,510,243,12611
+without_cevica,PRJEB25673,zone_inner N,cdr1_difference,-0.7136545037096157,510,332,12611
+without_cevica,PRJEB25673,zone_inner N,cdr2_difference,2.8470497926677236,510,332,12611
+without_cevica,PRJEB25673,zone_inner C,cdr1_difference,0.9447722613478609,510,310,12611
+without_cevica,PRJEB25673,zone_inner C,cdr2_difference,2.1099487128612573,510,310,12611
+without_cevica,PRJEB25673,zone_C3,cdr1_difference,2.042632619929466,510,230,12611
+without_cevica,PRJEB25673,zone_C3,cdr2_difference,2.9521246126842553,510,230,12611
+without_cevica,PRJEB25673,zone_C2,cdr1_difference,0.11870301060979366,510,253,12611
+without_cevica,PRJEB25673,zone_C2,cdr2_difference,2.0846308529663573,510,253,12611
+without_cevica,PRJEB25673,zone_C1,cdr1_difference,-0.011881601307506063,510,266,12611
+without_cevica,PRJEB25673,zone_C1,cdr2_difference,1.9672226241936004,510,266,12611
+without_cevica,PRJEB25673,severity,cdr1_difference,0.29127777838626806,510,510,12611
+without_cevica,PRJEB25673,severity,cdr2_difference,0.16765463926739185,510,510,12611
+without_cevica,PRJEB25673,abs_charge,cdr1_difference,1.1479446586070083,510,394,12611
+without_cevica,PRJEB25673,abs_charge,cdr2_difference,-0.020376950062311206,510,394,12611
+without_cevica,PRJEB25673,abs_cysteine,cdr1_difference,-2.500493876172439,510,222,12611
+without_cevica,PRJEB25673,abs_cysteine,cdr2_difference,-1.2352379163973608,510,222,12611
+without_cevica,PRJEB25673,abs_proline,cdr1_difference,-1.5205397528996518,510,253,12611
+without_cevica,PRJEB25673,abs_proline,cdr2_difference,-1.3424296663250777,510,253,12611
+without_cevica,PRJEB25673,abs_glycine,cdr1_difference,-0.3791506517571369,510,301,12611
+without_cevica,PRJEB25673,abs_glycine,cdr2_difference,-1.0184382599860997,510,301,12611
+without_cevica,PRJEB25673,abs_aromatic,cdr1_difference,-1.0112263652703797,510,332,12611
+without_cevica,PRJEB25673,abs_aromatic,cdr2_difference,1.3393653210673724,510,332,12611
+without_cevica,PRJEB25673,abs_hydrophobic,cdr1_difference,-0.020896902346673754,510,419,12611
+without_cevica,PRJEB25673,abs_hydrophobic,cdr2_difference,-0.07350364645202102,510,419,12611
+without_cevica,PRJEB25673,framework_difference,cdr1_difference,2.5793519566044747,510,486,12611
+without_cevica,PRJEB25673,framework_difference,cdr2_difference,2.3162500986841748,510,486,12611
+without_cevica,PRJEB25673,framework_gaps,cdr1_difference,6.3242618900694465,510,30,12611
+without_cevica,PRJEB25673,framework_gaps,cdr2_difference,0.4961378032271272,510,30,12611
+without_cevica,PRJEB7678,zone_N1,cdr1_difference,4.481604890374345,1133,165,3040
+without_cevica,PRJEB7678,zone_N1,cdr2_difference,-2.394666598761974,1133,165,3040
+without_cevica,PRJEB7678,zone_N2,cdr1_difference,-0.18733769176088116,1133,140,3040
+without_cevica,PRJEB7678,zone_N2,cdr2_difference,1.375335865227099,1133,140,3040
+without_cevica,PRJEB7678,zone_N3,cdr1_difference,4.019353632619913,1133,125,3040
+without_cevica,PRJEB7678,zone_N3,cdr2_difference,2.3896110506525337,1133,125,3040
+without_cevica,PRJEB7678,zone_inner N,cdr1_difference,0.35918013795533243,1133,362,3040
+without_cevica,PRJEB7678,zone_inner N,cdr2_difference,-0.21876451882190928,1133,362,3040
+without_cevica,PRJEB7678,zone_inner C,cdr1_difference,-2.786692367148167,1133,318,3040
+without_cevica,PRJEB7678,zone_inner C,cdr2_difference,-0.6434102991202325,1133,318,3040
+without_cevica,PRJEB7678,zone_C3,cdr1_difference,0.36093349020413606,1133,121,3040
+without_cevica,PRJEB7678,zone_C3,cdr2_difference,2.990370052297428,1133,121,3040
+without_cevica,PRJEB7678,zone_C2,cdr1_difference,5.135597244154552,1133,127,3040
+without_cevica,PRJEB7678,zone_C2,cdr2_difference,1.911004816170657,1133,127,3040
+without_cevica,PRJEB7678,zone_C1,cdr1_difference,-0.4977234436853701,1133,120,3040
+without_cevica,PRJEB7678,zone_C1,cdr2_difference,0.001442404951693653,1133,120,3040
+without_cevica,PRJEB7678,severity,cdr1_difference,-0.6836175199987711,1133,1133,3040
+without_cevica,PRJEB7678,severity,cdr2_difference,-0.12086028412342015,1133,1133,3040
+without_cevica,PRJEB7678,abs_charge,cdr1_difference,2.35006531462693,1133,474,3040
+without_cevica,PRJEB7678,abs_charge,cdr2_difference,-1.4825745494225562,1133,474,3040
+without_cevica,PRJEB7678,abs_cysteine,cdr1_difference,-2.5159926297352295,1133,87,3040
+without_cevica,PRJEB7678,abs_cysteine,cdr2_difference,-2.1687726367594964,1133,87,3040
+without_cevica,PRJEB7678,abs_proline,cdr1_difference,-3.1142564930362484,1133,114,3040
+without_cevica,PRJEB7678,abs_proline,cdr2_difference,-2.181117504637597,1133,114,3040
+without_cevica,PRJEB7678,abs_glycine,cdr1_difference,-0.9056917594618622,1133,266,3040
+without_cevica,PRJEB7678,abs_glycine,cdr2_difference,-3.243337729686558,1133,266,3040
+without_cevica,PRJEB7678,abs_aromatic,cdr1_difference,2.956022419930132,1133,313,3040
+without_cevica,PRJEB7678,abs_aromatic,cdr2_difference,-1.8846536547891197,1133,313,3040
+without_cevica,PRJEB7678,abs_hydrophobic,cdr1_difference,-1.2550733581600315,1133,635,3040
+without_cevica,PRJEB7678,abs_hydrophobic,cdr2_difference,-0.9347851247018742,1133,635,3040
+without_cevica,PRJEB7678,framework_difference,cdr1_difference,2.359596923407465,1133,1123,3040
+without_cevica,PRJEB7678,framework_difference,cdr2_difference,2.6089931516939733,1133,1123,3040
+without_cevica,PRJEB7678,framework_gaps,cdr1_difference,-14.605404308645317,1133,31,3040
+without_cevica,PRJEB7678,framework_gaps,cdr2_difference,-6.556629625172519,1133,31,3040
+without_cevica,PRJNA1066481,zone_N1,cdr1_difference,-3.581464465248257,844,71,5165
+without_cevica,PRJNA1066481,zone_N1,cdr2_difference,-0.7707906126080235,844,71,5165
+without_cevica,PRJNA1066481,zone_N2,cdr1_difference,-2.3987055435415243,844,98,5165
+without_cevica,PRJNA1066481,zone_N2,cdr2_difference,2.989299299561312,844,98,5165
+without_cevica,PRJNA1066481,zone_N3,cdr1_difference,5.085189948968337,844,115,5165
+without_cevica,PRJNA1066481,zone_N3,cdr2_difference,-4.424362672605237,844,115,5165
+without_cevica,PRJNA1066481,zone_inner N,cdr1_difference,1.4137037747857326,844,311,5165
+without_cevica,PRJNA1066481,zone_inner N,cdr2_difference,-2.0341023232184616,844,311,5165
+without_cevica,PRJNA1066481,zone_inner C,cdr1_difference,-3.685366833753962,844,331,5165
+without_cevica,PRJNA1066481,zone_inner C,cdr2_difference,-4.2400220501258685,844,331,5165
+without_cevica,PRJNA1066481,zone_C3,cdr1_difference,-2.4577959129887326,844,93,5165
+without_cevica,PRJNA1066481,zone_C3,cdr2_difference,-3.112617485004795,844,93,5165
+without_cevica,PRJNA1066481,zone_C2,cdr1_difference,-4.127810116166215,844,112,5165
+without_cevica,PRJNA1066481,zone_C2,cdr2_difference,-4.986954785301958,844,112,5165
+without_cevica,PRJNA1066481,zone_C1,cdr1_difference,2.576646663879701,844,109,5165
+without_cevica,PRJNA1066481,zone_C1,cdr2_difference,-0.5296623497188029,844,109,5165
+without_cevica,PRJNA1066481,severity,cdr1_difference,-0.2622414084312228,844,844,5165
+without_cevica,PRJNA1066481,severity,cdr2_difference,-0.5456847486377089,844,844,5165
+without_cevica,PRJNA1066481,abs_charge,cdr1_difference,-0.6164195860055799,844,373,5165
+without_cevica,PRJNA1066481,abs_charge,cdr2_difference,-0.43639580286358826,844,373,5165
+without_cevica,PRJNA1066481,abs_cysteine,cdr1_difference,5.238783114650837,844,151,5165
+without_cevica,PRJNA1066481,abs_cysteine,cdr2_difference,2.310236492118422,844,151,5165
+without_cevica,PRJNA1066481,abs_proline,cdr1_difference,-0.5414675594570147,844,152,5165
+without_cevica,PRJNA1066481,abs_proline,cdr2_difference,2.4078371534693823,844,152,5165
+without_cevica,PRJNA1066481,abs_glycine,cdr1_difference,-1.1156085096989259,844,251,5165
+without_cevica,PRJNA1066481,abs_glycine,cdr2_difference,4.5001707551517125,844,251,5165
+without_cevica,PRJNA1066481,abs_aromatic,cdr1_difference,-0.9140475213160443,844,285,5165
+without_cevica,PRJNA1066481,abs_aromatic,cdr2_difference,2.8714806439029013,844,285,5165
+without_cevica,PRJNA1066481,abs_hydrophobic,cdr1_difference,0.189219072487587,844,463,5165
+without_cevica,PRJNA1066481,abs_hydrophobic,cdr2_difference,0.7307016645083457,844,463,5165
+without_cevica,PRJNA1066481,framework_difference,cdr1_difference,3.3223330034583114,844,747,5165
+without_cevica,PRJNA1066481,framework_difference,cdr2_difference,3.339184322468352,844,747,5165
+without_cevica,PRJNA1066481,framework_gaps,cdr1_difference,-7.18901291130181,844,23,5165
+without_cevica,PRJNA1066481,framework_gaps,cdr2_difference,7.782569117857245,844,23,5165
+without_cevica,PRJNA321369,zone_N1,cdr1_difference,-5.395314782088593,886,75,2763
+without_cevica,PRJNA321369,zone_N1,cdr2_difference,-1.9673521136629308,886,75,2763
+without_cevica,PRJNA321369,zone_N2,cdr1_difference,-2.5784488229788276,886,81,2763
+without_cevica,PRJNA321369,zone_N2,cdr2_difference,-5.197313658230719,886,81,2763
+without_cevica,PRJNA321369,zone_N3,cdr1_difference,2.0183494044702996,886,70,2763
+without_cevica,PRJNA321369,zone_N3,cdr2_difference,0.7172597713429881,886,70,2763
+without_cevica,PRJNA321369,zone_inner N,cdr1_difference,-2.413532938152592,886,250,2763
+without_cevica,PRJNA321369,zone_inner N,cdr2_difference,-1.4045988146815123,886,250,2763
+without_cevica,PRJNA321369,zone_inner C,cdr1_difference,-2.0927069956019833,886,315,2763
+without_cevica,PRJNA321369,zone_inner C,cdr2_difference,-3.822239574754838,886,315,2763
+without_cevica,PRJNA321369,zone_C3,cdr1_difference,-4.419542607750082,886,104,2763
+without_cevica,PRJNA321369,zone_C3,cdr2_difference,2.446236314071088,886,104,2763
+without_cevica,PRJNA321369,zone_C2,cdr1_difference,-5.810156029756884,886,120,2763
+without_cevica,PRJNA321369,zone_C2,cdr2_difference,-3.360155938100533,886,120,2763
+without_cevica,PRJNA321369,zone_C1,cdr1_difference,0.14445082386764962,886,111,2763
+without_cevica,PRJNA321369,zone_C1,cdr2_difference,-2.563725063328871,886,111,2763
+without_cevica,PRJNA321369,severity,cdr1_difference,0.17323301788619425,886,886,2763
+without_cevica,PRJNA321369,severity,cdr2_difference,-0.49703888165813664,886,886,2763
+without_cevica,PRJNA321369,abs_charge,cdr1_difference,-0.624105427948243,886,372,2763
+without_cevica,PRJNA321369,abs_charge,cdr2_difference,1.1931573066647758,886,372,2763
+without_cevica,PRJNA321369,abs_cysteine,cdr1_difference,-0.8248258701879446,886,116,2763
+without_cevica,PRJNA321369,abs_cysteine,cdr2_difference,3.446810787069179,886,116,2763
+without_cevica,PRJNA321369,abs_proline,cdr1_difference,-0.9768343849267007,886,123,2763
+without_cevica,PRJNA321369,abs_proline,cdr2_difference,3.7835729768566857,886,123,2763
+without_cevica,PRJNA321369,abs_glycine,cdr1_difference,0.32167352483730227,886,191,2763
+without_cevica,PRJNA321369,abs_glycine,cdr2_difference,6.7357095517101335,886,191,2763
+without_cevica,PRJNA321369,abs_aromatic,cdr1_difference,-0.8619755903326067,886,250,2763
+without_cevica,PRJNA321369,abs_aromatic,cdr2_difference,0.12162006234680507,886,250,2763
+without_cevica,PRJNA321369,abs_hydrophobic,cdr1_difference,0.21921355228818606,886,454,2763
+without_cevica,PRJNA321369,abs_hydrophobic,cdr2_difference,2.5177103054736456,886,454,2763
+without_cevica,PRJNA321369,framework_difference,cdr1_difference,0.9860216428142319,886,886,2763
+without_cevica,PRJNA321369,framework_difference,cdr2_difference,2.092822742112384,886,886,2763
+without_cevica,PRJNA321369,framework_gaps,cdr1_difference,-1.782938646115281,886,43,2763
+without_cevica,PRJNA321369,framework_gaps,cdr2_difference,-5.567474904979163,886,43,2763
+without_cevica,PRJNA642677,zone_N1,cdr1_difference,-0.6279794267536881,2422,357,6168
+without_cevica,PRJNA642677,zone_N1,cdr2_difference,-0.19226410469109848,2422,357,6168
+without_cevica,PRJNA642677,zone_N2,cdr1_difference,-4.679759786733594,2422,302,6168
+without_cevica,PRJNA642677,zone_N2,cdr2_difference,-1.2701444594633828,2422,302,6168
+without_cevica,PRJNA642677,zone_N3,cdr1_difference,-0.37606172625196294,2422,333,6168
+without_cevica,PRJNA642677,zone_N3,cdr2_difference,-2.881239465982329,2422,333,6168
+without_cevica,PRJNA642677,zone_inner N,cdr1_difference,-0.9826224516572437,2422,952,6168
+without_cevica,PRJNA642677,zone_inner N,cdr2_difference,-0.7509744682201968,2422,952,6168
+without_cevica,PRJNA642677,zone_inner C,cdr1_difference,0.9121288918630839,2422,791,6168
+without_cevica,PRJNA642677,zone_inner C,cdr2_difference,0.4998509309067871,2422,791,6168
+without_cevica,PRJNA642677,zone_C3,cdr1_difference,-2.179136861687407,2422,216,6168
+without_cevica,PRJNA642677,zone_C3,cdr2_difference,0.3853164986098304,2422,216,6168
+without_cevica,PRJNA642677,zone_C2,cdr1_difference,-0.7381674355250117,2422,251,6168
+without_cevica,PRJNA642677,zone_C2,cdr2_difference,-0.342230200102017,2422,251,6168
+without_cevica,PRJNA642677,zone_C1,cdr1_difference,-0.5109347957773225,2422,279,6168
+without_cevica,PRJNA642677,zone_C1,cdr2_difference,0.17887503459806642,2422,279,6168
+without_cevica,PRJNA642677,severity,cdr1_difference,-0.6287870774192946,2422,2422,6168
+without_cevica,PRJNA642677,severity,cdr2_difference,-0.7941523510307661,2422,2422,6168
+without_cevica,PRJNA642677,abs_charge,cdr1_difference,1.0143950728154418,2422,1184,6168
+without_cevica,PRJNA642677,abs_charge,cdr2_difference,0.02593647200824023,2422,1184,6168
+without_cevica,PRJNA642677,abs_cysteine,cdr1_difference,1.0433088573367,2422,319,6168
+without_cevica,PRJNA642677,abs_cysteine,cdr2_difference,3.073470551650901,2422,319,6168
+without_cevica,PRJNA642677,abs_proline,cdr1_difference,-2.08011171751446,2422,588,6168
+without_cevica,PRJNA642677,abs_proline,cdr2_difference,-0.31589183719505165,2422,588,6168
+without_cevica,PRJNA642677,abs_glycine,cdr1_difference,0.8829615500008632,2422,676,6168
+without_cevica,PRJNA642677,abs_glycine,cdr2_difference,3.8489995421722094,2422,676,6168
+without_cevica,PRJNA642677,abs_aromatic,cdr1_difference,-1.4952462346160156,2422,835,6168
+without_cevica,PRJNA642677,abs_aromatic,cdr2_difference,0.439598209756166,2422,835,6168
+without_cevica,PRJNA642677,abs_hydrophobic,cdr1_difference,1.8425224985622262,2422,1526,6168
+without_cevica,PRJNA642677,abs_hydrophobic,cdr2_difference,-0.5692659811814723,2422,1526,6168
+without_cevica,PRJNA642677,framework_difference,cdr1_difference,2.4634140523590813,2422,2399,6168
+without_cevica,PRJNA642677,framework_difference,cdr2_difference,2.784929030641406,2422,2399,6168
+without_cevica,PRJNA642677,framework_gaps,cdr1_difference,-5.520234139668047,2422,39,6168
+without_cevica,PRJNA642677,framework_gaps,cdr2_difference,-6.935545644501573,2422,39,6168
+without_cevica,PRJNA830746,zone_N1,cdr1_difference,-1.185398528407384,531,78,1481
+without_cevica,PRJNA830746,zone_N1,cdr2_difference,-0.06289689102005988,531,78,1481
+without_cevica,PRJNA830746,zone_N2,cdr1_difference,-1.333727478497529,531,84,1481
+without_cevica,PRJNA830746,zone_N2,cdr2_difference,-1.8242161219924649,531,84,1481
+without_cevica,PRJNA830746,zone_N3,cdr1_difference,-1.1277024414391716,531,70,1481
+without_cevica,PRJNA830746,zone_N3,cdr2_difference,2.30986990605174,531,70,1481
+without_cevica,PRJNA830746,zone_inner N,cdr1_difference,-2.169454863442361,531,170,1481
+without_cevica,PRJNA830746,zone_inner N,cdr2_difference,-1.7109696234232878,531,170,1481
+without_cevica,PRJNA830746,zone_inner C,cdr1_difference,-4.719468423757653,531,159,1481
+without_cevica,PRJNA830746,zone_inner C,cdr2_difference,-1.8417533634222252,531,159,1481
+without_cevica,PRJNA830746,zone_C3,cdr1_difference,-1.5493339405626725,531,60,1481
+without_cevica,PRJNA830746,zone_C3,cdr2_difference,-4.4313033226762935,531,60,1481
+without_cevica,PRJNA830746,zone_C2,cdr1_difference,0.12343456637943113,531,98,1481
+without_cevica,PRJNA830746,zone_C2,cdr2_difference,1.3282852251337431,531,98,1481
+without_cevica,PRJNA830746,zone_C1,cdr1_difference,-2.4444542210259046,531,132,1481
+without_cevica,PRJNA830746,zone_C1,cdr2_difference,-2.148932442249938,531,132,1481
+without_cevica,PRJNA830746,severity,cdr1_difference,-0.06783674147939849,531,531,1481
+without_cevica,PRJNA830746,severity,cdr2_difference,0.4224901663394484,531,531,1481
+without_cevica,PRJNA830746,abs_charge,cdr1_difference,2.8046591692215923,531,265,1481
+without_cevica,PRJNA830746,abs_charge,cdr2_difference,-0.22880460731916866,531,265,1481
+without_cevica,PRJNA830746,abs_cysteine,cdr1_difference,5.346126720428949,531,56,1481
+without_cevica,PRJNA830746,abs_cysteine,cdr2_difference,-1.4888262808326886,531,56,1481
+without_cevica,PRJNA830746,abs_proline,cdr1_difference,-0.04259089288077154,531,78,1481
+without_cevica,PRJNA830746,abs_proline,cdr2_difference,-4.303284458427413,531,78,1481
+without_cevica,PRJNA830746,abs_glycine,cdr1_difference,3.2014749682831036,531,125,1481
+without_cevica,PRJNA830746,abs_glycine,cdr2_difference,-1.0909832116090978,531,125,1481
+without_cevica,PRJNA830746,abs_aromatic,cdr1_difference,3.5289671814204664,531,201,1481
+without_cevica,PRJNA830746,abs_aromatic,cdr2_difference,-1.6672482495136973,531,201,1481
+without_cevica,PRJNA830746,abs_hydrophobic,cdr1_difference,0.030141343883180037,531,323,1481
+without_cevica,PRJNA830746,abs_hydrophobic,cdr2_difference,-0.05156362421974235,531,323,1481
+without_cevica,PRJNA830746,framework_difference,cdr1_difference,3.101284487009412,531,505,1481
+without_cevica,PRJNA830746,framework_difference,cdr2_difference,2.7067559977686675,531,505,1481
+without_cevica,PRJNA984324,zone_N1,cdr1_difference,1.1837687523404843,258,59,748
+without_cevica,PRJNA984324,zone_N1,cdr2_difference,-2.3625240211285936,258,59,748
+without_cevica,PRJNA984324,zone_N2,cdr1_difference,2.3983924919590427,258,42,748
+without_cevica,PRJNA984324,zone_N2,cdr2_difference,2.4949525600786577,258,42,748
+without_cevica,PRJNA984324,zone_N3,cdr1_difference,2.870067944706648,258,44,748
+without_cevica,PRJNA984324,zone_N3,cdr2_difference,2.5398950966813922,258,44,748
+without_cevica,PRJNA984324,zone_inner N,cdr1_difference,-0.20215711583286716,258,116,748
+without_cevica,PRJNA984324,zone_inner N,cdr2_difference,0.5163836953534089,258,116,748
+without_cevica,PRJNA984324,zone_inner C,cdr1_difference,5.064441920106701,258,54,748
+without_cevica,PRJNA984324,zone_inner C,cdr2_difference,3.088049272873196,258,54,748
+without_cevica,PRJNA984324,severity,cdr1_difference,0.17819402069308873,258,258,748
+without_cevica,PRJNA984324,severity,cdr2_difference,0.42355018327889543,258,258,748
+without_cevica,PRJNA984324,abs_charge,cdr1_difference,-2.358346752051019,258,142,748
+without_cevica,PRJNA984324,abs_charge,cdr2_difference,-0.8132689706677763,258,142,748
+without_cevica,PRJNA984324,abs_cysteine,cdr1_difference,-3.0190801104250578,258,48,748
+without_cevica,PRJNA984324,abs_cysteine,cdr2_difference,-3.2416714772616086,258,48,748
+without_cevica,PRJNA984324,abs_proline,cdr1_difference,-0.5991639559615302,258,55,748
+without_cevica,PRJNA984324,abs_proline,cdr2_difference,-1.1655044482724517,258,55,748
+without_cevica,PRJNA984324,abs_glycine,cdr1_difference,-0.44554915203686396,258,71,748
+without_cevica,PRJNA984324,abs_glycine,cdr2_difference,-2.917592254034282,258,71,748
+without_cevica,PRJNA984324,abs_aromatic,cdr1_difference,-0.8677786959664355,258,85,748
+without_cevica,PRJNA984324,abs_aromatic,cdr2_difference,-2.9713205687601567,258,85,748
+without_cevica,PRJNA984324,abs_hydrophobic,cdr1_difference,0.0004138981164168978,258,163,748
+without_cevica,PRJNA984324,abs_hydrophobic,cdr2_difference,0.5653792023461476,258,163,748
+without_cevica,PRJNA984324,framework_difference,cdr1_difference,1.5075292441737091,258,219,748
+without_cevica,PRJNA984324,framework_difference,cdr2_difference,1.9790455992016196,258,219,748
+without_cevica,Wang_Zhang,zone_N1,cdr1_difference,0.8498473207146865,3564,316,5718
+without_cevica,Wang_Zhang,zone_N1,cdr2_difference,-2.199326307826217,3564,316,5718
+without_cevica,Wang_Zhang,zone_N2,cdr1_difference,1.5251475856640009,3564,304,5718
+without_cevica,Wang_Zhang,zone_N2,cdr2_difference,-2.5874584804563177,3564,304,5718
+without_cevica,Wang_Zhang,zone_N3,cdr1_difference,-0.47198625258300575,3564,320,5718
+without_cevica,Wang_Zhang,zone_N3,cdr2_difference,-2.358790182893287,3564,320,5718
+without_cevica,Wang_Zhang,zone_inner N,cdr1_difference,-0.4797166801637498,3564,976,5718
+without_cevica,Wang_Zhang,zone_inner N,cdr2_difference,-1.831478964714284,3564,976,5718
+without_cevica,Wang_Zhang,zone_inner C,cdr1_difference,0.2734920077793703,3564,1028,5718
+without_cevica,Wang_Zhang,zone_inner C,cdr2_difference,-2.2895756003665797,3564,1028,5718
+without_cevica,Wang_Zhang,zone_C3,cdr1_difference,-0.4041189100089531,3564,285,5718
+without_cevica,Wang_Zhang,zone_C3,cdr2_difference,-1.7809202285325751,3564,285,5718
+without_cevica,Wang_Zhang,zone_C2,cdr1_difference,0.12472805014374722,3564,338,5718
+without_cevica,Wang_Zhang,zone_C2,cdr2_difference,-0.7283908447061294,3564,338,5718
+without_cevica,Wang_Zhang,zone_C1,cdr1_difference,0.42630925292332644,3564,357,5718
+without_cevica,Wang_Zhang,zone_C1,cdr2_difference,-2.663328851253514,3564,357,5718
+without_cevica,Wang_Zhang,severity,cdr1_difference,0.5786134694986118,3564,3564,5718
+without_cevica,Wang_Zhang,severity,cdr2_difference,0.2859573793369638,3564,3564,5718
+without_cevica,Wang_Zhang,abs_charge,cdr1_difference,-1.612888944925118,3564,1575,5718
+without_cevica,Wang_Zhang,abs_charge,cdr2_difference,-1.3219320500706726,3564,1575,5718
+without_cevica,Wang_Zhang,abs_cysteine,cdr1_difference,-0.7241331298171989,3564,245,5718
+without_cevica,Wang_Zhang,abs_cysteine,cdr2_difference,-3.7141176010956816,3564,245,5718
+without_cevica,Wang_Zhang,abs_proline,cdr1_difference,-1.778596026478175,3564,413,5718
+without_cevica,Wang_Zhang,abs_proline,cdr2_difference,-2.3416641095831645,3564,413,5718
+without_cevica,Wang_Zhang,abs_glycine,cdr1_difference,-2.5350026352651436,3564,759,5718
+without_cevica,Wang_Zhang,abs_glycine,cdr2_difference,-0.955281716752398,3564,759,5718
+without_cevica,Wang_Zhang,abs_aromatic,cdr1_difference,-2.799067823354417,3564,757,5718
+without_cevica,Wang_Zhang,abs_aromatic,cdr2_difference,-1.7707712447031392,3564,757,5718
+without_cevica,Wang_Zhang,abs_hydrophobic,cdr1_difference,0.24031518799043097,3564,1646,5718
+without_cevica,Wang_Zhang,abs_hydrophobic,cdr2_difference,0.6916020226442657,3564,1646,5718
+without_cevica,Wang_Zhang,framework_difference,cdr1_difference,2.14573968175693,3564,3480,5718
+without_cevica,Wang_Zhang,framework_difference,cdr2_difference,2.0776128254083237,3564,3480,5718
+without_cevica,Wang_Zhang,framework_gaps,cdr1_difference,-9.647827267693144,3564,53,5718
+without_cevica,Wang_Zhang,framework_gaps,cdr2_difference,-2.1911050622528556,3564,53,5718
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr1_difference,0.8154538761316664,1471,168,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_N1,cdr2_difference,-1.1845321853812025,1471,168,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr1_difference,-0.17094586563864334,1471,136,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_N2,cdr2_difference,0.9765111272814486,1471,136,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr1_difference,-1.1310672735491045,1471,141,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_N3,cdr2_difference,-3.598385101217591,1471,141,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr1_difference,0.4336142237740851,1471,486,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_inner N,cdr2_difference,0.31830830382117875,1471,486,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr1_difference,0.766443453409593,1471,533,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_inner C,cdr2_difference,0.3717190853082616,1471,533,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr1_difference,1.0104835077077536,1471,162,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_C3,cdr2_difference,-1.390960716011799,1471,162,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr1_difference,-0.0012742430823932073,1471,278,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_C2,cdr2_difference,-1.728962330662624,1471,278,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr1_difference,0.8676263886286872,1471,186,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,zone_C1,cdr2_difference,0.3442259833453455,1471,186,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,severity,cdr1_difference,0.10363441033972492,1471,1471,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,severity,cdr2_difference,0.033211802882735855,1471,1471,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr1_difference,0.3578489369411435,1471,756,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_charge,cdr2_difference,-1.1948743824292791,1471,756,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr1_difference,-2.4952529095693787,1471,191,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_cysteine,cdr2_difference,-3.7775291111088567,1471,191,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr1_difference,-0.7535062480747797,1471,198,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_proline,cdr2_difference,-2.9563637891369825,1471,198,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr1_difference,-2.422571380519302,1471,380,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_glycine,cdr2_difference,-2.0390581842633675,1471,380,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr1_difference,-0.19548500910138947,1471,465,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_aromatic,cdr2_difference,-0.17757704465766103,1471,465,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr1_difference,-1.1457714384751647,1471,790,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,abs_hydrophobic,cdr2_difference,-1.5643322282643404,1471,790,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,framework_difference,cdr1_difference,1.5231908873284403,1471,1442,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,framework_difference,cdr2_difference,1.8190960635311726,1471,1442,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,framework_gaps,cdr1_difference,-5.519529778624448,1471,287,4911
+without_cevica,https://doi.org/10.5281/zenodo.18679417,framework_gaps,cdr2_difference,-4.132260022403683,1471,287,4911

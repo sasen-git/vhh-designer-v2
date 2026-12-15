@@ -1,0 +1,503 @@
+{
+  "assayTypes": [
+    {
+      "assayType": "adaptyv_expression",
+      "name": "Expression",
+      "provider": "adaptyv",
+      "providerName": "Adaptyv",
+      "category": "Production",
+      "method": "Cell-free",
+      "description": "Whether sequences express and fold correctly",
+      "details": "Quantifies protein expression via cell-free workflow. Reports expression call (expressed/low/not detected), relative yield, and QC flags.",
+      "modalities": [
+        "antibody",
+        "protein"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 20,
+      "maxSequences": 5000,
+      "turnaround": "1-2 weeks",
+      "includesAssays": [
+        {
+          "id": "expression",
+          "name": "Expression"
+        }
+      ],
+      "targetsProvider": null,
+      "settings": [],
+      "docUrl": "https://docs.adaptyvbio.com/docs/experiment-types/expression"
+    },
+    {
+      "assayType": "adaptyv_thermostability",
+      "name": "Thermostability",
+      "provider": "adaptyv",
+      "providerName": "Adaptyv",
+      "category": "Stability",
+      "method": "nanoDSF",
+      "description": "Melting temperature (Tm)",
+      "details": "Label-free nanoDSF measuring melting temperature (Tm), onset temperature, and transition width via intrinsic fluorescence.",
+      "modalities": [
+        "antibody",
+        "protein"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 1,
+      "maxSequences": 5000,
+      "turnaround": "1-2 weeks",
+      "includesAssays": [
+        {
+          "id": "thermostability",
+          "name": "Thermostability"
+        }
+      ],
+      "targetsProvider": null,
+      "settings": [],
+      "docUrl": "https://docs.adaptyvbio.com/docs/experiment-types/thermostability"
+    },
+    {
+      "assayType": "adaptyv_fluorescence",
+      "name": "Fluorescence",
+      "provider": "adaptyv",
+      "providerName": "Adaptyv",
+      "category": "Analytical",
+      "method": "Plate reader",
+      "description": "Fluorescence signal intensity",
+      "details": "Measures fluorescence signal intensity using plate reader. Useful for activity screening of fluorescent proteins.",
+      "modalities": [
+        "protein"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 1,
+      "maxSequences": 5000,
+      "turnaround": "1-2 weeks",
+      "includesAssays": [
+        {
+          "id": "fluorescence",
+          "name": "Fluorescence"
+        }
+      ],
+      "targetsProvider": null,
+      "settings": [],
+      "docUrl": null
+    },
+    {
+      "assayType": "adaptyv_screening",
+      "name": "Screening",
+      "provider": "adaptyv",
+      "providerName": "Adaptyv",
+      "category": "Binding",
+      "method": "BLI or SPR",
+      "description": "Binary binding detection (yes/no)",
+      "details": "Fast triage using 1-2 target concentrations. Classifies variants as Strong (<50nM), Medium (50nM-1µM), Weak (>1µM), or non-binder.",
+      "modalities": [
+        "antibody",
+        "protein"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 1,
+      "maxSequences": 5000,
+      "turnaround": "2-3 weeks",
+      "includesAssays": [
+        {
+          "id": "screening",
+          "name": "Screening"
+        }
+      ],
+      "targetsProvider": "adaptyv",
+      "settings": [
+        {
+          "name": "targetId",
+          "type": "string",
+          "required": true,
+          "description": "Adaptyv target id — from GET /assay-targets?provider=adaptyv."
+        },
+        {
+          "name": "method",
+          "type": "dropdown",
+          "required": true,
+          "description": "Binding measurement method.",
+          "options": [
+            "BLI",
+            "SPR"
+          ]
+        }
+      ],
+      "docUrl": "https://docs.adaptyvbio.com/docs/experiment-types/binding"
+    },
+    {
+      "assayType": "adaptyv_affinity",
+      "name": "Affinity",
+      "provider": "adaptyv",
+      "providerName": "Adaptyv",
+      "category": "Binding",
+      "method": "BLI or SPR",
+      "description": "Binding kinetics: KD, kon, koff",
+      "details": "Multi-concentration kinetic analysis. Measures KD (0.1nM-10µM range), kon, and koff via global curve fitting at 5-7 concentrations.",
+      "modalities": [
+        "antibody",
+        "protein"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 1,
+      "maxSequences": 5000,
+      "turnaround": "2-3 weeks",
+      "includesAssays": [
+        {
+          "id": "affinity",
+          "name": "Affinity"
+        }
+      ],
+      "targetsProvider": "adaptyv",
+      "settings": [
+        {
+          "name": "targetId",
+          "type": "string",
+          "required": true,
+          "description": "Adaptyv target id — from GET /assay-targets?provider=adaptyv."
+        },
+        {
+          "name": "method",
+          "type": "dropdown",
+          "required": true,
+          "description": "Binding measurement method.",
+          "options": [
+            "BLI",
+            "SPR"
+          ]
+        },
+        {
+          "name": "antigenConcentrations",
+          "type": "number",
+          "required": true,
+          "description": "Antigen concentrations in nanomolar (nM), e.g. [1, 10, 100]. 1 to 12 values, each above 0.",
+          "list": true
+        }
+      ],
+      "docUrl": "https://docs.adaptyvbio.com/docs/experiment-types/binding"
+    },
+    {
+      "assayType": "ginkgo_developability",
+      "name": "Developability Assays",
+      "provider": "ginkgo",
+      "providerName": "Ginkgo",
+      "category": "Developability",
+      "method": null,
+      "description": "Core developability panel covering expression, stability, aggregation, hydrophobicity, and polyreactivity.",
+      "details": null,
+      "modalities": [
+        "antibody"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 20,
+      "maxSequences": 5000,
+      "turnaround": "4-6 weeks",
+      "includesAssays": [
+        {
+          "id": "ginkgo_titer",
+          "name": "Titer"
+        },
+        {
+          "id": "ginkgo_nanodsf",
+          "name": "nanoDSF"
+        },
+        {
+          "id": "ginkgo_acsins_pbs",
+          "name": "AC-SINS (PBS)"
+        },
+        {
+          "id": "ginkgo_hic",
+          "name": "HIC"
+        },
+        {
+          "id": "ginkgo_psp_cho",
+          "name": "PSP CHO"
+        }
+      ],
+      "targetsProvider": null,
+      "settings": [
+        {
+          "name": "antibodyFormat",
+          "type": "dropdown",
+          "required": true,
+          "description": "Antibody format.",
+          "options": [
+            "IgG",
+            "bsAb",
+            "Multispecific",
+            "FcFusion",
+            "VHH"
+          ]
+        },
+        {
+          "name": "expressionHost",
+          "type": "dropdown",
+          "required": true,
+          "description": "Expression host. EColi is available for VHH only.",
+          "options": [
+            "HEK",
+            "CHO",
+            "EColi"
+          ]
+        }
+      ],
+      "docUrl": null
+    },
+    {
+      "assayType": "ginkgo_developability_binding",
+      "name": "Developability & Binding Assays",
+      "provider": "ginkgo",
+      "providerName": "Ginkgo",
+      "category": "Developability",
+      "method": null,
+      "description": "Full developability panel plus target binding characterization.",
+      "details": null,
+      "modalities": [
+        "antibody"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 20,
+      "maxSequences": 5000,
+      "turnaround": "4-6 weeks",
+      "includesAssays": [
+        {
+          "id": "ginkgo_titer",
+          "name": "Titer"
+        },
+        {
+          "id": "ginkgo_nanodsf",
+          "name": "nanoDSF"
+        },
+        {
+          "id": "ginkgo_acsins_pbs",
+          "name": "AC-SINS (PBS)"
+        },
+        {
+          "id": "ginkgo_hic",
+          "name": "HIC"
+        },
+        {
+          "id": "ginkgo_psp_cho",
+          "name": "PSP CHO"
+        },
+        {
+          "id": "ginkgo_bli_target",
+          "name": "BLI Target Binding"
+        }
+      ],
+      "targetsProvider": "ginkgo",
+      "settings": [
+        {
+          "name": "antibodyFormat",
+          "type": "dropdown",
+          "required": true,
+          "description": "Antibody format.",
+          "options": [
+            "IgG",
+            "bsAb",
+            "Multispecific",
+            "FcFusion",
+            "VHH"
+          ]
+        },
+        {
+          "name": "expressionHost",
+          "type": "dropdown",
+          "required": true,
+          "description": "Expression host. EColi is available for VHH only.",
+          "options": [
+            "HEK",
+            "CHO",
+            "EColi"
+          ]
+        },
+        {
+          "name": "targetAntigen",
+          "type": "string",
+          "required": true,
+          "description": "Target antigen name — from GET /assay-targets?provider=ginkgo."
+        }
+      ],
+      "docUrl": null
+    },
+    {
+      "assayType": "aalpha_antibody",
+      "name": "AlphaSeq Affinity",
+      "provider": "aalpha",
+      "providerName": "A-Alpha Bio",
+      "category": "Affinity",
+      "method": "AlphaSeq yeast display",
+      "description": "High-throughput (up to 1 million interactions) antibody binding affinity characterization",
+      "details": "High-throughput binding affinity characterization using yeast surface display (AlphaSeq). Screens thousands of antibody variants simultaneously against target antigens. Measures protein–protein binding affinity at scale - up to 1 million interactions in a single assay.",
+      "modalities": [
+        "antibody"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 1,
+      "maxSequences": 5000,
+      "turnaround": null,
+      "includesAssays": [
+        {
+          "id": "aalpha_antibody",
+          "name": "AlphaSeq Affinity"
+        }
+      ],
+      "targetsProvider": "aalpha",
+      "settings": [
+        {
+          "name": "targetIds",
+          "type": "string",
+          "required": true,
+          "description": "A-Alpha Bio target ids — from GET /assay-targets?provider=aalpha. 1 to 50, each different.",
+          "list": true
+        },
+        {
+          "name": "chainOrientation",
+          "type": "dropdown",
+          "required": false,
+          "description": "scFv chain order used when heavy and light chains are supplied separately. VHVL is the recommended default.",
+          "options": [
+            "VHVL",
+            "VLVH"
+          ],
+          "default": "VHVL"
+        },
+        {
+          "name": "displayOrientations",
+          "type": "dropdown",
+          "required": false,
+          "description": "Yeast-display fusion orientation(s). POI-Aga2 is recommended for antibodies (scFv/VHH), Aga2-POI for minibinders; other proteins are best tested in both.",
+          "options": [
+            "Aga2-POI",
+            "POI-Aga2"
+          ],
+          "default": [
+            "POI-Aga2"
+          ],
+          "list": true
+        }
+      ],
+      "docUrl": "https://app.tamarind.bio/docs/alphaseq-faq.pdf"
+    },
+    {
+      "assayType": "aalpha_general_protein",
+      "name": "AlphaSeq Affinity",
+      "provider": "aalpha",
+      "providerName": "A-Alpha Bio",
+      "category": "Affinity",
+      "method": "AlphaSeq yeast display",
+      "description": "High-throughput (up to 1 million interactions) protein-protein interaction affinity characterization",
+      "details": "High-throughput protein-protein interaction screening using yeast surface display (AlphaSeq). Maps interaction networks across thousands of protein pairs. Measures binding affinity at scale - up to 1 million interactions in a single assay.",
+      "modalities": [
+        "protein"
+      ],
+      "multiChainProtein": false,
+      "minSequences": 1,
+      "maxSequences": 5000,
+      "turnaround": null,
+      "includesAssays": [
+        {
+          "id": "aalpha_general_protein",
+          "name": "AlphaSeq Affinity"
+        }
+      ],
+      "targetsProvider": "aalpha",
+      "settings": [
+        {
+          "name": "targetIds",
+          "type": "string",
+          "required": true,
+          "description": "A-Alpha Bio target ids — from GET /assay-targets?provider=aalpha. 1 to 50, each different.",
+          "list": true
+        },
+        {
+          "name": "displayOrientations",
+          "type": "dropdown",
+          "required": false,
+          "description": "Yeast-display fusion orientation(s). POI-Aga2 is recommended for antibodies (scFv/VHH), Aga2-POI for minibinders; other proteins are best tested in both.",
+          "options": [
+            "Aga2-POI",
+            "POI-Aga2"
+          ],
+          "default": [
+            "Aga2-POI"
+          ],
+          "list": true
+        }
+      ],
+      "docUrl": "https://app.tamarind.bio/docs/alphaseq-faq.pdf"
+    },
+    {
+      "assayType": "genscript_carterra_lsa",
+      "name": "Carterra LSA",
+      "provider": "genscript",
+      "providerName": "GenScript",
+      "category": "Binding",
+      "method": "High-throughput SPR (Carterra LSA)",
+      "description": "Parallel target binding kinetics across an antibody panel",
+      "details": "High-throughput protein expression and purification across diverse formats (VHH, IgG, scFv, etc.), followed by binding characterization using Carterra LSA HT-SPR. Enables high-throughput affinity and kinetic analysis across large antibody panels.",
+      "modalities": [
+        "antibody",
+        "protein"
+      ],
+      "multiChainProtein": true,
+      "minSequences": 48,
+      "maxSequences": 5000,
+      "turnaround": null,
+      "includesAssays": [
+        {
+          "id": "genscript_carterra_lsa",
+          "name": "Carterra LSA"
+        }
+      ],
+      "targetsProvider": "genscript",
+      "settings": [
+        {
+          "name": "targetId",
+          "type": "string",
+          "required": true,
+          "description": "GenScript antigen package id — from GET /assay-targets?provider=genscript."
+        },
+        {
+          "name": "proteinType",
+          "type": "dropdown",
+          "required": true,
+          "description": "Protein format. IgG takes a heavy and a light chain per sequence; the others take one chain.",
+          "options": [
+            "IgG",
+            "VHH-Fc",
+            "miniprotein",
+            "VHH-His"
+          ]
+        },
+        {
+          "name": "platform",
+          "type": "dropdown",
+          "required": false,
+          "description": "Expression platform. Required for VHH-His, which run on more than one; for the other protein types leave it out to use their only platform.",
+          "options": [
+            "TurboCHO 3.0 HTP",
+            "Cell-free"
+          ],
+          "requiredWhen": {
+            "proteinType": [
+              "VHH-His"
+            ]
+          }
+        },
+        {
+          "name": "concentrationPoints",
+          "type": "dropdown",
+          "required": true,
+          "description": "Antigen concentrations to measure: 1 for a single concentration, 5 for a 5-point series.",
+          "options": [
+            1,
+            5
+          ]
+        }
+      ],
+      "docUrl": null
+    }
+  ],
+  "wetLabAccess": false,
+  "requestAccessUrl": "https://app.tamarind.bio/app/assays"
+}

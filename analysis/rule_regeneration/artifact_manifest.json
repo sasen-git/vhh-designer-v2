@@ -1,0 +1,128 @@
+{
+  "status": "Verified review-only artifacts; no active designer bundle promotion",
+  "inputs": [
+    {
+      "name": "vhh_indi_ngs_001.csv.imgtfull.dedup.csv",
+      "sha256": "09853b6e433eb17941eccdfb0116390e96db8e856ff9c6ca99f955b328778e94",
+      "bytes": 1187714323
+    },
+    {
+      "name": "vhh_oas_camel.csv.imgtfull.dedup.csv",
+      "sha256": "31e2cb013b15fd519b4a3b0b006ec63049dac1062161806a8d7442827e9e021d",
+      "bytes": 762317367
+    },
+    {
+      "name": "vhh_indi_ngs_003.csv.imgtfull.dedup.csv",
+      "sha256": "9ce9543c6beb2e379aa90a93dd3603feafd7aa6dfe831e7e156ffdeda1362787",
+      "bytes": 1193506216
+    },
+    {
+      "name": "vhh_indi_ngs_000.csv.imgtfull.dedup.csv",
+      "sha256": "cdbaaaef81a36ba59b6894a252af8df1d26e90ea561cfda84ba90a3ebb7a8e92",
+      "bytes": 1192111841
+    },
+    {
+      "name": "vhh_annotated.csv.imgtfull.dedup.csv",
+      "sha256": "fdae1d0c3e6ac904d68a111fafc3a2e4897f4d7d7dab531d56fd4bbe02e0a4ca",
+      "bytes": 14447917
+    },
+    {
+      "name": "vhh_indi_ngs_005.csv.imgtfull.dedup.csv",
+      "sha256": "ec5719f9df635a60d3e39f8d838f546d63db6a1f2cbc8e19d1659bcc649a0c99",
+      "bytes": 403356569
+    },
+    {
+      "name": "vhh_indi_ngs_002.csv.imgtfull.dedup.csv",
+      "sha256": "45bfc22178c9da1c608e6c96fa20c9b62ce0ecff5d784ba9afff9cdac36259d7",
+      "bytes": 1189647533
+    },
+    {
+      "name": "vhh_indi_ngs_004.csv.imgtfull.dedup.csv",
+      "sha256": "02b6ee9fc64ad2a1faccf25435aeec6df42ba4a5aabc78e3ae1c23fa48cef9cf",
+      "bytes": 1193458500
+    }
+  ],
+  "historical_vernier_sha256": "f62f01414bd7e544050d62323de7551aa79adf82538511625631c790860fad66",
+  "checks": [
+    "zero empty corrected CDR3s in all four rule-counting arms",
+    "bundle legacy_full_all_legacy_triplet_threshold.json",
+    "bundle legacy_full_vernier_legacy_triplet_threshold.json",
+    "bundle legacy_full_all_strict_support.json",
+    "bundle legacy_full_vernier_strict_support.json",
+    "bundle matched_old_all_legacy_triplet_threshold.json",
+    "bundle matched_old_vernier_legacy_triplet_threshold.json",
+    "bundle matched_old_all_strict_support.json",
+    "bundle matched_old_vernier_strict_support.json",
+    "bundle matched_cdr3_corrected_all_legacy_triplet_threshold.json",
+    "bundle matched_cdr3_corrected_vernier_legacy_triplet_threshold.json",
+    "bundle matched_cdr3_corrected_all_strict_support.json",
+    "bundle matched_cdr3_corrected_vernier_strict_support.json",
+    "bundle corrected_full_all_legacy_triplet_threshold.json",
+    "bundle corrected_full_vernier_legacy_triplet_threshold.json",
+    "bundle corrected_full_all_strict_support.json",
+    "bundle corrected_full_vernier_strict_support.json",
+    "study_validation.json denominators",
+    "study_validation_expanded.json denominators",
+    "zero expanded cross-study proxy overlap",
+    "zero expanded cross-study sequence overlap",
+    "all 1120 expanded lower-order fits and information values",
+    "all eight raw input SHA256 checks"
+  ],
+  "maximum_lower_margin_absolute_error": 4.3877096400635196e-11,
+  "maximum_information_recalculation_error": 0.0,
+  "outputs_sha256": {
+    "CDR3_only_changes.csv": "542736780628c8d1d80ed22324867604eedad693107e20cd0ed976cb23b00aac",
+    "MATH_RESEARCH.md": "9cd82d660563ef79dbb8574a2ad871aea9234d1d1c6523133db72c5aeb272b8b",
+    "PLAN.md": "722f03fd41e8475826024054a300942ed656e8d926796e666a9de94d16cad061",
+    "README.md": "30ec3da6791f28b79aeb330dc2637020b2701146115175bfe47967c6af7b388f",
+    "audit_legacy.py": "6d0bee6ba22d38399fea30d747d96122d77fdbd0910a9cd8548c6a21b365c1bd",
+    "build_report.py": "d0b055f14ba5ab604b49c64e07858e30f4a6f207655c40a95c3c7841c0c837c2",
+    "bundles/corrected_family_archetypes.json": "7ec90d63313ccc369c684fead2d8aa82512480f0c66c5e0ce6c88b3f084dfc12",
+    "bundles/corrected_full_all_legacy_triplet_threshold.json": "679d77b6393cb1a58813360a60174c10407e760a04ebabc826a4e3ccde26b184",
+    "bundles/corrected_full_all_strict_support.json": "6bd0bd513e824cb1ff54a5cdc02b93a6a6ef9c7804e62f6930d95b7114a82026",
+    "bundles/corrected_full_vernier_legacy_triplet_threshold.json": "1aa673e53bc9cd046068ad7397b9835cd970d3e2227647e669ef9b9231da4693",
+    "bundles/corrected_full_vernier_strict_support.json": "49cc675eb17fa6d976c25e72acd0e9bc9e5c7c84c0724f035290c67e5c8b4224",
+    "bundles/legacy_full_all_legacy_triplet_threshold.json": "7ba26920ddccbd3cbd02cb637bd50a4166c111f99b4350a0b6bbff64e844596d",
+    "bundles/legacy_full_all_strict_support.json": "51006fad1fccac83d37c57720e495e86931c440db479cb4a33a18df652361417",
+    "bundles/legacy_full_vernier_legacy_triplet_threshold.json": "0426c167954a7a9b6a0ab2bf2061d97e5a097977ac5c6d3a4b87e687c3a6a590",
+    "bundles/legacy_full_vernier_strict_support.json": "b7ebf5d7ac9728591bb31dff8a7484df732bc54f208f2939294a873de3aa12ec",
+    "bundles/matched_cdr3_corrected_all_legacy_triplet_threshold.json": "6b1251ca125ff5ef0e20d0e59ea6de074ad27b2d45a7e7b8d2a15cf223633fd0",
+    "bundles/matched_cdr3_corrected_all_strict_support.json": "59923521cf9c35a841ce42173b9433427b02a4bcbff661d23d88e11808d11718",
+    "bundles/matched_cdr3_corrected_vernier_legacy_triplet_threshold.json": "01a582fc6b5b0fe80a0b77875a1f5e49c04fd3fac33fac62014d7dbf73cbaff5",
+    "bundles/matched_cdr3_corrected_vernier_strict_support.json": "01d61a086dd8ccc189c8fa18fa732455ce8dfbccf94189c9c93a213976aa7e6b",
+    "bundles/matched_old_all_legacy_triplet_threshold.json": "edf64526a677be1bf16a7be2297db9770a6abcf62c61cc261bf0ea0754b7b8ba",
+    "bundles/matched_old_all_strict_support.json": "d356c66ea416f28316bb889ddedca1ae4bbeb31243c6c4c874daffca8dc5ca15",
+    "bundles/matched_old_vernier_legacy_triplet_threshold.json": "40b4d05c18c5ff4063ff885f742654255b1311acc26efc552ad24eebd86b2f62",
+    "bundles/matched_old_vernier_strict_support.json": "07ecf984baad9215cfb3411ea900bb3efe2cf9ce168e922b1fc2c5e9ca859df8",
+    "compare_validate.py": "5f32c615d470953563c95a1501d88903102eff7f68253980f813ae7457e4240f",
+    "comparison.json": "87800f22608561d60400559180f26f75abf6c757729cd9989d40d93bcf70eec4",
+    "deep_math.py": "c954c869f5adfc3353589d4c2f7759b5bb0b994d51999b4b712b3fe95233dafa",
+    "deep_math_expanded.py": "f3b39f07e8e26be3fdde77c848c705c9b7e289d0f6e0a44304b436b86501ddff",
+    "expand_studies.py": "52675dfe3cce9615e54adf86d7d871a3bc19928a6ee5985d2ae19e90d2b33174",
+    "expanded_study_manifest.json": "7b0b0c2ab50dd25d1c0902567af7a5e6fdb5ad68e2b289cbc074d929afbdeb94",
+    "export_matrices.py": "63841a40bd1f8dc3b94823a5da2adc0e4ff790b02e4503a7a168e2c81e8f4148",
+    "follow_signals.py": "86cebebd7228bb5bcab187cc3a9c7a512f9127f4e5489f36294e691654c3c631",
+    "full_pipeline_changes.csv": "c62f000faf8643d37766a51841fbe1a6009ce42a35b2d1b8fb7ac74cf10f4d3c",
+    "higher_followup.py": "1b6e912c66a75e8c826e5491b4ed2ce7d0e8aac7eba9802c7673d1d3d498f5ea",
+    "higher_order_cells.csv": "f22ddd890d67ed9419a968cd778117178507b179aa99cf9b60212b1837f8b3ad",
+    "higher_order_effects.csv": "0bd6e6119ab7a0a030289c582de6ead8f0079bc6fb497c23f796c94a993a4a20",
+    "higher_order_expanded.json": "b1ce2fa87c9040233228947bfa3c9badebfa6e99d2d5f6630a4a18d61185f897",
+    "higher_order_results.json": "2274b63c2c33f441bc0d85ac7952fa0b7f993a2f0efd4476569af480a43c781c",
+    "higher_signal_followup.json": "38f332d3362db4f86b9407bcb9701414918d8f42494ed58a1032a3e39115e5a5",
+    "interaction_search_locked.json": "c979e9319c04eb0da4f81402a31ff2911181c46b90232deb176a1a88a060f97d",
+    "legacy_filter_audit.json": "5ef8a0e47983f75953dffabf225107bd06f9b494f263bfaaf0f8e1cf29ec6707",
+    "new_rule_followup.json": "6cbe4c843eb6fa12d687a8cce72f0cdeb3271f3d647e26218fef45a7f00ce602",
+    "new_rule_followup_expanded.json": "89972172e9ad8c7ad0307ca905036ad8da984c6ebd263cd7f27668b774314016",
+    "regenerate.py": "1b14ac5741a4c3ac6fdac00a1b76e6e38aa4d7b3e8af0fc98f2eef85aef686a8",
+    "regeneration_manifest.json": "da6ccdefcc511a851cc888414c7578add2db7258d4277eb5900d2addcff54aa5",
+    "report.html": "e07685b0c1c10890c3df18d77bb02c683061360959f9c4b51ebfd8c463a5b0c3",
+    "report.template.html": "7bc045a7fa4f45d8a9c0459085d8984ded7c19f4e8dace9c6f3820102f862257",
+    "study_validation.csv": "4d907e071a036be81d247dd02ca4c08195ce0627a5712e091d5aea9179150cd1",
+    "study_validation.json": "01aad5ae1e1720b01ff2088b5418c0f3dec75ebe5b6fe9ec6b65f5e0ef7edb48",
+    "study_validation_expanded.csv": "7e8e896e70277fa3b5c2b629d939187db34728679abd607dfd93c61524c59ab7",
+    "study_validation_expanded.json": "d5ed5dbdb83da3870150e6e7a83cc58e16038694b3e4232045d3a245fe10e829",
+    "validate_expanded.py": "9d0b28ac7365c331489654e31a604d496d837fcdc6aacd208c2e3a7ba6ec93e1",
+    "verify_artifacts.py": "22fd2ffe7bad114a8d1ca097c13ee8165a4dbabb4b79226917a7a4c3fe98f7e2"
+  },
+  "sampling_limitations": "No biological lineage independence established. Retrospective validation, including reuse of prior holdout studies."
+}

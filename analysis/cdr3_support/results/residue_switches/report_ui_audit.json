@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "render_combinations": 336,
+  "table_cases": 28,
+  "local_links": [
+    "residue-switch-results.zip",
+    "candidates.csv",
+    "gene_prediction_scores.csv",
+    "gene_prediction_comparisons.csv",
+    "within_gene_associations.csv.gz",
+    "residue-switch-overview.pdf",
+    "residue-switch-all-candidates.pdf"
+  ],
+  "finite_chart_outputs": true,
+  "scope": "Static JavaScript render checks using minimal element stubs; no browser-rendering claim."
+}

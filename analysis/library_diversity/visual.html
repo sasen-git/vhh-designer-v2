@@ -1,0 +1,137 @@
+<div id="vhh-diversity-view">
+  <style>
+    #vhh-diversity-view { color: var(--foreground); }
+    #vhh-diversity-view .section-gap { margin-top: calc(var(--font-size-base) * 1.5); }
+    #vhh-diversity-view .intro-group { display: grid; gap: calc(var(--font-size-base) * .5); }
+    #vhh-diversity-view .coverage-detail { display: grid; gap: calc(var(--font-size-base) * .5); }
+    #vhh-diversity-view .metric-label { color: var(--muted-foreground); }
+  </style>
+  <div class="intro-group">
+    <h2>One sequence, every source retained</h2>
+    <p class="text-small text-muted">Exact complete VHH / single-domain candidate sequences; original studies, assays and quality flags stay attached. This is a sequence inventory, not a census of confirmed functional molecules.</p>
+    <p class="text-small">__NEW__ additional complete domains beyond the __OLD__ in the recovered legacy library, using the same sequence-quality definition.</p>
+    <p class="text-small text-muted">Near-complete records remain available separately. Missing ends are not filled in or counted as new full VHHs.</p>
+  </div>
+  <div class="viz-grid section-gap">
+    <div class="card viz-stat"><div class="metric-label text-small">Unique complete domains</div><div class="viz-stat-value tabular-nums">__TOTAL__</div></div>
+    <div class="card viz-stat"><div class="metric-label text-small">Supported framework groups · <span data-threshold-label>95%</span></div><div class="viz-stat-value tabular-nums" data-supported>__SUPPORTED__</div><div class="text-small">≥10 distinct sequences per group; <span class="tabular-nums" data-groups>__GROUPS__</span> groups including rare variants</div></div>
+    <div class="card viz-stat"><div class="metric-label text-small">Supported groups in ≥2 databases</div><div class="viz-stat-value tabular-nums" data-multi>__MULTI__</div><div class="text-small">Across all supported groups: <span data-multi-project-supported></span> occur in ≥2 original projects, with ≥3 sequences per project</div></div>
+  </div>
+  <div class="viz-controls section-gap">
+    <label class="form-label">Compare
+      <select class="form-select" data-view disabled>
+        <option value="sequences">Exact VHH sequences</option>
+        <option value="supported_families">Framework groups · ≥10 sequences</option>
+        <option value="families">All framework groups</option>
+      </select>
+    </label>
+    <label class="form-label">Framework identity
+      <select class="form-select" data-identity disabled>
+        <option value="0.9">90% · merged from 95% groups</option>
+        <option value="0.95" selected>95% · middle resolution</option>
+        <option value="1">100% · exact framework strings</option>
+      </select>
+    </label>
+  </div>
+  <section data-viz-composition class="section-gap"><div data-source-chart data-viz-container></div></section>
+  <details class="section-gap">
+    <summary>Exact counts behind this view</summary>
+    <p class="text-small" id="vhh-counts-caption" data-counts-caption>Complete-sequence counts</p>
+    <div class="table-responsive">
+      <table class="table table-sm" aria-labelledby="vhh-counts-caption">
+        <thead><tr><th>Database</th><th class="text-end">Total</th><th class="text-end">Exclusive</th><th class="text-end">Also elsewhere</th><th class="text-end">Absent from Legacy</th></tr></thead>
+        <tbody data-counts-rows></tbody>
+      </table>
+    </div>
+    <p class="text-small text-muted">Additions beyond Legacy overlap between databases and must not be summed.</p>
+  </details>
+  <p class="text-small text-muted">“Exclusive” means absent from other collections’ complete-sequence inventories; possible matches to partial records remain unresolved. Support is counted across the whole collection; a database contributes when it contains at least one member. Broader grouping can lift small groups above the ≥10-sequence support cutoff. A shared sequence can still add assay information. These are approximate similarity groups, not established germline families or clones. The 90% view merges 95% groups with every member checked; 100% counts exact framework strings.</p>
+  <p class="text-small section-gap"><span data-project-shared></span> framework groups occur in ≥2 original NGS projects; <span data-project-unknown></span> groups have no mapped NGS project. Sharing a database is not independent replication.</p>
+  <hr class="section-gap">
+  <div class="intro-group section-gap">
+    <h2>How much diversity remains unseen?</h2>
+    <p>Coverage of all possible VHHs: <strong>not identifiable from these databases.</strong></p>
+  </div>
+  <div class="viz-controls section-gap">
+    <label class="form-label">Count a group in a project when supported by
+      <select class="form-select" data-cut disabled>
+        <option value="1">≥1 distinct complete sequence</option>
+        <option value="3" selected>≥3 distinct complete sequences</option>
+        <option value="10">≥10 distinct complete sequences</option>
+      </select>
+    </label>
+  </div>
+  <p class="text-small text-muted">The coverage curve includes all groups meeting this per-project cutoff, including groups below the ≥10-sequence filter above.</p>
+  <section data-viz-composition class="section-gap"><div data-coverage-chart data-viz-container></div></section>
+  <div class="coverage-detail section-gap" aria-live="polite">
+    <p><span class="metric-label">Typical project: groups also found in other projects</span> <strong class="tabular-nums" data-project-overlap></strong></p>
+    <p><span class="metric-label">Framework groups seen:</span> <span class="tabular-nums" data-observed></span> · <span class="metric-label">Estimated additional groups under the sampling model:</span> <span class="tabular-nums" data-unseen></span></p>
+    <p class="text-small"><span class="metric-label">Seen in exactly one qualifying project:</span> <span class="tabular-nums" data-one-project></span> · <span class="metric-label">Exactly two:</span> <span class="tabular-nums" data-two-projects></span></p>
+    <p><span class="metric-label">Share found under this sampling model:</span> <strong class="tabular-nums" data-coverage></strong></p>
+    <p class="text-small text-muted">Chao2 compares groups seen in one versus two projects to estimate an unseen tail. It is an optimistic guide for similarly sampled repertoires, not a global VHH coverage percentage. Selected projects, unequal sequencing depth, artifacts and shared animals can bias it. Copies of the same project in different databases count once.</p>
+  </div>
+  <p class="text-small text-muted section-gap">All CDR residues are excluded from framework grouping. Measurements and predicted properties are retained as separate records; sequence counts do not establish folding or binding.</p>
+  <script type="application/json" data-report-data>__DATA__</script>
+  __CHARTS__
+</div>
+<script type="module">
+  import { mountChart } from "https://persistent.oaistatic.com/plugins/visualize/charts/1.8.1/element.js";
+  const root = document.getElementById('vhh-diversity-view');
+  const data = JSON.parse(root.querySelector('[data-report-data]').textContent);
+  const configs = new Map([...root.querySelectorAll('[data-viz-chart]')].map(el => [el.dataset.key, JSON.parse(el.textContent)]));
+  const number = new Intl.NumberFormat('en-US', {maximumFractionDigits:0});
+  const estimate = new Intl.NumberFormat('en-US', {notation:'compact',maximumSignificantDigits:3});
+  const percentage = new Intl.NumberFormat('en-US', {style:'percent',maximumFractionDigits:1});
+  const controls = {view:root.querySelector('[data-view]'),identity:root.querySelector('[data-identity]'),cut:root.querySelector('[data-cut]')};
+  let state = {version:2,view:'sequences',identity:'0.95',cut:'3'};
+  const valid = s => s && s.version === 2 && ['sequences','families','supported_families'].includes(s.view) && ['0.9','0.95','1'].includes(s.identity) && ['1','3','10'].includes(s.cut);
+  const restored = window.openai?.widgetState?.modelContent;
+  if (valid(restored)) state = {...restored};
+  for (const [key,control] of Object.entries(controls)) control.value = state[key];
+  const source = mountChart(root.querySelector('[data-source-chart]'),configs.get('sources-'+state.view+'-'+state.identity));
+  const coverage = mountChart(root.querySelector('[data-coverage-chart]'),configs.get('coverage-'+state.identity+'-'+state.cut));
+  function render() {
+    const family = data.thresholds.find(t => String(t.identity_threshold) === state.identity);
+    const c = family.coverage_by_minimum_sequences_per_project[state.cut];
+    source.config = configs.get('sources-'+state.view+'-'+state.identity);
+    coverage.config = configs.get('coverage-'+state.identity+'-'+state.cut);
+    const rows = configs.get('sources-'+state.view+'-'+state.identity).rows;
+    const table = root.querySelector('[data-counts-rows]');
+    table.replaceChildren(...rows.map(r => {
+      const tr=document.createElement('tr');
+      for(const [i,v]of [r.source,r.total,r.exclusive,r.shared,r.new_to_legacy].entries()) {
+        const td=document.createElement(i===0?'th':'td');
+        if(i===0){td.scope='row';td.textContent=v;}
+        else {td.className='text-end text-nowrap tabular-nums';td.textContent=number.format(v);}
+        tr.append(td);
+      }
+      return tr;
+    }));
+    root.querySelector('[data-counts-caption]').textContent = state.view==='sequences' ? 'Exact complete-sequence counts' : (state.view==='supported_families'?'Groups with ≥10 distinct sequences overall':'All framework groups')+' · '+percentage.format(family.identity_threshold)+' framework identity';
+    root.querySelector('[data-threshold-label]').textContent = percentage.format(family.identity_threshold);
+    root.querySelector('[data-groups]').textContent = number.format(family.groups);
+    root.querySelector('[data-supported]').textContent = number.format(family.groups_with_10_sequences);
+    root.querySelector('[data-multi]').textContent = family.groups_with_10_sequences ? percentage.format(family.multi_database_groups_with_10_sequences/family.groups_with_10_sequences) : 'not estimable';
+    root.querySelector('[data-multi-project-supported]').textContent = number.format(family.supported_groups_in_two_projects_with_three_sequences_each)+' groups';
+    root.querySelector('[data-project-shared]').textContent = number.format(family.multi_project_groups);
+    root.querySelector('[data-project-unknown]').textContent = number.format(family.groups_without_ngs_project_link);
+    root.querySelector('[data-observed]').textContent = number.format(c.observed_groups);
+    root.querySelector('[data-one-project]').textContent = number.format(c.one_project_groups);
+    root.querySelector('[data-two-projects]').textContent = number.format(c.two_project_groups);
+    root.querySelector('[data-project-overlap]').textContent = c.median_project_shared_fraction === null ? 'not estimable' : percentage.format(c.median_project_shared_fraction);
+    root.querySelector('[data-unseen]').textContent = c.chao2_unseen === null ? 'not estimable' : '≈'+estimate.format(c.chao2_unseen);
+    root.querySelector('[data-coverage]').textContent = c.observed_share_of_chao2 === null ? 'not estimable' : '≈'+percentage.format(c.observed_share_of_chao2);
+  }
+  for (const [key,control] of Object.entries(controls)) {
+    control.disabled = false;
+    control.addEventListener('change', () => {
+      state = {...state,[key]:control.value};render();
+      window.openai?.setWidgetState?.({modelContent:state,privateContent:null}).catch(()=>{});
+    });
+  }
+  window.addEventListener('openai:set_globals', event => {
+    const s = event.detail?.globals?.widgetState?.modelContent;
+    if (valid(s)) {state={...s};for(const [key,control]of Object.entries(controls))control.value=state[key];render();}
+  });
+  render();
+</script>

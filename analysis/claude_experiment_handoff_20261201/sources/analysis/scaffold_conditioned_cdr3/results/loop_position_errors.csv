@@ -1,0 +1,121 @@
+instance,series,sequence_index_1based,cdr3_index_1based,IMGT,aa,CA_error_A,passes_quality_screens
+pdb_00009y3i-F,Template-guided IgFold,95,1,105,A,0.462748531886752,
+pdb_00009y3i-F,Template-guided IgFold,96,2,106,K,0.8856194715947029,
+pdb_00009y3i-F,Template-guided IgFold,97,3,107,A,2.5580041495544013,
+pdb_00009y3i-F,Template-guided IgFold,98,4,108,I,6.578641426556419,
+pdb_00009y3i-F,Template-guided IgFold,99,5,109,R,8.527720225279268,
+pdb_00009y3i-F,Template-guided IgFold,100,6,110,L,10.082497748304244,
+pdb_00009y3i-F,Template-guided IgFold,101,7,111,T,13.39740072464978,
+pdb_00009y3i-F,Template-guided IgFold,102,8,111A,T,12.347351916053665,
+pdb_00009y3i-F,Template-guided IgFold,103,9,111B,D,14.758228642901765,
+pdb_00009y3i-F,Template-guided IgFold,104,10,111C,R,13.122212978970905,
+pdb_00009y3i-F,Template-guided IgFold,105,11,112D,T,8.112553215176906,
+pdb_00009y3i-F,Template-guided IgFold,106,12,112C,Q,8.279129658935275,
+pdb_00009y3i-F,Template-guided IgFold,107,13,112B,C,5.310495812302262,
+pdb_00009y3i-F,Template-guided IgFold,108,14,112A,V,4.235211884558378,
+pdb_00009y3i-F,Template-guided IgFold,109,15,112,A,5.240996274333389,
+pdb_00009y3i-F,Template-guided IgFold,110,16,113,F,4.872484634041669,
+pdb_00009y3i-F,Template-guided IgFold,111,17,114,P,1.5476306509464344,
+pdb_00009y3i-F,Template-guided IgFold,112,18,115,G,5.606060021069873,
+pdb_00009y3i-F,Template-guided IgFold,113,19,116,V,1.9467582928354197,
+pdb_00009y3i-F,Template-guided IgFold,114,20,117,S,3.6621887303250373,
+pdb_00009y3i-F,"Local refinement, canonical bond",95,1,105,A,0.501777201195507,True
+pdb_00009y3i-F,"Local refinement, canonical bond",96,2,106,K,0.947576433768668,True
+pdb_00009y3i-F,"Local refinement, canonical bond",97,3,107,A,2.5248116221347203,True
+pdb_00009y3i-F,"Local refinement, canonical bond",98,4,108,I,6.515487329180884,True
+pdb_00009y3i-F,"Local refinement, canonical bond",99,5,109,R,10.121133793030557,True
+pdb_00009y3i-F,"Local refinement, canonical bond",100,6,110,L,9.989571035074048,True
+pdb_00009y3i-F,"Local refinement, canonical bond",101,7,111,T,13.330344930878645,True
+pdb_00009y3i-F,"Local refinement, canonical bond",102,8,111A,T,12.82002407266152,True
+pdb_00009y3i-F,"Local refinement, canonical bond",103,9,111B,D,13.613276311080599,True
+pdb_00009y3i-F,"Local refinement, canonical bond",104,10,111C,R,12.98845608675462,True
+pdb_00009y3i-F,"Local refinement, canonical bond",105,11,112D,T,7.897187910276629,True
+pdb_00009y3i-F,"Local refinement, canonical bond",106,12,112C,Q,9.925832641584824,True
+pdb_00009y3i-F,"Local refinement, canonical bond",107,13,112B,C,6.5195714455770615,True
+pdb_00009y3i-F,"Local refinement, canonical bond",108,14,112A,V,4.735356529015345,True
+pdb_00009y3i-F,"Local refinement, canonical bond",109,15,112,A,5.405596827310223,True
+pdb_00009y3i-F,"Local refinement, canonical bond",110,16,113,F,5.722820254312219,True
+pdb_00009y3i-F,"Local refinement, canonical bond",111,17,114,P,1.0350445504451216,True
+pdb_00009y3i-F,"Local refinement, canonical bond",112,18,115,G,4.907169179166976,True
+pdb_00009y3i-F,"Local refinement, canonical bond",113,19,116,V,1.7975878644968513,True
+pdb_00009y3i-F,"Local refinement, canonical bond",114,20,117,S,1.5061641933199743,True
+pdb_00009y3i-F,"Local refinement, extra bond",95,1,105,A,0.42391176046960827,True
+pdb_00009y3i-F,"Local refinement, extra bond",96,2,106,K,0.6797651391532081,True
+pdb_00009y3i-F,"Local refinement, extra bond",97,3,107,A,2.9657508900990774,True
+pdb_00009y3i-F,"Local refinement, extra bond",98,4,108,I,6.392563076686356,True
+pdb_00009y3i-F,"Local refinement, extra bond",99,5,109,R,9.491440639567992,True
+pdb_00009y3i-F,"Local refinement, extra bond",100,6,110,L,9.20728004087939,True
+pdb_00009y3i-F,"Local refinement, extra bond",101,7,111,T,12.765814877256773,True
+pdb_00009y3i-F,"Local refinement, extra bond",102,8,111A,T,12.498329752353325,True
+pdb_00009y3i-F,"Local refinement, extra bond",103,9,111B,D,14.208574619270355,True
+pdb_00009y3i-F,"Local refinement, extra bond",104,10,111C,R,12.355432388866072,True
+pdb_00009y3i-F,"Local refinement, extra bond",105,11,112D,T,7.317710679461273,True
+pdb_00009y3i-F,"Local refinement, extra bond",106,12,112C,Q,8.794329773960143,True
+pdb_00009y3i-F,"Local refinement, extra bond",107,13,112B,C,4.851068956553389,True
+pdb_00009y3i-F,"Local refinement, extra bond",108,14,112A,V,3.968934379718921,True
+pdb_00009y3i-F,"Local refinement, extra bond",109,15,112,A,4.398657821884634,True
+pdb_00009y3i-F,"Local refinement, extra bond",110,16,113,F,5.7042050254286,True
+pdb_00009y3i-F,"Local refinement, extra bond",111,17,114,P,1.5876912617361936,True
+pdb_00009y3i-F,"Local refinement, extra bond",112,18,115,G,5.093347891198799,True
+pdb_00009y3i-F,"Local refinement, extra bond",113,19,116,V,0.6935339892065583,True
+pdb_00009y3i-F,"Local refinement, extra bond",114,20,117,S,2.891427577307478,True
+pdb_00009y3j-C,Template-guided IgFold,95,1,105,A,0.6730742551616161,
+pdb_00009y3j-C,Template-guided IgFold,96,2,106,K,0.8338168612495795,
+pdb_00009y3j-C,Template-guided IgFold,97,3,107,A,2.7299952564558,
+pdb_00009y3j-C,Template-guided IgFold,98,4,108,I,6.5328386237048415,
+pdb_00009y3j-C,Template-guided IgFold,99,5,109,R,8.27094505400161,
+pdb_00009y3j-C,Template-guided IgFold,100,6,110,A,9.946220867447783,
+pdb_00009y3j-C,Template-guided IgFold,101,7,111,T,12.548705402586146,
+pdb_00009y3j-C,Template-guided IgFold,102,8,111A,T,11.191273686654178,
+pdb_00009y3j-C,Template-guided IgFold,103,9,111B,D,13.059769318632819,
+pdb_00009y3j-C,Template-guided IgFold,104,10,111C,R,10.682833013883792,
+pdb_00009y3j-C,Template-guided IgFold,105,11,112D,T,6.348482870188125,
+pdb_00009y3j-C,Template-guided IgFold,106,12,112C,Q,6.831220525641433,
+pdb_00009y3j-C,Template-guided IgFold,107,13,112B,C,4.716242352309671,
+pdb_00009y3j-C,Template-guided IgFold,108,14,112A,V,3.393097210900653,
+pdb_00009y3j-C,Template-guided IgFold,109,15,112,A,5.232938907588323,
+pdb_00009y3j-C,Template-guided IgFold,110,16,113,F,4.866566052296801,
+pdb_00009y3j-C,Template-guided IgFold,111,17,114,P,1.5717197001147798,
+pdb_00009y3j-C,Template-guided IgFold,112,18,115,G,5.664726503302408,
+pdb_00009y3j-C,Template-guided IgFold,113,19,116,V,2.1253226872020297,
+pdb_00009y3j-C,Template-guided IgFold,114,20,117,S,4.412916729197488,
+pdb_00009y3j-C,"Local refinement, canonical bond",95,1,105,A,1.143927085159784,False
+pdb_00009y3j-C,"Local refinement, canonical bond",96,2,106,K,0.35071973409642215,False
+pdb_00009y3j-C,"Local refinement, canonical bond",97,3,107,A,3.232276254708656,False
+pdb_00009y3j-C,"Local refinement, canonical bond",98,4,108,I,7.292210363206783,False
+pdb_00009y3j-C,"Local refinement, canonical bond",99,5,109,R,9.542715896471645,False
+pdb_00009y3j-C,"Local refinement, canonical bond",100,6,110,A,9.597668934495772,False
+pdb_00009y3j-C,"Local refinement, canonical bond",101,7,111,T,11.732299188165012,False
+pdb_00009y3j-C,"Local refinement, canonical bond",102,8,111A,T,11.293093761475928,False
+pdb_00009y3j-C,"Local refinement, canonical bond",103,9,111B,D,11.93918264405515,False
+pdb_00009y3j-C,"Local refinement, canonical bond",104,10,111C,R,10.62333490104289,False
+pdb_00009y3j-C,"Local refinement, canonical bond",105,11,112D,T,8.909600470969222,False
+pdb_00009y3j-C,"Local refinement, canonical bond",106,12,112C,Q,7.3495382477158175,False
+pdb_00009y3j-C,"Local refinement, canonical bond",107,13,112B,C,3.523558119114669,False
+pdb_00009y3j-C,"Local refinement, canonical bond",108,14,112A,V,4.07663935060053,False
+pdb_00009y3j-C,"Local refinement, canonical bond",109,15,112,A,3.871390511766189,False
+pdb_00009y3j-C,"Local refinement, canonical bond",110,16,113,F,5.483278700688364,False
+pdb_00009y3j-C,"Local refinement, canonical bond",111,17,114,P,1.4752185179494737,False
+pdb_00009y3j-C,"Local refinement, canonical bond",112,18,115,G,4.634899443729718,False
+pdb_00009y3j-C,"Local refinement, canonical bond",113,19,116,V,0.9905768407376322,False
+pdb_00009y3j-C,"Local refinement, canonical bond",114,20,117,S,1.2795496605738195,False
+pdb_00009y3j-C,"Local refinement, extra bond",95,1,105,A,1.4993231017862738,False
+pdb_00009y3j-C,"Local refinement, extra bond",96,2,106,K,0.6242397994972264,False
+pdb_00009y3j-C,"Local refinement, extra bond",97,3,107,A,2.5174530005928872,False
+pdb_00009y3j-C,"Local refinement, extra bond",98,4,108,I,5.849840201370057,False
+pdb_00009y3j-C,"Local refinement, extra bond",99,5,109,R,10.27506022107017,False
+pdb_00009y3j-C,"Local refinement, extra bond",100,6,110,A,10.279060297715832,False
+pdb_00009y3j-C,"Local refinement, extra bond",101,7,111,T,11.517421561168073,False
+pdb_00009y3j-C,"Local refinement, extra bond",102,8,111A,T,10.799429064883094,False
+pdb_00009y3j-C,"Local refinement, extra bond",103,9,111B,D,11.814453170918213,False
+pdb_00009y3j-C,"Local refinement, extra bond",104,10,111C,R,10.703537701558869,False
+pdb_00009y3j-C,"Local refinement, extra bond",105,11,112D,T,6.277798684516822,False
+pdb_00009y3j-C,"Local refinement, extra bond",106,12,112C,Q,7.501217887400171,False
+pdb_00009y3j-C,"Local refinement, extra bond",107,13,112B,C,5.225927302005429,False
+pdb_00009y3j-C,"Local refinement, extra bond",108,14,112A,V,3.255033888593515,False
+pdb_00009y3j-C,"Local refinement, extra bond",109,15,112,A,4.329494711877098,False
+pdb_00009y3j-C,"Local refinement, extra bond",110,16,113,F,6.319371091824574,False
+pdb_00009y3j-C,"Local refinement, extra bond",111,17,114,P,1.5055365297301313,False
+pdb_00009y3j-C,"Local refinement, extra bond",112,18,115,G,4.600866941035786,False
+pdb_00009y3j-C,"Local refinement, extra bond",113,19,116,V,0.9204709547526359,False
+pdb_00009y3j-C,"Local refinement, extra bond",114,20,117,S,1.222867367049391,False

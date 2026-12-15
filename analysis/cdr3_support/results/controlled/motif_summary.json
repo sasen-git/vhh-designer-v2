@@ -1,0 +1,9 @@
+{
+  "tested_unique_masks": 184,
+  "fixed_effect_supported": 0,
+  "strict_supported": 0,
+  "max_strict_informative_publications": 3,
+  "primary_n": 499,
+  "publication_groups": 363,
+  "note": "Midpoint contact/detached outcome. Fixed study effects, length spline, species and V/J amino-acid reference proxies. No validated germline calls. Sparse exact matched comparisons explicitly reported."
+}

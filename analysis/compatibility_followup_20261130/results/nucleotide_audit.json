@@ -1,0 +1,17 @@
+{
+  "requested_proteins": 51206,
+  "recovered_proteins": 51206,
+  "recovered_observations": 65480,
+  "translation_verified_observations": 65464,
+  "complete98_observations": 65365,
+  "retained_proteins": 51101,
+  "consistent52": 51087,
+  "consistent55": 51092,
+  "provider_in_nt52": 48884,
+  "provider_in_nt55": 48963,
+  "unique52": 46938,
+  "unique55": 47173,
+  "target_masking_invariance_passed": true,
+  "reference": "73 functional alpaca V alleles; framework nucleotides only; provider J calls retained",
+  "not_genotypes": true
+}

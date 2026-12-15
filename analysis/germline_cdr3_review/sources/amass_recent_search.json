@@ -1,0 +1,291 @@
+{
+  "retrieved": "2026-11-27",
+  "query": "nanobody germline CDR3 length conformation cysteine",
+  "minPublicationDate": "2025-01-01",
+  "maxPublicationDate": "2026-11-27",
+  "result": {
+    "results": [
+      {
+        "amassId": "AMBC_Vw2a9EIYfT7UvkffqBFS80CG6Fj",
+        "pmid": "40070407",
+        "doi": "10.3389/fchem.2025.1545136",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40070407/",
+        "title": "NanoAbLLaMA: construction of nanobody libraries with protein large language models",
+        "abstract": "Introduction: \nTraditional methods for constructing synthetic nanobody libraries are labor-intensive and time-consuming. This study introduces a novel approach leveraging protein large language models (LLMs) to generate germline-specific nanobody sequences, enabling efficient library construction through statistical analysis.\nMethods: \nWe developed NanoAbLLaMA, a protein LLM based on LLaMA2, fine-tuned using low-rank adaptation (LoRA) on 120,000 curated nanobody sequences. The model generates sequences conditioned on germlines (IGHV3-301 and IGHV3S5301). Training involved dataset preparation from SAbDab and experimental data, alignment with IMGT germline references, and structural validation using ImmuneBuilder and Foldseek.\nResults: \nNanoAbLLaMA achieved near-perfect germline generation accuracy (100% for IGHV3-301, 95.5% for IGHV3S5301). Structural evaluations demonstrated superior predicted Local Distance Difference Test (pLDDT) scores (90.32 ± 10.13) compared to IgLM (87.36 ± 11.17), with comparable TM-scores. Generated sequences exhibited fewer high-risk post-translational modification sites than IgLM. Statistical analysis of CDR regions confirmed diversity, particularly in CDR3, enabling the creation of synthetic libraries with high humanization (>99.9%) and low risk.\nDiscussion: \nThis work establishes a paradigm shift in nanobody library construction by integrating LLMs, significantly reducing time and resource demands. While NanoAbLLaMA excels in germline-specific generation, limitations include restricted germline coverage and framework flexibility. Future efforts should expand germline diversity and incorporate druggability metrics for clinical relevance. The model's code, data, and resources are publicly available to facilitate broader adoption.",
+        "authors": [
+          "Xin Wang",
+          "Haotian Chen",
+          "Bo Chen",
+          "Lixin Liang",
+          "Fengcheng Mei",
+          "Bingding Huang"
+        ],
+        "journal": "Frontiers in chemistry",
+        "issn": "2296-2646",
+        "publicationDate": "2025-02-25",
+        "citationCount": 2,
+        "journalQualityJufo": 0,
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "hasFulltext": true,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_7TkHftgVBLJ8Wz6QLweueJpKNu9",
+        "pmid": "40895531",
+        "doi": "10.3389/fimmu.2025.1647230",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40895531/",
+        "title": "Comparative analysis of CDR3 length-dependent patterns in VHHs",
+        "abstract": "Introduction: \nVHHs, or nanobodies, are distinguished by their compact size, high stability, and unique ability to selectively target specific epitopes. The CDR3 region in VHHs, which plays a crucial role in antigen binding, exhibits significant diversity and varies among species.\nMethod: \nThis study systematically examined CDR3 length dependent patterns by analyzing NGS sequences from the PBMCs of Alpacas, Llamas and Bactrians, in conjunction with VHH structure data from the public database.\nResults: \nVHHs from Alpacas and Llamas exhibited similar CDR3 length distributions, while Bactrian VHHs displayed significantly longer but narrower length distribution. Key sequence, structural, and VHH/antigen interaction characteristics correlated with CDR3 length were identified. Specifically, longer CDR3s were associated with a lower net charge, reduced surface hydrophobicity, and enhanced interactions with other VHH regions. Structural analyses revealed that longer CDR3s tended to adopt bent conformations with increased helical and coil structures, whereas shorter CDR3s favored extended conformations and β-sheets. Associations between CDR3 length and amino acid usage patterns within VHH sequences were also observed, including preferences at various sites and in antigen interactions. Notably, species-specific differences were apparent, with Alpaca and Llama VHHs showing more pronounced CDR3 length-dependent patterns than those from Bactrians.\nDiscussion: \nThese findings highlight the significant impact of CDR3 length on VHH sequence, structure, and antigen interaction characteristics, providing valuable insights for VHH engineering, synthetic library design, and the development of therapeutic nanobodies optimized for targeting diverse epitopes.",
+        "authors": [
+          "Lu Zhang",
+          "Tianyu Yang",
+          "Yao Zhang",
+          "Jiahui Yan",
+          "Jiaguo Li",
+          "Wenfeng Xu",
+          "Weimin Zhu",
+          "Xinhao Wang"
+        ],
+        "journal": "Frontiers in immunology",
+        "issn": "1664-3224",
+        "publicationDate": "2025-08-15",
+        "citationCount": 3,
+        "journalQualityJufo": 1,
+        "publicationTypes": [
+          "Journal Article",
+          "Comparative Study"
+        ],
+        "hasFulltext": true,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_S09T7Kv0ufKH9thWqgyLAGMGpTr",
+        "pmid": "42638051",
+        "doi": "10.13345/j.cjb.260117",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42638051/",
+        "title": "Screening and characterization of two nanobodies with different CDR3 sequences against porcine CD205",
+        "abstract": "The Complementarity-determining region (CDR) is the core region that determines the functions and characteristics of nanobodies. To analyze the impact of the CDR3 region on the developability of nanobodies and antigen-binding activity, this study used two porcine CD205-specific nanobodies (Nb205-1 and Nb205-10) with different CDR3 regions as models and compared them in terms of prokaryotic expression, Ni column purification, and antigen binding, providing references for the screening and evaluation of nanobodies. Phage display technology was employed to screen porcine CD205-specific nanobodies. Positive clones were subjected to sequence alignment, and Swiss-Model was utilized for homology modeling and structural alignment. The Escherichia coli system was employed to evaluate the strain proliferation capacity, in vitro protein expression form, and Ni-NTA affinity purification efficiency. ELISA was used to detect their binding activity with the target protein of porcine CD205 and their antigenic epitopes. Phage-ELISA results demonstrated that two nanobodies, Nb205-1 and Nb205-10, were screened out with high binding activity to the target protein of porcine CD205. Sequence alignment analysis revealed that the framework regions of the two nanobodies were highly conserved, with only several amino acid residue differences in the CDR3 region. Strain Nb205-1 exhibited superior developability, with high protein expression in E. coli, strong binding affinity to Ni-NTA resin, and ease of purification. In contrast, Nb205-10 existed in the inclusion body form, showed weak binding affinity to Ni-NTA resin, and had extremely low purification efficiency. The 3D structural modeling and electrostatic potential analysis revealed that the CDR3 loop of Nb205-1 presented a convex conformation and was rich in positive charges, while Nb205-10 exhibited a relatively flat concave conformation and neutral charge, suggesting that the two may recognize similar antigenic epitopes through different molecular mechanisms. Epitope analysis indicated that the antigenic epitope recognized by Nb205-1 was located in the region 1MITPLNDWIVAKDCDKTK18. This study identified two porcine CD205 nanobodies (Nb205-1 and Nb205-10) with similar binding activity, while their developability (expression and purification efficiency) was significantly influenced by sequence differences in the CDR3 region. In future therapeutic nanobody screening, comprehensive evaluation of their developability should be conducted to provide theoretical and practical bases for rational design.",
+        "authors": [
+          "Xin Sun",
+          "Yangyu Zhang",
+          "Yinghui Yang",
+          "Zizheng Cai",
+          "Yu Lu",
+          "Xiuli Feng",
+          "Haiwei Cheng"
+        ],
+        "journal": "Sheng wu gong cheng xue bao = Chinese journal of biotechnology",
+        "issn": "1000-3061",
+        "publicationDate": "2026-08-25",
+        "citationCount": 0,
+        "journalQualityJufo": 0,
+        "publicationTypes": [
+          "English Abstract",
+          "Journal Article"
+        ],
+        "hasFulltext": false,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_T0BicfbTqtewKEh5TNm963ufIUR",
+        "pmid": "40427736",
+        "doi": "10.3390/biology14050547",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40427736/",
+        "title": "Nanobodies: From Discovery to AI-Driven Design",
+        "abstract": "Nanobodies, derived from naturally occurring heavy-chain antibodies in camelids (VHHs) and sharks (VNARs), are unique single-domain antibodies that have garnered significant attention in therapeutic, diagnostic, and biotechnological applications due to their small size, stability, and high specificity. This review first traces the historical discovery of nanobodies, highlighting key milestones in their isolation, characterization, and therapeutic development. We then explore their structure-function relationship, emphasizing features like their single-domain architecture and long CDR3 loop that contribute to their binding versatility. Additionally, we examine the growing interest in multiepitope nanobodies, in which binding to different epitopes on the same antigen not only enhances neutralization and specificity but also allows these nanobodies to be used as controllable modules for precise antigen manipulation. This review also discusses the integration of AI in nanobody design and optimization, showcasing how machine learning and deep learning approaches are revolutionizing rational design, humanization, and affinity maturation processes. With continued advancements in structural biology and computational design, nanobodies are poised to play an increasingly vital role in addressing both existing and emerging biomedical challenges.",
+        "authors": [
+          "Haoran Zhu",
+          "Yu Ding"
+        ],
+        "journal": "Biology",
+        "issn": "2079-7737",
+        "publicationDate": "2025-05-14",
+        "citationCount": 37,
+        "journalQualityJufo": 0,
+        "publicationTypes": [
+          "Journal Article",
+          "Review"
+        ],
+        "hasFulltext": true,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_EyidgYaUubrzYR1nhS0utp80LDG",
+        "pmid": "41867620",
+        "doi": "10.1021/acsomega.5c11494",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41867620/",
+        "title": "Exploring Trop-2-Nanobody PPI Interactions through Molecular Dynamics Simulations and Biovalidations",
+        "abstract": "The transmembrane glycoprotein Trop-2 has garnered significant attention as a potential therapeutic target due to its involvement in various malignancies, including breast, lung, and prostate cancers. Specifically, the exploration of Trop-2-specific antibodies and nanobodies has emerged as a promising avenue for innovative treatment strategies. Despite advancements, a comprehensive understanding of the intricate molecular interactions between Trop-2 and specific nanobodies remains elusive. In this study, molecular dynamics (MD) simulations with MM/GBSA were employed to investigate the binding poses, key residues, and detailed interactions between Trop-2 and three distinct nanobodies (Nb60, Nb65, and Nb108), which will further guide the development of Trop-2-targeting nanobodies. Our findings corroborated the docking results, highlighting the reliability of binding pose 1. Additionally, our simulations elucidated key residues involved in the interaction interface, particularly within the C-terminal cysteine-poor domain (CPD) and an α-helix region (S170-Y185) on Trop-2. Furthermore, we identified the critical role of the complementarity-determining region 3 (CDR3) length and the key residues involved in the binding of nanobodies to Trop-2. Potential key residues predicted by MD simulations guided the redesign of the CDR3 region of Nb60, generating variants Nb-6, Nb-7, and Nb-14. Experimental data showed that alterations in the CDR3 significantly impacted binding affinity, with Nb-7 exhibiting the highest affinity (K d value of 7.931 μM), whereas Nb-6 and Nb-14 showed reduced or no binding. This comprehensive analysis provides valuable insights into the molecular mechanisms governing Trop-2-nanobody interactions, facilitating future nanobody engineering efforts for targeted cancer therapy.",
+        "authors": [
+          "Jin Cheng",
+          "Ze-Yu Sun",
+          "Zhiyuan Guo",
+          "Yixuan Hao",
+          "Gavin Hou",
+          "Yijin Li",
+          "Yuanqiang Wang",
+          "Zhiwei Feng",
+          "Ying Xue",
+          "Li Meng"
+        ],
+        "journal": "ACS omega",
+        "issn": "2470-1343",
+        "publicationDate": "2026-03-05",
+        "citationCount": 0,
+        "journalQualityJufo": 1,
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "hasFulltext": false,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_74TuszHY38tkYXodwq9J9VWhk6R",
+        "pmid": "39927847",
+        "doi": "10.1021/acs.jcim.4c01877",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39927847/",
+        "title": "Advancements in Nanobody Epitope Prediction: A Comparative Study of AlphaFold2Multimer vs AlphaFold3",
+        "abstract": "Nanobodies have emerged as a versatile class of biologics with promising therapeutic applications, driving the need for robust tools to predict their epitopes, a critical step for in silico affinity maturation and epitope-targeted design. While molecular docking has long been employed for epitope identification, it requires substantial expertise. With the advent of AI driven tools, epitope identification has become more accessible to a broader community increasing the risk of models' misinterpretation. In this study, we critically evaluate the nanobody epitope prediction performance of two leading models: AlphaFold3 and AlphaFold2-Multimer (v.2.3.2), highlighting their strengths and limitations. Our analysis revealed that the overall success rate remains below 50% for both tools, with AlphaFold3 achieving a modest overall improvement. Interestingly, a significant improvement in AlphaFold3's performance was observed within a specific nanobody class. To address this discrepancy, we explored factors influencing epitope identification, demonstrating that accuracy heavily depends on CDR3 characteristics, such as its 3D spatial conformation and length, which drive binding interactions with the antigen. Additionally, we assessed the robustness of AlphaFold3's confidence metrics, highlighting their potential for broader applications. Finally, we evaluated different strategies aimed at improving the prediction success rate. This study can be extended to assess the accuracy of emerging deep learning models adopting an approach similar to that of AlphaFold3.",
+        "authors": [
+          "Floriane Eshak",
+          "Anne Lamy"
+        ],
+        "journal": "Journal of chemical information and modeling",
+        "issn": "1549-9596",
+        "publicationDate": "2025-02-10",
+        "citationCount": 28,
+        "journalQualityJufo": 1,
+        "publicationTypes": [
+          "Journal Article",
+          "Comparative Study"
+        ],
+        "hasFulltext": false,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_Hl82wulgsLfEa2zDQFjul8roabN",
+        "pmid": "42734515",
+        "doi": "10.1021/acs.jcim.6c01301",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42734515/",
+        "title": "Combining AI Structure Prediction and Integrative Modeling for Nanobody-Antigen Complexes",
+        "abstract": "Nanobodies exhibit antigen-binding affinities of the same order as those of antibodies, which, along with their small size and unique structural characteristics, makes them well-suited for therapeutic and diagnostic applications. The lack of coevolutionary signals in nanobody-antigen complexes, together with the broad complementarity determining region 3 loop (CDR3) conformational space, poses a challenge for predicting the 3D structure of those complexes with computational modeling and artificial intelligence-based methods. In this context, physics-based information-driven docking can provide an alternative solution. This study evaluates the state-of-the-art machine-learning-based methods for nanobody structure prediction and benchmarks various HADDOCK workflows to model their interaction with antigens using different input nanobody ensembles and information scenarios. We propose an ensemble docking pipeline that achieves high success rates starting from nanobody structural models predicted by AlphaFold2 and ImmuneBuilder. Provided that some information on the epitope is available, our pipeline achieves higher success rates than the AlphaFold baseline on all generated models.",
+        "authors": [
+          "Miguel Sánchez-Marín",
+          "Marco Giulini",
+          "Alexandre M. J. J. Bonvin"
+        ],
+        "journal": "Journal of chemical information and modeling",
+        "issn": "1549-9596",
+        "publicationDate": "2026-09-14",
+        "citationCount": 0,
+        "journalQualityJufo": 1,
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "hasFulltext": true,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_Mkzy30QUZ4ulHuKw8jeIUXLHZ8B",
+        "pmid": "41352980",
+        "doi": "10.1093/procel/pwaf106",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41352980/",
+        "title": "MAAD: multidimensional antiviral antibody database",
+        "abstract": "Antibodies have emerged as central components of therapeutic strategies against viral infectious diseases, functioning as key effectors in both prevention and treatment. While traditional antibody discovery has relied heavily on high-throughput screening, the field is now shifting toward rational antibody design, which requires integrative insights into sequence-structure-function relationships. However, existing resources provide a valuable foundation but remain limited in scope, highlighting the need for a standardized and well-annotated antibody database that integrates multidimensional features to further support systematic exploration, cross-pathogen comparison, and rational antibody design. Here, we introduce the Multidimensional Antiviral Antibody Database (MAAD; raabmd.org/raab/index), a curated platform dedicated to antibody, nanobody and single-chain variable fragment targeting three high-impact RNA virus families, Coronaviridae (SARS-CoV-1, SARS-CoV-2, MERS-CoV), Orthomyxoviridae (influenza virus), and Pneumoviridae (respiratory syncytial virus, human metapneumovirus), which were selected due to the large, high-quality datasets accumulated in recent years. MAAD further incorporates a suite of interactive analysis modules, including CDR and germline annotation, similarity-based sequence analysis, sequence-based clustering and structure-guided identification of antigen-antibody interface residues, complemented by per-site entropy and mutation rate profiling. These features enable in-depth exploration of antibody sequence characteristics, thereby facilitating functional and structural insights for rational antibody design. Together, by bridging antibody sequence, structure, and function, MAAD offers an open and standardized platform that advances comparative antiviral research and supports therapeutic antibody discovery.",
+        "authors": [
+          "Yixin Li",
+          "Jinyue Wang",
+          "Chuziyue Zhang",
+          "Yuxia Zhang",
+          "Jie Deng",
+          "Han Zhang",
+          "Mingkai Li",
+          "Fan Wang",
+          "Xiangxi Wang"
+        ],
+        "journal": "Protein & cell",
+        "issn": "1674-800X",
+        "publicationDate": "2026-06-01",
+        "citationCount": 2,
+        "journalQualityJufo": 1,
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "hasFulltext": true,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_6jAhlkcKD7JTlqtp9szUW8uv105",
+        "pmid": "42207200",
+        "doi": "10.1007/s00216-026-06563-6",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42207200/",
+        "title": "Structural basis of a CDR3-embedded binding mechanism in a nanobody for sensitivity enhancement toward tenuazonic acid",
+        "abstract": "Nanobodies (Nbs) have shown great potential for use in immunoassays targeting small-molecule contaminants in food safety monitoring. However, a limited understanding of their recognition mechanisms has hindered the development of high-performance Nbs and the improvement of assay performance. Herein, a previously developed nanobody (Nb) 3F9 against tenuazonic acid (TeA) was selected as a model to resolve its X-ray crystal structure. Notably, Nb3F9 adopts a typical immunoglobulin fold, with TeA deeply inserted into the complementary-determining region 3 (CDR3) and buried in a binding pocket formed by Phe37, Ser99, Tyr107, Arg110, Asp112, Met113, Asp114, Pro115, Arg117, and Gly118. Based on this insight, integrating computational prediction with site-directed mutagenesis, a mutant Nb3F9-Y107K was obtained, achieving an 8.6-fold increase in sensitivity while maintaining excellent stability and high specificity compared with the wild-type. It is believed that this work provides a rational framework for improving the binding activity of Nbs and expanding their applications in food safety.",
+        "authors": [
+          "Xiao-Feng Wei",
+          "Ruyu Fang",
+          "Cheng-Long Wang",
+          "Yifan Liang",
+          "J J Li",
+          "Lan-Teng Wang",
+          "Yu-Dong Shen",
+          "Z Xu",
+          "Zhi-Li Xiao",
+          "Rudolf J. Schneider",
+          "H Wang"
+        ],
+        "journal": "Analytical and bioanalytical chemistry",
+        "issn": "1618-2642",
+        "publicationDate": "2026-05-28",
+        "citationCount": 0,
+        "journalQualityJufo": 1,
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "hasFulltext": false,
+        "isRetracted": false
+      },
+      {
+        "amassId": "AMBC_HtmCUwBp3vsV5pVPOwCHs8YKAoc",
+        "pmid": "41662528",
+        "doi": "10.1073/pnas.2513716123",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41662528/",
+        "title": "Decoding antibody response to MERS-CoV in wild dromedary camels",
+        "abstract": "Wild dromedary camels in the Arabian Peninsula and Africa have harbored antibodies against Middle East Respiratory Syndrome Coronavirus (MERS-CoV) for decades, predating zoonotic spillover to humans. However, the potency, specificity, and structural characteristics of these antibodies remain poorly understood. Here, we characterize the antibody responses of naturally infected wild dromedary camels in Tunisia, a MERS-CoV-endemic region. Plasma antibodies from nine camels exhibited variable neutralizing activity, generally increasing with age, and were largely autologous, with minimal cross-reactivity to SARS-CoV-1 or SARS-CoV-2. From a VHH antibody library derived from the peripheral blood mononuclear cells (PBMCs) of a single camel (D17), we identified 34 unique sequences with previously unreported germline origins and unusually long complementarity-determining region 3 (CDR3) sequences. Eight representative VHHs, expressed as human Fc fusions, displayed high-affinity binding to the MERS-CoV receptor-binding domain (RBD) and broad neutralization to RBD mutants (IC50: 1.05 to 9.55 ng/mL). Crystal structural analysis revealed distinct neutralization mechanisms: VHH-227 fully blocked DPP4 binding, achieving complete neutralization, while VHH-T71, with partial neutralization (~80%), targeted the RBD core subdomain. This study provides comprehensive characterization of wild dromedary antibody responses, identifying novel nanobodies (Nbs) with broad and potent neutralization to naturally occurring RBD mutants. These findings offer insights into camel immunity and highlight promising candidates for MERS-CoV prophylactic and therapeutic development.",
+        "authors": [
+          "Faten Idoudi",
+          "Ruoke Wang",
+          "Long Tian",
+          "Ziqing Yang",
+          "Kenn Ka-Heng Chik",
+          "Peng Chen",
+          "Rahma Benabderrazek",
+          "Lili Fu",
+          "Ruijie Tan",
+          "Sayda Dhaouadi",
+          "Zakaria Benlasfar",
+          "Mahmoud Somia",
+          "Qi Zhang",
+          "Xuanling Shi",
+          "Jasper Fuk-Woo Chan",
+          "Kwok-Yung Yuen",
+          "Xinquan Wang",
+          "Balkiss Bouhaouala-Zahar",
+          "Linqi Zhang"
+        ],
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "issn": "0027-8424",
+        "publicationDate": "2026-02-09",
+        "citationCount": 0,
+        "journalQualityJufo": 3,
+        "publicationTypes": [
+          "Journal Article"
+        ],
+        "hasFulltext": false,
+        "isRetracted": false
+      }
+    ]
+  }
+}

@@ -49,6 +49,11 @@ import math
 import pickle
 import hashlib
 import argparse
+import sys
+import random
+if __package__ in (None, ''):
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from vhh_designer.schema import cdr3_features, family_label, SCHEMA_VERSION
 from collections import defaultdict, Counter
 from datetime import datetime
 from typing import Dict, List, Optional, Tuple, Set
@@ -126,20 +131,7 @@ def infer_hallmarks(imgt: Dict[int, str]) -> str:
     return "".join(imgt.get(p, "-") for p in HALLMARK_POSITIONS)
 
 def infer_family(imgt: Dict[int, str], aa_v_full: str) -> str:
-    """Classify VHH family based on hallmarks and cysteine count."""
-    p42, p50, p52 = imgt.get(42, "-"), imgt.get(50, "-"), imgt.get(52, "-")
-    
-    if p50 == "L":
-        return "VH_like"
-    if p52 == "W":
-        return "VHH_W52"
-    
-    cys_total = (aa_v_full or "").count("C")
-    c_label = "C4" if cys_total >= 4 else "C2"
-    
-    if p42 in {"F", "Y"}:
-        return f"{p42}_{c_label}"
-    return "Other_VHH"
+    return family_label(imgt, aa_v_full or None)
 
 # ============================================================
 # CDR FEATURES / BINNING
@@ -166,9 +158,7 @@ def categorize_cdr3(cdr3: str) -> Dict:
     cys_cat = "no_cys" if n == 0 else ("one_cys" if n == 1 else "multi_cys")
     
     return {
-        "cdr3_len": len_cat,
-        "cdr3_charge": charge_cat,
-        "cdr3_cys": cys_cat,
+        **cdr3_features(cdr3),
         "length": f["length"],
         "charge": f["charge"],
         "hydrophobicity": f["hydrophobicity"],
@@ -366,7 +356,7 @@ class CompensationAnalyzer:
                 "n_valid_for_condition_at_position": int(cond_total),
                 "n_total_for_condition": int(n_total_for_cond),
                 "suggestions": suggestions,
-                "source": "vhh_analysis_v7.7",
+                "source": "vhh_analysis_v7.8",
                 "rule_type": "cdr_to_imgt",
             })
 
@@ -699,79 +689,62 @@ class VernierClusterAnalyzer:
 
 
 class MIAnalyzer:
-    """Compute pairwise MI between positions on a subsample (vectorized)."""
-    
-    def __init__(self, positions: List[int], max_seqs: int = 2_000_000):
+    """Seeded reservoir sampling; descriptive within-family, gap-excluded MI."""
+
+    def __init__(self, positions: List[int], max_seqs: int = 2_000_000, seed: int = 42):
         self.positions = positions
         self.max_seqs = max_seqs
         self.n_added = 0
+        self.n_seen = 0
         self.enabled = HAS_NUMPY and max_seqs > 0
-        
-        if self.enabled:
-            self._pos_index = {p: i for i, p in enumerate(self.positions)}
-            self._aa_to_idx = {aa: i for i, aa in enumerate(sorted(VALID_AA | {"-"}))}
-            self._data = []
-    
-    def add(self, imgt: Dict[int, str]):
-        if not self.enabled or self.n_added >= self.max_seqs:
+        self.rng = random.Random(seed)
+        self._data = []
+        self._families = []
+        self._aa_to_idx = {aa: i for i, aa in enumerate(sorted(VALID_AA))}
+
+    def add(self, imgt: Dict[int, str], family: str = 'unspecified'):
+        if not self.enabled:
             return
-        
-        row = []
-        for p in self.positions:
-            aa = imgt.get(p, "-")
-            if aa not in self._aa_to_idx:
-                aa = "-"
-            row.append(self._aa_to_idx[aa])
-        
-        self._data.append(row)
-        self.n_added += 1
-    
+        self.n_seen += 1
+        row = [self._aa_to_idx.get(imgt.get(p, '-'), -1) for p in self.positions]
+        if len(self._data) < self.max_seqs:
+            self._data.append(row)
+            self._families.append(family)
+        else:
+            index = self.rng.randrange(self.n_seen)
+            if index < self.max_seqs:
+                self._data[index] = row
+                self._families[index] = family
+        self.n_added = len(self._data)
+
     def compute_mi(self, top_k: int = 500) -> List[Dict]:
-        if not self.enabled or self.n_added == 0:
+        if not self.enabled or not self._data:
             return []
-        
         data = np.array(self._data, dtype=np.int16)
-        N, P = data.shape
-        
-        max_aa = len(self._aa_to_idx)
-        
-        # Compute marginals
-        marginals = []
-        for j in range(P):
-            counts = np.bincount(data[:, j], minlength=max_aa).astype(float)
-            probs = counts / N
-            marginals.append(probs)
-        
+        families = np.array(self._families)
         results = []
-        for i in range(P):
-            for j in range(i + 1, P):
-                x = data[:, i]
-                y = data[:, j]
-                
-                # Vectorized joint distribution using np.add.at
-                joint = np.zeros((max_aa, max_aa), dtype=float)
-                np.add.at(joint, (x, y), 1.0)
-                joint /= N
-                
-                px = marginals[i]
-                py = marginals[j]
-                
-                # Vectorized MI calculation
-                outer = np.outer(px, py) + 1e-12
-                # Only compute where joint > 0
-                mask = joint > 0
-                mi_contrib = np.where(mask, joint * np.log2(joint / outer + 1e-12), 0.0)
-                mi = mi_contrib.sum()
-                
-                if mi > 0:
-                    results.append({
-                        "pos1": self.positions[i],
-                        "pos2": self.positions[j],
-                        "mi": round(mi, 4),
-                        "source": "vhh_analysis_v7.7",
-                    })
-        
-        results.sort(key=lambda r: -r["mi"])
+        max_aa = len(self._aa_to_idx)
+        for family in sorted(set(self._families)):
+            subset = data[families == family]
+            for i in range(len(self.positions)):
+                for j in range(i + 1, len(self.positions)):
+                    valid = (subset[:, i] >= 0) & (subset[:, j] >= 0)
+                    x, y = subset[valid, i], subset[valid, j]
+                    if len(x) < 2:
+                        continue
+                    joint = np.zeros((max_aa, max_aa), dtype=float)
+                    np.add.at(joint, (x, y), 1)
+                    joint /= len(x)
+                    outer = np.outer(joint.sum(axis=1), joint.sum(axis=0))
+                    mask = joint > 0
+                    mi = float(np.sum(joint[mask] * np.log2(joint[mask] / outer[mask])))
+                    if mi > 0:
+                        results.append({'pos1': self.positions[i], 'pos2': self.positions[j],
+                                        'family': family, 'mi': round(mi, 4),
+                                        'n_valid': len(x), 'n_seen': self.n_seen,
+                                        'source': 'reservoir_within_family_gap_excluded_v1',
+                                        'interpretation': 'descriptive; not clone-reweighted or a significance test'})
+        results.sort(key=lambda r: (-r['mi'], r['family'], r['pos1'], r['pos2']))
         return results[:top_k] if top_k else results
 
 # ============================================================
@@ -806,12 +779,12 @@ class TripletAnalyzer:
             
             for lhs, rhs_counts in lhs_dict.items():
                 total_lhs = sum(rhs_counts.values())
-                if total_lhs < min_support // 5:
+                if total_lhs < min_support:
                     continue
                 
                 rhs, count = max(rhs_counts.items(), key=lambda kv: kv[1])
                 conf = count / total_lhs
-                if conf < min_confidence:
+                if count < min_support or conf < min_confidence:
                     continue
                 
                 base_prob = all_rhs.get(rhs, 0) / total_all
@@ -831,7 +804,7 @@ class TripletAnalyzer:
                     "lift": round(lift, 4),
                     "baseline_prob": round(base_prob, 4),
                     "n_total_for_condition": int(total_lhs),
-                    "source": "vhh_analysis_v7.7",
+                    "source": "vhh_analysis_v7.8",
                     "rule_type": "triplet",
                     "family": family,
                 })
@@ -958,7 +931,7 @@ Examples:
     total_start = time.time()
     
     # Build output directory with date + version
-    VERSION = "v7.7"
+    VERSION = "v7.8"
     if args.no_date_folder:
         output_dir = args.output
     else:
@@ -1023,8 +996,6 @@ Examples:
     }
     
     config_path = os.path.join(output_dir, "run_config.json")
-    with open(config_path, "w") as f:
-        json.dump(run_config, f, indent=2)
     
     print("=" * 70)
     print(f"VHH ANALYSIS / COMPENSATION UNIFIED {VERSION}")
@@ -1042,7 +1013,7 @@ Examples:
     print(f"Cluster min positions: {args.cluster_min_positions}")
     print(f"Checkpoint interval: {args.checkpoint_interval:,} rows")
     print(f"Skip MI: {not args.enable_mi}")
-    print(f"Config saved: {config_path}")
+    print(f"Config destination: {config_path}")
     print()
     
     # Read header from first CSV (assume all CSVs have same schema)
@@ -1051,6 +1022,14 @@ Examples:
     header = [norm_col(h) for h in header_raw]
     idx = {h: i for i, h in enumerate(header)}
     
+    if len(set(header)) != len(header):
+        raise SystemExit('Duplicate columns in first input CSV')
+    for input_path in csv_files[1:]:
+        with open(input_path, newline='') as source:
+            other = [norm_col(h) for h in next(csv.reader(source))]
+        if len(set(other)) != len(other) or set(other) != set(header):
+            raise SystemExit(f'Incompatible or duplicate columns in {input_path}')
+
     # Find IMGT columns
     available_imgt: Set[int] = set()
     pos_idx: Dict[int, int] = {}
@@ -1075,7 +1054,24 @@ Examples:
     run_config["parameters"]["infer_family"] = args.infer_family
     
     # Create param hash for checkpoint validation
+    input_manifest = []
+    for input_path in csv_files:
+        digest = hashlib.sha256()
+        with open(input_path, 'rb') as source:
+            for chunk in iter(lambda: source.read(1024 * 1024), b''):
+                digest.update(chunk)
+        input_manifest.append({'path': os.path.abspath(input_path), 'sha256': digest.hexdigest()})
+    run_config['input_manifest'] = input_manifest
     param_hash_data = json.dumps({
+        "analyzer_version": VERSION,
+        "checkpoint_schema": 2,
+        "feature_schema": SCHEMA_VERSION,
+        "inputs": input_manifest,
+        "enable_mi": args.enable_mi,
+        "mi_max_seqs": args.mi_max_seqs,
+        "mi_top_k": args.mi_top_k,
+        "keep_definitional": args.keep_definitional,
+        "emit_legacy_pickles": args.emit_legacy_pickles,
         "positions_mode": args.positions,
         "conditions_mode": args.conditions,
         "filter_truncated": args.filter_truncated,
@@ -1090,8 +1086,6 @@ Examples:
     run_config["param_hash"] = param_hash
     
     # Re-save run_config with updated info
-    with open(config_path, "w") as f:
-        json.dump(run_config, f, indent=2)
     
     print(f"IMGT positions available: {len(available_imgt)}")
     print(f"Target positions: {len(target_positions)}")
@@ -1137,12 +1131,8 @@ Examples:
             
             # Validate param_hash matches
             ckpt_hash = ckpt.get("param_hash", "")
-            if ckpt_hash and ckpt_hash != param_hash:
-                print(f"WARNING: Checkpoint params don't match current params!")
-                print(f"  Checkpoint hash: {ckpt_hash}")
-                print(f"  Current hash:    {param_hash}")
-                print("Starting from scratch (delete checkpoint to suppress this warning)...")
-                start_row = 0
+            if ckpt_hash != param_hash or ckpt.get('checkpoint_schema') != 2:
+                raise SystemExit('Checkpoint inputs, schema or parameters changed; use a new output directory')
             else:
                 comp_analyzer = ckpt["comp_analyzer"]
                 corr_analyzer = ckpt.get("corr_analyzer", corr_analyzer)
@@ -1155,10 +1145,11 @@ Examples:
                 start_row = ckpt["total"]  # Skip this many rows
                 print(f"Resumed from row {start_row:,} (used={used:,}, filtered={filtered:,})")
         except Exception as e:
-            print(f"WARNING: Could not load checkpoint: {e}")
-            print("Starting from scratch...")
-            start_row = 0
+            raise SystemExit(f'Cannot resume checkpoint: {e}') from e
     
+    with open(config_path, "w") as f:
+        json.dump(run_config, f, indent=2)
+
     def save_checkpoint():
         """Save current state to checkpoint file."""
         ckpt = {
@@ -1168,6 +1159,8 @@ Examples:
             "triplet_analyzer": triplet_analyzer,
             "vernier_cluster_analyzer": vernier_cluster_analyzer,
             "param_hash": param_hash,
+            "checkpoint_schema": 2,
+            "input_manifest": input_manifest,
             "total": total,
             "filtered": filtered,
             "used": used,
@@ -1198,15 +1191,22 @@ Examples:
         print(f"  Processing: {csv_file}")
         with open(csv_file, "r", newline="") as fh:
             reader = csv.reader(fh)
-            next(reader)  # Skip header
+            file_header = [norm_col(h) for h in next(reader)]
+            if len(set(file_header)) != len(file_header) or set(file_header) != set(header):
+                raise SystemExit(f'Incompatible or duplicate columns in {csv_file}')
+            idx = {name: i for i, name in enumerate(file_header)}
+            pos_idx = {p: idx[f'imgt_{p}'] for p in available_imgt}
+            aa_idx = idx.get('aa_v_full')
+            cdr1_idx, cdr2_idx, cdr3_idx = (idx.get(k) for k in ('cdr1', 'cdr2', 'cdr3'))
+            fam_idx, hm_idx = idx.get('family'), idx.get('hallmarks')
             
             for row in reader:
-                total += 1
                 global_row += 1
                 
                 # Skip rows if resuming
-                if total <= start_row:
+                if global_row <= start_row:
                     continue
+                total = global_row
                 
                 imgt = {p: norm_cell(row[i] if i < len(row) else "-") for p, i in pos_idx.items()}
                 
@@ -1216,6 +1216,9 @@ Examples:
                 
                 aa_v_full = row[aa_idx] if aa_idx is not None and aa_idx < len(row) else ""
                 cdr3 = row[cdr3_idx] if cdr3_idx < len(row) else ""
+                if not cdr3 or any(aa not in VALID_AA for aa in cdr3):
+                    filtered += 1
+                    continue
                 
                 # Fix: use 'is not None' to handle index 0 correctly
                 hallmarks = row[hm_idx] if (hm_idx is not None and hm_idx < len(row) and row[hm_idx]) else infer_hallmarks(imgt)
@@ -1233,7 +1236,7 @@ Examples:
                 corr_analyzer.add(imgt, family, cdr3_info)
                 vernier_cluster_analyzer.add(family, imgt, cdr3)
                 if mi_analyzer:
-                    mi_analyzer.add(imgt)
+                    mi_analyzer.add(imgt, family)
                 
                 # Triplet analysis
                 fr4_seq = ''.join(imgt.get(p, '') for p in range(118, 126))
@@ -1269,7 +1272,7 @@ Examples:
     print("EXTRACTING RESULTS")
     print("=" * 70)
     print(f"Total rows: {total:,}")
-    print(f"Filtered (truncation): {filtered:,}")
+    print(f"Filtered (truncation or invalid CDR3): {filtered:,}")
     print(f"Used: {used:,}")
     mi_seqs = mi_analyzer.n_added if mi_analyzer else 0
     print(f"MI sequences: {mi_seqs:,}" + (" (skipped)" if not args.enable_mi else ""))
@@ -1327,7 +1330,7 @@ Examples:
     
     # Build summary
     summary = {
-        "schema_version": "v1",
+        "schema_version": "v2",
         "version": VERSION,
         "started_at": run_config["started_at"],
         "finished_at": datetime.now().isoformat(timespec="seconds"),
@@ -1335,7 +1338,7 @@ Examples:
             "input_csv": csv_files,
             "n_csv_files": len(csv_files),
             "total_rows": total,
-            "filtered_truncation": filtered,
+            "filtered_truncation_or_invalid_cdr3": filtered,
             "used": used,
             "mi_sequences": mi_seqs,
             "skip_mi": not args.enable_mi,

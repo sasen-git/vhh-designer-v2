@@ -1,0 +1,676 @@
+{
+  "audit_author": [
+    {
+      "identifier_ORCID": "0000-0003-2739-4727",
+      "name": "Lyons, F.M.T.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "identifier_ORCID": "0000-0003-2722-4621",
+      "name": "Pymm, P.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "identifier_ORCID": "0000-0002-2780-4389",
+      "name": "Dietrich, M.H.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "identifier_ORCID": "0000-0001-7950-8699",
+      "name": "Tham, W.H.",
+      "pdbx_ordinal": 4
+    }
+  ],
+  "cell": {
+    "Z_PDB": 6,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 120.0,
+    "length_a": 76.474,
+    "length_b": 76.474,
+    "length_c": 95.712
+  },
+  "citation": [
+    {
+      "country": "UK",
+      "id": "primary",
+      "journal_abbrev": "Biochem.J.",
+      "journal_id_ASTM": "BIJOAK",
+      "journal_id_CSD": "0043",
+      "journal_id_ISSN": "1470-8728",
+      "journal_volume": "483",
+      "page_first": "119",
+      "page_last": "133",
+      "pdbx_database_id_DOI": "10.1042/BCJ20250297",
+      "pdbx_database_id_PubMed": 41498187,
+      "rcsb_authors": [
+        "Lyons, F.M.T.",
+        "Chmielewski, J.",
+        "Chan, L.J.",
+        "Gabriela, M.",
+        "Chan, R.W.B.",
+        "Adair, A.",
+        "Tong, J.",
+        "Pymm, P.",
+        "Zeglinski, K.",
+        "Gouil, Q.",
+        "Tham, W.H.",
+        "Dietrich, M.H."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Biochem J",
+      "title": "Crystal structure and nanobodies against domain 3 of the malaria parasite fusogen Plasmodium falciparum HAP2.",
+      "year": 2026
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "9YC3",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb9yc3/pdb",
+      "pdbx_database_accession": "pdb_00009yc3"
+    },
+    {
+      "database_code": "D_1000299985",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1",
+      "pdbx_serial_crystal_experiment": "N"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "PIXEL",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "2024-10-21T00:00:00.000+00:00",
+      "type": "DECTRIS EIGER X 16M"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "MX2",
+      "pdbx_synchrotron_site": "Australian Synchrotron",
+      "pdbx_wavelength_list": "0.953740",
+      "source": "SYNCHROTRON",
+      "type": "AUSTRALIAN SYNCHROTRON BEAMLINE MX2"
+    }
+  ],
+  "entry": {
+    "id": "9YC3"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 2.65,
+      "density_percent_sol": 53.52,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, SITTING DROP",
+      "pH": 7.7,
+      "pdbx_details": "0.1 M HEPES pH 7.7, 27% w/v PEG 3350",
+      "temp": 293.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "category": "citation",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "category": "citation_author",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 3,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "2025-12-31T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2026-01-21T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2026-02-04T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2026-02-25T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.country",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_abbrev",
+      "ordinal": 2,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ASTM",
+      "ordinal": 3,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_CSD",
+      "ordinal": 4,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_id_ISSN",
+      "ordinal": 5,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_DOI",
+      "ordinal": 6,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.pdbx_database_id_PubMed",
+      "ordinal": 7,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.title",
+      "ordinal": 8,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.year",
+      "ordinal": 9,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.name",
+      "ordinal": 10,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.journal_volume",
+      "ordinal": 11,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_first",
+      "ordinal": 12,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation.page_last",
+      "ordinal": 13,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_citation_author.identifier_ORCID",
+      "ordinal": 14,
+      "revision_ordinal": 4
+    }
+  ],
+  "pdbx_audit_support": [
+    {
+      "country": "Australia",
+      "funding_organization": "National Health and Medical Research Council (NHMRC, Australia)",
+      "grant_number": "APP2001385",
+      "ordinal": 1
+    },
+    {
+      "country": "Australia",
+      "funding_organization": "National Health and Medical Research Council (NHMRC, Australia)",
+      "grant_number": "APP2016908",
+      "ordinal": 2
+    }
+  ],
+  "pdbx_database_status": {
+    "SG_entry": "N",
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "2025-09-18T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_initial_refinement_model": [
+    {
+      "entity_id_list": [
+        "1"
+      ],
+      "id": 1,
+      "source_name": "AlphaFold",
+      "type": "in silico model"
+    },
+    {
+      "entity_id_list": [
+        "2"
+      ],
+      "id": 2,
+      "source_name": "AlphaFold",
+      "type": "in silico model"
+    }
+  ],
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-07T02:44:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2238,
+      "DCC_Rfree": 0.2533,
+      "EDS_R": 0.2328,
+      "EDS_res_high": 2.8,
+      "EDS_res_low": 38.79,
+      "Fo_Fc_correlation": 0.938,
+      "I_over_sigma": "1.60(2.81A)",
+      "Padilla_Yeates_L2_mean": 0.312,
+      "Padilla_Yeates_L_mean": 0.482,
+      "Wilson_B_aniso": "[73.994,73.994,55.869,-0.000,0.000,0.000]",
+      "Wilson_B_estimate": 67.771,
+      "acentric_outliers": 1,
+      "bulk_solvent_b": 59.408,
+      "bulk_solvent_k": 0.31,
+      "centric_outliers": 1,
+      "data_anisotropy": 0.267,
+      "data_completeness": 99.94,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 8338,
+      "number_reflns_R_free": 417,
+      "percent_RSRZ_outliers": 0.41,
+      "percent_free_reflections": 5.0,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 5.99% of the height of the origin peak. No significant pseudotranslation is detected.",
+      "twin_fraction": "-h,-k,l:0.057"
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.33,
+      "bonds_RMSZ": 0.12,
+      "clashscore": 3.79,
+      "num_H_reduce": 1643,
+      "num_angles_RMSZ": 2480,
+      "num_bonds_RMSZ": 1818,
+      "percent_ramachandran_outliers": 0.0,
+      "percent_rotamer_outliers": 0.54
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "2025-09-18T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "2025-12-31T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 3,
+    "revision_date": "2026-02-25T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "9YC3",
+    "model_ids": [
+      1
+    ],
+    "polymer_entity_ids": [
+      "1",
+      "2"
+    ],
+    "pubmed_id": 41498187,
+    "rcsb_id": "9YC3"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 1,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 1792,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 245,
+    "deposited_nonpolymer_entity_instance_count": 0,
+    "deposited_polymer_entity_instance_count": 2,
+    "deposited_polymer_monomer_count": 276,
+    "deposited_solvent_atom_count": 6,
+    "deposited_unmodeled_polymer_monomer_count": 31,
+    "diffrn_radiation_wavelength_maximum": 0.9537,
+    "diffrn_radiation_wavelength_minimum": 0.9537,
+    "disulfide_bond_count": 4,
+    "entity_count": 3,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 0,
+    "inter_mol_metalic_bond_count": 0,
+    "molecular_weight": 30.53,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_entity_count": 0,
+    "polymer_composition": "heteromeric protein",
+    "polymer_entity_count": 2,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 2,
+    "polymer_entity_taxonomy_count": 2,
+    "polymer_molecular_weight_maximum": 15.91,
+    "polymer_molecular_weight_minimum": 14.62,
+    "polymer_monomer_count_maximum": 141,
+    "polymer_monomer_count_minimum": 135,
+    "resolution_combined": [
+      2.8
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "PDB_EXTRACT",
+      "PHASER",
+      "PHENIX",
+      "XDS"
+    ],
+    "solvent_entity_count": 1,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 2.8
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "UK",
+    "id": "primary",
+    "journal_abbrev": "Biochem.J.",
+    "journal_id_ASTM": "BIJOAK",
+    "journal_id_CSD": "0043",
+    "journal_id_ISSN": "1470-8728",
+    "journal_volume": "483",
+    "page_first": "119",
+    "page_last": "133",
+    "pdbx_database_id_DOI": "10.1042/BCJ20250297",
+    "pdbx_database_id_PubMed": 41498187,
+    "rcsb_ORCID_identifiers": [
+      "0000-0003-2739-4727",
+      "0000-0002-2724-0165",
+      "0000-0002-9439-3487",
+      "0000-0001-8983-9790",
+      "0009-0004-5045-3339",
+      "0000-0002-2952-7987",
+      "?",
+      "0000-0003-2722-4621",
+      "0000-0003-0608-229X",
+      "0000-0002-5142-7886",
+      "0000-0001-7950-8699",
+      "0000-0002-2780-4389"
+    ],
+    "rcsb_authors": [
+      "Lyons, F.M.T.",
+      "Chmielewski, J.",
+      "Chan, L.J.",
+      "Gabriela, M.",
+      "Chan, R.W.B.",
+      "Adair, A.",
+      "Tong, J.",
+      "Pymm, P.",
+      "Zeglinski, K.",
+      "Gouil, Q.",
+      "Tham, W.H.",
+      "Dietrich, M.H."
+    ],
+    "rcsb_journal_abbrev": "Biochem J",
+    "title": "Crystal structure and nanobodies against domain 3 of the malaria parasite fusogen Plasmodium falciparum HAP2.",
+    "year": 2026
+  },
+  "refine": [
+    {
+      "ls_R_factor_R_free": 0.2534,
+      "ls_R_factor_R_work": 0.2238,
+      "ls_R_factor_obs": 0.2253,
+      "ls_d_res_high": 2.8,
+      "ls_d_res_low": 38.79,
+      "ls_number_reflns_R_free": 417,
+      "ls_number_reflns_obs": 8334,
+      "ls_percent_reflns_R_free": 5.0,
+      "ls_percent_reflns_obs": 99.93,
+      "overall_SU_ML": 0.38,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_cross_valid_method": "FREE R-VALUE",
+      "pdbx_ls_sigma_F": 1.38,
+      "pdbx_method_to_determine_struct": "MOLECULAR REPLACEMENT",
+      "pdbx_overall_phase_error": 27.4,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_solvent_shrinkage_radii": 0.9,
+      "pdbx_solvent_vdw_probe_radii": 1.1,
+      "pdbx_stereochemistry_target_values": "ML",
+      "solvent_model_details": "FLAT BULK SOLVENT MODEL"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 2.8,
+      "d_res_low": 38.79,
+      "number_atoms_solvent": 6,
+      "number_atoms_total": 1792,
+      "pdbx_number_atoms_ligand": 0,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 1786,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "refine_ls_restr": [
+    {
+      "dev_ideal": 0.002,
+      "number": 1818,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_bond_d"
+    },
+    {
+      "dev_ideal": 0.597,
+      "number": 2480,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_angle_d"
+    },
+    {
+      "dev_ideal": 16.807,
+      "number": 610,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_dihedral_angle_d"
+    },
+    {
+      "dev_ideal": 0.045,
+      "number": 293,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_chiral_restr"
+    },
+    {
+      "dev_ideal": 0.003,
+      "number": 322,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "type": "f_plane_restr"
+    }
+  ],
+  "reflns": [
+    {
+      "d_resolution_high": 2.8,
+      "d_resolution_low": 38.79,
+      "number_obs": 8345,
+      "pdbx_CC_half": 0.999,
+      "pdbx_Rmerge_I_obs": 0.157,
+      "pdbx_Rrim_I_all": 0.165,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 12.95,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 11.0,
+      "percent_possible_obs": 99.9
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 1.351,
+      "d_res_high": 2.8,
+      "d_res_low": 2.97,
+      "number_unique_obs": 1325,
+      "pdbx_CC_half": 0.593,
+      "pdbx_Rrim_I_all": 1.417,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1
+    }
+  ],
+  "software": [
+    {
+      "classification": "refinement",
+      "name": "PHENIX",
+      "pdbx_ordinal": 1,
+      "version": "(1.21.2_5419: ???)"
+    },
+    {
+      "classification": "data extraction",
+      "name": "PDB_EXTRACT",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "data reduction",
+      "name": "XDS",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "data scaling",
+      "name": "XDS",
+      "pdbx_ordinal": 4
+    },
+    {
+      "classification": "phasing",
+      "name": "PHASER",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "struct": {
+    "pdbx_CASP_flag": "N",
+    "title": "Crystal structure of malaria transmission-blocking antigen PfHAP2 domain 3 in complex with nanobody WNb 334"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "PROTEIN BINDING",
+    "text": "Transmission-blocking, Nanobody, Fusogen, Malaria, PROTEIN BINDING"
+  },
+  "symmetry": {
+    "Int_Tables_number": 154,
+    "space_group_name_H_M": "P 32 2 1"
+  },
+  "rcsb_id": "9YC3"
+}
