@@ -1,10 +1,6 @@
 # VHH Designer
 
-**[Download the interactive walkthrough](https://github.com/sasen-git/vhh-designer-v2/raw/refs/heads/main/docs/walkthrough/vhh-walkthrough.html)** · [View the HTML file on GitHub](docs/walkthrough/vhh-walkthrough.html)
-
-Open the downloaded `vhh-walkthrough.html` in a browser. The 36-step walkthrough follows a numbered VHH sequence, highlights the residues under discussion, and lets you switch between a family-wide frequency and the frequency in a selected subgroup. It then follows a worked antibody design example. The walkthrough runs as a single HTML file with no Python setup.
-
-The walkthrough explains how the original designer works. For the current evidence, start with [what changed after the annotation audit](#what-changed-after-the-annotation-audit). The 85.02% example in the walkthrough comes from the historical export. Its arithmetic checks out, but the original annotations sometimes dropped inserted residues.
+**[Interactive walkthrough on Claude](https://claude.ai/artifact/8PTPBdc6YykGQZCpctsxK4)**
 
 ## What can a framework tell us about CDR3?
 
@@ -101,7 +97,7 @@ cd vhh-designer-v2
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open the [walkthrough](http://127.0.0.1:8000/docs/walkthrough/vhh-walkthrough.html), [association atlas](http://127.0.0.1:8000/analysis/association_atlas/atlas.html), or [structure validation report](http://127.0.0.1:8000/analysis/independent_structure_validation/results/report.html). Press Ctrl+C in the terminal to stop the server.
+Open the [association atlas](http://127.0.0.1:8000/analysis/association_atlas/atlas.html) or [structure validation report](http://127.0.0.1:8000/analysis/independent_structure_validation/results/report.html). Press Ctrl+C in the terminal to stop the server.
 
 ## Code, data and reproducibility
 
