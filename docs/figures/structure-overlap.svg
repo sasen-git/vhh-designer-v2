@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="425" viewBox="0 0 1000 425" role="img" aria-labelledby="title desc">
+<title id="title">CDR3 error by overlap with model training data</title><desc id="desc">Median framework-aligned CDR3 alpha-carbon RMSD by overlap with the two reference pools. Nine cases have no close match in either pool.</desc>
+<rect width="1000" height="425" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.0" y="47.0" fill="#132f47" font-size="29" font-weight="700" text-anchor="start">CDR3 error by overlap with model training data</text>
+<text x="34.0" y="82.0" fill="#486278" font-size="18" font-weight="400" text-anchor="start">Median CDR3 Cα RMSD in ångströms  ·  Lower is better</text>
+<circle cx="43.0" cy="122.0" r="8" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="58.0" y="128.0" fill="#132f47" font-size="18" font-weight="400" text-anchor="start">NanoBodyBuilder2</text>
+<rect x="261.0" y="114.0" width="16" height="16" rx="2" fill="#007d70" stroke="white" stroke-width="2"/>
+<text x="284.0" y="128.0" fill="#132f47" font-size="18" font-weight="400" text-anchor="start">IgFold</text>
+<path d="M375.0 152.0 L375.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="375.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">0</text>
+<path d="M447.0 152.0 L447.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="447.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">1</text>
+<path d="M519.0 152.0 L519.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="519.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">2</text>
+<path d="M591.0 152.0 L591.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="591.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">3</text>
+<path d="M663.0 152.0 L663.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="663.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">4</text>
+<path d="M735.0 152.0 L735.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="735.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">5</text>
+<path d="M807.0 152.0 L807.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="807.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">6</text>
+<path d="M879.0 152.0 L879.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="879.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">7</text>
+<path d="M951.0 152.0 L951.0 363.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="951.0" y="391.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">8</text>
+<text x="34.0" y="190.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">Direct or exact overlap</text>
+<text x="334.0" y="190.0" fill="#486278" font-size="18" font-weight="400" text-anchor="end">n = 29</text>
+<path d="M409.4 184.0 L510.1 184.0" stroke="#9eb1c0" stroke-width="3"/>
+<circle cx="409.4" cy="184.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="394.4" y="191.0" fill="#235587" font-size="19" font-weight="700" text-anchor="end">0.48</text>
+<rect x="501.1" y="175.0" width="18" height="18" rx="2" fill="#007d70" stroke="white" stroke-width="2"/>
+<text x="525.1" y="191.0" fill="#007d70" font-size="19" font-weight="700" text-anchor="start">1.88</text>
+<text x="34.0" y="262.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">Close relative</text>
+<text x="334.0" y="262.0" fill="#486278" font-size="18" font-weight="400" text-anchor="end">n = 5</text>
+<path d="M444.1 256.0 L515.9 256.0" stroke="#9eb1c0" stroke-width="3"/>
+<circle cx="444.1" cy="256.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="429.1" y="263.0" fill="#235587" font-size="19" font-weight="700" text-anchor="end">0.96</text>
+<rect x="506.9" y="247.0" width="18" height="18" rx="2" fill="#007d70" stroke="white" stroke-width="2"/>
+<text x="530.9" y="263.0" fill="#007d70" font-size="19" font-weight="700" text-anchor="start">1.96</text>
+<text x="34.0" y="334.0" fill="#132f47" font-size="19" font-weight="700" text-anchor="start">No close match found</text>
+<text x="334.0" y="334.0" fill="#486278" font-size="18" font-weight="400" text-anchor="end">n = 9</text>
+<path d="M768.3 328.0 L901.9 328.0" stroke="#9eb1c0" stroke-width="3"/>
+<circle cx="768.3" cy="328.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="753.3" y="335.0" fill="#235587" font-size="19" font-weight="700" text-anchor="end">5.46</text>
+<rect x="892.9" y="319.0" width="18" height="18" rx="2" fill="#007d70" stroke="white" stroke-width="2"/>
+<text x="916.9" y="335.0" fill="#007d70" font-size="19" font-weight="700" text-anchor="start">7.32</text>
+</g>
+</svg>

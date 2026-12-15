@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="491" viewBox="0 0 1000 491" role="img" aria-labelledby="title desc">
+<title id="title">How closely can we estimate CDR3 length?</title><desc id="desc">Average absolute error falls from 3.85 to 3.02 residues. Intervals show 95% bootstrap uncertainty across research programs.</desc>
+<rect width="1000" height="491" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34.0" y="47.0" fill="#132f47" font-size="29" font-weight="700" text-anchor="start">How closely can we estimate CDR3 length?</text>
+<text x="34.0" y="82.0" fill="#486278" font-size="18" font-weight="400" text-anchor="start">Mean absolute error in residues  ·  Lower is better  ·  13 held-out research programs</text>
+<path d="M400.0 114.0 L400.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="400.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">2.8</text>
+<path d="M470.0 114.0 L470.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="470.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">3.0</text>
+<path d="M540.0 114.0 L540.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="540.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">3.2</text>
+<path d="M610.0 114.0 L610.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="610.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">3.4</text>
+<path d="M680.0 114.0 L680.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="680.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">3.6</text>
+<path d="M750.0 114.0 L750.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="750.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">3.8</text>
+<path d="M820.0 114.0 L820.0 395.0" stroke="#d4e0e7" stroke-width="1"/>
+<text x="820.0" y="420.0" fill="#486278" font-size="18" font-weight="400" text-anchor="middle">4.0</text>
+<text x="34.0" y="142.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">Training median</text>
+<path d="M676.4 136.0 L854.7 136.0" stroke="#486278" stroke-width="3"/>
+<path d="M676.4 130.0 L676.4 142.0" stroke="#486278" stroke-width="2"/>
+<path d="M854.7 130.0 L854.7 142.0" stroke="#486278" stroke-width="2"/>
+<circle cx="766.7" cy="136.0" r="9" fill="#486278" stroke="white" stroke-width="2"/>
+<text x="951.0" y="143.0" fill="#486278" font-size="21" font-weight="700" text-anchor="end">3.85</text>
+<text x="34.0" y="189.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">One position (IMGT 52)</text>
+<path d="M523.9 183.0 L644.3 183.0" stroke="#235587" stroke-width="3"/>
+<path d="M523.9 177.0 L523.9 189.0" stroke="#235587" stroke-width="2"/>
+<path d="M644.3 177.0 L644.3 189.0" stroke="#235587" stroke-width="2"/>
+<circle cx="581.6" cy="183.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="951.0" y="190.0" fill="#235587" font-size="21" font-weight="700" text-anchor="end">3.32</text>
+<text x="34.0" y="236.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">Four hallmark positions</text>
+<path d="M484.2 230.0 L614.1 230.0" stroke="#235587" stroke-width="3"/>
+<path d="M484.2 224.0 L484.2 236.0" stroke="#235587" stroke-width="2"/>
+<path d="M614.1 224.0 L614.1 236.0" stroke="#235587" stroke-width="2"/>
+<circle cx="545.9" cy="230.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="951.0" y="237.0" fill="#235587" font-size="21" font-weight="700" text-anchor="end">3.22</text>
+<text x="34.0" y="283.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">Hallmarks + vernier sites</text>
+<path d="M479.8 277.0 L612.0 277.0" stroke="#235587" stroke-width="3"/>
+<path d="M479.8 271.0 L479.8 283.0" stroke="#235587" stroke-width="2"/>
+<path d="M612.0 271.0 L612.0 283.0" stroke="#235587" stroke-width="2"/>
+<circle cx="543.7" cy="277.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="951.0" y="284.0" fill="#235587" font-size="21" font-weight="700" text-anchor="end">3.21</text>
+<text x="34.0" y="330.0" fill="#132f47" font-size="19" font-weight="400" text-anchor="start">All framework regions</text>
+<path d="M443.5 324.0 L545.6 324.0" stroke="#235587" stroke-width="3"/>
+<path d="M443.5 318.0 L443.5 330.0" stroke="#235587" stroke-width="2"/>
+<path d="M545.6 318.0 L545.6 330.0" stroke="#235587" stroke-width="2"/>
+<circle cx="493.0" cy="324.0" r="9" fill="#235587" stroke="white" stroke-width="2"/>
+<text x="951.0" y="331.0" fill="#235587" font-size="21" font-weight="700" text-anchor="end">3.07</text>
+<text x="34.0" y="377.0" fill="#132f47" font-size="19" font-weight="700" text-anchor="start">Frameworks + CDR1 and CDR2</text>
+<path d="M425.8 371.0 L532.9 371.0" stroke="#007d70" stroke-width="3"/>
+<path d="M425.8 365.0 L425.8 377.0" stroke="#007d70" stroke-width="2"/>
+<path d="M532.9 365.0 L532.9 377.0" stroke="#007d70" stroke-width="2"/>
+<circle cx="477.6" cy="371.0" r="9" fill="#007d70" stroke="white" stroke-width="2"/>
+<text x="951.0" y="378.0" fill="#007d70" font-size="21" font-weight="700" text-anchor="end">3.02</text>
+<text x="34.0" y="463.0" fill="#486278" font-size="17" font-weight="400" text-anchor="start">The last model includes loop properties. Lines show 95% bootstrap intervals across programs.</text>
+</g>
+</svg>
